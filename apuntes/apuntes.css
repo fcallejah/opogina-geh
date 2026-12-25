@@ -1,0 +1,48 @@
+.topic-hero { background: var(--cream); }
+.topic-hero-inner { max-width: 1200px; margin: auto; padding: 38px 24px 55px; }
+.topic-hero .back-link { display: inline-block; margin-bottom: 42px; color: var(--green); font-size: 12px; font-weight: 700; text-decoration: none; }
+.topic-hero h1 { max-width: 1050px; font-size: clamp(35px, 4vw, 56px); }
+.topic-status { margin: 24px 0 0; color: var(--muted); font-size: 12px; }
+.topic-download { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
+.topic-download button { border: 0; padding: 13px 17px; background: var(--green); color: white; font-weight: 700; font-size: 13px; cursor: pointer; }
+.topic-download button:hover { background: #315947; }
+.topic-download span { color: var(--muted); font-size: 12px; line-height: 1.5; }
+.topic-layout { max-width: 1200px; margin: auto; padding: 50px 24px 90px; display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: start; gap: 65px; }
+.topic-index { position: sticky; top: 24px; display: grid; gap: 12px; padding: 0 20px 0 0; border-right: 1px solid var(--line); }
+.topic-index strong { color: #92733d; font-size: 10px; letter-spacing: .12em; }
+.topic-index a { color: #53665b; font-size: 12px; line-height: 1.5; text-decoration: none; }
+.topic-index a:hover { color: #92733d; text-decoration: underline; }
+.topic-content { min-width: 0; max-width: 790px; color: #344a3e; font-size: 16px; line-height: 1.85; }
+.topic-content section { scroll-margin-top: 20px; margin-top: 45px; }
+.topic-content h2 { margin: 0 0 18px; color: var(--ink); font-size: 32px; line-height: 1.25; }
+.topic-content h3 { margin: 27px 0 10px; color: var(--ink); font-size: 19px; line-height: 1.4; }
+.topic-content p { margin: 0 0 16px; }
+.topic-content li { margin-bottom: 10px; }
+.topic-content a { color: var(--green); overflow-wrap: anywhere; text-underline-offset: 3px; }
+.topic-notice { padding: 16px 20px; border-left: 3px solid #bd985d; background: #f8f2e3; color: #6a5a3e; font-size: 13px; line-height: 1.7; }
+.topic-sources { padding-left: 22px; font-size: 14px; }
+.topic-back { display: inline-block; margin-top: 24px; font-size: 13px; font-weight: 700; }
+@media (max-width: 760px) {
+  .topic-layout { grid-template-columns: 1fr; gap: 25px; padding-top: 30px; }
+  .topic-index { position: static; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 20px; }
+  .topic-index strong { grid-column: 1 / -1; }
+  .topic-content { font-size: 15px; }
+}
+@media print {
+  @page { margin: 18mm; }
+  body { background: white; color: black; }
+  .topbar, .back-link, .topic-download, .topic-index, .topic-back, .site-footer { display: none; }
+  .topic-hero { background: none; }
+  .topic-hero-inner { padding: 0; }
+  .topic-hero h1 { font-size: 23pt; line-height: 1.2; }
+  .topic-status { margin-top: 12pt; }
+  .topic-layout { display: block; padding: 0; }
+  .topic-content { max-width: none; color: black; font-size: 10.5pt; line-height: 1.5; }
+  .topic-content section { margin-top: 20pt; }
+  .topic-content h2, .topic-content h3 { color: black; break-after: avoid; }
+  .topic-content h2 { font-size: 17pt; }
+  .topic-content h3 { font-size: 12pt; }
+  .topic-content p, .topic-content li { orphans: 3; widows: 3; }
+  .topic-notice { margin-top: 18pt; border: 1px solid #999; background: white; color: black; }
+  .topic-sources a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+}

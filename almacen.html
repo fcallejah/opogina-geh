@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c30">
+  <title>Almacén de exámenes · OPÓgina GEH</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="almacen.css">
+  <script src="data/examenes.js" defer></script>
+  <script src="almacen.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#inicio">Inicio</a>
+      <a aria-current="page" href="almacen.html">Almacén</a>
+      <a href="index.html#apuntes">Apuntes</a>
+      <a href="index.html#temario">Temario</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+  <main>
+    <section class="storage-hero">
+      <div class="storage-hero-inner">
+        <a class="back-link" href="index.html#inicio">← Volver al inicio</a>
+        <h1>Almacén de <em>exámenes.</em></h1>
+      </div>
+    </section>
+    <div class="storage-content">
+      <div class="demo-notice"><strong>Archivo en construcción.</strong> Las fuentes se incorporan progresivamente. «Pendiente» significa que no hemos documentado el año: no indica si hubo convocatoria.</div>
+      <section class="territory-section" aria-labelledby="territory-title">
+        <div class="storage-heading">
+          <div><p class="eyebrow"><span></span> 01 / ELIGE UN TERRITORIO</p><h2 id="territory-title">¿Dónde quieres buscar?</h2></div>
+          <p>Selecciona una comunidad en el mapa o una ciudad autónoma en los botones. También puedes usar la lista.</p>
+        </div>
+        <div class="territory-layout">
+          <div class="map-card">
+            <div id="map" class="map" aria-label="Mapa de comunidades autónomas" aria-busy="true"><p>Cargando mapa…</p></div>
+            <div class="city-buttons" role="group" aria-label="Ciudades autónomas">
+              <span>Ciudades autónomas</span>
+              <button type="button" data-city="ES-CE" aria-pressed="false">Ceuta</button>
+              <button type="button" data-city="ES-ML" aria-pressed="false">Melilla</button>
+            </div>
+            <p class="map-legend"><span aria-hidden="true"></span> Con documentos en <strong id="map-year">2026</strong></p>
+            <p class="map-credit">Mapa: <a href="https://www.amcharts.com/svg-maps/spain/">amCharts</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Adaptado para selección interactiva; Canarias se muestra en un recuadro desplazado.</p>
+          </div>
+          <div class="territory-picker">
+            <label for="territory">Comunidad o ciudad autónoma</label>
+            <select id="territory"><option value="">Todos los territorios</option></select>
+            <div class="territory-info">
+              <span class="territory-info-label">TERRITORIO SELECCIONADO</span>
+              <strong id="territory-name">Todos los territorios</strong>
+              <p id="territory-summary">Selecciona un año para consultar sus documentos.</p>
+              <a id="territory-link" href="#selection" hidden>Ver documentos <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="years-section" aria-labelledby="years-title">
+        <div class="storage-heading">
+          <div><p class="eyebrow"><span></span> 02 / EXPLORA POR AÑO</p><h2 id="years-title">De 1994 a 2026.</h2></div>
+          <p>Elige un año. Verás todos los territorios o solo el que hayas seleccionado arriba.</p>
+        </div>
+        <div class="year-legend"><span aria-hidden="true"></span> Pendiente de documentar <span class="legend-recorded" aria-hidden="true"></span> Con documentos</div>
+        <div class="year-grid" id="years" aria-label="Años del archivo"></div>
+        <div class="selection-panel" id="selection" aria-live="polite">
+          <span class="selection-kicker">AÑO SELECCIONADO</span>
+          <h3 id="selection-title">Escoge un territorio y un año</h3>
+          <p id="selection-description">Aquí aparecerán los documentos y sus fuentes cuando se incorporen al archivo.</p>
+          <div id="documents"></div>
+        </div>
+      </section>
+      <aside class="contribute">
+        <div><p class="eyebrow"><span></span> UN ARCHIVO ENTRE TODOS</p><h2>¿Tienes algún examen?</h2><p>Un enlace de Drive, el territorio, el año y cualquier dato sobre su procedencia nos ayudan a localizar y comprobar el documento.</p></div>
+        <span>COMPARTE LA FUENTE · NO HACE FALTA TENER TODOS LOS DATOS</span>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit">
+      <p>Creada por <strong>Francisco Calleja Hidalgo</strong> con mucho cariño desde <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 🫒 🏞️</a>
+      <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">github.com/fcallejah/opogina-geh</a>
+    </div>
+    <span>ARCHIVO EN CONSTRUCCIÓN</span>
+  </footer>
+</body>
+</html>

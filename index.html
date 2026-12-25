@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c30">
+  <title>OPÓgina GEH · Archivo de oposiciones</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="inicio">
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="almacen.html">Almacén</a>
+      <a href="#apuntes">Apuntes</a>
+      <a href="#archivo">Archivo</a>
+      <a href="#temario">Temarios</a>
+      <a href="#frecuencia">Frecuencias</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> GEOGRAFÍA E HISTORIA · SECUNDARIA</p>
+        <h1>El pasado de las oposiciones, <em>más cerca.</em></h1>
+        <p class="hero-description">Un espacio para reunir, ordenar y explorar los exámenes y prácticos de Geografía e Historia de todas las comunidades, Ceuta y Melilla.</p>
+        <a class="primary-button" href="almacen.html">Explorar el almacén <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <p class="hero-note">PROTOTIPO · CONTENIDO DE DEMOSTRACIÓN</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-caption">UN ARCHIVO PARA COMPARTIR<br><strong>GEOGRAFÍA &amp; HISTORIA</strong></div>
+        <div class="art-circle"></div>
+        <div class="paper paper-back"></div>
+        <div class="paper paper-front">
+          <div class="paper-head"><span>ARCHIVO / GEH</span><span>01 — 03</span></div>
+          <div class="paper-title">Historia<br>en común.</div>
+          <div class="paper-lines"><i></i><i></i><i></i></div>
+          <div class="paper-bottom">DOCUMENTOS PARA MIRAR ATRÁS <span>✳</span></div>
+        </div>
+        <span class="art-index">VOL. 01 &nbsp; / &nbsp; ARCHIVO ABIERTO</span>
+      </div>
+    </section>
+
+    <section class="principles" aria-label="Sobre el proyecto">
+      <div><span class="principle-number">01</span><p><strong>Archivo compartido</strong><br>Un punto de encuentro para las pruebas.</p></div>
+      <div><span class="principle-number">02</span><p><strong>Fuente a la vista</strong><br>Contexto y procedencia de cada documento.</p></div>
+      <div><span class="principle-number">03</span><p><strong>Una referencia común</strong><br>Temario de 1993/94 para orientar la consulta.</p></div>
+    </section>
+
+    <section class="content notes-section" id="apuntes" aria-labelledby="notes-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> PARA PREPARAR EL TEMARIO</p><h2 id="notes-title">Apuntes completos</h2></div>
+        <p>Un espacio para reunir apuntes de Geografía e Historia, organizados a partir del temario de la especialidad.</p>
+      </div>
+      <div class="notes-list">
+        <a class="notes-card" href="apuntes/tema-1.html">
+          <span class="notes-number">01</span>
+          <span><span class="notes-category">GEOGRAFÍA</span><strong>La concepción del espacio geográfico. Corrientes actuales del pensamiento geográfico.</strong><span class="notes-action">Leer el tema <span aria-hidden="true">→</span></span></span>
+        </a>
+        <p class="notes-pending">Tema 1 disponible. El resto de los apuntes está pendiente de elaboración.</p>
+      </div>
+    </section>
+
+    <section class="content" id="archivo">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> EL ARCHIVO</p><h2>Una búsqueda, muchas historias.</h2></div>
+        <p>Explora por comunidad, convocatoria o tipo de ejercicio. La clasificación por temas se muestra aparte.</p>
+      </div>
+      <div class="demo-notice"><strong>Vista de demostración.</strong> Las fichas son ficticias: no representan convocatorias ni fuentes reales y no incluyen documentos.</div>
+      <form class="catalog-filters" id="filters">
+        <label class="search-field">Buscar
+          <input id="query" type="search" placeholder="Comunidad, año, ejercicio o tema…">
+        </label>
+        <label>Comunidad
+          <select id="community"><option value="">Todas</option></select>
+        </label>
+        <label>Bloque
+          <select id="block"><option value="">Todos</option><option>Geografía</option><option>Historia</option><option>Arte</option></select>
+        </label>
+        <button type="reset">Limpiar filtros</button>
+      </form>
+      <div class="results-heading"><h3>Fichas de ejemplo</h3><span id="results-count" role="status" aria-live="polite"></span></div>
+      <div class="resource-list" id="resource-list"></div>
+    </section>
+
+    <section class="insights" id="temario">
+      <div class="insight-intro">
+        <p class="eyebrow"><span></span> UNA LECTURA COMPARTIDA</p>
+        <h2>El examen es el dato.<br><em>El tema, una interpretación.</em></h2>
+        <p>La información de origen —comunidad, convocatoria, ejercicio y fuente— se conserva separada de su posible relación con el temario de 1993/94.</p>
+      </div>
+      <div class="insight-cards">
+        <article class="insight-card"><span class="card-number">01 / DOCUMENTO</span><h3>Ficha original</h3><p>Qué se sabe de la prueba, de dónde procede y qué tipo de fuente la respalda.</p></article>
+        <article class="insight-card dark"><span class="card-number">02 / CLASIFICACIÓN</span><h3>Relación con el temario</h3><p>Una propuesta revisable, separada de los datos originales del examen.</p></article>
+      </div>
+    </section>
+
+    <section class="content syllabi" aria-labelledby="syllabi-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> FUENTE OFICIAL</p><h2 id="syllabi-title">El temario de Geografía e Historia</h2></div>
+        <p>La referencia para el archivo es el temario de 1993. El documento oficial incluye otras especialidades; aquí nos centramos en Geografía e Historia.</p>
+      </div>
+      <article class="syllabus-card">
+        <span class="syllabus-year">1993 · REFERENCIA DEL ARCHIVO</span>
+        <h3>Geografía e Historia en Secundaria</h3>
+        <p>La Orden de 9 de septiembre de 1993 recoge en su anexo III el temario de la especialidad. La Orden ECD/191/2012 restableció su aplicación. Consulta también las bases de cada convocatoria.</p>
+        <div class="source-links"><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-1993-23257">Ficha en el BOE <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://www.boe.es/boe/dias/1993/09/21/pdfs/A27400-27438.pdf">Documento PDF <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+      </article>
+      <details class="historical-syllabi">
+        <summary>Curiosidad: antecedentes y temarios históricos</summary>
+        <p class="syllabus-note">Estas referencias se conservan por su interés histórico y no se usan como temario de preparación. Sus posibles equivalencias requieren revisión.</p>
+        <div class="syllabus-grid">
+          <article class="syllabus-card">
+            <span class="syllabus-year">1974</span>
+            <h3>Antecedente histórico</h3>
+            <p>Decreto 559/1974, sobre oposiciones a los cuerpos de profesores de institutos de Enseñanza Media. La identificación del cuestionario de Geografía e Historia y su correspondencia con los temarios posteriores están pendientes de revisión.</p>
+            <div class="source-links"><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-1974-398">Ficha en el BOE <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://www.boe.es/boe/dias/1974/03/04/pdfs/A04390-04421.pdf">Documento PDF <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+          </article>
+          <article class="syllabus-card">
+            <span class="syllabus-year">2011–2012</span>
+            <h3>Temario de vigencia breve</h3>
+            <p>La Orden EDU/3138/2011 entró en vigor y preveía su aplicación a convocatorias desde 2012. La Orden ECD/191/2012 la derogó; si llegó a utilizarse en alguna prueba de Geografía e Historia queda pendiente de comprobar.</p>
+            <div class="source-links"><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-18099">Orden de 2011 <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2012-1825">Orden de 2012 <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+          </article>
+        </div>
+      </details>
+    </section>
+
+    <section class="frequency content" id="frecuencia">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> DATOS, NO QUINIELAS</p><h2>Frecuencias históricas</h2></div><p>Un espacio para investigar el archivo sin confundir el pasado con una predicción.</p></div>
+      <div class="empty-state"><div class="empty-icon" aria-hidden="true">▥</div><div><h3>Aún no hay datos para calcular frecuencias</h3><p>Esta sección se completará cuando existan registros verificados y se documente la cobertura de cada convocatoria.</p></div><span>DATOS PENDIENTES</span></div>
+      <p class="frequency-note">Una frecuencia histórica no permite predecir qué saldrá en una convocatoria futura.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit">
+      <p>Creada por <strong>Francisco Calleja Hidalgo</strong> con mucho cariño desde <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 🫒 🏞️</a>
+      <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">github.com/fcallejah/opogina-geh</a>
+    </div>
+    <span>PROTOTIPO · FICHAS DE EXAMEN FICTICIAS</span>
+  </footer>
+</body>
+</html>
