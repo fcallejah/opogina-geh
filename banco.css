@@ -11,7 +11,10 @@
 .practice-tags li { padding: 5px 10px; background: #f3f5ef; color: #4a5d52; font-size: 12px; font-weight: 650; }
 .practice-tags li:first-child { background: var(--fondo); color: var(--ink); }
 .practice-card h3 { margin: 0 0 6px; font: 27px/1.25 Georgia, serif; }
-.practice-card h4 { margin: 22px 0 8px; font-size: 14px; }
+.practice-card h3 a { color: var(--ink); text-decoration-color: var(--tono); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.practice-card h3 a:hover { color: var(--green); text-decoration-color: currentColor; }
+.practice-heading { margin: 22px 0 8px; font-family: inherit; font-size: 14px; font-weight: 700; }
+.storage-hero .practice-title { font-size: clamp(35px, 4vw, 56px); }
 .practice-count { margin: 0 0 18px; color: var(--muted); font-size: 13px; }
 .practice-images { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 18px; }
 .practice-images figure { max-width: 640px; margin: 0; }

@@ -79,7 +79,7 @@ function crearSolucion(item) {
   return linea;
 }
 
-function crearFicha(ficha) {
+function crearFicha(ficha, individual = false) {
   const { examen, documentos } = ficha;
   const tarjeta = crear("article", "practice-card");
   tarjeta.id = ficha.id;
@@ -87,11 +87,15 @@ function crearFicha(ficha) {
 
   const etiquetas = crear("ul", "practice-tags");
   etiquetas.append(...[ficha.disciplina, `${ficha.lugar} · ${examen.ano}`, ficha.parte, examen.convocatoria].map(texto => crear("li", "", texto)));
-  tarjeta.append(
-    etiquetas,
-    crear("h3", "", ficha.titulo),
-    crear("p", "practice-count", documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento")
-  );
+  tarjeta.append(etiquetas);
+  if (!individual) {
+    const enlace = crear("a", "", ficha.titulo);
+    enlace.href = `banco.html?practica=${ficha.id}`;
+    const titulo = crear("h3");
+    titulo.append(enlace);
+    tarjeta.append(titulo);
+  }
+  tarjeta.append(crear("p", "practice-count", documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento"));
 
   const conImagen = documentos.filter(item => item.imagen);
   const sinImagen = documentos.filter(item => !item.imagen);
@@ -111,7 +115,7 @@ function crearFicha(ficha) {
 
   const tareas = crear("ul", "practice-tasks");
   tareas.append(...ficha.apartados.map(texto => crear("li", "", texto)));
-  tarjeta.append(crear("h4", "", "Qué se pide"), tareas);
+  tarjeta.append(crear(individual ? "h2" : "h4", "practice-heading", "Qué se pide"), tareas);
 
   const identificados = documentos.filter(item => item.solucion);
   if (identificados.length) {
@@ -143,16 +147,38 @@ function mostrar() {
   const visibles = deDisciplina(disciplina);
   recuento.textContent = `${visibles.length} ${visibles.length === 1 ? "práctica" : "prácticas"}`;
   lista.replaceChildren(...(visibles.length
-    ? visibles.map(crearFicha)
+    ? visibles.map(ficha => crearFicha(ficha))
     : [crear("p", "no-results", "No hay prácticas que coincidan. Prueba con otros filtros.")]));
+}
+
+function mostrarPractica(ficha) {
+  const volver = document.querySelector(".back-link");
+  volver.href = "banco.html";
+  volver.textContent = "← Volver al banco de prácticas";
+  const titulo = document.querySelector("h1");
+  titulo.className = "practice-title";
+  titulo.textContent = ficha ? ficha.titulo : "Práctica no encontrada";
+  document.title = `${titulo.textContent}${ficha ? ` · ${ficha.lugar} ${ficha.examen.ano}` : ""} · OPÓgina GEH`;
+  document.querySelector("#bank-controls").hidden = true;
+  lista.replaceChildren(ficha
+    ? crearFicha(ficha, true)
+    : crear("p", "no-results", "Este enlace no corresponde a ninguna práctica del banco."));
+}
+
+// Los filtros van en la dirección para conservarlos al volver desde una práctica.
+function guardarFiltros() {
+  const url = new URL(location.href);
+  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: selectorTerritorio.value };
+  for (const [clave, valor] of Object.entries(filtros)) {
+    if (valor) url.searchParams.set(clave, valor);
+    else url.searchParams.delete(clave);
+  }
+  history.replaceState(null, "", url);
 }
 
 function elegirDisciplina(valor) {
   disciplina = valor;
-  const url = new URL(location.href);
-  if (valor) url.searchParams.set("disciplina", valor);
-  else url.searchParams.delete("disciplina");
-  history.replaceState(null, "", url);
+  guardarFiltros();
   mostrar();
 }
 
@@ -160,9 +186,19 @@ rellenar(selectorTipo, fichas.flatMap(ficha => ficha.documentos.map(item => item
 rellenar(selectorTerritorio, fichas.map(ficha => ficha.lugar));
 for (const boton of botones) boton.addEventListener("click", () => elegirDisciplina(boton.dataset.disciplina));
 formulario.addEventListener("input", mostrar);
+formulario.addEventListener("change", guardarFiltros);
 formulario.addEventListener("submit", evento => evento.preventDefault());
 formulario.addEventListener("reset", () => requestAnimationFrame(() => elegirDisciplina("")));
 
-const pedida = new URLSearchParams(location.search).get("disciplina");
-if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
-mostrar();
+const parametros = new URLSearchParams(location.search);
+if (parametros.has("practica")) {
+  mostrarPractica(fichas.find(ficha => ficha.id === parametros.get("practica")));
+} else {
+  const pedida = parametros.get("disciplina");
+  if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
+  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorTerritorio, "comunidad"]]) {
+    campo.value = parametros.get(clave) || "";
+    if (campo.selectedIndex === -1) campo.value = "";
+  }
+  mostrar();
+}

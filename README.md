@@ -37,6 +37,8 @@ El Banco lee `data/practicas.js`, con **una ficha por práctica**: si cayeron va
 }
 ```
 
+Cada práctica tiene su propio enlace: `banco.html?practica=` seguido de su `id` (por ejemplo, `banco.html?practica=cl-2026-t5-arte`). Si se cambia el `id` de una práctica publicada, los enlaces ya compartidos dejan de funcionar.
+
 Solo se alojan imágenes de dominio público o con una licencia que lo permita, con su crédito. Las demás se describen con `texto` y se consultan en el examen o en la fuente enlazada.
 
 El mapa es una adaptación interactiva de [Spain SVG Map](https://www.amcharts.com/svg-maps/spain/) de amCharts, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se ha desplazado Canarias a un recuadro para mejorar la visualización. El archivo original y su crédito se conservan en `assets/spainLow.svg`.
