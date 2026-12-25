@@ -295,7 +295,7 @@ const practicas = [
       {
         tipo: "Arquitectura", texto: "Edificio con un gran volumen amarillo en voladizo sobre muros de hormigón.",
         solucion: "Centro de Cálculo y Servicios de Caixa Galicia, de Andrés Fernández-Albalat Lois, 1979-1983. Polígono de Pocomaco, A Coruña.",
-        enlaces: [["Ficha en Arquitectura de Galicia", "https://www.arquitectura.gal/obra/centro-de-calculo-e-servizos-de-caixa-galicia"]]
+        enlaces: [["Ficha en Arquitectura de Galicia", "https://www.arquitectura.gal/obra/centro-de-calculo-e-servizos-de-caixa-galicia"], ["La foto del examen, en el archivo del arquitecto", "https://fernandezalbalat.archivosarquitectos.com/es/original/project/1"]]
       }
     ]
   }
