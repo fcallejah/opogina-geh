@@ -1,13 +1,3 @@
-const territorios = [
-  ["ES-AN", "Andalucía"], ["ES-AR", "Aragón"], ["ES-AS", "Principado de Asturias"],
-  ["ES-IB", "Illes Balears"], ["ES-CN", "Canarias"], ["ES-CB", "Cantabria"],
-  ["ES-CL", "Castilla y León"], ["ES-CM", "Castilla-La Mancha"], ["ES-CT", "Cataluña"],
-  ["ES-VC", "Comunitat Valenciana"], ["ES-EX", "Extremadura"], ["ES-GA", "Galicia"],
-  ["ES-MD", "Comunidad de Madrid"], ["ES-MC", "Región de Murcia"],
-  ["ES-NC", "Comunidad Foral de Navarra"], ["ES-PV", "País Vasco"], ["ES-RI", "La Rioja"],
-  ["ES-CE", "Ceuta"], ["ES-ML", "Melilla"]
-];
-
 const selector = document.querySelector("#territory");
 const nombre = document.querySelector("#territory-name");
 const resumen = document.querySelector("#territory-summary");
@@ -68,6 +58,15 @@ function crearFicha(item, nivel) {
     driveLink.rel = "noopener noreferrer";
     links.append(driveLink);
   }
+  if (item.reconstruccion) {
+    const pdfLink = document.createElement("a");
+    pdfLink.href = item.reconstruccion;
+    pdfLink.className = "drive-link";
+    pdfLink.textContent = "Ver reconstrucción en PDF";
+    pdfLink.target = "_blank";
+    pdfLink.rel = "noopener noreferrer";
+    links.append(pdfLink);
+  }
   const sourceLink = document.createElement("a");
   sourceLink.href = item.fuente.url;
   sourceLink.textContent = "Ver fuente original";
@@ -75,6 +74,11 @@ function crearFicha(item, nivel) {
   sourceLink.rel = "noopener noreferrer";
   links.append(sourceLink);
   article.append(heading, details, links);
+  if (item.nota) {
+    const note = document.createElement("p");
+    note.textContent = item.nota;
+    article.append(note);
+  }
   if (item.temario) {
     const mapping = document.createElement("p");
     mapping.textContent = `Clasificación orientativa: ${item.temario}`;

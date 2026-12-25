@@ -1,14 +1,18 @@
 # OPÓgina GEH
 
-Prototipo estático y adaptable de un catálogo abierto de oposiciones de Geografía e Historia de Secundaria. El catálogo de portada contiene **ejemplos ficticios**; el almacén incorpora documentos reales con fuentes identificadas. No hay frecuencias históricas calculadas.
+Web estática y adaptable con materiales de las oposiciones de Geografía e Historia de Secundaria, publicada en <https://fcallejah.github.io/opogina-geh/>. Tiene tres apartados:
 
-El catálogo separa los metadatos de origen de cada ejercicio de su clasificación orientativa con el temario de 1993/94. Las búsquedas y filtros funcionan sobre los ejemplos en el navegador; no se guardan ni comparten datos.
+- **Apuntes** (`index.html#apuntes`): los temas del temario de 1993.
+- **Almacén de exámenes** (`almacen.html`): los exámenes, por territorio y año.
+- **Banco de prácticas** (`banco.html`): las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
+
+No hay frecuencias históricas calculadas.
 
 El almacén (`almacen.html`) permite explorar las 17 comunidades autónomas, Ceuta y Melilla y los años 1994–2026. Al abrirlo muestra los documentos de todos los territorios para el año más reciente que tenga alguno; el mapa y los años resaltan dónde hay documentos. Los 19 territorios son opciones de consulta, no una afirmación de que haya 19 exámenes al año. Un año pendiente no implica que existiera o dejara de existir una convocatoria. Las fichas verificadas se añaden al array de `data/examenes.js`, por ejemplo:
 
 ```js
 {
-  ccaa: "ES-AN", ano: 2020, titulo: "Título del documento",
+  id: "an-2020", ccaa: "ES-AN", ano: 2020, titulo: "Título del documento",
   convocatoria: "Turno y convocatoria, si se conocen", tribunal: "",
   tipo: "Práctico", drive: "https://drive.google.com/file/d/ID/view",
   fuente: { tipo: "Enunciado oficial", url: "https://ejemplo.es/documento" },
@@ -16,7 +20,24 @@ El almacén (`almacen.html`) permite explorar las 17 comunidades autónomas, Ceu
 }
 ```
 
-El ejemplo anterior muestra solo la estructura: **no es un documento real**. Los códigos de comunidad están en `almacen.js`; `temario` es opcional y debe distinguirse de los datos originales. `drive` es opcional: cuando está disponible se muestra primero, junto al enlace a la fuente original, que se conserva siempre. Para cada incorporación conviene verificar ambos enlaces, su acceso, la correspondencia de los documentos, la procedencia y los derechos de reproducción.
+El ejemplo anterior muestra solo la estructura: **no es un documento real**. Los códigos de comunidad están en `data/territorios.js`. `id` solo hace falta si el examen tiene prácticas en el Banco; `nota` es opcional y sirve para explicar cómo llegar al documento; `reconstruccion` es opcional y enlaza a un PDF rehecho, que nunca se presenta como oficial; `temario` es opcional y debe distinguirse de los datos originales. `drive` es opcional: cuando está disponible se muestra primero, junto al enlace a la fuente original, que se conserva siempre. Para cada incorporación conviene verificar ambos enlaces, su acceso, la correspondencia de los documentos, la procedencia y los derechos de reproducción.
+
+El Banco lee `data/practicas.js`, con **una ficha por práctica**: si cayeron varios documentos juntos, van todos en la misma ficha. `examen` es el `id` del examen en `data/examenes.js`, de donde salen el territorio, el año y los enlaces:
+
+```js
+{
+  id: "an-2020-arte", examen: "an-2020", parte: "Ejercicio 3 de 3",
+  disciplina: "Historia del Arte", titulo: "Título que no revele la solución",
+  apartados: ["Lo que pide el enunciado"],
+  documentos: [{
+    tipo: "Pintura", imagen: "assets/practicas/archivo.jpg", ancho: 1000, alto: 800,
+    alt: "Descripción que no revele la solución", solucion: "Autor, obra, fecha y lugar.",
+    credito: "Dominio público.", enlaces: [["Wikimedia Commons", "https://ejemplo.es"]]
+  }]
+}
+```
+
+Solo se alojan imágenes de dominio público o con una licencia que lo permita, con su crédito. Las demás se describen con `texto` y se consultan en el examen o en la fuente enlazada.
 
 El mapa es una adaptación interactiva de [Spain SVG Map](https://www.amcharts.com/svg-maps/spain/) de amCharts, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se ha desplazado Canarias a un recuadro para mejorar la visualización. El archivo original y su crédito se conservan en `assets/spainLow.svg`.
 

@@ -6,17 +6,16 @@
   <meta name="theme-color" content="#183c30">
   <title>OPÓgina GEH · Archivo de oposiciones</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="data/practicas.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body id="inicio">
   <header class="topbar">
     <a class="brand" href="#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
     <nav aria-label="Navegación principal">
-      <a href="almacen.html">Almacén</a>
       <a href="#apuntes">Apuntes</a>
-      <a href="#archivo">Archivo</a>
-      <a href="#temario">Temarios</a>
-      <a href="#frecuencia">Frecuencias</a>
+      <a href="almacen.html">Almacén de exámenes</a>
+      <a href="banco.html">Banco de prácticas</a>
     </nav>
     <span class="header-label">UN ARCHIVO EN ABIERTO</span>
   </header>
@@ -28,7 +27,6 @@
         <h1>El pasado de las oposiciones, <em>más cerca.</em></h1>
         <p class="hero-description">Un espacio para reunir, ordenar y explorar los exámenes y prácticos de Geografía e Historia de todas las comunidades, Ceuta y Melilla.</p>
         <a class="primary-button" href="almacen.html">Explorar el almacén <svg class="document-link-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-        <p class="hero-note">PROTOTIPO · CONTENIDO DE DEMOSTRACIÓN</p>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="art-caption">UN ARCHIVO PARA COMPARTIR<br><strong>GEOGRAFÍA &amp; HISTORIA</strong></div>
@@ -64,26 +62,16 @@
       </div>
     </section>
 
-    <section class="content" id="archivo">
+    <section class="content" id="banco" aria-labelledby="bank-title">
       <div class="section-heading">
-        <div><p class="eyebrow"><span></span> EL ARCHIVO</p><h2>Una búsqueda, muchas historias.</h2></div>
-        <p>Explora por comunidad, convocatoria o tipo de ejercicio. La clasificación por temas se muestra aparte.</p>
+        <div><p class="eyebrow"><span></span> PARA PRACTICAR</p><h2 id="bank-title">Banco de prácticas</h2></div>
+        <p>Textos, mapas, imágenes y obras de arte que han caído, con lo que pedía cada ejercicio.</p>
       </div>
-      <div class="demo-notice"><strong>Vista de demostración.</strong> Las fichas son ficticias: no representan convocatorias ni fuentes reales y no incluyen documentos.</div>
-      <form class="catalog-filters" id="filters">
-        <label class="search-field">Buscar
-          <input id="query" type="search" placeholder="Comunidad, año, ejercicio o tema…">
-        </label>
-        <label>Comunidad
-          <select id="community"><option value="">Todas</option></select>
-        </label>
-        <label>Bloque
-          <select id="block"><option value="">Todos</option><option>Geografía</option><option>Historia</option><option>Arte</option></select>
-        </label>
-        <button type="reset">Limpiar filtros</button>
-      </form>
-      <div class="results-heading"><h3>Fichas de ejemplo</h3><span id="results-count" role="status" aria-live="polite"></span></div>
-      <div class="resource-list" id="resource-list"></div>
+      <div class="bank-cards">
+        <a class="bank-card" href="banco.html?disciplina=Geograf%C3%ADa"><strong>Geografía</strong><span data-disciplina="Geografía"></span></a>
+        <a class="bank-card" href="banco.html?disciplina=Historia"><strong>Historia</strong><span data-disciplina="Historia"></span></a>
+        <a class="bank-card" href="banco.html?disciplina=Historia+del+Arte"><strong>Historia del Arte</strong><span data-disciplina="Historia del Arte"></span></a>
+      </div>
     </section>
 
     <section class="insights" id="temario">
@@ -142,7 +130,7 @@
       <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 🫒 🏞️</a>
       <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">github.com/fcallejah/opogina-geh</a>
     </div>
-    <span>PROTOTIPO · FICHAS DE EXAMEN FICTICIAS</span>
+    <span>ARCHIVO EN CONSTRUCCIÓN</span>
   </footer>
 </body>
 </html>

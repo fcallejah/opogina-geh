@@ -1,0 +1,34 @@
+.discipline-buttons { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+.discipline-buttons button { padding: 13px 18px; border: 1px solid #cdd7cb; background: white; color: var(--green); font-size: 14px; font-weight: 700; cursor: pointer; }
+.discipline-buttons button:hover { border-color: var(--green); }
+.discipline-buttons button[aria-pressed="true"] { border-color: var(--green); background: var(--green); color: white; }
+.results-heading h2 { margin: 0; font-size: 24px; }
+.practice-list { display: grid; gap: 22px; margin-top: 18px; }
+.practice-card { --tono: #7ea588; --fondo: #dbe8dd; min-width: 0; padding: 28px; border: 1px solid var(--line); border-top: 4px solid var(--tono); background: white; }
+.practice-card[data-tono="Historia"] { --tono: #bd985d; --fondo: #f1e4c8; }
+.practice-card[data-tono="Historia del Arte"] { --tono: #9a7bad; --fondo: #e8ddef; }
+.practice-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.practice-tags li { padding: 5px 10px; background: #f3f5ef; color: #4a5d52; font-size: 12px; font-weight: 650; }
+.practice-tags li:first-child { background: var(--fondo); color: var(--ink); }
+.practice-card h3 { margin: 0 0 6px; font: 27px/1.25 Georgia, serif; }
+.practice-card h4 { margin: 22px 0 8px; font-size: 14px; }
+.practice-count { margin: 0 0 18px; color: var(--muted); font-size: 13px; }
+.practice-images { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 18px; }
+.practice-images figure { max-width: 640px; margin: 0; }
+.practice-images img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: contain; background: #f3f5ef; }
+.practice-images figcaption { margin-top: 7px; color: var(--muted); font-size: 12px; }
+.practice-docs, .practice-tasks { margin: 0; padding: 0; list-style: none; color: #40534a; font-size: 14px; line-height: 1.65; }
+.practice-docs li, .practice-tasks li { margin-bottom: 7px; }
+.practice-card details { margin-top: 12px; }
+.practice-card summary { padding: 8px 0; color: var(--green); font-size: 13px; font-weight: 700; cursor: pointer; }
+.practice-card details p { margin: 0 0 10px; color: #40534a; font-size: 14px; line-height: 1.7; }
+.practice-text p { max-width: 850px; }
+.practice-card a { color: var(--green); }
+.practice-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; font-size: 13px; font-weight: 700; }
+.practice-links .drive-link { padding: 11px 15px; background: var(--green); color: white; text-decoration: none; }
+.practice-links .drive-link:hover { background: #315947; }
+.practice-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+@media (max-width: 520px) {
+  .practice-card { padding: 20px; }
+  .practice-card h3 { font-size: 23px; }
+}

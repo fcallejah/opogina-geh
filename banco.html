@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c30">
+  <title>Banco de prácticas · OPÓgina GEH</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="almacen.css">
+  <link rel="stylesheet" href="banco.css">
+  <script src="data/territorios.js" defer></script>
+  <script src="data/examenes.js" defer></script>
+  <script src="data/practicas.js" defer></script>
+  <script src="banco.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#apuntes">Apuntes</a>
+      <a href="almacen.html">Almacén de exámenes</a>
+      <a aria-current="page" href="banco.html">Banco de prácticas</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+  <main>
+    <section class="storage-hero">
+      <div class="storage-hero-inner">
+        <a class="back-link" href="index.html#inicio">← Volver al inicio</a>
+        <h1>Banco de <em>prácticas.</em></h1>
+      </div>
+    </section>
+    <div class="storage-content">
+      <div class="discipline-buttons" role="group" aria-label="Disciplina">
+        <button type="button" data-disciplina="" aria-pressed="true">Todas</button>
+        <button type="button" data-disciplina="Geografía" aria-pressed="false">Geografía</button>
+        <button type="button" data-disciplina="Historia" aria-pressed="false">Historia</button>
+        <button type="button" data-disciplina="Historia del Arte" aria-pressed="false">Historia del Arte</button>
+      </div>
+      <form class="catalog-filters" id="filters">
+        <label class="search-field">Buscar
+          <input id="query" type="search" placeholder="Autor, obra, tema, comunidad…">
+        </label>
+        <label>Tipo de documento
+          <select id="type"><option value="">Todos</option></select>
+        </label>
+        <label>Comunidad
+          <select id="territory"><option value="">Todas</option></select>
+        </label>
+        <button type="reset">Limpiar filtros</button>
+      </form>
+      <div class="results-heading"><h2>Prácticas que han caído</h2><span id="results-count" role="status" aria-live="polite"></span></div>
+      <div class="practice-list" id="practice-list"></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit">
+      <p>Creada por <strong>Francisco Calleja Hidalgo</strong> con mucho cariño desde <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 🫒 🏞️</a>
+      <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">github.com/fcallejah/opogina-geh</a>
+    </div>
+    <span>ARCHIVO EN CONSTRUCCIÓN</span>
+  </footer>
+</body>
+</html>
