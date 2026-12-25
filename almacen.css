@@ -11,7 +11,9 @@
 .territory-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(230px, .7fr); gap: 20px; }
 .map-card, .territory-picker { background: white; border: 1px solid var(--line); padding: 24px; }
 .map { min-height: 250px; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
-.map svg { width: 100%; max-height: 420px; }
+/* Reservar el espacio del viewBox de cargarMapa() antes de que llegue el SVG. */
+.map[aria-busy="true"] { aspect-ratio: 620 / 580; }
+.map[aria-busy="true"], .map svg { width: 100%; max-height: 420px; }
 .map path[data-community] { fill: #cddbd0; stroke: white; stroke-width: 1.5; cursor: pointer; transition: fill .15s; }
 .map path[data-community].has-records { fill: #7ea588; }
 .map path[data-community]:hover, .map path[data-community]:focus-visible { fill: #9db8a2; outline: none; stroke: #254c39; stroke-width: 3; }
@@ -55,7 +57,7 @@
 .contribute > span { max-width: 200px; color: #819087; font-size: 10px; font-weight: 700; line-height: 1.6; letter-spacing: .08em; }
 @media (max-width: 700px) {
   .storage-heading { display: block; }.storage-heading > p { margin-top: 14px; }
-  .territory-layout { grid-template-columns: 1fr; }.map-card, .territory-picker { padding: 18px; }
-  .map svg { max-height: 350px; }.territory-info { margin-top: 20px; }
+  .territory-layout { grid-template-columns: minmax(0, 1fr); }.map-card, .territory-picker { padding: 18px; }
+  .map[aria-busy="true"], .map svg { max-height: 350px; }.territory-info { margin-top: 20px; }
   .contribute { display: block; padding: 25px; }.contribute > span { display: block; }
 }

@@ -27,6 +27,8 @@ a { color: inherit; }
 .header-label { border-left: 1px solid var(--line); padding-left: 32px; color: #75867b; font-size: 9px; font-weight: 700; letter-spacing: .12em; white-space: nowrap; }
 .hero { min-height: 472px; display: grid; grid-template-columns: 55% 45%; background: var(--cream); }
 .hero-copy { padding: 78px 40px 58px clamp(24px, 9vw, 130px); }
+.hero-copy h1 { text-wrap: balance; }
+.hero-copy h1 em { display: block; }
 .eyebrow { margin: 0 0 20px; color: #92733d; font-size: 10px; font-weight: 750; letter-spacing: .16em; line-height: 1.5; }
 .eyebrow span { display: inline-block; vertical-align: middle; width: 21px; height: 1px; background: #bd985d; margin-right: 9px; }
 h1, h2, .paper-title { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
@@ -105,26 +107,28 @@ h1 em, .insight-intro h2 em { color: #728a70; font-weight: 400; }
 .empty-state h3 { margin: 0 0 7px; font-size: 15px; }.empty-state p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
 .empty-state > span { margin-left: auto; color: #9c8354; font-size: 9px; font-weight: 700; white-space: nowrap; }
 .frequency-note { color: var(--muted); font-size: 12px; }
-footer { background: var(--green); color: #afc1b4; padding: 30px clamp(24px, 8vw, 110px); display: flex; gap: 20px; align-items: center; font-size: 11px; }
-footer > span { flex: 1; }
-footer > span:last-child { text-align: right; }
+footer { background: var(--green); color: #afc1b4; padding: 16px clamp(12px, 4vw, 100px); display: grid; grid-template-columns: minmax(100px, 1fr) minmax(0, 360px) minmax(100px, 1fr); gap: 10px 14px; align-items: center; font-size: 11px; }
+footer > span:last-child { text-align: right; text-wrap: balance; }
 .footer-brand { color: white; font-size: 17px; font-weight: 700; }.footer-brand strong { color: #adbbad; font-size: 10px; }
-.footer-credit { max-width: 510px; text-align: center; line-height: 1.7; font-size: 13px; }
-.footer-credit p { margin: 0; text-wrap: balance; }
+.footer-credit { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 14px; text-align: center; line-height: 1.55; font-size: 13px; }
+.footer-credit p { flex-basis: 100%; margin: 0; text-wrap: balance; }
+.footer-credit p span { display: block; }
+.footer-credit p br { display: none; }
 .footer-credit a { text-decoration: none; }
 .footer-credit p a { color: white; font-weight: 700; white-space: nowrap; }
 .footer-credit p a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .footer-credit a:not(.credit-social)::after { content: "\2197" / ""; margin-left: .3em; font-size: 12px; opacity: .8; }
-.footer-emoji { display: block; width: fit-content; margin: 2px auto 10px; font-size: 18px; }
+.footer-emoji { font-size: 18px; white-space: nowrap; }
 .footer-emoji img { vertical-align: -.16em; }
-.credit-social { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid #bad2c2; border-radius: 999px; background: #f3f8f3; color: #245b46; font-size: 12px; font-weight: 700; }
+.credit-social { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid #bad2c2; border-radius: 999px; background: #f3f8f3; color: #245b46; font-size: 12px; font-weight: 700; line-height: 1.7; }
 .credit-social:hover { background: #e2f0e5; }
 .social-icon { font-size: 16px; line-height: 1; }
-@media (max-width: 940px) {
-  .footer-credit p span { display: block; }
+@media (max-width: 580px) {
+  footer { grid-template-columns: auto 1fr; gap: 8px 12px; padding: 14px 10px; }
+  footer > span { grid-row: 1; }
+  .footer-credit { grid-column: 1 / -1; }
 }
 @media (max-width: 820px) {
-  footer { flex-direction: column; gap: 14px; }
   .topbar { height: 70px; padding: 0 24px; gap: 20px; }.header-label { display: none; }.topbar nav { gap: 17px; }
   .hero { grid-template-columns: 1fr; }.hero-copy { padding: 60px 24px; }.hero-art { min-height: 330px; }.paper { transform-origin: center; }.paper-front { top: 30px; left: 38%; }.paper-back { top: 40px; left: 46%; }
   .principles { gap: 16px; }.principles > div { padding: 0 10px; }.catalog-filters { grid-template-columns: 1fr 1fr; }.insights { grid-template-columns: 1fr; gap: 25px; }.content { padding: 60px 24px; }
