@@ -87,5 +87,383 @@ const examenes = [
     ccaa: "ES-PV", ano: 2021, titulo: "Práctico (castellano y euskera)",
     convocatoria: "OPE 2020 · año del examen por confirmar", tipo: "Práctico",
     fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_sec_fp_2020_azte/eu_def/adjuntos/BH/Geografia_eta_historia_Geografia_e_historia_cast_eusk.pdf" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2026 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=181" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2026 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=071_0590005B.PDF&convoc=181" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2026 · Eivissa i Formentera", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=181" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2026 · Eivissa i Formentera", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073_0590005B.PDF&convoc=181" }
+  },
+  {
+    ccaa: "ES-EX", ano: 2025, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    fuente: { tipo: "Enunciados oficiales (ZIP) · Junta de Extremadura", url: "https://profex.educarex.es/documents/20182/302857/Enunciados+590+-+Oposiciones+2025.zip/d5df664f-c07c-45e9-ad04-dc7123a05752" },
+    nota: "Es un ZIP con varias especialidades: busca Geografía e Historia (005)."
+  },
+  {
+    ccaa: "ES-AN", ano: 2025, titulo: "Primera prueba, parte A: práctico, opciones A y B",
+    convocatoria: "Orden de 21/02/2025", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Andalucía", url: "https://www.juntadeandalucia.es/educacion/portales/documents/20123/2642358/590-005%20GEOGRAFIA%20E%20HISTORIA.pdf/dc1c059d-85fa-bb08-0c8e-d4937d1abf1b" }
+  },
+  {
+    ccaa: "ES-CM", ano: 2025, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/castilla-la-mancha/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-MC", ano: 2025, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/murcia/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2024 · Eivissa i Formentera", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073-074_0590005A.PDF&convoc=141" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2024 · Eivissa i Formentera", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073-074_0590005B.PDF&convoc=141" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2024 · Menorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=141" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2024 · Menorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=072_0590005B.PDF&convoc=141" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: práctico",
+    convocatoria: "Turnos 1 y 2", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724750" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: tema",
+    convocatoria: "Turnos 1 y 2", tipo: "Tema",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724751" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: tema de fuerza mayor",
+    convocatoria: "Turnos 1 y 2 · Fuerza mayor", tipo: "Tema",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724749" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: práctico",
+    convocatoria: "Turno 3", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724747" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: práctico",
+    convocatoria: "Turno 5", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724748" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2023, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2023 · Illes Balears", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=07_0590005A.PDF&convoc=83" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2023, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2023 · Illes Balears", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=07_0590005B.PDF&convoc=83" }
+  },
+  {
+    ccaa: "ES-MD", ano: 2023, titulo: "Práctico (prueba B2)",
+    convocatoria: "Proceso selectivo 2023 · Estabilización", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2023/06/26/rh03_257_2023_exam_e_590005.pdf" }
+  },
+  {
+    ccaa: "ES-PV", ano: 2023, titulo: "Práctico",
+    convocatoria: "OPE 2022", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_2022_co_ord/es_def/adjuntos/secundaria/Geografia_e_Historia.pdf" }
+  },
+  {
+    ccaa: "ES-EX", ano: 2023, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2023", tipo: "Práctico",
+    fuente: { tipo: "Enunciados oficiales (ZIP) · Junta de Extremadura", url: "https://profex.educarex.es/documents/20182/184683/Enunciados+P1A+Cuerpo+590+-+2023+v1.1.zip/375d177f-76c4-4ead-9495-eaa414c83ec3" },
+    nota: "Es un ZIP con varias especialidades: busca Geografía e Historia (005)."
+  },
+  {
+    ccaa: "ES-AN", ano: 2023, titulo: "Primera prueba, parte A: práctico, opciones A y B",
+    convocatoria: "Orden de 06/03/2023", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Andalucía", url: "https://www.juntadeandalucia.es/educacion/portales/documents/20123/922823/590005%20GEOGRAFI%C2%BFA%20E%20HISTORIA%20P.E.S..pdf/9a7afa96-55fc-19e6-c689-de2c173a2d52" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2022 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=61" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2022 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=071_0590005B.PDF&convoc=61" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2022 · Eivissa", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=61" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2022 · Eivissa", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073_0590005B.PDF&convoc=61" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2020 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=41" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2020 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=071_0590005B.PDF&convoc=41" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción A",
+    convocatoria: "Convocatoria 2020 · Eivissa", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=41" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción B",
+    convocatoria: "Convocatoria 2020 · Eivissa", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073_0590005B.PDF&convoc=41" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opciones A y B",
+    convocatoria: "Convocatoria 2020 · Menorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=41" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: práctico",
+    convocatoria: "Convocatoria 2020 · Turnos 1 y 2", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1494428-005_modelo_examen_turno1y2.pdf" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: práctico",
+    convocatoria: "Convocatoria 2020 · Turno COVID", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1494429-005_modelo_examen_turnocovid.pdf" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: práctico",
+    convocatoria: "Convocatoria 2020 · Turno 5", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1494430-005_modelo_examen_turno5.pdf" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: tema",
+    convocatoria: "Convocatoria 2020 · Turnos 1 y 2", tipo: "Tema",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1498413-Modelo%20de%20examen_temas_005_Turno_1y2.pdf" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: tema",
+    convocatoria: "Convocatoria 2020 · Turno COVID", tipo: "Tema",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1498415-Modelo%20de%20examen_temas_005_Turno_covid.pdf" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: tema",
+    convocatoria: "Convocatoria 2020 · Turno 5", tipo: "Tema",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1498414-Modelo%20de%20examen_temas_005_Turno_5.pdf" }
+  },
+  {
+    ccaa: "ES-MD", ano: 2021, titulo: "Práctico, examen aplazado",
+    convocatoria: "Proceso selectivo 2021 · 1 de julio", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2021/07/12/edu_rh03_2021_exam_a_590005_r.pdf" }
+  },
+  {
+    ccaa: "ES-EX", ano: 2021, titulo: "Práctico, opciones A, B y C",
+    convocatoria: "Accesos 1 y 2", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Junta de Extremadura", url: "https://profex.educarex.es/documents/20182/122805/590-005.pdf" }
+  },
+  {
+    ccaa: "ES-AN", ano: 2021, titulo: "Práctico, opciones A y B",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/historia-andalucia/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-CM", ano: 2021, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-de-geografia/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-VC", ano: 2021, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones-gh/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-MC", ano: 2021, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-gh-murcia/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-GA", ano: 2021, titulo: "Tema y práctico, opciones A y B",
+    convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones/" },
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+  },
+  {
+    ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
+    convocatoria: "Convocatoria 2019 · Mallorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=21" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
+    convocatoria: "Convocatoria 2019 · Eivissa", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=21" }
+  },
+  {
+    ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
+    convocatoria: "Convocatoria 2019 · Menorca", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=21" }
+  },
+  {
+    ccaa: "ES-CL", ano: 2018, titulo: "Primera prueba: tema",
+    convocatoria: "Turnos 1 y 2", tipo: "Tema",
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpleon/es/personal-docente-laboral/oposiciones-pes-cuerpos-2018/oposiciones-pes-2018-geografia-historia.ficheros/1243017-0590_005_GEOGRAF%C3%8DA%20E%20HISTORIA_%20TEMAS.pdf" }
+  },
+  {
+    ccaa: "ES-MD", ano: 2018, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2020/02/17/edu_rrhh_opo_sec_2020_exam_2018_geografia_e_historia.pdf" }
+  },
+  {
+    ccaa: "ES-MD", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2018.pdf" },
+    nota: "Transcripción de una academia, no el documento original."
+  },
+  {
+    ccaa: "ES-PV", ano: 2018, titulo: "Práctico",
+    convocatoria: "OPE 2018", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_2018_sec_fp_exam/es_def/adjuntos/Geografia%20e%20Historia_Geografia_eta_Historia.pdf" }
+  },
+  {
+    ccaa: "ES-CM", ano: 2018, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6476390.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas."
+  },
+  {
+    ccaa: "ES-GA", ano: 2017, titulo: "Tema y práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2017", tipo: "Tema y práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6363612.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas."
+  },
+  {
+    ccaa: "ES-MD", ano: 2016, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2016.pdf" },
+    nota: "Transcripción de una academia, no el documento original."
+  },
+  {
+    ccaa: "ES-CB", ano: 2016, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, en El Faradio", url: "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf" },
+    nota: "Transcripción de un preparador, no el documento original."
+  },
+  {
+    ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf" },
+    nota: "Transcripción de una academia, no el documento original."
+  },
+  {
+    ccaa: "ES-VC", ano: 2015, titulo: "Práctico (comentario)",
+    convocatoria: "Proceso selectivo 2015", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/blog/comentario-examen-valencia-2015/" },
+    nota: "La página describe y comenta los ejercicios, con pistas de solución; no reproduce el enunciado."
+  },
+  {
+    ccaa: "ES-CM", ano: 2015, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    fuente: { tipo: "Recopilación no oficial · Scribd", url: "https://es.scribd.com/doc/270530853/Examen-Oposiciones-Geografia-e-Historia-Castilla-La-Mancha-20151" },
+    nota: "Copia subida por un usuario; Scribd puede pedir registro."
+  },
+  {
+    ccaa: "ES-MD", ano: 2014, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2014", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf" },
+    nota: "Transcripción de una academia, no el documento original."
+  },
+  {
+    ccaa: "ES-VC", ano: 2008, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2008", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-3441369.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas."
+  },
+  {
+    ccaa: "ES-MD", ano: 2006, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne varias comunidades."
+  },
+  {
+    ccaa: "ES-AS", ano: 2006, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne varias comunidades."
+  },
+  {
+    ccaa: "ES-MC", ano: 2006, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne varias comunidades."
+  },
+  {
+    ccaa: "ES-CL", ano: 2006, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne varias comunidades."
+  },
+  {
+    ccaa: "ES-CM", ano: 2006, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne varias comunidades."
+  },
+  {
+    ccaa: "ES-EX", ano: 2006, titulo: "Tema y práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne varias comunidades."
+  },
+  {
+    ccaa: "ES-AN", ano: 2006, titulo: "Tema y práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1803367.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas."
+  },
+  {
+    ccaa: "ES-CM", ano: 2004, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne dos comunidades."
+  },
+  {
+    ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
+    convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
+    fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
+    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne dos comunidades."
   }
 ];

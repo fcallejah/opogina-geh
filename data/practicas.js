@@ -184,7 +184,8 @@ const practicas = [
       },
       {
         tipo: "Pintura", texto: "Obra con derechos de autor: se ve en el examen.",
-        solucion: "Francis Bacon, Estudio según el retrato del papa Inocencio X de Velázquez, 1953. Des Moines Art Center."
+        solucion: "Francis Bacon, Estudio según el retrato del papa Inocencio X de Velázquez, 1953. Des Moines Art Center.",
+        enlaces: [["Ver la obra en Flickr", "https://www.flickr.com/photos/artequinvina/9314481329/"]]
       },
       {
         tipo: "Pintura", imagen: "assets/practicas/cl-2026-t5-arte-3.jpg", ancho: 806, alto: 1000,

@@ -43,7 +43,7 @@ El mapa es una adaptación interactiva de [Spain SVG Map](https://www.amcharts.c
 
 La sección de temario destaca la orden de 1993 y conserva las referencias de 1974 y 2011–2012 en un apartado histórico desplegable. El alcance del proyecto se limita a Geografía e Historia; la relación entre temarios y el uso efectivo del temario de 2011 en alguna prueba están pendientes de comprobación.
 
-En «Apuntes completos» está disponible el tema 1, con su bibliografía; los demás temas están pendientes de elaboración. El botón «Descargar como PDF» abre la ventana de impresión del navegador, donde hay que elegir «Guardar como PDF».
+En «Apuntes completos» están los 72 temas, con su bibliografía. Los temas 2 a 72 son borradores elaborados con ayuda de inteligencia artificial y pendientes de revisión. El botón «Descargar como PDF» abre la ventana de impresión del navegador, donde hay que elegir «Guardar como PDF».
 
 ## Vista previa en la red local
 

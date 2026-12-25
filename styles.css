@@ -127,3 +127,12 @@ footer { background: var(--green); color: #afc1b4; padding: 30px clamp(24px, 8vw
   .principles { grid-template-columns: 1fr; padding: 24px 20px; }.principles > div { padding: 0 0 12px; border: 0; border-bottom: 1px solid var(--line); }.principles > div:last-child { padding-bottom: 0; }
   .section-heading { display: block; }.section-heading > p { margin-top: 15px; }.catalog-filters { grid-template-columns: 1fr; }.insight-cards, .syllabus-grid, .bank-cards { grid-template-columns: 1fr; }.insight-card { min-height: 170px; }.insight-card h3 { margin-top: 25px; }.empty-state { align-items: flex-start; flex-wrap: wrap; }.empty-state > span { margin-left: 72px; }footer { align-items: flex-start; flex-direction: column; }.footer-credit { text-align: left; }
 }
+
+/* Apuntes agrupados por bloques */
+.notes-group { border: 1px solid var(--line); background: white; }
+.notes-group summary { display: flex; justify-content: space-between; gap: 16px; padding: 20px 25px; color: var(--green); font-weight: 700; font-size: 13px; letter-spacing: .08em; cursor: pointer; }
+.notes-group summary span { color: var(--muted); font-weight: 400; letter-spacing: 0; }
+.notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 12px; padding: 0 20px 20px; }
+.notes-grid .notes-card { gap: 16px; padding: 18px; }
+.notes-grid .notes-card strong { font-size: 17px; }
+.notes-grid .notes-number { font-size: 22px; }
