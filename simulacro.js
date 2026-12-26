@@ -112,33 +112,12 @@
   }
 
   function mostrarHoja(salen) {
-    const pestanas = crear("div", "draw-tabs");
-    pestanas.setAttribute("role", "group");
-    pestanas.setAttribute("aria-label", "Qué práctica ver");
-    const partes = salen.map(ficha => {
-      const parte = crear("div", "draw-sheet");
-      parte.dataset.practica = ficha.id;
-      const tarjeta = crearFicha(ficha, true);
+    hoja.replaceChildren(crear("h2", "draw-practice-title", salen.length === 1 ? "Tu práctica" : `Tus ${salen.length === 3 ? "tres" : "dos"} prácticas`), ...salen.map(ficha => {
+      const tarjeta = crearFicha(ficha, false, true);
       tarjeta.removeAttribute("id"); // La misma práctica está también en el listado.
-      const abrir = crear("a", "", "Abrir en su página");
-      abrir.href = `banco.html?practica=${ficha.id}`;
-      parte.append(crear("h2", "draw-practice-title", ficha.titulo), tarjeta, abrir);
-      const pestana = crear("button");
-      pestana.type = "button";
-      pestana.dataset.disciplina = ficha.disciplina;
-      pestana.append(crear("small", "", ficha.disciplina), crear("strong", "", ficha.titulo));
-      pestana.addEventListener("click", () => ver(parte));
-      pestanas.append(pestana);
-      return parte;
-    });
-    function ver(elegida) {
-      partes.forEach((parte, i) => {
-        parte.hidden = parte !== elegida;
-        pestanas.children[i].setAttribute("aria-pressed", String(parte === elegida));
-      });
-    }
-    ver(partes[0]);
-    hoja.replaceChildren(crear("p", "draw-practice-label", salen.length === 1 ? "Tu práctica" : `Tus ${salen.length === 3 ? "tres" : "dos"} prácticas`), pestanas, ...partes);
+      tarjeta.dataset.practica = ficha.id;
+      return tarjeta;
+    }));
     hoja.hidden = false;
   }
 

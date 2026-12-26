@@ -6,7 +6,7 @@
 .practice-list { display: grid; gap: 22px; margin-top: 18px; }
 .practice-card { --tono: #7ea588; --fondo: #dbe8dd; min-width: 0; padding: 28px; border: 1px solid var(--line); border-top: 4px solid var(--tono); background: var(--surface); }
 .practice-card[data-tono="Historia"] { --tono: #bd985d; --fondo: #f1e4c8; }
-.practice-card[data-tono="Historia del Arte"] { --tono: #9a7bad; --fondo: #e8ddef; }
+.practice-card[data-tono="Historia del Arte"] { --tono: #c97f93; --fondo: #f6dfe5; }
 .practice-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
 .practice-tags li { padding: 5px 10px; background: var(--soft); color: var(--secondary); font-size: 12px; font-weight: 650; }
 .practice-tags li:first-child { background: var(--fondo); color: var(--base); }
@@ -46,10 +46,31 @@
 .practice-links .drive-link { padding: 11px 15px; background: var(--green); color: var(--on-green); text-decoration: none; }
 .practice-links .drive-link:hover { background: var(--green-hover); }
 .practice-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
-.practice-card .marks { margin: 12px 0 14px; }
+.practice-card > .marks { margin: 12px 0 14px; }
+.practice-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; }
+.practice-toggle { min-height: 44px; padding: 9px 20px; border: 1px solid var(--green); background: var(--surface); color: var(--green); font-size: 14px; font-weight: 700; cursor: pointer; }
+.practice-toggle:hover { background: var(--green); color: var(--on-green); }
+/* Ficha cerrada: solo disciplina, lugar, título, imágenes y las primeras líneas del texto. */
+.is-closed { padding: 20px 24px; }
+.is-closed > :not(.practice-tags, h3, .practice-images, .practice-text, .practice-docs, .practice-actions),
+.is-closed .practice-tags li:nth-child(n + 3), .is-closed .practice-text ~ .practice-text, .is-closed .practice-text-name, .is-closed .practice-text > button,
+.is-closed :is(.practice-images, .practice-text) ~ .practice-docs, .is-closed figcaption { display: none; }
+.is-closed .practice-tags { margin-bottom: 10px; }
+.is-closed h3 { margin: 0; font-size: 22px; }
+.is-closed .practice-images { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.is-closed .practice-images figure { min-width: 0; }
+.is-closed .practice-images img { width: auto; max-width: 100%; height: 120px; }
+.is-closed .practice-images figure:only-child img { height: 190px; }
+.is-closed .practice-text { margin: 14px 0 0; padding: 2px 0 2px 14px; background: none; }
+.is-closed .practice-text blockquote { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.is-closed .practice-text blockquote p { display: none; margin: 0; }
+.is-closed .practice-text blockquote p:first-child { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.is-closed .practice-docs { margin-top: 14px; }
+.is-closed .practice-actions { margin-top: 14px; }
+.is-closed .marks button { gap: 0; padding: 11px; font-size: 0; }
 @media (min-width: 1001px) { #filters { grid-template-columns: minmax(180px, 2fr) repeat(4, minmax(0, 1fr)) auto; } }
 @media (max-width: 520px) {
-  .practice-card { padding: 20px; }
+  .practice-card, .is-closed { padding: 18px; }
   .practice-card h3 { font-size: 23px; }
 }
 .bank-title { margin: 0 0 4px; font: clamp(27px, 3vw, 36px)/1.2 Georgia, serif; }

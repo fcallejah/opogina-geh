@@ -152,7 +152,9 @@ function crearPauta(pauta) {
   return bloque;
 }
 
-function crearFicha(ficha, individual = false) {
+// En los listados la ficha sale cerrada: título, imágenes y principio del texto. «Ver más» muestra lo demás.
+const abiertas = new Set();
+function crearFicha(ficha, individual = false, enSorteo = false) {
   const { examen, documentos } = ficha;
   const tarjeta = crear("article", "practice-card");
   tarjeta.id = ficha.id;
@@ -168,7 +170,8 @@ function crearFicha(ficha, individual = false) {
     titulo.append(enlace);
     tarjeta.append(titulo);
   }
-  tarjeta.append(crearMarcas({ id: ficha.id, nombre: ficha.titulo }));
+  const botones = crearMarcas({ id: ficha.id, nombre: ficha.titulo });
+  if (individual) tarjeta.append(botones);
   tarjeta.append(crear("p", "practice-count", documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento"));
 
   const conImagen = documentos.filter(item => item.imagen);
@@ -204,6 +207,26 @@ function crearFicha(ficha, individual = false) {
   enlaces.insertBefore(guia, enlaces.querySelector(".share-button"));
   tarjeta.append(enlaces);
   if (examen.nota) tarjeta.append(crear("p", "practice-note", examen.nota));
+  if (individual) return tarjeta;
+
+  const ver = crear("button", "practice-toggle");
+  ver.type = "button";
+  const poner = abierta => {
+    tarjeta.classList.toggle("is-closed", !abierta);
+    ver.textContent = abierta ? "Ver menos" : "Ver más";
+    ver.setAttribute("aria-expanded", String(abierta));
+    ver.setAttribute("aria-label", `${ver.textContent}: ${ficha.titulo}`);
+    if (!enSorteo) abiertas[abierta ? "add" : "delete"](ficha.id); // Al marcar o filtrar, sigue abierta.
+  };
+  ver.addEventListener("click", () => {
+    const cerrar = !tarjeta.classList.contains("is-closed");
+    poner(!cerrar);
+    if (cerrar && tarjeta.getBoundingClientRect().top < 0) tarjeta.scrollIntoView();
+  });
+  poner(!enSorteo && abiertas.has(ficha.id));
+  const pie = crear("div", "practice-actions");
+  pie.append(ver, botones);
+  tarjeta.append(pie);
   return tarjeta;
 }
 
