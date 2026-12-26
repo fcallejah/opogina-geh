@@ -43,8 +43,8 @@ const fichas = practicas.map(practica => {
   // Incluye la identificación, aunque esté plegada, para poder buscar por autor u obra.
   const indice = normalizar([
     practica.titulo, practica.disciplina, practica.parte, lugar, examen.ano, examen.convocatoria,
-    ...practica.apartados, ...(practica.lectura || []),
-    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion, ...(item.comentario || [])])
+    ...practica.apartados,
+    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion, ...(item.lectura || []), ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
   return { ...practica, examen, lugar, documentos, indice };
 });
@@ -73,6 +73,53 @@ function crearGaleria(documentos) {
   return galeria;
 }
 
+// En el listado, los textos largos se ven recortados hasta pulsar «Leer más».
+function crearLectura(item, entera) {
+  const bloque = crear("div", "practice-text");
+  const cuerpo = crear("blockquote");
+  cuerpo.append(...item.lectura.map(parrafo => crear("p", "", parrafo)));
+  bloque.append(crear("p", "practice-text-name", item.nombre.startsWith(item.tipo) ? item.nombre : `${item.nombre} · ${item.tipo}`), cuerpo);
+  if (!entera && item.lectura.join("").length > 650) {
+    bloque.classList.add("is-cut");
+    const boton = crear("button", "", "Leer más");
+    boton.type = "button";
+    boton.setAttribute("aria-expanded", "false");
+    boton.addEventListener("click", () => {
+      const cortado = bloque.classList.toggle("is-cut");
+      boton.textContent = cortado ? "Leer más" : "Leer menos";
+      boton.setAttribute("aria-expanded", String(!cortado));
+    });
+    bloque.append(boton);
+  }
+  return bloque;
+}
+
+// La página de compartir/ lleva la miniatura que enseñan WhatsApp y las redes.
+function crearCompartir(ficha) {
+  const boton = crear("button", "share-button", "Compartir");
+  boton.type = "button";
+  boton.setAttribute("aria-label", `Compartir: ${ficha.titulo}`);
+  const aviso = crear("span", "share-status");
+  aviso.setAttribute("role", "status");
+  const url = new URL(`compartir/${ficha.id}.html`, location.href).href;
+  boton.addEventListener("click", async () => {
+    aviso.textContent = "";
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: ficha.titulo, url });
+        return;
+      }
+      await navigator.clipboard.writeText(url);
+      aviso.textContent = "Enlace copiado.";
+    } catch (error) {
+      if (error.name === "AbortError") return;
+      console.warn("No se ha podido compartir:", error);
+      aviso.textContent = `Copia este enlace: ${url}`;
+    }
+  });
+  return [boton, aviso];
+}
+
 function crearSolucion(item) {
   const linea = crear("p");
   linea.append(crear("strong", "", `${item.nombre}. `), [item.solucion, item.credito].filter(Boolean).join(" "));
@@ -99,7 +146,8 @@ function crearFicha(ficha, individual = false) {
   tarjeta.append(crear("p", "practice-count", documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento"));
 
   const conImagen = documentos.filter(item => item.imagen);
-  const sinImagen = documentos.filter(item => !item.imagen);
+  const sinImagen = documentos.filter(item => !item.imagen && !item.lectura);
+  tarjeta.append(...documentos.filter(item => item.lectura).map(item => crearLectura(item, individual)));
   if (conImagen.length) tarjeta.append(crearGaleria(conImagen));
   if (sinImagen.length) {
     const relacion = crear("ul", "practice-docs");
@@ -110,10 +158,6 @@ function crearFicha(ficha, individual = false) {
     }
     tarjeta.append(relacion);
   }
-  if (ficha.lectura) {
-    tarjeta.append(crearDesplegable("Leer el texto", ficha.lectura.map(parrafo => crear("p", "", parrafo)), "practice-text"));
-  }
-
   const tareas = crear("ul", "practice-tasks");
   tareas.append(...ficha.apartados.map(texto => crear("li", "", texto)));
   tarjeta.append(crear(individual ? "h2" : "h4", "practice-heading", "Qué se pide"), tareas);
@@ -126,7 +170,7 @@ function crearFicha(ficha, individual = false) {
   const enlaces = crear("div", "practice-links");
   if (examen.drive) enlaces.append(crearEnlace("Ver en Google Drive", examen.drive, "drive-link"));
   if (examen.reconstruccion) enlaces.append(crearEnlace("Ver reconstrucción en PDF", examen.reconstruccion, "drive-link"));
-  enlaces.append(crearEnlace("Ver fuente original", examen.fuente.url));
+  enlaces.append(crearEnlace("Ver fuente original", examen.fuente.url), ...crearCompartir(ficha));
   tarjeta.append(enlaces);
   if (examen.nota) tarjeta.append(crear("p", "practice-note", examen.nota));
   return tarjeta;

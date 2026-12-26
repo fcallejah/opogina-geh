@@ -64,7 +64,7 @@
     });
     botones.append(boton);
   }
-  caja.append(titulo, botones, detalle);
+  caja.append(titulo, crear("p", "law-note", "Tu elección se recuerda en los 72 temas."), botones, detalle);
   seccion.querySelector("h2").after(caja);
 
   function mostrar(codigo) {

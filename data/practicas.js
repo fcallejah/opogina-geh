@@ -11,6 +11,9 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto", texto: "Fragmento sobre los 6.000 «españoles rojos» de Mauthausen.",
+        lectura: [
+          "Preguntad en Mauthausen, junto al Danubio: allí hay un gran campo de concentración. Hay 6.000 españoles rojos, esos revolucionarios españoles que se levantaron contra el fascista, Franco, y lucharon contra España por una España soviética. Ese era su eslogan. Eran dirigidos por generales de la Rusia soviética, oficiales de la Rusia soviética y lucharon con armas de la Rusia soviética. Y cuando España quedó derrotada y Franco venció, se exiliaron a Francia, y cuando ocupamos Francia el año pasado, el señor Pétain nos dio a esos 6.000 españoles rojos y declaró: “No los necesito, no los quiero”. Ofrecimos estos 6.000 españoles al jefe del estado Franco, el caudillo español. Rehusó y declaró que nunca admitiría a esos españoles rojos que lucharon por una España soviética. Entonces ofrecimos los 6.000 españoles rojos a Stalin y a la Rusia soviética, porque son luchadores por una revolución mundial, y el señor Stalin con su Komintern no los aceptó. Ahora están establecidos en Mauthausen estos 6.000 combatientes rojos, trabajadores –trabajadores de fábrica–; allí están para siempre. Al final no podemos iniciar una colonia española. No podemos asentarlos en ninguna parte. ¿Qué se supone que debemos hacer?"
+        ],
         solucion: "Discurso de August Eigruber, gobernador nazi de Oberdonau, junio de 1941.",
         enlaces: [["Deportados.es", "https://deportados.es/culpables-stalin"]]
       },
@@ -76,6 +79,11 @@ const practicas = [
     documentos: [
       {
         nombre: "Texto 1", tipo: "Texto", texto: "Fragmento de un sermón sobre el trato a los indios.",
+        lectura: [
+          "Llegado el domingo y la hora de predicar, subió en el púlpito el susodicho padre fray Antón Montesino y tomó por tema y fundamento de su sermón, que ya llevaba escripto y firmado de los demás: Ego vox clamantis in deserto. Hecha su introducción y dicho algo de lo que tocaba a la materia del tiempo del Adviento, comenzó a encarecer la esterilidad del desierto de las consciencias de los españoles desta isla y la ceguedad en que vivían; con cuánto peligro andaban de su condenación no advirtiendo los pecados gravísimos en que con tanta insensibilidad estaban continuamente zambullidos y en ellos morían. Luego torna sobre su tema, diciendo así: Para os los dar a cognoscer me he sobido aquí, yo que soy voz de Cristo en el desierto desta isla; y, por tanto, conviene que con atención, no cualquiera sino con todo vuestro corazón y con todos vuestros sentidos, la oigáis; la cual os será la más nueva que nunca oísteis, la más áspera y dura y más espantable y peligrosa que jamás no pensasteis oír. […]",
+          "Esta voz (dixo él) os dice que todos estáis en pecado mortal y en él vivís y morís por la crueldad y tiranía que usáis con estas inocentes gentes. Decid, ¿con qué derecho y con qué justicia tenéis en tan cruel y horrible servidumbre aquestos indios? ¿Con qué auctoridad habéis hecho tan detestables guerras a estas gentes que estaban en sus tierras mansas y pacíficas, donde tan infinitas dellas, con muerte y estragos nunca oídos habéis consumido? ¿Cómo los tenéis tan opresos y fatigados, sin dalles de comer ni curallos en sus enfermedades en que, de los excesivos trabajos que les dais, incurren y se os mueren y, por mejor decir, los matáis por sacar y adquirir oro cada día? ¿Y qué cuidado tenéis de quien los doctrine y cognozcan a su Dios y criador, sean baptizados, oigan misa, guarden las fiestas y domingos? ¿Éstos, no son hombres? ¿No tienen ánimas racionales? ¿No sois obligados a amallos como a vosotros mismos? ¿Esto no entendéis? ¿Esto no sentís? ¿Cómo estáis en tanta profundidad de sueño tan letárgico dormidos? Tened por cierto, que en el estado que estáis no os podéis más salvar que los moros o turcos que carecen y no quieren la fe de Jesucristo.",
+          "Finalmente, de tal manera explicó la voz que antes había muy encarecido, que los dexó atónitos […]. Concluído su sermón, báxase del púlpito […] y con su compañero vase a su casa pajiza […]."
+        ],
         solucion: "Sermón de fray Antón Montesino en La Española (1511), recogido por Bartolomé de las Casas en la Historia de las Indias."
       },
       { nombre: "Imagen 1", tipo: "Grabado", texto: "Un hombre atado a un poste en llamas, rodeado de soldados." },
@@ -85,6 +93,12 @@ const practicas = [
       },
       {
         nombre: "Texto 2", tipo: "Texto", texto: "Fragmento que defiende la guerra de conquista.",
+        lectura: [
+          "Con perfecto derecho los españoles imperan sobre estos bárbaros del Nuevo Mundo e islas adyacentes, los cuales en prudencia, ingenio, virtud y humanidad son tan inferiores a los españoles como niños a los adultos y las mujeres a los varones, habiendo entre ellos tanta diferencia como la que va de gentes fieras y crueles a gentes clementísimas.",
+          "¿Qué cosa pudo suceder a estos bárbaros más conveniente ni más saludable que el quedar sometidos al imperio de aquellos cuya prudencia, virtud y religión los han de convertir de bárbaros, tales que apenas merecían el nombre de seres humanos, en hombres civilizados en cuanto pueden serlo.",
+          "Por muchas causas, pues y muy graves, están obligados estos bárbaros a recibir el imperio de los españoles [...] y a ellos ha de serles todavía más provechoso que a los españoles [...] y si rehusan nuestro imperio (imperium) podrán ser compelidos por las armas a aceptarle, y será esta guerra, como antes hemos declarado con autoridad de grandes filósofos y teólogos, justa por ley natural.",
+          "La primera [razón de la justicia de esta guerra de conquista] es que siendo por naturaleza bárbaros, incultos e inhumanos, se niegan a admitir el imperio de los que son más prudentes, poderosos y perfectos que ellos; imperio que les traería grandísimas utilidades, magnas comodidades, siendo además cosa justa por derecho natural que la materia obedezca a la forma."
+        ],
         solucion: "Juan Ginés de Sepúlveda, Demócrates segundo o De las justas causas de la guerra contra los indios (década de 1540)."
       }
     ]
@@ -144,6 +158,29 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto", texto: "Fragmentos de un fuero confirmado por el rey Alfonso y la reina Inés. El examen oculta el nombre de la villa.",
+        lectura: [
+          "[...] Yo Alfonso, rey y mi mujer Inés, nos place y conviene, no por ningún mandato de gentes ni por ningún artículo de amonestamiento, sino por nuestra libre voluntad, nos place confirmar a [...] su fuero, que tuvo en tiempo antiguo de mi abuelo y en tiempo de los condes Fernán González y del conde Garci Fernández y del conde don Sancho [García], de sus términos y de sus juicios y de sus pleitos y de sus prendas y de sus pobladores y de todos sus fueros que existieron antes, en el tiempo de mi abuelo y de los condes aquí nombrados. Yo don Alfonso rey y mi mujer doña Inés confirmamos lo que aquí oímos de este fuero, así como fue antes de mi.",
+          "1. Y estos son sus términos: desde Pirón hasta el Soto de Salcedón, y del requejo de la Moma hasta el castro de Frades y de Fuente Tejuela como tiene con Serrezuela hasta el Linar del Conde y como tiene el río de Aza hasta Aillón derecho a la sierra. [...]",
+          "3. Yo el rey Alfonso otorgo y doy a los hombres de [...] este término: de Lozoya hasta aquí cuanto tuvo Buitrago bajo su poder, les doy todo, lo corroboro y lo confirmo para siempre [...]",
+          "5. Y los hombres que quisieran tomar prenda en “requa” o en otra parte antes de ir y tomarla delante de su juez, paguen 60 sueldos de multa y dupliquen aquella prenda.[...]",
+          "8. Y no paguen portazgo en ningún mercado.",
+          "9. Si algún hombre quisiera ir a [...] antes de un mes ningún hombre sea osado de tocar su casa.",
+          "10. Y si algún hombre de [...] matara a un hombre de otra parte de Castilla, pague la octava parte.",
+          "11. Y si algún hombre de Castilla matara a un hombre de [...] pague cada uno según su fuero.",
+          "12. El que matare merino, el concejo no pague sino dos pieles de conejo.",
+          "13. Y si algún hombre de [...] matara a otro de Castilla y huyera más allá del Duero, ningún hombre lo persiga.",
+          "14. La calonia por hurto se pague hasta el total.",
+          "15. Quien quiera registrar una casa a causa de un hurto, vaya al juez y reclame al sayón del concejo y registre, y si lo hallara allí y si no le es permitido el registro, hágalo pechar por hurto y las novenas a palacio; y si nada encontrara, aquellos de la casa no hagan ningún juicio más.",
+          "17. Y si algún hombre trajera de otra parte mujer ajena, o hija ajena, o alguna cosa de sus correrías y las introdujera en [...], nadie se las reclame. [...]",
+          "18. Si algún hombre del modo que aquí nombramos quisiera perseguir a un homicida y lo matara antes de llegar al Duero, pague 300 sueldos y sea homicida. [...]",
+          "20. Quien encuentre algo enterrado, no entregue nada al rey o al señor.",
+          "21. Si el señor hiciera un agravio a alguien y el concejo no le ayudara a recuperar su derecho, lo pague el concejo. [...]",
+          "28. Todo hombre que habite en [...] no tenga mañería, y si no tuviera parientes que le herede el concejo y que se den limosnas por su alma. [...]",
+          "30. Y al fonsado del rey, si quieren ir, que no vayan sino los caballeros a no ser que fuera a asedio del rey o pelea campal, y a esto vayan caballeros y los vecinos peones. [...]",
+          "34. Y cuando venga el rey de la ciudad, no se haga fuerza en las casas de los vecinos para tener posada, si no es voluntad de éstos recibirles.",
+          "35. Todo caballero que quisiere, que no sea quien nos haga guerra, con su casa y su heredad.",
+          "Yo el rey Alfonso, y mi mujer doña Inés, mandamos hacer esta carta y la oímos leer y la otorgamos. Si algún rey, o conde, o algún hombre de los nuestros o de los extraños quisiera quebrantar este escrito, sea maldito por Dios omnipotente y permanezca extrañado de la santa Iglesia y sea anatema y con Judas traidor a Dios descienda al infierno inferior. Yo el rey Alfonso y mi mujer la reina Inés traemos testigos para corroborarlo."
+        ],
         solucion: "Fuero de Sepúlveda, confirmado por Alfonso VI en 1076."
       },
       { tipo: "Mapa", texto: "Concejos de villa y tierra y señoríos entre el Duero y el Tajo (J. M.ª Monsalvo Antón)." },
@@ -212,14 +249,14 @@ const practicas = [
     id: "ga-2026-a-historia", examen: "ga-2026-a", parte: "Opción A", disciplina: "Historia",
     titulo: "Navegación y pesca en el río Muni",
     apartados: ["Análisis y comentario del siguiente documento histórico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."],
-    lectura: [
-      "«Los buques franceses disfrutarán, para la entrada por mar en el río Muni, en las aguas territoriales españolas, de todas las facilidades que tengan los buques españoles. En concepto de reciprocidad, los buques españoles serán objeto del mismo trato en aguas territoriales francesas.",
-      "La navegación y la pesca serán libres para los súbditos españoles en los ríos Muni y Utamboni.",
-      "La policía de la navegación y de la pesca en estos ríos, en las aguas territoriales españolas y francesas, en las inmediaciones de la entrada del río Muni, así como las demás cuestiones relativas a las relaciones entre fronterizos, las disposiciones concernientes al alumbrado, valisaje [sic], arreglo y aprovechamiento de las aguas, serán objeto de Convenios entre los dos Gobiernos.»"
-    ],
     documentos: [
       {
         tipo: "Texto", texto: "Tres disposiciones sobre la navegación y la pesca en el río Muni.",
+        lectura: [
+          "«Los buques franceses disfrutarán, para la entrada por mar en el río Muni, en las aguas territoriales españolas, de todas las facilidades que tengan los buques españoles. En concepto de reciprocidad, los buques españoles serán objeto del mismo trato en aguas territoriales francesas.",
+          "La navegación y la pesca serán libres para los súbditos españoles en los ríos Muni y Utamboni.",
+          "La policía de la navegación y de la pesca en estos ríos, en las aguas territoriales españolas y francesas, en las inmediaciones de la entrada del río Muni, así como las demás cuestiones relativas a las relaciones entre fronterizos, las disposiciones concernientes al alumbrado, valisaje [sic], arreglo y aprovechamiento de las aguas, serán objeto de Convenios entre los dos Gobiernos.»"
+        ],
         solucion: "Convenio de 1900 entre España y Francia para delimitar sus posesiones en la costa del Sáhara y en el golfo de Guinea."
       }
     ]
@@ -258,9 +295,9 @@ const practicas = [
     apartados: ["Análisis y comentario del siguiente documento geográfico."],
     documentos: [
       {
-        tipo: "Mapa", imagen: "assets/practicas/ga-2026-b-geografia-1.png", ancho: 1301, alto: 922,
+        tipo: "Mapa", imagen: "assets/practicas/ga-2026-b-geografia-1.png", ancho: 1600, alto: 1182,
         alt: "Mapa del mundo que distingue un centro, una periferia y varios núcleos",
-        solucion: "«Centro y periferia. Sistema-mundo», de Abel Gil Lobo (2017).", credito: "Se reproduce sin cambios; en la foto del examen no se ven el título ni los topónimos.",
+        solucion: "«Centro y periferia. Sistema-mundo», de Abel Gil Lobo (2017).", credito: "Se muestra como en el examen, sin título ni topónimos y con la leyenda en gallego y castellano. El mapa original:",
         enlaces: [
           ["El Orden Mundial", "https://elordenmundial.com/mapas-y-graficos/la-teoria-del-centro-periferia/"],
           ["CC BY-NC-ND 2.5 ES", "https://creativecommons.org/licenses/by-nc-nd/2.5/es/"]
@@ -272,12 +309,12 @@ const practicas = [
     id: "ga-2026-b-historia", examen: "ga-2026-b", parte: "Opción B", disciplina: "Historia",
     titulo: "Elogio de un régimen político",
     apartados: ["Análisis y comentario del siguiente documento histórico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."],
-    lectura: [
-      "«[...] Antes de pasar a la alabanza de los caídos, describiré primero los principios que nos han llevado a esta posición de poder y las instituciones y las costumbres que nos han hecho grandes. [...] Tenemos un régimen político que no envidia las leyes de nuestros vecinos, pues más bien somos ejemplo para alguno que imitadores de los demás. Se le da el nombre de democracia porque sirve a los intereses de la mayoría y no de unos pocos, pero según las leyes en los litigios privados todos tienen los mismos derechos. En cuanto a la posición, cuando alguien goza de buena reputación el Estado le valora más por sus méritos que porque le toque el turno, y tampoco la pobreza, pese al descrédito que comporta, es óbice para que uno haga bien a su ciudad. [...]»"
-    ],
     documentos: [
       {
         tipo: "Texto", texto: "Fragmento de un discurso en honor de los caídos.",
+        lectura: [
+          "«[...] Antes de pasar a la alabanza de los caídos, describiré primero los principios que nos han llevado a esta posición de poder y las instituciones y las costumbres que nos han hecho grandes. [...] Tenemos un régimen político que no envidia las leyes de nuestros vecinos, pues más bien somos ejemplo para alguno que imitadores de los demás. Se le da el nombre de democracia porque sirve a los intereses de la mayoría y no de unos pocos, pero según las leyes en los litigios privados todos tienen los mismos derechos. En cuanto a la posición, cuando alguien goza de buena reputación el Estado le valora más por sus méritos que porque le toque el turno, y tampoco la pobreza, pese al descrédito que comporta, es óbice para que uno haga bien a su ciudad. [...]»"
+        ],
         solucion: "Discurso fúnebre de Pericles, en la Historia de la guerra del Peloponeso de Tucídides (libro II)."
       }
     ]
@@ -313,7 +350,15 @@ const practicas = [
     apartados: ["Realice un comentario del documento histórico que a continuación se expone."],
     documentos: [
       {
-        tipo: "Texto", texto: "Fragmentos de un discurso sobre la política de no intervención y el final de la guerra de España. El texto completo está en el PDF.",
+        tipo: "Texto", texto: "Fragmentos de un discurso sobre la política de no intervención y el final de la guerra de España.",
+        lectura: [
+          "Las tesis que han prevalecido en el exterior, entre los que se ocupan de nuestro problema, en cuanto problema europeo, consisten en afirmar que es indispensable limitar la guerra de España y extinguir la guerra de España [...] Nosotros no tenemos medios de impedir que desembarquen en España los millares de hombres y millares de toneladas de material de guerra de Italia y Alemania. Incumbe a los demás limitar la guerra de España; extinguir la guerra de España les incumbe a los españoles; pero les incumbe, les incumbirá cuando haya desaparecido de la Península el padrón de ignominia que supone la presencia de los ejércitos extranjeros luchando contra los españoles; antes no.",
+          "A todo lo largo de la lamentable historia de la política de no-intervención, está siempre el sacrificio de la República y de los gobiernos republicanos. Del valor moral, de la energía cívica, de la perspicacia política que haya en el fondo de la política de no-intervención, la historia juzgará; pero nosotros estamos autorizados para decir desde ahora que, sin dudar de las buenas intenciones de los demás, tal como ha funcionado y funciona la política de no-intervención ha parecido que el único que no tenía derecho a intervenir en la guerra de España era el Gobierno español. Producto de esta tesis y órgano de esta política son el Comité de Londres y su acuerdo reciente, que todos conocemos.",
+          "[...] Las otras fases por que ha ido pasando el problema de España, o están vencidas, o están agotadas. Me refiero, claro está, al pronunciamiento inicial y a la guerra civil de que aquel pronunciamiento fue señal; es un hecho indiscutible que el pronunciamiento militar fracasó; fracasó a las 48 horas y estos dos años en que el poderoso concurso de hombres y material de Alemania y de Italia y la numerosa presencia de la morisma, no han bastado para derrocar por la fuerza a la República.",
+          "[...] Y hablando en Madrid al ejército que defiende la capital, un ejército español como todos los nuestros, le dije, sacando a la luz su más íntimo sentir, corroborando por las lágrimas y por los aplausos de aquellos valientes soldados, que estaban luchando en causa propia, y que luchaba por su libertad, pero también por la libertad de los que no quieren la libertad.",
+          "[...] Este fenómeno profundo, que se da en todas las guerras, me impide a mí hablar de España en el orden político y moral, porque es un profundo misterio, en este país de las sorpresas y de las reacciones inesperadas, lo que podría resultar el día de mañana en que los españoles, en paz, se pongan a considerar lo que han hecho durante la guerra.",
+          "[...] Pero es obligación moral, sobre todos de los que padecen la guerra, cuando se acabe, como nosotros queremos que se acabe, de sacar de la lección y de la musa del escarmiento el mayor bien posible [...] si alguna vez sienten que le hierve la sangre iracunda y otra vez el genio español vuelve a enfurecerse con la intolerancia y el odio y con el apetito de destrucción, que piensen en los muertos y que escuchen su lección: la de esos hombres, que han caído embravecidos en la batalla luchando magnánimamente por un ideal grandioso y que ahora, abrigados en la tierra materna ya no tienen odio, ya no tienen rencor, y nos envían, con los destellos de la luz, tranquila y remota, como la de una estrella, el mensaje de la patria eterna que dice a todos sus hijos: Paz, Piedad y Perdón."
+        ],
         solucion: "Manuel Azaña, discurso «Paz, piedad y perdón», Ayuntamiento de Barcelona, 18 de julio de 1938."
       }
     ]
@@ -337,12 +382,11 @@ const practicas = [
     apartados: ["Comente la siguiente imagen."],
     documentos: [
       {
-        tipo: "Mapa", imagen: "assets/practicas/md-2018-geografia-1.svg", ancho: 1340, alto: 985,
+        tipo: "Mapa", imagen: "assets/practicas/md-2018-geografia-1.svg", ancho: 1760, alto: 1300,
         alt: "Mapa de España por comunidades autónomas con flechas de doble punta y distinto grosor entre territorios",
         solucion: "Mapa de flujos de España peninsular. Destacan los ejes mediterráneo y del Ebro, la conexión de Madrid con Andalucía y el eje cantábrico.",
-        credito: "Redibujo vectorial propio del mapa del examen; la posición y el grosor de las flechas son aproximados. Base: Spain SVG Map, de amCharts, CC BY 4.0, modificada.",
-        comentario: ["El examen no da título, leyenda, fuente ni fecha. Por su trazado parece representar flujos de transporte interior, pero no está confirmado: conviene decirlo en el comentario y justificar la interpretación."],
-        enlaces: [["Mapa base", "https://www.amcharts.com/svg-maps/spain/"], ["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
+        credito: "Calco vectorial del mapa tal como aparece en el examen, que no indica autor ni fuente.",
+        comentario: ["El examen no da título, leyenda, fuente ni fecha. Por su trazado parece representar flujos de transporte interior, pero no está confirmado: conviene decirlo en el comentario y justificar la interpretación."]
       }
     ]
   }
