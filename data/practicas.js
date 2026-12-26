@@ -1362,7 +1362,7 @@ const practicas = [
         ancho: 711,
         alto: 486,
         alt: "Felino de piedra con las fauces abiertas",
-        solucion: "Escultura ibérica de un felino, de carácter funerario. La pieza concreta está por confirmar.",
+        solucion: "Leona de Baena (Córdoba), escultura ibérica de caliza, siglos VI-V a. C. Museo Arqueológico Nacional, Madrid. Identificada por su descripción publicada: echada sobre un plinto, hocico plano, dientes cúbicos y colmillos apuntados.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -1424,7 +1424,7 @@ const practicas = [
         ancho: 267,
         alto: 264,
         alt: "Miniatura de un guerrero con cota de malla y un joven que corta la cabeza a otro",
-        solucion: "David y Goliat, miniatura de una biblia medieval hispana. Se propone la Biblia románica de San Isidoro de León, de 1162; por confirmar.",
+        solucion: "David y Goliat, miniatura de la Biblia románica de San Isidoro de León, de 1162. Identificación muy probable: la letra y las armas son del siglo XII, no de la biblia mozárabe del año 960, que se guarda en el mismo lugar.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Arte C"
       }
@@ -1509,7 +1509,7 @@ const practicas = [
     examen: "md-2021-ap",
     parte: "Práctico de Geografía",
     disciplina: "Geografía",
-    titulo: "Un pueblo junto a una vega",
+    titulo: "Un pueblo al pie de una fortaleza",
     apartados: [
       "Realice el análisis y comentario del paisaje."
     ],
@@ -1519,8 +1519,8 @@ const practicas = [
         imagen: "assets/practicas/md-2021-ap-geografia-1.jpg",
         ancho: 1300,
         alto: 978,
-        alt: "Caserío compacto, vega cultivada, línea de árboles y llanura, desde una fortaleza",
-        solucion: "Paisaje rural de vega fluvial con poblamiento concentrado. El examen no indica el lugar.",
+        alt: "Caserío compacto con naves, campos cultivados, una ancha franja de bosque y llanura al fondo, desde una fortaleza",
+        solucion: "Paisaje rural de llanura con poblamiento concentrado, regadío y una extensa masa de pinar, visto desde una fortaleza. El examen no indica el lugar. Podría ser Íscar (Valladolid), en Tierra de Pinares: por confirmar.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -1838,7 +1838,7 @@ const practicas = [
         ancho: 1228,
         alto: 1300,
         alt: "Dos figuras fantásticas sentadas, una con cuernos y otra con cola de sirena",
-        solucion: "Max Ernst, Capricornio, 1948; fundida en bronce después. Surrealismo.",
+        solucion: "Max Ernst, Capricornio, 1947-1948; fundida en bronce después. Surrealismo.",
         credito: "© Max Ernst, VEGAP. Imagen tomada del examen."
       }
     ]
@@ -2511,7 +2511,8 @@ const practicas = [
         ancho: 626,
         alto: 420,
         alt: "Hombre de pie envuelto en una manta, con grilletes, junto a otros presos en la penumbra",
-        solucion: "Escena de cárcel cercana al mundo de Goya. La autoría y el título están por confirmar.",
+        solucion: "Francisco de Goya, Escena de prisión, hacia 1808-1812. Óleo sobre tabla. Monasterio de Santa María de Guadalupe (Cáceres). La imagen coincide con la descripción de la Fundación Goya en Aragón.",
+        enlaces: [["Fundación Goya en Aragón", "https://fundaciongoyaenaragon.es/eng/obra/escena-de-prision/560"]],
         credito: "Dominio público; imagen tomada del examen."
       }
     ]
@@ -3102,7 +3103,7 @@ const practicas = [
           "“Para efecto de conferir, resolver y votar en razón de los negocios propuestos (...), havindo primero oydo missa de Spiritu Santus (...) y considerando que la pretensión que el Reino tiene de que su Magestad le haga merced de mandarle restituir el voto que solía thener en Cortes, ha corrido desde su principio el señor Don Pedro Fernández de Castro, conde de Lemos y de Andrade (...). Para facilitar el buen subcesso desta pretensión se ofreciesse servir a su Magestad con cien mil ducados (...) representando las conveniencias que había para que el Reino viniesse en ello, que son las conthenidas en un memorial que (...) se mandó poner con los autos desta Junta (..).",
           "Es cosa muy de sentir que un Reino tan grande y de tanta nobleza y de tanta ymportancia por ser frontera de todas las probincias del norte y que ha tantos años que tubo reis de por sí, que se sacan del tan gruesas rentas reales, no tenga en Cortes procurador propio que vuelva por sus causas y proponga sus conveniencias (...) y los cobradores y ejecutores que bienen de Zamora por lo procedido de las sissas hacen las bejaciones y costas que el Reino save y al cabo todo biene a salir de la sangre de los pobres”."
         ],
-        solucion: "Junta del Reino de Galicia, hacia 1621: petición de recuperar el voto en Cortes, que hasta entonces ejercía Zamora. Se concedió en 1623, tras el pago de 100.000 ducados. La fecha exacta del acta está por confirmar."
+        solucion: "Junta del Reino de Galicia, 1621: petición de recuperar el voto en Cortes, que hasta entonces ejercía Zamora, a cambio de 100.000 ducados. La oferta se trató en la junta de A Coruña del 1 de octubre de 1621. Felipe IV la aceptó en 1622, y la concesión suele fecharse en 1623."
       }
     ]
   },

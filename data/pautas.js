@@ -356,7 +356,7 @@ const pautas = {
   "cl-2021-t5-arte": {
     pista: "Los perros están quietos, y eso es raro en una escena de caza. Piensa dónde iba a colgarse el cuadro.",
     pasos: [
-      "Identifica las tres: Perros en traílla, de Goya; una obra de Rothko de 1950; y un felino ibérico funerario.",
+      "Identifica las tres: Perros en traílla, de Goya; una obra de Rothko de 1950; y la Leona de Baena, escultura ibérica.",
       "Goya: cartón para tapiz de la Real Fábrica, 1775, para El Escorial, de los primeros que hizo.",
       "Analiza: formato apaisado, figuras grandes en primer plano, pocas distancias y contornos claros que ayudan al tejedor.",
       "Valora: pieza decorativa y de encargo, aún cerca de los Bayeu. Compárala con la libertad de su obra posterior."
@@ -380,7 +380,7 @@ const pautas = {
     pasos: [
       "Donatello: profeta para el campanile de Florencia, pensado para verse desde abajo. Rostro vivo, sin idealizar: Quattrocento.",
       "Pabellón de 1937: Sert y Lacasa, arquitectura racionalista en plena guerra. Dentro estuvieron el Guernica, Calder, Miró y Julio González.",
-      "Miniatura: David y Goliat, colores planos y contorno negro, propia del románico hispano. La atribución está por confirmar.",
+      "Miniatura: David y Goliat, colores planos y contorno negro, propia del románico hispano. Lo más probable es que sea la Biblia de San Isidoro de León, de 1162.",
       "Cierra cada una con su función: devoción cívica, propaganda de la República y enseñanza religiosa."
     ],
     terminos: [["Zuccone", "«calabazón», apodo del profeta por su cabeza calva."], ["Racionalismo", "arquitectura de formas simples al servicio de la función."], ["Iluminación", "decoración pintada de un manuscrito."]],
@@ -420,14 +420,14 @@ const pautas = {
     error: "Olvidar el contexto. El edificio es también propaganda del poder industrial y colonial británico."
   },
   "md-2021-ap-geografia": {
-    pista: "Divide la foto en franjas, de abajo arriba. Cada una tiene un uso distinto, y el agua explica por qué.",
+    pista: "Divide la foto en franjas, de abajo arriba. Pregunta por qué el bosque ocupa una franja tan ancha y llana.",
     pasos: [
-      "Clasifica: fotografía oblicua desde un punto alto. Di que el examen no indica el lugar.",
-      "Describe por planos: caserío apretado, vega cultivada, línea de árboles del río y llanura al fondo.",
-      "Relaciona: el pueblo se agrupa junto a la fortaleza y deja libre el suelo fértil. El regadío ocupa la vega; el secano, la llanura.",
-      "Interpreta: origen defensivo, cambios recientes y retos como la despoblación, el agua y el patrimonio."
+      "Clasifica: fotografía oblicua desde una fortaleza. Di que el examen no indica el lugar.",
+      "Describe por planos: caserío apretado y naves industriales, campos verdes de regadío, gran masa de pinar y cereal al fondo.",
+      "Relaciona: el pueblo se agrupa junto a la altura defensiva; el regadío usa el agua de la llanura; el pinar ocupa suelos arenosos, pobres para el cereal.",
+      "Interpreta: recuerda a las tierras de pinares del centro de la cuenca del Duero. Habla de resina, madera, industria local, agua y despoblación."
     ],
-    terminos: [["Vega", "llano fértil junto a un río."], ["Bosque de ribera", "árboles que siguen el curso del agua."], ["Poblamiento concentrado", "casas reunidas en un núcleo."]],
+    terminos: [["Pinar de llanura", "bosque de pinos sobre arenas, en gran parte cuidado o plantado por el hombre."], ["Regadío", "cultivo con aporte de agua; aquí se distingue por el verde."], ["Poblamiento concentrado", "casas reunidas en un núcleo."]],
     error: "Inventar el topónimo. Di a qué tipo de paisaje pertenece y qué pistas lo apoyan."
   },
   "md-2021-historia": {
@@ -587,10 +587,10 @@ const pautas = {
   "vc-2025-arte": {
     pista: "Están sentados como dos reyes, pero son animales, peces y juguetes. Piensa en qué movimiento se monta así una figura.",
     pasos: [
-      "Identifica: Capricornio, de Max Ernst, 1948. Surrealismo, en su etapa de Arizona con Dorothea Tanning.",
+      "Identifica: Capricornio, de Max Ernst, 1947-1948. Surrealismo, en su etapa de Arizona con Dorothea Tanning.",
       "Analiza: figura con cuernos y cetro, compañera con cola de sirena. Composición frontal y solemne, como un retrato real.",
-      "Técnica: la modeló en cemento con objetos cotidianos y se fundió en bronce después.",
-      "Interpreta: familia o pareja mítica, con ironía sobre el poder. Relaciónala con el arte indígena que Ernst coleccionaba."
+      "Técnica: primero la hizo en cemento y hierro, con moldes de objetos cotidianos. Se fundió en bronce desde 1964.",
+      "Interpreta: familia o pareja mítica, con ironía sobre el poder. Relaciónala con las estatuas de faraones sentados."
     ],
     terminos: [["Ensamblaje", "obra hecha uniendo objetos distintos."], ["Híbrido", "ser que mezcla partes de varias especies."], ["Automatismo", "crear sin control de la razón."]],
     error: "Dar una sola lectura como segura. En el surrealismo conviene proponer y justificar, no descifrar."
@@ -915,15 +915,15 @@ const pautas = {
     error: "Atribuir el pico de marzo solo a la nieve. Si fuera nival, el máximo estaría en mayo o junio."
   },
   "ex-2021-b-arte": {
-    pista: "No conoces la obra con seguridad, y no pasa nada. Pregunta de dónde viene la luz y quién queda en la sombra.",
+    pista: "¿De dónde viene la luz y quién queda en la sombra? Fíjate luego en los pies del hombre que está de pie.",
     pasos: [
-      "Sé honesto en la identificación: escena de cárcel del entorno de Goya, primer tercio del XIX. Autoría por confirmar.",
-      "Analiza: preso de pie con grilletes, luz sobre la manta, tonos pardos y pincelada rápida.",
-      "Relaciona: interés de Goya por presos y locos en grabados y cuadros pequeños. Lucas y otros lo imitaron.",
-      "Interpreta: crítica ilustrada a las cárceles y mirada romántica al marginado."
+      "Identifica: Escena de prisión, de Goya, hacia 1808-1812. Óleo sobre tabla, 31 x 40 cm. Monasterio de Guadalupe, Cáceres.",
+      "Analiza: tres presos. Uno de pie con manta y grilletes; otro sentado, con las manos atadas; el tercero, tumbado. Fondo oscuro, tonos pardos y pincelada suelta.",
+      "Relaciona: años de la Guerra de la Independencia y de Los desastres de la guerra. Goya trató las cárceles en otros cuadros y grabados.",
+      "Interpreta: crítica ilustrada al castigo cruel, en línea con Beccaria. Los presos no actúan: esperan. Esa quietud es la denuncia."
     ],
-    terminos: [["Grillete", "hierro que sujeta los pies del preso."], ["Claroscuro", "juego de luces y sombras."], ["Goyesco", "lo que imita temas y manera de Goya."]],
-    error: "Firmar «Goya» como si fuera seguro. Di «próximo a Goya» y da las razones."
+    terminos: [["Grillete", "hierro que sujeta los pies del preso."], ["Claroscuro", "juego de luces y sombras."], ["Beccaria", "autor de De los delitos y las penas (1764), contra la tortura y los castigos desmedidos."]],
+    error: "Buscar una historia concreta detrás de los personajes. No tienen nombre, y por eso representan a cualquier preso."
   },
   "ex-2021-c-historia": {
     pista: "Subraya los adjetivos: beneméritos, honrados, heroico. Al otro lado, delincuentes. ¿A quién quiere convencer y de qué?",
@@ -1055,7 +1055,7 @@ const pautas = {
       "Alcance: monarquía sagrada, alianza entre papas y francos y origen de los Estados Pontificios. Prepara la coronación de Carlomagno."
     ],
     terminos: [["Unción", "consagración con óleo santo."], ["Mayordomo de palacio", "cargo que gobernaba de hecho en nombre de los merovingios."], ["Patricio de los romanos", "título que el papa da a Pipino como protector."]],
-    error: "Dar por segura la autoría y la fecha. Parte de los historiadores ha discutido que sea un texto de la época."
+    error: "Dar por seguras la autoría y la fecha. La mayoría lo acepta como auténtico, pero aún hay quien lo duda."
   },
   "ga-2025-a-arte": {
     pista: "Una mujer casi desnuda en un edificio islámico temprano. En lugar de extrañarte, piensa para qué servía la sala.",
@@ -1204,10 +1204,10 @@ const pautas = {
   "ga-2022-b-historia": {
     pista: "Se quejan de unos cobradores que vienen de otra ciudad. ¿Por qué una ciudad castellana hablaba por Galicia?",
     pasos: [
-      "Clasifica: acta de la Junta del Reino de Galicia, hacia 1621. Documento institucional; fecha por confirmar.",
+      "Clasifica: acta de la Junta del Reino de Galicia, 1621. La oferta se trató en A Coruña el 1 de octubre. Documento institucional.",
       "Analiza: piden recuperar el voto en Cortes, ofrecen cien mil ducados y alegan nobleza, frontera e impuestos.",
       "Contexto: Zamora votaba por Galicia. Apoyo del conde de Lemos y Hacienda real necesitada de dinero.",
-      "Alcance: concesión en 1623. Explica una política de favores y pagos, y una élite que habla por todo el reino."
+      "Alcance: Felipe IV acepta en 1622 y la concesión suele fecharse en 1623. Explica una política de favores y pagos, y una élite que habla por todo el reino."
     ],
     terminos: [["Junta del Reino", "asamblea de las ciudades gallegas."], ["Sisa", "impuesto que se cobra sobre el consumo."], ["Procurador", "representante de una ciudad en las Cortes."]],
     error: "Leerlo como nacionalismo gallego moderno. Defiende privilegios de un reino dentro de la monarquía."
@@ -1472,7 +1472,7 @@ const pautas = {
     pista: "El enunciado pide teorías, tipos de lava y consecuencias. Hazte tres columnas antes de escribir.",
     pasos: [
       "Origen: punto caliente, fractura unida al Atlas y bloques levantados. Hoy se combinan: pluma del manto y tectónica.",
-      "Erupción: Tajogaite, La Palma, del 19 de septiembre al 13 de diciembre de 2021. Fisural y estromboliana, con basalto.",
+      "Erupción: Tajogaite, La Palma, del 19 de septiembre al 13 de diciembre de 2021. Fisural, con fases estrombolianas y otras más explosivas por contacto con el agua.",
       "Lavas y consecuencias: lisas (pahoehoe) y rugosas (aa); delta de lava, casas y plataneras perdidas, gases y evacuados. Nadie murió por la lava.",
       "Didáctica en 1.º de ESO: un reto sobre vivir junto a un volcán, con maqueta, testimonios y apertura al pueblo. Prevé apoyo de lectura e idioma."
     ],
