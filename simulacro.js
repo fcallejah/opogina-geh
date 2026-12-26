@@ -1,4 +1,4 @@
-// Simulacro de examen: un dado que sortea temas (de una a cinco bolas), una práctica o las dos cosas.
+// Simulacro de examen: sortea temas (de una a cinco bolas), tres prácticas (una por disciplina) o las dos cosas.
 (() => {
   const caja = document.querySelector("#simulacro");
   if (caja.hidden) return; // Página de una sola práctica.
@@ -7,8 +7,8 @@
   const resultado = $(".draw-result");
   const aviso = $(".dice-status");
   // Qué aparato saca los temas y cuál la práctica en cada animación.
-  const aparatos = { mixta: { tema: "bombo", practica: "dado" }, saco: { tema: "saco", practica: "saco" }, dado: { tema: "dado", practica: "dado" } };
-  const ponerAparato = { bombo: ponerBombo, dado: ponerDado, saco: ponerSaco };
+  const aparatos = { mixta: { tema: "bombo", practica: "dados" }, saco: { tema: "saco", practica: "saco" }, dado: { tema: "dado", practica: "dados" } };
+  const ponerAparato = { bombo: ponerBombo, dado: ponerDado, dados: ponerDados, saco: ponerSaco };
   const escenas = {};
   function mostrarAparato(nombre) {
     if (!escenas[nombre]) {
@@ -39,6 +39,8 @@
 
   let sacando = false;
   const pide = parte => modo === "ambos" || modo === parte;
+  // Con «Solo dado», una única tirada de tres dados sirve para todo.
+  const aparatoInicial = () => modo === "practica" || (modo === "ambos" && animacion === "dado") ? aparatos[animacion].practica : aparatos[animacion].tema;
   function pintar() {
     for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.setAttribute("aria-pressed", String(Number(opcion.dataset.bolas) === bolas));
     for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.setAttribute("aria-pressed", String(opcion.dataset.modo === modo));
@@ -46,8 +48,8 @@
     $("#animacion").value = animacion;
     caja.dataset.animacion = animacion;
     if (!sacando) {
-      mostrarAparato(aparatos[animacion][pide("tema") ? "tema" : "practica"]);
-      const nombre = { bombo: "Girar el bombo", dado: "Tirar el dado", saco: "Meter la mano" }[aparatos[animacion][pide("tema") ? "tema" : "practica"]];
+      const nombre = { bombo: "Girar el bombo", dado: "Tirar el dado", dados: "Tirar los dados", saco: "Meter la mano" }[aparatoInicial()];
+      mostrarAparato(aparatoInicial());
       $(".dice-text").textContent = nombre;
     }
   }
@@ -91,28 +93,53 @@
     const opcion = $("#bombo-practicas").value;
     if (opcion === "todas") return fichas;
     if (opcion === "nuevas") return fichas.filter(ficha => !hechas.includes(ficha.id));
-    if (opcion === "repasar") return fichas.filter(ficha => repasar.includes(ficha.id));
-    return fichas.filter(ficha => ficha.disciplina === opcion);
+    return fichas.filter(ficha => repasar.includes(ficha.id));
   }
 
-  // Evita repetir las últimas prácticas mientras queden otras.
-  function sacarPractica(bombo) {
-    let nuevas = bombo.filter(ficha => !recientes.includes(ficha.id));
-    if (!nuevas.length) { nuevas = bombo.length > 1 ? bombo.filter(ficha => ficha.id !== recientes.at(-1)) : bombo; recientes = recientes.slice(-1); }
-    const ficha = nuevas[azar(nuevas.length)];
-    recientes = [...recientes, ficha.id].slice(-40);
-    return ficha;
+  // Una práctica de cada disciplina. Evita repetir las últimas mientras queden otras.
+  const disciplinas = ["Geografía", "Historia", "Historia del Arte"];
+  function sacarPracticas(bombo) {
+    const salen = [];
+    for (const disciplina of disciplinas) {
+      const posibles = bombo.filter(ficha => ficha.disciplina === disciplina);
+      if (!posibles.length) continue;
+      const nuevas = posibles.filter(ficha => !recientes.includes(ficha.id));
+      const distintas = posibles.filter(ficha => !recientes.slice(-3).includes(ficha.id));
+      const opciones = nuevas.length ? nuevas : distintas.length ? distintas : posibles;
+      salen.push(opciones[azar(opciones.length)]);
+    }
+    recientes = [...recientes, ...salen.map(ficha => ficha.id)].slice(-90);
+    return salen;
   }
 
-  function mostrarHoja(ficha) {
-    const tarjeta = crearFicha(ficha, true);
-    tarjeta.removeAttribute("id"); // La misma práctica está también en el listado.
-    const titulo = crear("h2", "draw-practice-title", ficha.titulo);
-    titulo.tabIndex = -1;
-    const abrir = crear("a", "", "Abrir en su página");
-    abrir.href = `banco.html?practica=${ficha.id}`;
-    hoja.replaceChildren(crear("p", "draw-practice-label", "Tu práctica"), titulo, tarjeta, abrir);
-    hoja.dataset.practica = ficha.id;
+  function mostrarHoja(salen) {
+    const pestanas = crear("div", "draw-tabs");
+    pestanas.setAttribute("role", "group");
+    pestanas.setAttribute("aria-label", "Qué práctica ver");
+    const partes = salen.map(ficha => {
+      const parte = crear("div", "draw-sheet");
+      parte.dataset.practica = ficha.id;
+      const tarjeta = crearFicha(ficha, true);
+      tarjeta.removeAttribute("id"); // La misma práctica está también en el listado.
+      const abrir = crear("a", "", "Abrir en su página");
+      abrir.href = `banco.html?practica=${ficha.id}`;
+      parte.append(crear("h2", "draw-practice-title", ficha.titulo), tarjeta, abrir);
+      const pestana = crear("button");
+      pestana.type = "button";
+      pestana.dataset.disciplina = ficha.disciplina;
+      pestana.append(crear("small", "", ficha.disciplina), crear("strong", "", ficha.titulo));
+      pestana.addEventListener("click", () => ver(parte));
+      pestanas.append(pestana);
+      return parte;
+    });
+    function ver(elegida) {
+      partes.forEach((parte, i) => {
+        parte.hidden = parte !== elegida;
+        pestanas.children[i].setAttribute("aria-pressed", String(parte === elegida));
+      });
+    }
+    ver(partes[0]);
+    hoja.replaceChildren(crear("p", "draw-practice-label", salen.length === 1 ? "Tu práctica" : `Tus ${salen.length === 3 ? "tres" : "dos"} prácticas`), pestanas, ...partes);
     hoja.hidden = false;
   }
 
@@ -142,7 +169,7 @@
       const salen = [];
       const total = Math.min(cuantas, temasPosibles.length);
       while (salen.length < total) salen.push(...temasPosibles.splice(azar(temasPosibles.length), 1));
-      await mostrarAparato(tema)(salen[0]);
+      await mostrarAparato(conPractica && tema === "dado" ? practica : tema)(salen[0]);
       resultado.replaceChildren(...salen.map(crearBola));
       const estados = progreso.leer();
       const lleva = Object.values(estados).includes("hecho");
@@ -151,14 +178,16 @@
       aviso.textContent = partes.join(" ");
     }
     if (conPractica) {
-      const ficha = sacarPractica(practicasPosibles);
-      // Con el dado basta una tirada para las dos cosas; con el bombo y el saquito, primero salen los temas y luego la práctica.
+      const salen = sacarPracticas(practicasPosibles);
+      // Con los dados basta una tirada para las dos cosas; con el bombo y el saquito, primero salen los temas y luego las prácticas.
       if (!conTemas || tema !== "dado") {
         if (conTemas && !sinMovimiento()) await esperar(700 + cuantas * 170);
         await mostrarAparato(practica)();
       }
-      mostrarHoja(ficha);
-      partes.push(`Práctica: ${ficha.titulo}. ${ficha.disciplina}, ${ficha.lugar} ${ficha.examen.ano}.`);
+      mostrarHoja(salen);
+      partes.push(`${salen.length === 1 ? "Práctica" : "Prácticas"}: ${salen.map(ficha => ficha.disciplina).join(", ")}.`);
+      const faltan = disciplinas.filter(disciplina => !salen.some(ficha => ficha.disciplina === disciplina));
+      if (faltan.length) partes.push(`En ese grupo no hay de ${faltan.join(" ni de ")}.`);
     }
     aviso.textContent = partes.join(" ");
     if (conPractica && !conTemas) hoja.scrollIntoView({ block: "start", behavior: sinMovimiento() ? "auto" : "smooth" });
@@ -172,7 +201,9 @@
   hoja.addEventListener("click", evento => { if (evento.target.closest("[data-marca]")) mostrar(); });
   document.querySelector("#practice-list").addEventListener("click", evento => {
     const marca = evento.target.closest("button[data-marca]");
-    if (marca && marca.closest(".practice-card").id === hoja.dataset.practica) hoja.querySelector(`button[data-marca="${marca.dataset.marca}"]`).setAttribute("aria-pressed", marca.getAttribute("aria-pressed"));
+    if (!marca) return;
+    const { id } = marca.closest(".practice-card");
+    hoja.querySelector(`[data-practica="${id}"] button[data-marca="${marca.dataset.marca}"]`)?.setAttribute("aria-pressed", marca.getAttribute("aria-pressed"));
   });
 
   // Desde otras páginas: banco.html?sorteo=tema | ambos | practica tira el dado al entrar.

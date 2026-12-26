@@ -69,7 +69,7 @@ Las portadas usan un color por bloque: verde (Geografía), crema tostado (Histor
 
 ### Marcas y dado
 
-`progreso.js` guarda en el navegador los temas elegidos y estudiados (`opogina-geh:progreso`) y las marcas (`opogina-geh:marcas`): temas y prácticas para repasar, y prácticas estudiadas. `crearMarcas` dibuja los dos botones en los temas y en el banco, que también filtra por ellas. `animaciones.js` y `simulacro.css` dibujan el bombo, el dado y el saquito; cada persona elige la animación. `simulacro.js` sortea de uno a cinco temas, una práctica o las dos cosas; `banco.html?sorteo=tema`, `ambos` o `practica` tira el dado al entrar.
+`progreso.js` guarda en el navegador los temas elegidos y estudiados (`opogina-geh:progreso`) y las marcas (`opogina-geh:marcas`): temas y prácticas para repasar, y prácticas estudiadas. `crearMarcas` dibuja los dos botones en los temas y en el banco, que también filtra por ellas. `animaciones.js` y `simulacro.css` dibujan el bombo, el dado y el saquito; cada persona elige la animación. `simulacro.js` sortea de uno a cinco temas, tres prácticas (una por disciplina) o las dos cosas; `banco.html?sorteo=tema`, `ambos` o `practica` tira el dado al entrar.
 
 ### Audiolibros
 
