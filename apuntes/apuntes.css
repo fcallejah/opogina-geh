@@ -26,6 +26,11 @@
 .topic-table caption { padding-bottom: 8px; color: var(--ink); font-weight: 700; text-align: left; }
 .topic-table th, .topic-table td { padding: 9px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 .topic-table thead th { background: var(--soft); color: var(--ink); }
+/* Guías de comentario */
+.topic-content .guide-practice, .topic-content .guide-error { padding: 13px 17px; font-size: 14px; line-height: 1.7; }
+.guide-practice { border-left: 3px solid var(--green); background: var(--soft); }
+.guide-error { border-left: 3px solid #bd985d; background: var(--notice-bg); color: var(--notice-ink); }
+.topic-content blockquote { margin: 0 0 16px; padding-left: 18px; border-left: 3px solid var(--line); font-family: Georgia, serif; }
 /* Selector de normativa por comunidad */
 .law-box { margin: 0 0 24px; padding: 18px 20px; border: 1px solid var(--line); background: var(--surface); font-size: 14px; line-height: 1.6; }
 .topic-content .law-title { margin-bottom: 12px; color: var(--ink); font-weight: 700; }
