@@ -47,7 +47,7 @@ const fichas = practicas.map(practica => {
     ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion, ...(item.lectura || []), ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
   return { ...practica, examen, lugar, documentos, indice };
-});
+}).sort((a, b) => b.examen.ano - a.examen.ano);
 
 function rellenar(selector, valores) {
   for (const valor of [...new Set(valores)].sort((a, b) => a.localeCompare(b, "es"))) {

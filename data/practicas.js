@@ -389,5 +389,1900 @@ const practicas = [
         comentario: ["El examen no da título, leyenda, fuente ni fecha. Por su trazado parece representar flujos de transporte interior, pero no está confirmado: conviene decirlo en el comentario y justificar la interpretación."]
       }
     ]
+  },
+  {
+    id: "cl-2024-t12-geografia",
+    examen: "cl-2024-t12",
+    parte: "Ejercicio 1 de 5",
+    disciplina: "Geografía",
+    titulo: "Dominios litológicos y formas de modelado",
+    apartados: [
+      "Realice un comentario del siguiente mapa de los dominios litológicos centrándose en el origen del roquedo, las formas de modelado y su relación con los usos del suelo.",
+      "En la explicación debe relacionar las formas de modelado con las imágenes que se encuentran a continuación, indicando su número y explicando su posible localización en el mapa."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2024-t12-geografia-1.jpg",
+        ancho: 1266,
+        alto: 871,
+        alt: "Mapa de la península ibérica y los archipiélagos con cuatro dominios litológicos; la leyenda no lleva texto",
+        solucion: "Mapa litológico de España: dominio silíceo (rosa), calizo (verde), arcilloso (amarillo) y volcánico (granate).",
+        credito: "© Instituto Geográfico Nacional, CC BY 4.0; imagen tomada del examen.",
+        nombre: "Mapa",
+        enlaces: [["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Ladera cubierta de grandes bloques redondeados.",
+        solucion: "Modelado granítico: berrocal y bolos.",
+        nombre: "Imagen 1"
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Rocas claras, estratificadas y con hendiduras.",
+        solucion: "Modelado kárstico: calizas y lapiaz.",
+        nombre: "Imagen 2"
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Dos elevaciones de cima plana sobre un valle arbolado.",
+        solucion: "Relieve horizontal: muelas o mesas.",
+        nombre: "Imagen 3"
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Crestas y agujas de roca oscura.",
+        solucion: "Relieve volcánico: diques y roques resaltados por la erosión.",
+        nombre: "Imagen 4"
+      }
+    ]
+  },
+  {
+    id: "cl-2024-t12-historia",
+    examen: "cl-2024-t12",
+    parte: "Ejercicios 2 y 3 de 5",
+    disciplina: "Historia",
+    titulo: "El voto femenino, a debate",
+    apartados: [
+      "Realice el comentario del siguiente texto histórico donde debe identificar la naturaleza del texto histórico, autor y tema relacionando el contexto histórico con sus ideas principales.",
+      "Identifique el período histórico de la imagen y establezca las posibles relaciones entre la misma y el anterior texto trabajado."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Intervención parlamentaria que pide aplazar el voto femenino.",
+        solucion: "Victoria Kent, Cortes Constituyentes, 1 de octubre de 1931.",
+        lectura: [
+          "“Señores Diputados, pido en este momento a la Cámara atención respetuosa para el problema que aquí se debate, porque estimo que no es problema nimio, ni problema que debemos pasar a la ligera; se discute, en este momento, el voto femenino y es significativo que una mujer como yo, que no hago más que rendir un culto fervoroso al trabajo, se levante en la tarde de hoy a decir a la Cámara, sencillamente, que creo que el voto femenino debe aplazarse. Que creo que no es el momento de otorgar el voto a la mujer española. Lo dice una mujer que, en el momento crítico de decirlo, renuncia a un ideal. Quiero significar a la Cámara que el hecho de que dos mujeres, que se encuentran aquí reunidas, opinen de manera diferente, no significa absolutamente nada, porque, dentro de los mismos partidos y de las mismas ideologías, hay opiniones diferentes. […] En este momento vamos a dar o negar el voto a más de la mitad de los individuos españoles y es preciso que las personas que sienten el fervor republicano, el fervor democrático y liberal republicano, nos levantemos aquí para decir: es necesario aplazar el voto femenino.",
+          "Y es necesario, Sres. Diputados, aplazar el voto femenino, porque yo necesitaría ver, para variar de criterio, a las madres en la calle pidiendo escuelas para sus hijos; yo necesitaría haber visto en la calle a las madres prohibiendo que sus hijos fueran a Marruecos; yo necesitaría ver a las mujeres españolas unidas todas pidiendo lo que es indispensable para la salud y la cultura de sus hijos. Por esto, Sres. Diputados, por creer que con ello sirvo a la República, como creo que la he servido en la modestia de mis alcances, como me he comprometido a servirla mientras viva, por este estado de conciencia es por lo que me levanto en esta tarde a pedir a la Cámara que despierte la conciencia republicana, que avive la fe liberal y democrática y que aplace el voto para la mujer”."
+        ],
+        nombre: "Texto"
+      },
+      {
+        tipo: "Cartel",
+        texto: "«¿Qué democracia quieres para España? De ti depende. 15 junio. Elecciones Generales a Cortes».",
+        solucion: "Elecciones generales del 15 de junio de 1977, en la Transición.",
+        nombre: "Imagen"
+      }
+    ]
+  },
+  {
+    id: "cl-2024-t12-arte",
+    examen: "cl-2024-t12",
+    parte: "Ejercicios 4 y 5 de 5",
+    disciplina: "Historia del Arte",
+    titulo: "Tres desnudos femeninos recostados",
+    apartados: [
+      "Identifique las obras, autores y estilo artístico.",
+      "Comente la obra correspondiente a la Imagen 3 y relaciónela con las imágenes 1 y 2, según la evolución de la imagen de la mujer en el arte."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2024-t12-arte-1.jpg",
+        ancho: 745,
+        alto: 507,
+        alt: "Mujer desnuda recostada que mira de frente; detrás, una sirvienta negra con un ramo",
+        solucion: "Édouard Manet, Olympia, 1863. Museo de Orsay, París.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Imagen 1"
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2024-t12-arte-2.jpg",
+        ancho: 652,
+        alto: 554,
+        alt: "Desnudo sobre una nube blanca contemplado por un hombre vestido de negro",
+        solucion: "Paul Cézanne, Una moderna Olympia, 1873-1874. Museo de Orsay, París.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Imagen 2"
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2024-t12-arte-3.jpg",
+        ancho: 1191,
+        alto: 844,
+        alt: "Mujer desnuda recostada con un ramillete y un perro a los pies",
+        solucion: "Tiziano, Venus de Urbino, 1538. Galería Uffizi, Florencia.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Imagen 3"
+      }
+    ]
+  },
+  {
+    id: "cl-2024-t5-geografia",
+    examen: "cl-2024-t5",
+    parte: "Ejercicio 1 de 5",
+    disciplina: "Geografía",
+    titulo: "Dos mapas del tiempo con su topografía de 500 mb",
+    apartados: [
+      "Comenta los siguientes mapas del tiempo e indica a qué situación atmosférica corresponderían."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2024-t5-geografia-1.jpg",
+        ancho: 800,
+        alto: 400,
+        alt: "Mapas del 20 de marzo de 1982: superficie y altura",
+        solucion: "Anticiclón centrado en las islas británicas y, en altura, una depresión fría aislada (DANA) sobre el sureste peninsular: riesgo de precipitaciones intensas en el Mediterráneo.",
+        credito: "Imagen tomada del examen, que no indica la fuente.",
+        nombre: "Mapa 1"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2024-t5-geografia-2.jpg",
+        ancho: 620,
+        alto: 303,
+        alt: "Mapas de verano: superficie y altura",
+        solucion: "Situación estival: escaso gradiente de presión en superficie y dorsal cálida de origen subtropical en altura; tiempo seco y caluroso.",
+        credito: "Imagen tomada del examen, que no indica la fuente.",
+        nombre: "Mapa 2"
+      }
+    ]
+  },
+  {
+    id: "cl-2024-t5-historia",
+    examen: "cl-2024-t5",
+    parte: "Ejercicios 2 y 3 de 5",
+    disciplina: "Historia",
+    titulo: "Un discurso en el Berlín dividido",
+    apartados: [
+      "Realice el comentario del siguiente texto histórico donde debe identificar la naturaleza del texto histórico, autor y tema relacionando el contexto histórico con sus ideas principales.",
+      "Identifique el período histórico de la imagen y establezca las posibles relaciones entre la misma y el anterior texto trabajado."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso en defensa del «mundo libre».",
+        solucion: "John F. Kennedy, discurso ante el ayuntamiento de Schöneberg, Berlín Occidental, 26 de junio de 1963.",
+        lectura: [
+          "Hace dos mil años, no existía mayor orgullo que decir “Civis romanus sum” (Soy un ciudadano romano). Hoy en el mundo de la libertad, no hay mayor orgullo que poder decir “Ich bin ein Berliner” (Soy berlinés). ¡Agradezco a mi intérprete que traduce mi alemán! (Risas)",
+          "Hay mucha gente en el mundo que realmente no comprende, o dice no comprender, cuál es la gran diferencia entre el mundo libre y el mundo comunista. Que vengan a Berlín. Hay algunos que dicen que el comunismo es el movimiento del futuro... ¡que vengan a Berlín! Y hay algunos que dicen, en Europa y en otras partes, que podemos trabajar con los comunistas... ¡que vengan a Berlín! Incluso hay unos pocos que dicen que es verdad que el comunismo es un sistema diabólico, pero que permite un progreso económico... Lass’ sie nach Berlin kommen (Que vengan a Berlín)",
+          "La libertad se enfrenta a muchas dificultades y la democracia no es perfecta, pero nunca hemos tenido que levantar un muro para encerrar a nuestro pueblo, para impedir que la gente se vaya.",
+          "Todos los hombres libres, vivan donde vivan, son ciudadanos de Berlín. Y por lo tanto, como hombre libre, yo digo con orgullo las palabras “Ich bin ein Berliner”."
+        ],
+        nombre: "Texto"
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Pintura mural en la que se besan dos dirigentes políticos.",
+        solucion: "Dmitri Vrúbel, «Dios mío, ayúdame a sobrevivir a este amor mortal», 1990. Muro de Berlín, East Side Gallery. Representa a Brézhnev y Honecker.",
+        nombre: "Imagen",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      }
+    ]
+  },
+  {
+    id: "cl-2024-t5-arte",
+    examen: "cl-2024-t5",
+    parte: "Ejercicios 4 y 5 de 5",
+    disciplina: "Historia del Arte",
+    titulo: "Tres escenas de fusilamiento",
+    apartados: [
+      "Identifique las obras, autores y estilo artístico.",
+      "Comente la obra correspondiente a la Imagen 3 y relaciónela con las imágenes 1 y 2, explicando el contexto histórico que subyace en cada una de las obras."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Soldados deshumanizados apuntan a un grupo de mujeres y niños.",
+        solucion: "Pablo Picasso, Masacre en Corea, 1951. Museo Picasso, París.",
+        nombre: "Imagen 1",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2024-t5-arte-2.jpg",
+        ancho: 284,
+        alto: 190,
+        alt: "Pelotón de espaldas ante un hombre de camisa blanca con los brazos en alto",
+        solucion: "Francisco de Goya, El 3 de mayo en Madrid o Los fusilamientos, 1814. Museo del Prado, Madrid.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Imagen 2"
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2024-t5-arte-3.jpg",
+        ancho: 500,
+        alto: 303,
+        alt: "Pelotón uniformado que dispara a tres hombres ante un muro",
+        solucion: "Édouard Manet, La ejecución del emperador Maximiliano, 1868-1869. Kunsthalle, Mannheim.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Imagen 3"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-t12-historia",
+    examen: "cl-2021-t12",
+    parte: "Ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Los baldíos y la propiedad de la tierra",
+    apartados: [
+      "a) Identifique el tema, autor y contexto histórico al que alude este texto.",
+      "b) Analice y comente su contenido (extracto escrito en su redacción original)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Informe sobre la enajenación de los baldíos.",
+        solucion: "Gaspar Melchor de Jovellanos, Informe de la Sociedad Económica de Madrid en el expediente de Ley Agraria, 1795.",
+        lectura: [
+          "«Si el interés individual es el primer instrumento de la prosperidad de la agricultura, sin duda que ningunas leyes serán mas contrarias á los principios de la Sociedad que aquellas que, en vez de multiplicar, han disminuido este interés, disminuyendo la cantidad de propiedad individual y el número de propietarios particulares. Tales son las que, por una especie de desidia política, han dejado sin dueños ni colonos una preciosa porcion de las tierras cultivables de España, y alejando de ellas el trabajo de sus individuos han defraudado al Estado de todo el producto que el interés individual pudiera sacar de ellas. Tales son los baldíos.",
+          "(...) Para esta enajenacion no propondrá la Sociedad ninguno de aquellos planes y sistemas de que tanto se habla en el expediente de Ley Agraria. Redúzcanse á propiedad particular los baldíos, y el Estado logrará un bien incalculable. Vendidos á dinero ó á renta, repartidos en enfiteusis ó en foro, enajenados en grandes ó en pequeñas porciones, la utilidad de la operacion puede ser mas ó menos grande ó mas ó menos pronta pero siempre será infalible, porque el interés de los adquirientes establecerá al cabo en estas tierras aquella division, aquel cultivo que según sus fondos y sus fuerzas y según las circunstancias del clima y suelo en que estuvieren sean mas convenientes; y cierto que si las leyes les dejaren obrar, no hay que temer que tomen el partido menos provechoso.",
+          "Por otra parte, un método general y uniforme tendria muchos inconvenientes por la diferencia local de las provincias. Los repartimientos favorecen mas inmediatamente la poblacion, pero depositan las tierras en personas pobres é incapaces de hacer en ellas mejoras y establecimientos útiles por falta de capitales. Las ventas, por el contrario, llevándolas á poder de los ricos favorecen la acumulacion de la propiedad y provocan en los territorios despoblados al establecimiento de las labores inmensas, cuyo cultivo es siempre malo y dispendioso. Las infeudaciones hechas por el público y para el público tienen el inconveniente de ser embarazosas en su establecimiento y administracion, expuestas á fraudes y colusiones y tanto menos útiles á los progresos del cultivo cuanto, dividiendo el dominio del fondo del de la superficie, menguan la propiedad y por consiguiente el interés de los agentes de la agricultura.",
+          "Es por lo mismo necesario acomodar las providencias á la situacion de cada provincia, y preferir en cada una las mas convenientes.»"
+        ]
+      }
+    ]
+  },
+  {
+    id: "cl-2021-t12-geografia",
+    examen: "cl-2021-t12",
+    parte: "Ejercicio 2 de 4",
+    disciplina: "Geografía",
+    titulo: "Relieves, mapas mudos, escala y demografía",
+    apartados: [
+      "a) Identifique estas dos formas de relieve e indique, a su vez, un lugar o una zona del planeta en la que es más habitual que se encuentren.",
+      "b) Reconozca el país cuya capital se indica (n.º 1) y los 5 países limítrofes con sus respectivas capitales (asocie cada país con el número que figura en el mapa).",
+      "c) Calcule la distancia real en kilómetros que separa -en línea recta- a las capitales de estos dos países africanos.",
+      "d) Anote el resultado con el nombre de los dos países y las capitales que corresponden a los puntos señalados con chinchetas.",
+      "e) Comente este mapa indicando la temática a la que hace referencia."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Montaña de roca clara con los estratos inclinados.",
+        solucion: "Relieve plegado de una cordillera alpina.",
+        nombre: "Imagen n.º 1"
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Isla con un cono volcánico y un lago interior, vista desde el aire.",
+        solucion: "Relieve volcánico: cráter o caldera con lago. Parece el volcán Taal (Filipinas), en el Cinturón de Fuego del Pacífico.",
+        nombre: "Imagen n.º 2"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-t12-geografia-1.svg",
+        ancho: 1100,
+        alto: 730,
+        alt: "Mapa mudo de Asia central con cinco países numerados y Taskent señalada",
+        solucion: "1, Uzbekistán (Taskent); 2, Kazajistán (Astaná); 3, Kirguistán (Biskek); 4, Tayikistán (Dusambé); 5, Turkmenistán (Asjabad). El quinto país limítrofe, Afganistán (Kabul), no lleva número.",
+        credito: "Dibujo vectorial propio a partir del examen.",
+        nombre: "Mapa del apartado b"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-t12-geografia-2.svg",
+        ancho: 1100,
+        alto: 1160,
+        alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78.000.000",
+        solucion: "8 cm × 78.000.000 = 624.000.000 cm, es decir, 6.240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        credito: "Dibujo vectorial propio a partir del examen.",
+        nombre: "Mapa de los apartados c y d"
+      },
+      {
+        tipo: "Mapa",
+        texto: "«El mapa demográfico de España por provincias»: variación porcentual de la población entre julio de 2015 y julio de 2020 (Cinco Días, con datos del INE).",
+        solucion: "Mapa de coropletas: crecen Madrid, Girona y los archipiélagos; pierden más población León y Zamora.",
+        nombre: "Mapa del apartado e"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-t12-arte",
+    examen: "cl-2021-t12",
+    parte: "Ejercicio 3 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Cuatro obras para identificar y un bodegón",
+    apartados: [
+      "a) Indique el autor, título/tema, estilo artístico y cronología de estas obras de arte.",
+      "b) Comente esta obra de arte conforme a procedimientos al uso."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Edificio de madera y vidrio de perfil curvo.",
+        solucion: "ALA Architects, Biblioteca Central Oodi, Helsinki, 2018.",
+        nombre: "Imagen n.º 1"
+      },
+      {
+        tipo: "Arquitectura",
+        texto: "Vivienda blanca de volúmenes horizontales entre árboles.",
+        solucion: "Ludwig Mies van der Rohe, villa Tugendhat, Brno, 1928-1930.",
+        nombre: "Imagen n.º 2"
+      },
+      {
+        tipo: "Escultura",
+        texto: "Busto femenino de cabello suelto y camisa entreabierta.",
+        solucion: "Gian Lorenzo Bernini, Costanza Bonarelli, hacia 1636-1638. Museo del Bargello, Florencia.",
+        nombre: "Imagen n.º 3"
+      },
+      {
+        tipo: "Relieve",
+        texto: "Relieve dorado con figuras ante una arquitectura en perspectiva.",
+        solucion: "Lorenzo Ghiberti, historia de Jacob y Esaú, Puerta del Paraíso del baptisterio de Florencia, 1425-1452.",
+        nombre: "Imagen n.º 4"
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2021-t12-arte-5.jpg",
+        ancho: 1300,
+        alto: 884,
+        alt: "Bodegón con flores, copa dorada, frutos secos, rosquillas y jarra de peltre",
+        solucion: "Clara Peeters, Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre, 1611. Museo del Prado, Madrid.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Obra del apartado b"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-covid-historia",
+    examen: "cl-2021-covid",
+    parte: "Ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Un acuerdo de paz religiosa en el Imperio",
+    apartados: [
+      "a) Identifique el tema, autor y contexto histórico al que alude este texto.",
+      "b) Analice y comente su contenido (extracto escrito en su redacción original).",
+      "c) Complete el mapa histórico asociado al texto, indicando los países señalados con números."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de un acuerdo entre príncipes.",
+        solucion: "Paz de Augsburgo, 1555, entre Fernando I, en nombre de Carlos V, y los príncipes protestantes.",
+        lectura: [
+          "«12.ª La resolución en materia de religión y fe deberá buscarse por vías adecuadas y propias, puesto que, sin una paz duradera, no es posible lograr una decisión amigable y cristiana de la cuestión religiosa. Y por ello nos, los consejeros de los electores, por cuenta de tales electores, los príncipes presentes y los enviados y embajadores, ora seculares, ora eclesiásticos, de los príncipes ausentes, hemos elaborado este acuerdo, con el fin de restablecer la paz amadísima, de disipar en el Imperio la peligrosa desconfianza, y de impedir la destrucción final, de otro modo inminente, de esta honrada nación. A fin de facilitar una resolución final, cristiana y amigable de la escisión religiosa, hemos aceptado el guardar fidelidad permanente a este acuerdo, tal como se formula en los artículos arriba citados, para siempre e inviolablemente, observarlo fielmente, hasta tanto no sea conseguida una ordenación definitiva, cristiana y amigable de la religión y de la fe.",
+          "Pero hasta tanto tal ordenación no advenga al Imperio, por medio de un concilio general, de una asamblea nacional o de conferencias y tratados, este tratado de paz permanecerá válido en cada uno de sus artículos y puntos, en espera de una decisión final en materia de religión y fe. Entonces se concluirá y establecerá en la forma arriba expuesta; o en cualquier otra, una paz perpetua, durable, incondicional y eterna. (...)»"
+        ],
+        nombre: "Texto"
+      },
+      {
+        tipo: "Mapa",
+        texto: "Mapa político de Europa en la época del texto, con países numerados.",
+        nombre: "Mapa"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-covid-geografia",
+    examen: "cl-2021-covid",
+    parte: "Ejercicios 2 y 4 de 4",
+    disciplina: "Geografía",
+    titulo: "Climogramas, husos horarios, transportes y tiempo",
+    apartados: [
+      "2.a) Identifique estos dos diagramas ombrotérmicos (climogramas) e indique el paisaje natural con el cual es más habitual que se asocien.",
+      "2.b) Calcule la diferencia horaria que existe -en función de los husos horarios- entre las capitales de los dos países destacados en el mapa.",
+      "2.c) Anote junto al resultado el nombre de los 2 países y las 2 capitales que corresponden a los puntos señalados con chinchetas.",
+      "2.d) Según este mapa (sin tener en cuenta los ajustes horarios de primavera y de otoño), si una persona viaja desde Madrid a Georgetown, en un trayecto de 5 horas en avión, que parte a las 10:00 hs. AM, ¿qué hora GMT será al llegar a su lugar de destino?",
+      "2.e) Comente este mapa indicando la temática a la que hace referencia.",
+      "4. Plantee cómo trabajaría esta imagen de modo que estudiantes de 3.º ESO puedan interpretar adecuadamente su contenido, contemplando estrategias y recursos, competencias clave, trabajo colaborativo y relación con otras asignaturas."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cl-2021-covid-geografia-1.svg",
+        ancho: 1240,
+        alto: 480,
+        alt: "Dos climogramas: uno con lluvias todo el año e invierno bajo cero y otro con verano seco",
+        solucion: "1, continental húmedo: bosque caducifolio y mixto. 2, mediterráneo: bosque y matorral esclerófilos.",
+        credito: "Redibujo vectorial propio; los valores se han leído sobre el gráfico del examen y son aproximados. El original procede de un libro de texto de Santillana.",
+        nombre: "Climogramas"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-covid-geografia-2.jpg",
+        ancho: 1300,
+        alto: 754,
+        alt: "Mapamundi de husos horarios con chinchetas en América del Sur y el sureste asiático",
+        solucion: "Bolivia (La Paz, sede del Gobierno; Sucre, capital constitucional; UTC−4) y Filipinas (Manila; UTC+8): 12 horas de diferencia. En el apartado d, si Madrid se sitúa en el huso del meridiano de Greenwich, como en el mapa, se llega a las 15:00 GMT; con la hora oficial española de invierno (GMT+1) serían las 14:00 GMT.",
+        credito: "Imagen tomada del examen.",
+        nombre: "Husos horarios"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-covid-geografia-3.jpg",
+        ancho: 1300,
+        alto: 701,
+        alt: "Mapa de ejes de transporte que unen ciudades de la península ibérica con Francia e Italia",
+        solucion: "Red transeuropea de transporte (TEN-T): corredor Atlántico, en amarillo, y corredor Mediterráneo, en verde.",
+        credito: "Mapa de la Comisión Europea, recortado; imagen tomada del examen.",
+        nombre: "Mapa del apartado e"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-covid-geografia-4.jpg",
+        ancho: 1300,
+        alto: 850,
+        alt: "Mapa de isobaras del Atlántico y Europa occidental",
+        solucion: "Borrasca profunda al oeste de la península ibérica: flujo del suroeste, templado y húmedo, con viento y lluvia, sobre todo en la fachada atlántica.",
+        credito: "© AEMET; imagen tomada del examen.",
+        nombre: "Mapa del tiempo"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-covid-arte",
+    examen: "cl-2021-covid",
+    parte: "Ejercicio 3 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Cuatro obras para identificar y un paisaje",
+    apartados: [
+      "a) Indique el autor, título/tema, estilo artístico y cronología de estas obras de arte.",
+      "b) Comente esta obra de arte conforme a procedimientos al uso."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Vista urbana elevada al amanecer.",
+        solucion: "Antonio López, vista de Madrid. El título exacto está por confirmar.",
+        nombre: "Imagen n.º 1",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      },
+      {
+        tipo: "Arquitectura",
+        texto: "Templo sobre podio con pórtico corintio.",
+        solucion: "Maison Carrée, Nimes, finales del siglo I a. C. - principios del I d. C.",
+        nombre: "Imagen n.º 2"
+      },
+      {
+        tipo: "Escultura",
+        texto: "Piezas planas de colores suspendidas de alambres.",
+        solucion: "Alexander Calder, móvil. Arte cinético, siglo XX.",
+        nombre: "Imagen n.º 3",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      },
+      {
+        tipo: "Relieve",
+        texto: "Imposta de roleos vegetales sobre una pieza triangular con figuras.",
+        solucion: "Identificación pendiente de confirmar.",
+        nombre: "Imagen n.º 4"
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2021-covid-arte-5.jpg",
+        ancho: 1300,
+        alto: 974,
+        alt: "Tren que avanza por un puente envuelto en lluvia y vapor",
+        solucion: "J. M. W. Turner, Lluvia, vapor y velocidad. El gran ferrocarril del Oeste, 1844. National Gallery, Londres.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Obra del apartado b"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-t5-historia",
+    examen: "cl-2021-t5",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Una nueva política hacia el Este",
+    apartados: [
+      "a) Identifique el tema, autor y contexto histórico al que alude este texto.",
+      "b) Analice y comente su contenido (extracto del texto original)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Declaración de gobierno sobre las relaciones entre las dos Alemanias.",
+        solucion: "Willy Brandt, declaración de gobierno ante el Bundestag, 28 de octubre de 1969: la Ostpolitik.",
+        lectura: [
+          "Estamos decididos a salvaguardar la seguridad de la RFA y la cohesión de la nación alemana, a mantener la paz y a cooperar en un orden de paz europeo, a extender los derechos de bienestar de nuestro pueblo, así como a desarrollar nuestro país de forma que su posición en el mundo de mañana sea reconocida y asegurada. La política de este gobierno se sitúa bajo el signo de continuidad y bajo el signo de la renovación.",
+          "Este gobierno presupone que solo se puede responder de una manera definitiva a las preguntas que han nacido, para el pueblo alemán, desde la segunda guerra mundial y de traición nacional del régimen hitleriano sino en el cuadro (marco) de un orden de paz europeo. (...)",
+          "Los alemanes no sólo están unidos por su lengua y su historia, con su esplendor y su miseria, todos nosotros estamos en nuestra casa, en Alemania. Tenemos tareas y una responsabilidad común: la paz entre nosotros y la paz en Europa.",
+          "Veinte años después de la fundación de la República Federal Alemana y la R.D.A. debemos evitar que las dos partes de la nación alemana se conviertan en extrañas la una a la otra: queda el objetivo de llegar a una vida en común mediante una vecindad ordenada.",
+          "Aquí no se trata solamente de un interés alemán, porque también tiene su importancia para la paz en Europa y para las relaciones Este-Oeste. Nuestra actitud y la de nuestros amigos, respecto de las relaciones internacionales de la RDA, depende en buena parte de la actitud de Berlín-Este. Desde luego nosotros no queremos aminorar para nuestros compatriotas las ventajas del comercio internacional y las de los cambios culturales. (...)",
+          "Uniéndose a la política de su predecesor, el gobierno federal declara que la voluntad de llegar a acuerdos valederos para la renuncia a la fuerza o la amenaza de la fuerza se aplique también a la R.D.A. (...)"
+        ]
+      }
+    ]
+  },
+  {
+    id: "cl-2021-t5-geografia",
+    examen: "cl-2021-t5",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Relieves, Oriente Próximo, escala y pirámide",
+    apartados: [
+      "a) Identifique estas dos formas de relieve e indique, a su vez, un lugar o una zona del planeta en la que es más habitual que se encuentren.",
+      "b) Reconozca los países y las capitales que se indican en este mapa (asocie cada país con el número que figura en el mapa).",
+      "c) Calcule la distancia real en kilómetros que separa -en línea recta- a las capitales de estos dos países africanos.",
+      "d) Anote el resultado con el nombre de los dos países y las capitales que corresponden a los puntos señalados con chinchetas.",
+      "e) Comente esta pirámide de población de España, conforme a la técnica correspondiente."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Lengua de hielo que desciende entre montañas hasta el agua.",
+        solucion: "Glaciar de valle; zonas de alta latitud o alta montaña.",
+        nombre: "Imagen n.º 1"
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Ladera cubierta de bloques angulosos.",
+        solucion: "Acumulación de bloques por gelifracción (canchal o río de piedras), propia de medios periglaciares y de alta montaña.",
+        nombre: "Imagen n.º 2"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-t5-geografia-1.jpg",
+        ancho: 1032,
+        alto: 954,
+        alt: "Mapa mudo de Oriente Próximo con cinco países numerados",
+        solucion: "1, Líbano (Beirut); 2, Jordania (Amán); 3, Irak (Bagdad); 4, Siria (Damasco); 5, Catar (Doha).",
+        credito: "Imagen tomada del examen.",
+        nombre: "Mapa del apartado b"
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2021-t12-geografia-2.svg",
+        ancho: 1100,
+        alto: 1160,
+        alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78.000.000",
+        solucion: "8 cm × 78.000.000 = 6.240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        credito: "Dibujo vectorial propio a partir del examen.",
+        nombre: "Mapa de los apartados c y d"
+      },
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cl-2021-t5-geografia-2.svg",
+        ancho: 1100,
+        alto: 625,
+        alt: "Pirámide de población de España en 2020",
+        solucion: "Pirámide regresiva: base estrecha, máxima anchura entre los 40 y los 49 años por la generación del baby boom y la inmigración, y cúspide ancha con predominio femenino.",
+        credito: "Dibujo vectorial propio a partir del examen.",
+        nombre: "Pirámide"
+      }
+    ]
+  },
+  {
+    id: "cl-2021-t5-arte",
+    examen: "cl-2021-t5",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Dos perros, un campo de color y una fiera",
+    apartados: [
+      "a) Indique el autor, título/tema, estilo artístico y cronología de estas obras de arte.",
+      "b) Comente la imagen n.º 1 siguiendo la técnica que se aplica en estos casos."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2021-t5-arte-1.jpg",
+        ancho: 1011,
+        alto: 648,
+        alt: "Dos perros atados junto a unas escopetas",
+        solucion: "Francisco de Goya, Perros en traílla, 1775. Museo del Prado, Madrid.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Imagen n.º 1"
+      },
+      {
+        tipo: "Pintura",
+        texto: "Bandas horizontales naranja, negra, blanca y rosa.",
+        solucion: "Mark Rothko, White Center (Yellow, Pink and Lavender on Rose), 1950.",
+        nombre: "Imagen n.º 2",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      },
+      {
+        tipo: "Escultura",
+        texto: "Felino de piedra con las fauces abiertas.",
+        solucion: "Escultura ibérica de un felino, de carácter funerario. La pieza concreta está por confirmar.",
+        nombre: "Imagen n.º 3"
+      }
+    ]
+  },
+  {
+    id: "cl-2018-historia",
+    examen: "cl-2018",
+    parte: "Comentario de texto histórico",
+    disciplina: "Historia",
+    titulo: "La sucesión de los condados",
+    apartados: [
+      "Comentario de 1 texto histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Disposiciones sobre la herencia de condados y honores.",
+        solucion: "Capitular de Quierzy, Carlos el Calvo, 877.",
+        lectura: [
+          "Si muriese el conde y su hijo estuviese con nosotros, nuestro hijo con nuestros otros fieles ordene, entre los que fueren más familiares y más próximos, el que con los ministeriales de este condado y el obispo provea del condado, hasta que se nos notifique. Mas si tuviere un hijo pequeño, éste, con los ministeriales de dicho condado y el obispo en cuya parroquia habitare, provea del condado hasta que nos llegue la noticia. Pero si no tuviere hijo, nuestro hijo con nuestros otros fieles ordene el que, con los ministeriales del mismo condado y el obispo provea del condado, en tanto se haga nuestro mandato sobre ello. Y por esto nadie se sienta airado, si este condado lo damos a otro al que Nos quisiéramos, y no al que hasta entonces proveyó de él. Lo mismo ha de hacerse respecto de nuestros vasallos. Y queremos y expresamente mandamos, que tanto los obispos como los abades y condes y también nuestros otros fieles procuren guardar lo mismo a sus hombres; y tanto de los obispados como de las abadías, se ocupen el obispo vecino y el conde, para que por nosotros no se disipen las cosas y derechos eclesiásticos y nadie impida hacer limosna con ellos. Y si lo intentare, según las leyes humanas componga esto, y según las leyes eclesiásticas satisfaga a la iglesia que lesionó, y satisfaga nuestra multa, según la clase de su culpa y a Nos placiere.",
+          "Si alguno de nuestros fieles después de nuestra muerte, movido por amor a Dios y a nosotros, quisiere renunciar al siglo y tuviere hijo o pariente que sirva para la cosa pública, sus honores pueda dárselos a él como mejor quiera. Y si quisiese vivir tranquilamente en su alodio nadie se atreva a causarle cualquier dificultad, ni por otro alguno se le reclame nada, a no ser para que vaya a defender la patria."
+        ]
+      }
+    ]
+  },
+  {
+    id: "cl-2018-arte",
+    examen: "cl-2018",
+    parte: "Comentario de obras de arte",
+    disciplina: "Historia del Arte",
+    titulo: "Un busto, un pabellón y una miniatura",
+    apartados: [
+      "Comentario de 3 obras de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        texto: "Hombre calvo de rostro demacrado, con túnica.",
+        solucion: "Donatello, el profeta Habacuc, llamado lo Zuccone, hacia 1423-1435. Museo dell’Opera del Duomo, Florencia.",
+        nombre: "Arte A"
+      },
+      {
+        tipo: "Arquitectura",
+        texto: "Maqueta de un edificio racionalista con una escalera exterior y una escultura alta delante.",
+        solucion: "Josep Lluís Sert y Luis Lacasa, Pabellón de la República Española en la Exposición Internacional de París, 1937.",
+        nombre: "Arte B"
+      },
+      {
+        tipo: "Miniatura",
+        imagen: "assets/practicas/cl-2018-arte-3.jpg",
+        ancho: 267,
+        alto: 264,
+        alt: "Miniatura de un guerrero con cota de malla y un joven que corta la cabeza a otro",
+        solucion: "David y Goliat, miniatura de una biblia medieval hispana. Se propone la Biblia románica de San Isidoro de León, de 1162; por confirmar.",
+        credito: "Dominio público; imagen tomada del examen.",
+        nombre: "Arte C"
+      }
+    ]
+  },
+  {
+    id: "cl-2018-geografia",
+    examen: "cl-2018",
+    parte: "Comentario de imágenes de geografía",
+    disciplina: "Geografía",
+    titulo: "Un sumidero y una cliserie",
+    apartados: [
+      "Comentario de 2 imágenes de geografía."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "El agua de un arroyo se precipita por un hundimiento del terreno.",
+        solucion: "Sumidero o ponor, forma kárstica de absorción.",
+        nombre: "Geografía A"
+      },
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cl-2018-geografia-2.jpg",
+        ancho: 1296,
+        alto: 509,
+        alt: "Corte de una montaña con la vegetación escalonada en las vertientes sur y norte",
+        solucion: "Cliserie de una montaña del interior peninsular: encinar y alcornocal en las zonas bajas, melojar en la umbría y matorral en la cumbre. Muestra el efecto de la altitud y de la orientación.",
+        credito: "Imagen tomada del examen, que no indica la fuente.",
+        nombre: "Geografía B"
+      }
+    ]
+  },
+  {
+    id: "md-2021-ap-historia",
+    examen: "md-2021-ap",
+    parte: "Práctica de Historia",
+    disciplina: "Historia",
+    titulo: "Consejos a un rey de muchos reinos",
+    apartados: [
+      "Realice un análisis y comentario del documento histórico que a continuación se expone."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Memorial dirigido al rey.",
+        solucion: "Gran Memorial del conde-duque de Olivares a Felipe IV, 1624.",
+        lectura: [
+          "“Tenga Vuestra Majestad por el negocio más importante de su monarquía el hacerse rey de España; quiero decir, Señor, que no se contente Vuestra Majestad con ser rey de Portugal, de Aragón, de Valencia, conde de Barcelona, sino que trabaje y piense con consejo maduro y secreto por reducir estos reinos de que se compone España al estilo y las leyes de Castilla [...].",
+          "Tres son, Señor, los caminos que a Vuestra Majestad le puede ofrecer la ocasión y la atención en esta parte, y aunque muy diferentes, podría la disposición de Vuestra Majestad juntarlos y que, sin parecerlo, se ayudasen el uno al otro. El primero, señor, y el más dificultoso de conseguir, pero el mejor pudiendo ser, sería que Vuestra Majestad favoreciese los de aquellos reinos introduciéndolos en Castilla, casándolos en ella y los de acá allá. [...] por la admisión a los oficios y dignidades de Castilla se olvidasen de los corazones de manera que aquellos privilegios [...]. El segundo sería si hallándose Vuestra Majestad con alguna gruesa armada y gente desocupada introdujese el tratar de estas materias por vía de negociación, dándole la mano a aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere, disponiendo como sucedido acaso, lo que tocare a las armas y al poder. El tercer camino, aunque no con medio tan justificadero pero el más eficaz, sería que, hallándose Vuestra Majestad con esta fuerza que dije, fuera en persona como a visitar aquel reino donde hubiere de hacer el efecto y hacer que se ocasione algún tumulto popular grande, y con este pretexto meter la gente, y con ocasión de sosiego general y prevención en adelante, como por nueva conquista, asentar y disponer las leyes en la conformidad de las de Castilla, y de esta misma manera irlo ejecutando en los otros reinos.”"
+        ]
+      }
+    ]
+  },
+  {
+    id: "md-2021-ap-arte",
+    examen: "md-2021-ap",
+    parte: "Práctico de Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Un gran edificio de hierro y vidrio",
+    apartados: [
+      "Comente la obra, atendiendo a su autor, cronología, contexto, así como a sus aspectos formales estilísticos y técnicos, y su posible influencia y proyección."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/md-2021-ap-arte-1.jpg",
+        ancho: 886,
+        alto: 578,
+        alt: "Grabado de un edificio de hierro y cristal con una gran bóveda y público delante",
+        solucion: "Joseph Paxton, Crystal Palace, Londres, Exposición Universal de 1851.",
+        credito: "Dominio público; imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "md-2021-ap-geografia",
+    examen: "md-2021-ap",
+    parte: "Práctico de Geografía",
+    disciplina: "Geografía",
+    titulo: "Un pueblo junto a una vega",
+    apartados: [
+      "Realice el análisis y comentario del paisaje."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Vista desde lo alto de una fortaleza: caserío compacto, vega cultivada, una línea de árboles y llanura al fondo.",
+        solucion: "Paisaje rural de vega fluvial con poblamiento concentrado. El examen no indica el lugar."
+      }
+    ]
+  },
+  {
+    id: "md-2021-historia",
+    examen: "md-2021",
+    parte: "Práctico de Historia",
+    disciplina: "Historia",
+    titulo: "De Vasco de Gama a la independencia de Mozambique",
+    apartados: [
+      "Realice un análisis y comentario del documento histórico que a continuación se expone."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Síntesis historiográfica sobre la presencia portuguesa en Mozambique, la guerra colonial y la independencia de 1975. El texto completo está en el PDF.",
+        solucion: "Fuente secundaria reciente; el examen no indica el autor."
+      }
+    ]
+  },
+  {
+    id: "md-2021-arte",
+    examen: "md-2021",
+    parte: "Práctico de Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "La fachada y las bóvedas de una catedral",
+    apartados: [
+      "Comente la obra, atendiendo a su autor, cronología, contexto, así como a sus aspectos formales estilísticos y técnicos, y su posible influencia y proyección."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Fachada entre dos torres y vista interior de la cúpula y las bóvedas.",
+        solucion: "Catedral de Jaén. Trazas de Andrés de Vandelvira, siglo XVI; fachada de Eufrasio López de Rojas, iniciada en 1667."
+      }
+    ]
+  },
+  {
+    id: "md-2021-geografia",
+    examen: "md-2021",
+    parte: "Práctico de Geografía",
+    disciplina: "Geografía",
+    titulo: "Población y densidad por provincias",
+    apartados: [
+      "Realice el análisis y comentario del mapa, relacionando los fenómenos mostrados y aportando soluciones."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/md-2021-geografia-1.jpg",
+        ancho: 1500,
+        alto: 1132,
+        alt: "Mapa provincial de España con la densidad en colores y la población total en círculos",
+        solucion: "Mapa de coropletas y símbolos proporcionales, 2015. Contraste entre Madrid y la periferia litoral, densas, y el interior despoblado.",
+        credito: "© Instituto Geográfico Nacional, CC BY 4.0; imagen tomada del examen.",
+        enlaces: [["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
+      }
+    ]
+  },
+  {
+    id: "md-2023-e-historia",
+    examen: "md-2023-e",
+    parte: "Ejercicio de Historia",
+    disciplina: "Historia",
+    titulo: "La casa de un castro vettón",
+    apartados: [
+      "Comentario de la fuente, según los criterios del examen: localización, análisis y contenidos específicos."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Estudio arqueológico sobre las novedades de la arquitectura doméstica vettona, acompañado de la planta de una vivienda. El texto completo está en el PDF.",
+        solucion: "Francisco Javier González-Tablas Sastre, 2008, según el propio examen. Trata del proceso de formación de los oppida."
+      }
+    ]
+  },
+  {
+    id: "md-2023-e-geografia",
+    examen: "md-2023-e",
+    parte: "Ejercicio de Geografía",
+    disciplina: "Geografía",
+    titulo: "Hidrograma de una estación de aforo",
+    apartados: [
+      "Comentario de la fuente, según los criterios del examen: localización, análisis y contenidos específicos."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/md-2023-e-geografia-1.svg",
+        ancho: 1000,
+        alto: 560,
+        alt: "Coeficientes mensuales de caudal con máximo en mayo y mínimo en septiembre",
+        solucion: "Máximo en mayo y junio por la fusión de la nieve y estiaje de agosto a octubre: régimen nivopluvial. Módulo: 26,58 m³/s; caudal relativo: 19,10 l/s/km².",
+        credito: "Redibujo vectorial propio con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "md-2023-e-arte",
+    examen: "md-2023-e",
+    parte: "Ejercicio de Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Una torre de hormigón",
+    apartados: [
+      "Comentario de la fuente, según los criterios del examen: localización, análisis y contenidos específicos."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Torre de hormigón formada por cilindros y balcones circulares.",
+        solucion: "Francisco Javier Sáenz de Oiza, Torres Blancas, Madrid, 1964-1969. Organicismo y brutalismo."
+      }
+    ]
+  },
+  {
+    id: "md-2023-r-arte",
+    examen: "md-2023-r",
+    parte: "Documento artístico",
+    disciplina: "Historia del Arte",
+    titulo: "La gran ciudad en llamas",
+    apartados: [
+      "El examen no añade instrucciones: «Documento de tipo artístico»."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Multitud y edificios en rojos intensos, con planos que se cruzan.",
+        solucion: "George Grosz, Metrópolis, 1916-1917. Museo Nacional Thyssen-Bornemisza, Madrid.",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      }
+    ]
+  },
+  {
+    id: "md-2023-r-historia",
+    examen: "md-2023-r",
+    parte: "Documento histórico",
+    disciplina: "Historia",
+    titulo: "«Jamás, jamás, jamás»",
+    apartados: [
+      "El examen no añade instrucciones: «Documento de tipo histórico»."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso del ministro de la Guerra ante las Cortes.",
+        solucion: "Juan Prim, Cortes Constituyentes, febrero de 1869, tras la revolución de 1868.",
+        lectura: [
+          "“El Sr. Ministro de la Guerra tiene la palabra:",
+          "Parecerá innecesario, Sres. Diputados, que después de haber hablado el Sr.Presidente del Gobierno, todavía provisional, se levante a hablar el Ministro de la Guerra, con tanta menos razón, cuanto que no podré decir sino que estoy completamente de acuerdo con lo manifestado por S. S. Pero el acto es solemne, la Cámara va a empezar sus trabajos, que deben regenerar el país: ¡ahora o nunca, señores Diputados! Y he creído que no estaría de más el dirigiros la palabra, siquiera sea por pocos momentos.",
+          "El Gobierno provisional tiene en esta Cámara muchos y muy buenos amigos personales y políticos; los tiene en los bancos de enfrente, que le harán tal vez cruda oposición; enemigos personales no creo que tengamos ni uno solo. Ya nos iremos conociendo; pero entre tanto, dignaos todos aceptar mi parabién y cordial saludo.",
+          "He dicho que estaba perfectamente de acuerdo con el Sr. Duque de Valencia. (Sensación de asombro). Siento haber confundido el nombre de mi ilustre amigo el Sr. Duque de la Torre con el magnate de otros tiempos, que fue siempre mi enemigo. Pero ya no existe. ¡Paz a los muertos, y Dios le perdone como le perdono yo! (Bravo; bien.)",
+          "He dicho, pues, que estaba de acuerdo con el Sr. Duque de la Torre. Pero este acuerdo no es de hoy, ni empezó el día que se constituyó el Gobierno provisional: viene de más lejos. Este perfecto acuerdo parte desde el día que, viendo el vilipendio en que vivía la patria, puestas las manos sobre el puño de nuestras espadas, juramos por el honor consagrar nuestro reposo, nuestras fortunas y nuestras vidas, si necesario fuese, al triunfo de la libertad de la patria, entonces escarnecida y mancillada.",
+          "Sí, Sres. Diputados: nosotros en primer término, ayudados por nuestros compañeros y amigos, preparamos la mina revolucionaria: el ilustre Sr. Topete le aplicó la mecha, que era lo más difícil, y la mina estalló con tal estrépito, que aquella dinastía secular quedó hecha trizas y desapareció para siempre de nuestra España. (Bien, bien.)",
+          "Bien sé yo que en asuntos políticos de tanta monta parecerá indiscreto el aplicar la palabra siempre, como no debe aplicarse la palabra jamás; pero es tal la convicción que tengo de que la dinastía de Borbón se ha hecho imposible en España, que no vacilo en decir que no volverá jamás. (Estrepitosos aplausos.)",
+          "La historia nos presenta varios casos de reyes que habiendo sido arrojados de sus tronos volvieron a conquistarlos; pero no conozco un solo caso en que los reyes hayan sido despedidos a impulsos de una opinión tan unánime, como que bastaron doce días para que no quedara ni un girón de su bandera; y de ahí parte mi convicción, la más profunda, de que la dinastía caída no volverá jamás, jamás, jamás. (Bravo, bravo).",
+          "(…)Si el camino que hemos de seguir es llano y es despejado, en cualquier puesto estaré bien; pero si el camino estuviese lleno de abrojos y precipicios y peligros, en este caso yo os pediré para el noble Duque de la Torre, para el ilustre Sr. Topete y para mí, el puesto de honor: nos permitiréis que marchemos a la cabeza de ese movimiento, y yo os aseguro que vuestras esperanzas no serán defraudadas. (Bravo, bien; aplausos.)”."
+        ]
+      }
+    ]
+  },
+  {
+    id: "md-2023-r-geografia",
+    examen: "md-2023-r",
+    parte: "Documento geográfico",
+    disciplina: "Geografía",
+    titulo: "Precipitación media anual en España",
+    apartados: [
+      "El examen no añade instrucciones: «Documento de tipo geográfico»."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/md-2023-r-geografia-1.jpg",
+        ancho: 1035,
+        alto: 758,
+        alt: "Mapa de España con la precipitación media anual en colores",
+        solucion: "Mapa de isoyetas: contraste entre la España húmeda, al norte y en las montañas, y la seca, con mínimos en el sureste y en parte de Canarias.",
+        credito: "© Instituto Geográfico Nacional, CC BY 4.0; imagen tomada del examen.",
+        enlaces: [["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
+      }
+    ]
+  },
+  {
+    id: "md-2025-arte",
+    examen: "md-2025",
+    parte: "Documento artístico",
+    disciplina: "Historia del Arte",
+    titulo: "Un grupo de seis hombres de bronce",
+    apartados: [
+      "El examen no añade instrucciones: «Documento de tipo artístico»."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        texto: "Grupo de bronce de hombres con túnicas y gestos de abatimiento.",
+        solucion: "Auguste Rodin, Los burgueses de Calais, 1884-1889."
+      }
+    ]
+  },
+  {
+    id: "md-2025-historia",
+    examen: "md-2025",
+    parte: "Documento histórico",
+    disciplina: "Historia",
+    titulo: "¿Vender o arrendar los bienes nacionales?",
+    apartados: [
+      "El examen no añade instrucciones: «Documento de tipo histórico»."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Alegato a favor de la enfiteusis.",
+        solucion: "Álvaro Flórez Estrada, crítica a la desamortización de Mendizábal, 1836.",
+        lectura: [
+          "“(…) La cuestión que hay que resolver es la siguiente: ¿el gobierno debe pagar de una vez toda su deuda dando fincas en lugar de dinero, o convendrá que arriende en enfiteusis todas estas fincas y reparta su renta entre los acreedores? Hacer ver que el segundo método es el único justo, (…) y por consiguiente, ventajoso al sostén del trono (…)",
+          "Con el plan de venta, todas las clases de la sociedad quedan altamente perjudicadas; solo ganan los especuladores en la degradación del ser humano; solo ganan los hombres habituados a enriquecerse escandalosamente en pocos días, sin más trabajo que el de especular sobre la ignorancia y la miseria de los pueblos, sobre la injusticia y desfachatez de los gobernantes.",
+          "En cambio, con el sistema enfitéutico, todas las familias de la clase proletaria serían dueñas del dominio útil de la tierra que cultivasen, y, por consiguiente, interesadas en sostener las reformas y el trono (…), pues en ellas verían cifrado su bienestar. (…) La enfiteusis es un sistema que, creando a favor del colono una casi propiedad, forma una clase de individuos tan industriosos y tan ricos como si fuesen propietarios. Este solo sistema es el que, inspirando al labrador una completa confianza, le estimula a cultivar la tierra ajena como si fuera propia”."
+        ]
+      }
+    ]
+  },
+  {
+    id: "md-2025-geografia",
+    examen: "md-2025",
+    parte: "Documento geográfico",
+    disciplina: "Geografía",
+    titulo: "Corte geológico de la sierra a Arganda",
+    apartados: [
+      "El examen no añade instrucciones: «Documento de tipo geográfico»."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/md-2025-geografia-1.jpg",
+        ancho: 650,
+        alto: 338,
+        alt: "Corte geológico desde los Montes Carpetanos hasta Arganda, con su leyenda",
+        solucion: "Corte geológico de la sierra de Guadarrama y la cuenca de Madrid: bloques del zócalo levantados y hundidos por fallas (horst y graben) y relleno sedimentario horizontal rematado por la caliza del páramo.",
+        credito: "Imagen tomada del examen, que no indica la fuente."
+      }
+    ]
+  },
+  {
+    id: "vc-2025-historia",
+    examen: "vc-2025",
+    parte: "Primera prueba, parte B · Historia",
+    disciplina: "Historia",
+    titulo: "La respuesta de los indios",
+    apartados: [
+      "Con los documentos que se relacionan a continuación, desde un enfoque competencial y contextualizado, realice un análisis crítico de los mismos, considere su interrelación en una visión globalizadora, su conexión con el conocimiento del entorno social, geográfico y cultural y el posible uso didáctico de los documentos en el aula."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Reflexión sobre la conquista de América.",
+        solucion: "Michel de Montaigne, «De los carruajes», Ensayos, libro III, 1588.",
+        lectura: [
+          "“…Nos hemos servido de la ignorancia de los indígenas para mejor plegarlos a la tradición, la lujuria, la avaricia y toda suerte de inhumanidad y crueldad, a imagen y ejemplo de nuestras costumbres. ¿Quién puso nunca tan alto precio al servicio de la mercadería y del negocio? Tantas ciudades arrasadas, tantas naciones exterminadas, tantos millones de personas acuchilladas, la más rica y bella parte del Mundo destruida en aras del comercio de las perlas y la pimienta.",
+          "Algunos españoles, navegando en busca de riquezas mineras, desembarcaron en una comarca fértil y agradable, muy poblada, y dirigieron a sus habitantes los discursos acostumbrados: ellos eran gentes pacíficas que venían de lejos, enviados por el Rey de Castilla, a quien el Papa, representante de Dios en la Tierra, había otorgado el dominio sobre las Indias. Que si ellos querían ser tributarios suyos serían bien tratados. También les hablaban de la creencia en un solo dios y de la verdad de nuestra religión, aconsejándoles que la aceptaran y añadiendo algunas amenazas.",
+          "La respuesta de los indios fue: Que si eran pacíficos, no tenían aspecto de tales. Que su rey debía ser muy pobre y necesitado, puesto que tenía que pedir, y que quien le había otorgado el dominio de sus tierras debía ser hombre amante de querellas, pues daba lo que no era suyo a riesgo de suscitar cuestiones con los primitivos poseedores. Que oro tenían poco, y era cosa que no tenían en ninguna estimación porque no les era de utilidad para la vida que hacían, la cual procuraban que transcurriera en paz y felicidad, así que, podían tomar todo el que encontraran. En cuanto a la doctrina de un dios único, les parecía buena pero no querían cambiar su religión…”"
+        ]
+      }
+    ]
+  },
+  {
+    id: "vc-2025-geografia",
+    examen: "vc-2025",
+    parte: "Primera prueba, parte B · Geografía",
+    disciplina: "Geografía",
+    titulo: "La pobreza infantil en la Unión Europea",
+    apartados: [
+      "Con los documentos que se relacionan a continuación, desde un enfoque competencial y contextualizado, realice un análisis crítico de los mismos, considere su interrelación en una visión globalizadora, su conexión con el conocimiento del entorno social, geográfico y cultural y el posible uso didáctico de los documentos en el aula."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/vc-2025-geografia-1.svg",
+        ancho: 960,
+        alto: 1040,
+        alt: "Barras con el porcentaje de menores en riesgo de pobreza por países de la Unión Europea en 2023",
+        solucion: "Indicador AROPE para menores de 18 años. España, con el 34,5 %, es la segunda tras Rumanía y supera en casi diez puntos la media de la Unión (24,8 %).",
+        credito: "Redibujo vectorial propio, con los países en castellano. Datos: Eurostat (ilc_pecs01), CC BY 4.0."
+      }
+    ]
+  },
+  {
+    id: "vc-2025-arte",
+    examen: "vc-2025",
+    parte: "Primera prueba, parte B · Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Una pareja de bronce con cetro",
+    apartados: [
+      "Con los documentos que se relacionan a continuación, desde un enfoque competencial y contextualizado, realice un análisis crítico de los mismos, considere su interrelación en una visión globalizadora, su conexión con el conocimiento del entorno social, geográfico y cultural y el posible uso didáctico de los documentos en el aula."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        texto: "Dos figuras fantásticas sentadas: una con cuernos y cetro, otra con cola de sirena.",
+        solucion: "Max Ernst, Capricornio, 1948; fundida en bronce después. Surrealismo.",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      }
+    ]
+  },
+  {
+    id: "an-2025-a-historia",
+    examen: "an-2025",
+    parte: "Ejercicio 1A",
+    disciplina: "Historia",
+    titulo: "La tempestad de junio de 1936",
+    apartados: [
+      "Ejercicio 1: Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Intervención parlamentaria en respuesta a las derechas.",
+        solucion: "Dolores Ibárruri, Cortes, 16 de junio de 1936 (Diario de Sesiones).",
+        lectura: [
+          "[…] Pero antes permítame Su Señoría poner al descubierto la dualidad del juego, es decir, las maniobras de las derechas, que mientras en las calles realizan la provocación, envían aquí unos hombres que, con cara de niños ingenuos, vienen a preguntarle al Gobierno qué pasa y a dónde vamos. Señores de las derechas, vosotros venís aquí a rasgar vuestras vestiduras escandalizados y a cubrir vuestras frentes de ceniza, mientras, [...] alguien, que vosotros conocéis y que nosotros no desconocemos tampoco, manda elaborar uniformes de la Guardia civil con intenciones que vosotros sabéis y que nosotros no ignoramos, y mientras, también, por la frontera de Navarra, Sr. Calvo Sotelo, envueltas en la bandera española, entran armas y municiones […] Como digo, los hechos son mucho más convincentes que las palabras. Yo he de referirme, no solamente a los ocurridos desde el 16 de febrero, sino un poco tiempo más atrás, porque las tempestades de hoy son consecuencia de los vientos de ayer.",
+          "¿Qué ocurrió desde el momento en que abandonaron el Poder los elementos verdaderamente republicanos y los socialistas? ¿Qué ocurrió desde el momento en que hombres que, barnizados de un republicanismo embustero, pretextaban querer ampliar la base de la República, ligándoos a vosotros, que sois antirrepublicanos, al Gobierno de España? Pues ocurrió lo siguiente: Los desahucios en el campo se realizaban de manera colectiva; se perseguía a los Ayuntamientos vascos; se restringía el Estatuto de Cataluña; se machacaban y se aplastaban todas las libertades democráticas; no se cumplían las leyes de trabajo; se derogaba, como decía el compañero De Francisco, la ley de Términos municipales; se maltrataba a los trabajadores, y todo esto iba acumulando una cantidad enorme de odios, una cantidad enorme de descontento, que necesariamente tenía que culminar en algo, y ese algo fue el octubre glorioso, el octubre del cual nos enorgullecemos todos los ciudadanos españoles que tenemos sentido político, que tenemos dignidad, que tenemos noción de la responsabilidad de los destinos de España frente a los intentos del fascismo. […] Se produce, como decía antes, el estallido de octubre; octubre glorioso, que significó la defensa instintiva del pueblo frente al peligro fascista; porque el pueblo, con certero instinto de conservación, sabía lo que el fascismo significaba: sabía que le iba en ello, no solamente la vida, sino la libertad y la dignidad, que son siempre más preciadas que la misma vida."
+        ]
+      }
+    ]
+  },
+  {
+    id: "an-2025-b-historia",
+    examen: "an-2025",
+    parte: "Ejercicio 1B",
+    disciplina: "Historia",
+    titulo: "La Carrera de Indias",
+    apartados: [
+      "Ejercicio 1: Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2025-historia-2.jpg",
+        ancho: 1440,
+        alto: 916,
+        alt: "Mapa de las rutas marítimas entre Sevilla, América, África y Filipinas",
+        solucion: "La Carrera de Indias, siglos XVI-XVII: flota de Nueva España, galeones de Tierra Firme, regreso por La Habana, galeón de Manila y tráfico de personas esclavizadas.",
+        credito: "© Junta de Andalucía; imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2025-a-geografia",
+    examen: "an-2025",
+    parte: "Ejercicio 2A",
+    disciplina: "Geografía",
+    titulo: "Las cordilleras Béticas y sus depresiones",
+    apartados: [
+      "Ejercicio 2: Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2025-geografia-1.jpg",
+        ancho: 1500,
+        alto: 746,
+        alt: "Mapa del relieve y la litología del sureste peninsular",
+        solucion: "Sistemas Béticos: Subbética caliza, Penibética silícea, depresiones intrabéticas y del Guadalquivir y borde de Sierra Morena.",
+        credito: "Imagen tomada del examen, que no indica la fuente."
+      }
+    ]
+  },
+  {
+    id: "an-2025-b-geografia",
+    examen: "an-2025",
+    parte: "Ejercicio 2B",
+    disciplina: "Geografía",
+    titulo: "El sistema urbano de la Unión Europea",
+    apartados: [
+      "Ejercicio 2: Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2025-geografia-2.jpg",
+        ancho: 1500,
+        alto: 969,
+        alt: "Mapa de las ciudades europeas por tamaño y de los grandes ejes urbanos",
+        solucion: "Jerarquía y ejes del sistema urbano europeo: cuadrilátero central, diagonal continental, arcos atlántico y mediterráneo y ejes emergentes.",
+        credito: "Imagen tomada del examen, que no indica la fuente."
+      }
+    ]
+  },
+  {
+    id: "an-2025-a-arte",
+    examen: "an-2025",
+    parte: "Ejercicio 3A",
+    disciplina: "Historia del Arte",
+    titulo: "Una iglesia con torre, rosetón y pórtico",
+    apartados: [
+      "Ejercicio 3: Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Fachada de piedra dorada con torre central, gran rosetón calado y pórtico de tres arcos apuntados.",
+        solucion: "Iglesia de San Lorenzo, Córdoba, fundada tras la conquista de 1236. Gótico-mudéjar; la torre se transformó en el siglo XVI sobre el alminar."
+      }
+    ]
+  },
+  {
+    id: "an-2025-b-arte",
+    examen: "an-2025",
+    parte: "Ejercicio 3B",
+    disciplina: "Historia del Arte",
+    titulo: "Un jardín pintado",
+    apartados: [
+      "Ejercicio 3: Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/an-2025-arte-2.jpg",
+        ancho: 1500,
+        alto: 735,
+        alt: "Pintura mural con árboles frutales, pájaros y una cerca baja sobre fondo azul",
+        solucion: "Pintura de jardín de la villa de Livia en Prima Porta, hacia 30-20 a. C. Segundo estilo. Palazzo Massimo, Roma.",
+        credito: "Dominio público; imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2023-a-historia",
+    examen: "an-2023",
+    parte: "Ejercicio 1A",
+    disciplina: "Historia",
+    titulo: "Castillos en la frontera",
+    apartados: [
+      "1.º ejercicio: Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2023-historia-1.jpg",
+        ancho: 1300,
+        alto: 891,
+        alt: "Mapa antiguo con castillos marcados en rojo y un recuadro ampliado de la sierra",
+        solucion: "Castillos de la Banda Gallega, en la sierra norte de Huelva y Sevilla: defensa de la frontera con Portugal en la Baja Edad Media.",
+        credito: "Imagen tomada del examen, que no indica la fuente."
+      }
+    ]
+  },
+  {
+    id: "an-2023-b-historia",
+    examen: "an-2023",
+    parte: "Ejercicio 1B",
+    disciplina: "Historia",
+    titulo: "Naciones vivas y naciones moribundas",
+    apartados: [
+      "1.º ejercicio: Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso sobre el reparto del mundo.",
+        solucion: "Lord Salisbury, Albert Hall, 4 de mayo de 1898 (The Times, 5 de mayo de 1898).",
+        lectura: [
+          "Podemos dividir las naciones del mundo, groso modo, en vivas y moribundas. Por un lado, tenemos grandes países cuyo enorme poder aumenta de año en año, aumentando su riqueza, aumentando su poder, aumentando la perfección de su organización…. Junto a estas espléndidas organizaciones, cuya fuerza nada parece capaz de disminuir…existen un número de comunidades que solo puedo describir como moribundas…principalmente no cristianas",
+          "….Por una u otra razón, por necesidades políticas o bajo presiones filantrópicas, las naciones vivas se irán apropiando gradualmente de los territorios de las moribundas y surgirán rápidamente las semillas y las causas de conflicto entre las naciones civilizadas….naturalmente no debemos suponer que a una sola de las naciones vivas se le permita tener el beneficioso monopolio de curar o desmenuzar a esos desafortunados pacientes (risas)…estas cuestiones pueden ocasionar diferencias fatales entre las grandes naciones cuyos poderosos ejércitos se encuentran frente a frente amenazándose….indudablemente no vamos a permitir que Inglaterra quede en situación desventajosa en cualquier reajuste que pueda tener lugar (aplausos). Por otro lado, no sentiremos envidia si el engrandecimiento de un rival elimina la desolación y la esterilidad de regiones en las que nuestros brazos no pueden alargarse. (…)"
+        ]
+      }
+    ]
+  },
+  {
+    id: "an-2023-a-geografia",
+    examen: "an-2023",
+    parte: "Ejercicio 2A",
+    disciplina: "Geografía",
+    titulo: "Un pueblo en un paisaje árido",
+    apartados: [
+      "2.º ejercicio: Analice y comente el siguiente documento gráfico."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Vista aérea de un pueblo compacto al pie de un cerro; detrás, lomas acarcavadas sin apenas vegetación.",
+        solucion: "Paisaje de cárcavas (badlands) del sureste árido. Parece Tabernas (Almería), pero el examen no lo indica."
+      }
+    ]
+  },
+  {
+    id: "an-2023-b-geografia",
+    examen: "an-2023",
+    parte: "Ejercicio 2B",
+    disciplina: "Geografía",
+    titulo: "Las capitales verdes europeas",
+    apartados: [
+      "2.º ejercicio: Analice y comente el siguiente documento gráfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Mapa de las ciudades distinguidas como Capital Verde Europea desde 2010, con sus años.",
+        solucion: "Premio de la Comisión Europea a la sostenibilidad urbana. Vitoria-Gasteiz lo obtuvo en 2012."
+      }
+    ]
+  },
+  {
+    id: "an-2023-a-arte",
+    examen: "an-2023",
+    parte: "Ejercicio 3A",
+    disciplina: "Historia del Arte",
+    titulo: "Un grupo de barro policromado",
+    apartados: [
+      "3.º ejercicio: Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        texto: "Virgen con el Niño, santa arrodillada con una rueda rota y ángeles, en barro policromado.",
+        solucion: "Luisa Roldán, la Roldana, Los desposorios místicos de santa Catalina, finales del siglo XVII. Hispanic Society, Nueva York."
+      }
+    ]
+  },
+  {
+    id: "an-2023-b-arte",
+    examen: "an-2023",
+    parte: "Ejercicio 3B",
+    disciplina: "Historia del Arte",
+    titulo: "Un retrato de pincelada espesa",
+    apartados: [
+      "3.º ejercicio: Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Retrato frontal de una mujer mayor con corona, de pincelada muy empastada.",
+        solucion: "Lucian Freud, Isabel II, 2000-2001. Royal Collection.",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2025-a-geografia",
+    examen: "ex-2025",
+    parte: "Opción A · Geografía",
+    disciplina: "Geografía",
+    titulo: "Ovejas entre paneles solares",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: tipo, clasificación, simbología, tema, localización espacial y temporal.",
+      "b. Comenta la información contenida y relaciona con los condicionantes geográficos (físicos y humanos).",
+      "c. Desarrolla conclusiones personales sobre las implicaciones que la imagen tiene para explicar la realidad representada, consecuencias y/o posibilidades didácticas del tema.",
+      "d. Desarrolla y justifica su posible aplicación didáctica y metodológica aludiendo a la normativa."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Rebaño de ovejas que pasta entre hileras de paneles solares.",
+        solucion: "Agrovoltaica: usos ganadero y energético en el mismo suelo."
+      }
+    ]
+  },
+  {
+    id: "ex-2025-a-arte",
+    examen: "ex-2025",
+    parte: "Opción A · Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Motocicletas colgadas",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: elementos artísticos, materiales empleados, estilo y rasgos distintivos, cronología, autor, localización espacial y temporal.",
+      "b. Comenta las características generales y singulares de la obra representada, su sentido, su estructura interna y su relación con la realidad política, social y económica de la época en la que se realizó.",
+      "c. Elabora conclusiones personales sobre la obra representada: influencia en la evolución del arte, el entorno social, político y cultural en que se realizó y/o las posibilidades didácticas.",
+      "d. Desarrolla y justifica su posible aplicación didáctica y metodológica aludiendo a la normativa."
+    ],
+    documentos: [
+      {
+        tipo: "Instalación",
+        texto: "Muro de motocicletas colgadas en hileras dentro de una nave de madera y piedra.",
+        solucion: "Wolf Vostell, El fin de Parzival, según una idea de Salvador Dalí, 1988. Museo Vostell Malpartida (Cáceres).",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2025-a-historia",
+    examen: "ex-2025",
+    parte: "Opción A · Historia",
+    disciplina: "Historia",
+    titulo: "«Que sean tratados como vasallos nuestros»",
+    apartados: [
+      "a. Clasifica la tipología del texto y realiza un análisis del mismo, identificando su fuente, tema principal, partes y posible autoría y localización cronológica.",
+      "b. Comenta el contenido principal del texto, su estructura interna, su sentido y contextualiza la situación política, social y económica de la época en la que se escribió.",
+      "c. Expón conclusiones personales sobre las implicaciones que el texto comentado ha tenido en la evolución histórica y/o sus posibilidades didácticas.",
+      "d. Desarrolla y justifica su posible aplicación didáctica y metodológica aludiendo a la normativa."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Disposiciones sobre el trato a los indios.",
+        solucion: "Leyes Nuevas, Barcelona, 20 de noviembre de 1542, promulgadas por Carlos V.",
+        lectura: [
+          "“Ítem: ordenamos y mandamos que de aquí adelante, por ninguna causa de guerra ni otra alguna, aunque sea so título de rebelión, ni por rescate ni otra manera, no se pueda hacer esclavo indio alguno, y queremos que sean tratados como vasallos nuestros de la corona de Castilla, pues lo son.",
+          "Ninguna persona se pueda servir de los indios por vía de naboría, ni tapia, ni otro modo alguno, contra su voluntad.",
+          "Como habemos mandado proveer que de aquí adelante por ninguna vía se hagan los indios esclavos, ansí en los que hasta aquí se han hecho contra razón y derecho, y contra las provisiones e instrucciones dadas, ordenamos y mandamos que las abdiencias, llamadas las partes, sin tela de juicio, sumaria y brevemente, sola la verdad sabida, los pongan en libertad, si las personas que los tovieren por esclavos no mostraren título cómo los tienen y poseen legítimamente; y porque a falta de personas que soliciten lo susodicho, los indios no queden por esclavos injustamente, mandamos que las abdiencias pongan personas que sigan por los indios esta causa, y se paguen de penas de cámara, y sean hombres de confianza y diligencia.",
+          "Ítem: mandamos que sobre el cargar de los dichos indios, las abdiencias tengan especial cuidado que no se carguen; y en caso que esto en algunas partes no se pueda excusar, sea de tal manera que de la carga inmoderada no se siga peligro en la vida, salud y conservación de los dichos indios; y que contra su voluntad dellos y sin se lo pagar, en ningún caso se permita que se puedan cargar, castigando muy gravemente al que lo contrario hiciere; y en esto no ha de haber remisión por respeto de persona alguna.",
+          "Porque nos ha sido hecha relación que de la pesquería de las perlas haberse hecho sin la buena orden que convenía, se han seguido muertes de muchos indios y negros, mandamos que ningún indio libre sea llevado a la dicha pesquería contra su voluntad, so pena de muerte; y que el obispo y el juez que fuere a Venezuela ordenen lo que les pareciere para que los esclavos que andan en la dicha pesquería, así indios como negros, se conserven, y cesen las muertes; y si les pareciere que no se puede excusar a los dichos indios y negros el peligro de muerte, cese la pesquería de las dichas perlas; porque estimamos en mucho más, como es razón, la conservación de sus vidas, que el interés que nos puede venir de las perlas”."
+        ]
+      }
+    ]
+  },
+  {
+    id: "ex-2025-b-geografia",
+    examen: "ex-2025",
+    parte: "Opción B · Geografía",
+    disciplina: "Geografía",
+    titulo: "Un mapa de colores sin leyenda",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: tipo, clasificación, simbología, tema, localización espacial y temporal.",
+      "b. Comenta la información contenida y relaciona con los condicionantes geográficos (físicos y humanos).",
+      "c. Desarrolla conclusiones personales sobre las implicaciones que la imagen tiene para explicar la realidad representada, consecuencias y/o posibilidades didácticas del tema.",
+      "d. Desarrolla y justifica su posible aplicación didáctica y metodológica aludiendo a la normativa."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ex-2025-b-geografia-1.jpg",
+        ancho: 640,
+        alto: 439,
+        alt: "Mapa de España con el territorio dividido en colores, sin leyenda",
+        solucion: "Mapa litológico sin leyenda. En verde, el dominio silíceo; en rojo, el calizo; en amarillo, el arcilloso; en azul, el volcánico. Identificarlo es parte del ejercicio.",
+        credito: "Imagen tomada del examen, que no indica la fuente."
+      }
+    ]
+  },
+  {
+    id: "ex-2025-b-arte",
+    examen: "ex-2025",
+    parte: "Opción B · Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "La planta de una iglesia de tres ábsides",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: elementos artísticos, materiales empleados, estilo y rasgos distintivos, cronología, autor, localización espacial y temporal.",
+      "b. Comenta las características generales y singulares de la obra representada, su sentido, su estructura interna y su relación con la realidad política, social y económica de la época en la que se realizó.",
+      "c. Elabora conclusiones personales sobre la obra representada: influencia en la evolución del arte, el entorno social, político y cultural en que se realizó y/o las posibilidades didácticas.",
+      "d. Desarrolla y justifica su posible aplicación didáctica y metodológica aludiendo a la normativa."
+    ],
+    documentos: [
+      {
+        tipo: "Plano",
+        imagen: "assets/practicas/ex-2025-b-arte-1.svg",
+        ancho: 900,
+        alto: 725,
+        alt: "Planta de una iglesia con tres capillas separadas en la cabecera",
+        solucion: "Santa Lucía del Trampal, Alcuéscar (Cáceres). Tres capillas exentas y crucero; se discute si es visigoda (siglo VII) o mozárabe (siglos VIII-IX).",
+        credito: "Calco vectorial de la planta del examen, que no indica la fuente."
+      }
+    ]
+  },
+  {
+    id: "ex-2025-b-historia",
+    examen: "ex-2025",
+    parte: "Opción B · Historia",
+    disciplina: "Historia",
+    titulo: "Un hombre solo en el banco del Gobierno",
+    apartados: [
+      "a. Clasifica la imagen histórica y realiza un análisis identificando su naturaleza, tipo, circunstancia, fuente, tema y localización cronológica.",
+      "b. Comenta el contenido principal, su sentido y contextualiza la situación política, social y económica de la época.",
+      "c. Expón conclusiones personales sobre las implicaciones que ha tenido en la evolución histórica y/o sus posibilidades didácticas.",
+      "d. Desarrolla y justifica su posible aplicación didáctica y metodológica aludiendo a la normativa."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Fotografía en blanco y negro del hemiciclo: un solo hombre sentado en el banco azul, vacío.",
+        solucion: "Adolfo Suárez en el Congreso durante el intento de golpe de Estado del 23 de febrero de 1981."
+      }
+    ]
+  },
+  {
+    id: "ex-2023-a-geografia",
+    examen: "ex-2023",
+    parte: "Opción A · Geografía",
+    disciplina: "Geografía",
+    titulo: "La red ferroviaria española",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: tipo, clasificación, simbología, tema, localización espacial y temporal.",
+      "b. Comenta la información contenida y relaciona con los condicionantes geográficos (físicos y humanos).",
+      "c. Desarrolla conclusiones personales sobre las implicaciones que la imagen tiene para explicar la realidad representada, consecuencias y/o posibilidades didácticas del tema."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Mapa oficial de la red ferroviaria española, con las líneas de alta velocidad y convencionales.",
+        solucion: "Red radial de alta velocidad con centro en Madrid, junto a la red convencional de ancho ibérico y la de ancho métrico, sobre todo en el norte. Mapa de Adif."
+      }
+    ]
+  },
+  {
+    id: "ex-2023-a-arte",
+    examen: "ex-2023",
+    parte: "Opción A · Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Un monasterio fortificado",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: elementos artísticos, materiales empleados, estilo y rasgos distintivos, cronología, autor, localización espacial y temporal.",
+      "b. Comenta las características generales y singulares de la obra representada, su sentido, su estructura interna y su relación con la realidad política, social y económica de la época en la que se realizó.",
+      "c. Elabora conclusiones personales sobre la obra representada: influencia en la evolución del arte, el entorno social, político y cultural en que se realizó y/o las posibilidades didácticas."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Fachada de gran riqueza decorativa entre torres almenadas, con una fuente en la plaza.",
+        solucion: "Real Monasterio de Santa María de Guadalupe (Cáceres), siglos XIV-XV. Gótico-mudéjar."
+      }
+    ]
+  },
+  {
+    id: "ex-2023-a-historia",
+    examen: "ex-2023",
+    parte: "Opción A · Historia",
+    disciplina: "Historia",
+    titulo: "Cuatro disposiciones adicionales",
+    apartados: [
+      "a. Clasifica la tipología del texto y realiza un análisis del mismo, identificando su fuente, tema principal, partes y posible autoría y localización cronológica.",
+      "b. Comenta el contenido principal del texto, su estructura interna, su sentido y contextualiza la situación política, social y económica de la época en la que se escribió.",
+      "c. Expón conclusiones personales sobre las implicaciones que el texto comentado ha tenido en la evolución histórica y/o sus posibilidades didácticas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Disposiciones adicionales de una ley fundamental.",
+        solucion: "Constitución Española de 1978, disposiciones adicionales.",
+        lectura: [
+          "Primera: La Constitución ampara y respeta los derechos históricos de los territorios forales. La actualización general de dicho régimen foral se llevará a cabo, en su caso, en el marco de la Constitución y de los Estatutos de Autonomía.",
+          "Segunda: La declaración de mayoría de edad contenida en el artículo 12 de esta Constitución no perjudica las situaciones amparadas por los derechos forales en el ámbito del Derecho privado.",
+          "Tercera: La modificación del régimen económico y fiscal del archipiélago canario requerirá informe previo de la Comunidad Autónoma o, en su caso, del órgano provisional autonómico.",
+          "Cuarta: En las Comunidades Autónomas donde tengan su sede más de una Audiencia Territorial, los Estatutos de Autonomía respectivos podrán mantener las existentes, distribuyendo las competencias entre ellas, siempre de conformidad con lo previsto en la ley orgánica del poder judicial y dentro de la unidad e independencia de éste."
+        ]
+      }
+    ]
+  },
+  {
+    id: "ex-2023-b-geografia",
+    examen: "ex-2023",
+    parte: "Opción B · Geografía",
+    disciplina: "Geografía",
+    titulo: "España en 1950 y en 2022: dos pirámides",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: tipo, clasificación, simbología, tema, localización espacial y temporal.",
+      "b. Comenta la información contenida y relaciona con los condicionantes geográficos (físicos y humanos).",
+      "c. Desarrolla conclusiones personales sobre las implicaciones que la imagen tiene para explicar la realidad representada, consecuencias y/o posibilidades didácticas del tema."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ex-2023-b-geografia-1.jpg",
+        ancho: 2573,
+        alto: 1592,
+        alt: "Pirámides de población de España en 1950 y 2022",
+        solucion: "De una pirámide aún joven, con las muescas de la Guerra Civil y la posguerra, a otra regresiva y envejecida, ensanchada entre los 40 y los 59 años.",
+        credito: "PopulationPyramid.net, CC BY 3.0 IGO; imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2023-b-arte",
+    examen: "ex-2023",
+    parte: "Opción B · Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Un arco de cuatro frentes",
+    apartados: [
+      "a. Describe y clasifica sus aspectos formales: elementos artísticos, materiales empleados, estilo y rasgos distintivos, cronología, autor, localización espacial y temporal.",
+      "b. Comenta las características generales y singulares de la obra representada, su sentido, su estructura interna y su relación con la realidad política, social y económica de la época en la que se realizó.",
+      "c. Elabora conclusiones personales sobre la obra representada: influencia en la evolución del arte, el entorno social, político y cultural en que se realizó y/o las posibilidades didácticas."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Arco de granito de cuatro vanos entre ruinas.",
+        solucion: "Arco cuadrifronte (tetrapylon) de Cáparra (Cáceres), finales del siglo I d. C."
+      }
+    ]
+  },
+  {
+    id: "ex-2023-b-historia",
+    examen: "ex-2023",
+    parte: "Opción B · Historia",
+    disciplina: "Historia",
+    titulo: "Lo que pide el tercer estado",
+    apartados: [
+      "a. Clasifica la tipología del texto y realiza un análisis del mismo, identificando su fuente, tema principal, partes y posible autoría y localización cronológica.",
+      "b. Comenta el contenido principal del texto, su estructura interna, su sentido y contextualiza la situación política, social y económica de la época en la que se escribió.",
+      "c. Expón conclusiones personales sobre las implicaciones que el texto comentado ha tenido en la evolución histórica y/o sus posibilidades didácticas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Peticiones de una parroquia al rey.",
+        solucion: "Cuaderno de quejas del tercer estado de Valençay, en Berry, 1789.",
+        lectura: [
+          "«Los habitantes que componen el tercer estado de esta ciudad y parroquia de Valençay en Berry suplican muy humildemente a Su Majestad. (...)",
+          "Que sería necesario suprimir la talla, la capitación y los dos vigésimos. Para reemplazar todos estos impuestos suprimidos, el gobierno establecería un derecho (impuesto) único, (...) haciendo contribuir a los eclesiásticos y a los nobles, que deben estar sujetos a él, igual que el tercer estado. (...)",
+          "Que sería conveniente que se diera una subvención suficiente a los señores curas para que no cobraran ningún beneficio. (...)",
+          "Que, para pagar las deudas del Estado, no habría otra salida que adueñarse (nacionalizar) de todos los bienes de los frailes y de los monjes que actualmente son inútiles para el servicio divino. (...)",
+          "El expediente más sencillo será constituir para cada uno de estos individuos actualmente existentes una pensión honesta y darles su libertad, sin que de aquella puedan recibir más de lo que ellos perciben de esos bienes.»"
+        ]
+      }
+    ]
+  },
+  {
+    id: "ex-2021-a-historia",
+    examen: "ex-2021",
+    parte: "Opción A · Ejercicio 1",
+    disciplina: "Historia",
+    titulo: "La cuestión social después de la revolución",
+    apartados: [
+      "1. Analice y comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Intervención parlamentaria sobre el reparto de tierras en Andalucía y Extremadura.",
+        solucion: "Cortes Constituyentes de 1869, tras la revolución de septiembre de 1868. El examen no indica el autor.",
+        lectura: [
+          "[…] “si nosotros no atendemos esos males, la cuestión social se nos echará encima, sobre todo en las provincias de Andalucía y Extremadura […] Es menester comprender Sres. Diputados, y yo creo que todos lo comprendéis, que el país está saturado de política y hambriento de intereses materiales: porque la situación que hoy atraviesa España es sumamente triste, y las clases proletarias, por más que sea sensible decirlo, no han sido recompensadas ni han obtenido los beneficios que tenían derecho a esperar de la revolución. Es necesario decirlo, porque conocida la verdad, podrá ponerse remedio a los males que siente el país: para las clases proletarias la revolución no ha venido; para la gran masa del país no ha llegado la revolución; para los hombres pudientes, para los propietarios, para los que llenan con los productos de sus fincas las arcas del Tesoro, la revolución es una gran mentira y ha venido siéndolo desde el principio […]",
+          "Los proletarios, las masas del pueblo, se encuentran enteramente reducidos a trabajar en campo ajeno. Y esto señores es muy grave, esto ha traído grandísimos conflictos, particularmente desde el mes de septiembre acá; y nosotros, los que vivimos en aquel país, los que hemos estudiado con algún cuidado la situación de las cosas, hemos visto la cuestión social palpitante y no sólo asomar la cabeza, sino desarrollarse de una manera que causaba pavor a las gentes que tenían algo que perder.",
+          "[…] Los bienes de propios, los baldíos y los de común aprovechamiento que restan por vender y las fincas declaradas dehesas boyales se repartirán a censo reservativo entre los individuos de la clase necesitada de los pueblos a los que pertenecen”."
+        ]
+      }
+    ]
+  },
+  {
+    id: "ex-2021-a-geografia",
+    examen: "ex-2021",
+    parte: "Opción A · Ejercicio 2",
+    disciplina: "Geografía",
+    titulo: "Un clima en doce meses de datos",
+    apartados: [
+      "2. Realice un análisis y comentario del clima a partir de los siguientes datos."
+    ],
+    documentos: [
+      {
+        tipo: "Tabla",
+        imagen: "assets/practicas/ex-2021-a-geografia-1.svg",
+        ancho: 1100,
+        alto: 270,
+        alt: "Tabla de temperaturas medias y precipitaciones mensuales",
+        solucion: "Hemisferio sur: el mínimo térmico está en julio. Clima subtropical húmedo (Cfa), con lluvias todo el año y máximo en los meses cálidos; compatible con Buenos Aires.",
+        credito: "Redibujo vectorial propio con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2021-a-arte",
+    examen: "ex-2021",
+    parte: "Opción A · Ejercicio 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una niña que se ha quedado dormida",
+    apartados: [
+      "3. Analice y comente la siguiente lámina."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ex-2021-a-arte-1.jpg",
+        ancho: 501,
+        alto: 417,
+        alt: "Niña vestida de rojo dormida con la cabeza en la mano y un libro en el regazo",
+        solucion: "Francisco de Zurbarán, La Virgen niña dormida, hacia 1655. Catedral de Jerez de la Frontera.",
+        credito: "Dominio público; imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2021-b-historia",
+    examen: "ex-2021",
+    parte: "Opción B · Ejercicio 1",
+    disciplina: "Historia",
+    titulo: "Una despedida del poder",
+    apartados: [
+      "1. Analice y comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso de dimisión.",
+        solucion: "Mijaíl Gorbachov, discurso de dimisión como presidente de la URSS, 25 de diciembre de 1991.",
+        lectura: [
+          "[…] Los acontecimientos han seguido un curso diferente. La política que prevaleció fue la de desmembrar el país y desunir el Estado, algo con lo que no puedo estar de acuerdo. Y después de la reunión de Alma Ata y las decisiones tomadas allí, mi posición en este asunto no ha cambiado. Además, estoy convencido de que decisiones de esa envergadura deberían haberse basado en la consulta de la voluntad popular. Sin embargo, voy a seguir haciendo todo lo que esté a mi alcance para que los acuerdos allí firmados conduzcan al verdadero acuerdo en la sociedad, y voy a facilitar la salida de la crisis y el proceso de reforma.",
+          "[…] Más aún, que al respeto no falta juicios contradictorios, superficiales y subjetivos. El destino dispuso que cuando yo me vi al frente del Estado ya estaba claro que el país no marchaba bien.",
+          "Tenemos mucho de todo: tierra, petróleo, gas, carbón, metales preciosos, otras riquezas naturales y tampoco Dios nos ofendió en cuanto a inteligencia y talentos, pero vivimos bastante peor que los países desarrollados, nos atrasamos cada vez más con respecto a ellos.",
+          "La causa ya se veía: la sociedad se asfixiaba en las tenazas del sistema de autoritarismo burocrático. Condenado a servir a la ideología y a cargar el horrible fardo del armamentismo, estaba al borde de sus posibilidades.",
+          "Todos los intentos de reformas parciales y hubo muchos, habían fracasado uno tras otro. El país perdía la perspectiva. Así no se podía vivir. Había que cambiarlo todo radicalmente […]",
+          "Me marcho dejando mi puesto con aprehensión, pero también con esperanza, con fe en vosotros, en vuestra sabiduría y fuerza de espíritu. Somos los herederos de una gran civilización, y que renazca en una vida nueva, moderna y digna depende ahora de todos y cada uno de nosotros."
+        ]
+      }
+    ]
+  },
+  {
+    id: "ex-2021-b-geografia",
+    examen: "ex-2021",
+    parte: "Opción B · Ejercicio 2",
+    disciplina: "Geografía",
+    titulo: "El caudal de un río a lo largo del año",
+    apartados: [
+      "2. Analice y comente los siguientes datos."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ex-2021-b-geografia-1.svg",
+        ancho: 1000,
+        alto: 560,
+        alt: "Caudales medios y coeficientes mensuales con un máximo destacado en marzo",
+        solucion: "Caudal relativo de 9,52 l/s/km² e irregularidad acusada: máximo en marzo, segundo máximo en mayo y junio y estiaje en agosto. Sugiere un régimen de alimentación mixta, pluvial con influencia nival. El examen no indica el río.",
+        credito: "Redibujo vectorial propio con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2021-b-arte",
+    examen: "ex-2021",
+    parte: "Opción B · Ejercicio 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una escena de prisión",
+    apartados: [
+      "3. Analice y comente la siguiente lámina."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ex-2021-b-arte-1.jpg",
+        ancho: 626,
+        alto: 420,
+        alt: "Hombre de pie envuelto en una manta, con grilletes, junto a otros presos en la penumbra",
+        solucion: "Escena de cárcel cercana al mundo de Goya. La autoría y el título están por confirmar.",
+        credito: "Dominio público; imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ex-2021-c-historia",
+    examen: "ex-2021",
+    parte: "Opción C · Ejercicio 1",
+    disciplina: "Historia",
+    titulo: "Una alocución a la Guardia Civil",
+    apartados: [
+      "1. Analice y comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Alocución militar al comienzo de la Guerra Civil.",
+        solucion: "Francisco Franco, alocución dirigida a la Guardia Civil, verano de 1936. Texto de propaganda de los sublevados: conviene analizar su lenguaje y su intención.",
+        lectura: [
+          "“Empiezo por deciros que habéis quedado para el último lugar en mi alocución porque sois precisamente los más preciados en el corazón de los españoles y merecéis ser el broche que cierre mis palabras con España […]",
+          "¡Cuánto habéis debido sufrir al ver como se mancillaba la justicia, cómo imperaba el desorden y la violencia en el campo y en las villas, mandados por los delincuentes que ayer habíais detenido!",
+          "Yo que vi llorar de rabia a los beneméritos guardias ante el desorden en que la sociedad se debatía, incapaces, por órdenes superiores, para cumplir el reglamento, puedo comprender todos vuestros anhelos. Tú, que has vivido las persecuciones de ciudadanos honrados por el grave delito de no compartir una idea, puedes mejor que otro apreciar lo puro de nuestro alzamiento, que al uniros a él con el entusiasmo que lo hacéis, le ponéis refrento de vuestro prestigioso nombre. Tu esfuerzo y el de este heroico Ejército que hemos alzado, unido al impulso de tanto honrado ciudadano, hará que demos cima a nuestro empeño”."
+        ]
+      }
+    ]
+  },
+  {
+    id: "ex-2021-c-geografia",
+    examen: "ex-2021",
+    parte: "Opción C · Ejercicio 2",
+    disciplina: "Geografía",
+    titulo: "Un valle en el mapa topográfico",
+    apartados: [
+      "2. Analice y comente el siguiente mapa topográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ex-2021-c-geografia-1.jpg",
+        ancho: 1261,
+        alto: 664,
+        alt: "Fragmento de mapa topográfico con curvas de nivel, un río, una carretera y un núcleo urbano",
+        solucion: "Valle del Jerte, aguas arriba de Plasencia (Cáceres): valle encajado que sigue la falla de Plasencia, con la N-110 paralela al río.",
+        credito: "© Instituto Geográfico Nacional, CC BY 4.0; imagen tomada del examen.",
+        enlaces: [["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
+      }
+    ]
+  },
+  {
+    id: "ex-2021-c-arte",
+    examen: "ex-2021",
+    parte: "Opción C · Ejercicio 3",
+    disciplina: "Historia del Arte",
+    titulo: "Junto a la cama de una enferma",
+    apartados: [
+      "3. Analice y comente la siguiente lámina."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida.",
+        solucion: "Pablo Picasso, Ciencia y caridad, 1897. Museu Picasso, Barcelona.",
+        credito: "Obra con derechos de autor: se ve en el examen."
+      }
+    ]
+  },
+  {
+    id: "pv-2023",
+    examen: "pv-2023",
+    parte: "Prueba práctica",
+    disciplina: "Historia",
+    titulo: "Una guía de peregrinos y una gran iglesia",
+    apartados: [
+      "1. Sitúe la zona geográfica a la que hace referencia el texto y haga un comentario geográfico, sintético pero claro, de esta.",
+      "2. Haga el comentario del texto. Pero únicamente la clasificación y el análisis (otorgue a este la importancia que le corresponde). No haga paráfrasis.",
+      "3. Realice la descripción de la imagen y su análisis técnico y explique su interpretación en su momento histórico. A través de lo expuesto, sitúela en la Historia del arte y/o identifíquela.",
+      "4. Haga un contexto histórico común a ambas cosas.",
+      "5. Al realizar una situación de aprendizaje: a) ¿en qué curso integraría su explicación sobre la zona geográfica, el texto y la imagen?; b) ¿cómo los relacionaría y utilizaría para explicar la sociedad en la época?; c) ¿y para explicar la aportación de las fuentes históricas a nuestras materias?"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Descripción de los ríos, las tierras y las gentes de un camino de peregrinación.",
+        solucion: "Liber Peregrinationis, libro V del Liber Sancti Iacobi o Códice Calixtino, siglo XII; el examen lo atribuye a Aymeric Picaud.",
+        lectura: [
+          "CAPÍTULO VI. Ríos buenos y malos en el Camino. Por Logroño pasa un río enorme llamado Ebro, de agua sana y rico en peces. Todos los ríos entre Estella y Logroño son malsanos para beber las personas y animales, y sus peces son nocivos. [...]",
+          "Los ríos de agua dulce y sana para beber se conocen vulgarmente por estos nombres: el Pisuerga, que pasa por el puente de Itero; el Carrión, que pasa por Carrión; el Cea, por Sahagún; el Esla, por Mansilla; el Porma, por un enorme puente entre Mansilla y León; el Torío, que pasa por León [...]; el Bernesga, en la misma ciudad, pero por la otra parte, es decir, en dirección a Astorga [...]"
+        ],
+        nombre: "Texto",
+        credito: "Aquí se muestra solo el comienzo, porque la traducción (Moralejo, Torres y Feo, Xunta de Galicia, 2014) tiene derechos. El texto completo está en el PDF."
+      },
+      {
+        tipo: "Plano",
+        imagen: "assets/practicas/pv-2023-1.svg",
+        ancho: 900,
+        alto: 974,
+        alt: "Planta de una iglesia de cruz latina con girola y capillas radiales",
+        solucion: "Planta de la catedral románica de Santiago de Compostela, iniciada hacia 1075: iglesia de peregrinación.",
+        credito: "Calco vectorial del plano de Locutus Borg, liberado al dominio público en Wikimedia Commons.",
+        nombre: "Imagen"
+      }
+    ]
+  },
+  {
+    id: "pv-2021-arte",
+    examen: "pv-2021",
+    parte: "Ejercicio 1",
+    disciplina: "Historia del Arte",
+    titulo: "Una masacre en colores",
+    apartados: [
+      "Realice el comentario de esta obra de arte (2,25 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Composición apaisada de figuras rotas, fuego y animales en colores intensos.",
+        solucion: "Obra contemporánea que recuerda al Guernica de Picasso. La autoría y el título están por confirmar; el examen solo cita como fuente sustatu.eus."
+      }
+    ]
+  },
+  {
+    id: "pv-2021-geografia",
+    examen: "pv-2021",
+    parte: "Ejercicio 2",
+    disciplina: "Geografía",
+    titulo: "La población de origen extranjero en Euskadi",
+    apartados: [
+      "Realice el comentario del siguiente gráfico (2,25 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/pv-2021-geografia-1.svg",
+        ancho: 1100,
+        alto: 590,
+        alt: "Línea con el crecimiento interanual de la población de origen extranjero entre 1998 y 2021",
+        solucion: "Crecimiento fuerte hasta 2008, caída con la crisis, saldos negativos en 2013 y 2014, nueva subida hasta 2020 y desplome en 2021, tras la pandemia.",
+        credito: "Calco vectorial del gráfico del examen. Fuente: Ikuspegi."
+      }
+    ]
+  },
+  {
+    id: "pv-2021-historia",
+    examen: "pv-2021",
+    parte: "Ejercicio 3",
+    disciplina: "Historia",
+    titulo: "El memorial del obispo de Chiapas",
+    apartados: [
+      "Realice el comentario del siguiente texto (2,25 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Memorial al Consejo de Indias.",
+        solucion: "Bartolomé de las Casas, memorial al Consejo de Indias, 1562-1563, según el examen.",
+        lectura: [
+          "«Muy poderosos y soberanos señores: el obispo que fue de Chiapas besa á V.A. las manos suplico tenga por bien con atención oír cómo ha muchos años que ando en esta real corte y ante este Real Consejo de las Indias, negociando y procurando el remedio de las gentes y naturales de las que llamamos Indias, y que cesen los estragos y matanzas que en ellos se hacen contra toda razón y justicia; y puesto que la voluntad de los reyes ha sido proveerlos de Justicia y conservarlos en ella, y no consentir que les fuesen hechos daños y agravios y así lo han mostrado por sus muchas leyes, pero llegadas allí no se han cumplido, porque los unos y los otros siempre han engañado a los reyes.",
+          "Dos especies de tiranía con que han asolado aquellas tan innumerables repúblicas: la una en nuestra primera entrada, que llamaron conquista. La otra fue y es la tiránica gobernación a la que pusieron con nombre repartimientos o encomiendas, por la cual a los reyes naturales habemos violentamente, contra toda razón y justicia, despojado a los señores y súbditos de su libertad y de las vidas.»"
+        ]
+      }
+    ]
+  },
+  {
+    id: "pv-2018-geografia",
+    examen: "pv-2018",
+    parte: "Ejercicios 1A y 2",
+    disciplina: "Geografía",
+    titulo: "Una ría entre marismas",
+    apartados: [
+      "Ejercicio 1: Haga los comentarios de los siguientes documentos (2,5 puntos cada uno).",
+      "Ejercicio 2: Utilizando los documentos proporcionados (A+B), desarrolle una propuesta didáctica para un grupo de 1.º de ESO que combine los bloques «La tierra y los medios naturales», «El pasado histórico» y «Expresiones culturales»."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Desembocadura de un río en el mar, con meandros, marismas y núcleos de población en las orillas.",
+        solucion: "Ría de Mundaka o de Urdaibai (Bizkaia), Reserva de la Biosfera. El examen no indica el lugar.",
+        nombre: "Documento A"
+      }
+    ]
+  },
+  {
+    id: "pv-2018-arte",
+    examen: "pv-2018",
+    parte: "Ejercicios 1B y 2",
+    disciplina: "Historia del Arte",
+    titulo: "Bisontes pintados en una pared",
+    apartados: [
+      "Ejercicio 1: Haga los comentarios de los siguientes documentos (2,5 puntos cada uno).",
+      "Ejercicio 2: Utilizando los documentos proporcionados (A+B), desarrolle una propuesta didáctica para un grupo de 1.º de ESO que combine los bloques «La tierra y los medios naturales», «El pasado histórico» y «Expresiones culturales»."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura rupestre",
+        texto: "Bisontes dibujados en negro sobre la roca.",
+        solucion: "Arte paleolítico franco-cantábrico, Magdaleniense. Parece la cueva de Santimamiñe (Bizkaia); por confirmar.",
+        nombre: "Documento B"
+      }
+    ]
+  },
+  {
+    id: "pv-2018-historia",
+    examen: "pv-2018",
+    parte: "Ejercicio 3",
+    disciplina: "Historia",
+    titulo: "El fin de la convertibilidad del dólar",
+    apartados: [
+      "Haga el comentario del siguiente texto (2,5 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Anuncio presidencial sobre la moneda.",
+        solucion: "Richard Nixon, 15 de agosto de 1971: ruptura del sistema de Bretton Woods.",
+        lectura: [
+          "«En las últimas semanas, los especuladores han estado librando una guerra total contra el dólar americano. La fuerza de la moneda de una nación se basa en la fortaleza de la economía de ese país y la economía de Estados Unidos es de lejos la más fuerte en el mundo. En consecuencia, he ordenado al Secretario del Tesoro que adopte las medidas necesarias para defender el dólar frente a los especuladores.",
+          "He ordenado al Secretario Connally que suspenda temporalmente la convertibilidad del dólar en oro u otros activos de reserva, excepto en las cantidades y condiciones que se determine en aras de la estabilidad monetaria y en el mejor interés de los Estados Unidos».",
+          "R. Nixon. Discurso a la nación. 15 de agosto 1971."
+        ]
+      }
+    ]
   }
 ];

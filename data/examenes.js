@@ -58,30 +58,35 @@ const examenes = [
     nota: "Se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1."
   },
   {
+    id: "cl-2018",
     ccaa: "ES-CL", ano: 2018, titulo: "Primera prueba: práctico",
     convocatoria: "Turnos 1 y 2", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1FkFTPuFdIFd8F6vGTDN9oZgVzV_hGdOl/view",
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpleon/en/personal-docente-laboral/oposiciones-pes-cuerpos-2018/oposiciones-pes-2018-geografia-historia.files/1243018-0590-_005_GEOGRAFIA%20E%20HISTORIA_PRUEBA%20PR%C3%81CTICA.pdf" }
   },
   {
+    id: "md-2021",
     ccaa: "ES-MD", ano: 2021, titulo: "Práctico: historia, historia del arte y geografía",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/13O1JFtV_ZMQBgdpQZCLq8kil5Zd4UR-a/view",
     fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2021/06/21/edu_rh03_2021_exam_590005_geografia_e_historia.pdf" }
   },
   {
+    id: "md-2023-r",
     ccaa: "ES-MD", ano: 2023, titulo: "Práctico: documentos artístico, histórico y geográfico",
     convocatoria: "Proceso selectivo 2023 · Reposición", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1YVxcRWDA4puuYBqyo3-uzLcKdjVJ4auf/view",
     fuente: { tipo: "Documentos de examen · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2023/06/26/rh03_257_2023_exam_r_590005.pdf" }
   },
   {
+    id: "md-2025",
     ccaa: "ES-MD", ano: 2025, titulo: "Práctico: documentos artístico, histórico y geográfico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1-cASnhIe_xrR7pbd7qbJlQas16Ah4DlL/view",
     fuente: { tipo: "Documentos de examen · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2025/06/21/rh03_257_2025_exam_590005.pdf" }
   },
   {
+    id: "vc-2025",
     ccaa: "ES-VC", ano: 2025, titulo: "Primera prueba, parte B: práctico",
     convocatoria: "Orden 1/2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1C8uPxpceMEaKuiM4wcCuqTmD4igWr_j5/view",
@@ -89,6 +94,7 @@ const examenes = [
   },
   {
     // El documento dice «OPE 2020»; incluye datos de 2021. Confirmar el año del examen.
+    id: "pv-2021",
     ccaa: "ES-PV", ano: 2021, titulo: "Práctico (castellano y euskera)",
     convocatoria: "OPE 2020 · año del examen por confirmar", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/14Lgz9zRI900WROxr58tTOsN7ldjR08hD/view",
@@ -119,6 +125,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073_0590005B.PDF&convoc=181" }
   },
   {
+    id: "ex-2025",
     ccaa: "ES-EX", ano: 2025, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1kSKX63TxE7kUCDsqearkaB7JCh9pDQz0/view",
@@ -126,6 +133,7 @@ const examenes = [
     nota: "Es un ZIP con varias especialidades: busca Geografía e Historia (005)."
   },
   {
+    id: "an-2025",
     ccaa: "ES-AN", ano: 2025, titulo: "Primera prueba, parte A: práctico, opciones A y B",
     convocatoria: "Orden de 21/02/2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1hvNAk3nwjv24b4JJGYaKVLTUiA4ua1Uw/view",
@@ -168,6 +176,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=072_0590005B.PDF&convoc=141" }
   },
   {
+    id: "cl-2024-t12",
     ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: práctico",
     convocatoria: "Turnos 1 y 2", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1Ixxn88qb1KgCEhTbzkDM99LPrEo0rhF-/view",
@@ -192,6 +201,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724747" }
   },
   {
+    id: "cl-2024-t5",
     ccaa: "ES-CL", ano: 2024, titulo: "Primera prueba: práctico",
     convocatoria: "Turno 5", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/19G1V7E2uM5vWrGjXJHbAm_KA7tBNESpN/view",
@@ -210,18 +220,21 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=07_0590005B.PDF&convoc=83" }
   },
   {
+    id: "md-2023-e",
     ccaa: "ES-MD", ano: 2023, titulo: "Práctico (prueba B2)",
     convocatoria: "Proceso selectivo 2023 · Estabilización", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1xzQ-laL1iDqtfQjXtFKnJc7_PVAB_sfP/view",
     fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2023/06/26/rh03_257_2023_exam_e_590005.pdf" }
   },
   {
+    id: "pv-2023",
     ccaa: "ES-PV", ano: 2023, titulo: "Práctico",
     convocatoria: "OPE 2022", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1QAxTOi384O1hLjeXTVWL-FPPMCDlvbW8/view",
     fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_2022_co_ord/es_def/adjuntos/secundaria/Geografia_e_Historia.pdf" }
   },
   {
+    id: "ex-2023",
     ccaa: "ES-EX", ano: 2023, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2023", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1fgK1f-PHk9LwOzyev7j9YXShdpsY8F2c/view",
@@ -229,6 +242,7 @@ const examenes = [
     nota: "Es un ZIP con varias especialidades: busca Geografía e Historia (005)."
   },
   {
+    id: "an-2023",
     ccaa: "ES-AN", ano: 2023, titulo: "Primera prueba, parte A: práctico, opciones A y B",
     convocatoria: "Orden de 06/03/2023", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1q1xawZHmeWZw8EN6f4ip85Sf1VywtUVi/view",
@@ -289,18 +303,21 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=41" }
   },
   {
+    id: "cl-2021-t12",
     ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: práctico",
     convocatoria: "Convocatoria 2020 · Turnos 1 y 2", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1mQLP72DdLSvE4z7BbD68vawlG2DBD4Ai/view",
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1494428-005_modelo_examen_turno1y2.pdf" }
   },
   {
+    id: "cl-2021-covid",
     ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: práctico",
     convocatoria: "Convocatoria 2020 · Turno COVID", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1v6CwDCkgxl8tExpXOCbiYbhan7-swjYn/view",
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1494429-005_modelo_examen_turnocovid.pdf" }
   },
   {
+    id: "cl-2021-t5",
     ccaa: "ES-CL", ano: 2021, titulo: "Primera prueba: práctico",
     convocatoria: "Convocatoria 2020 · Turno 5", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1wb8vP3C7NmbpHr4hOMn8VF5fM-U_E8XG/view",
@@ -325,12 +342,14 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpburgos/es/informacion-especifica-dp-burgos/personal-docente-laboral/oposiciones-pes-cuerpos-2020/oposiciones-pes-2020-geografia-historia.ficheros/1498414-Modelo%20de%20examen_temas_005_Turno_5.pdf" }
   },
   {
+    id: "md-2021-ap",
     ccaa: "ES-MD", ano: 2021, titulo: "Práctico, examen aplazado",
     convocatoria: "Proceso selectivo 2021 · 1 de julio", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1GiESQTSH7GLa8ug3XK_eLXpQ2Y93OpXl/view",
     fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2021/07/12/edu_rh03_2021_exam_a_590005_r.pdf" }
   },
   {
+    id: "ex-2021",
     ccaa: "ES-EX", ano: 2021, titulo: "Práctico, opciones A, B y C",
     convocatoria: "Accesos 1 y 2", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/17S6n82qkEQOOTVs_LtSB0w9VRJVf8bbU/view",
@@ -404,6 +423,7 @@ const examenes = [
     nota: "Transcripción de una academia, no el documento original."
   },
   {
+    id: "pv-2018",
     ccaa: "ES-PV", ano: 2018, titulo: "Práctico",
     convocatoria: "OPE 2018", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1m-zLnMLBXo0oJxBhb2CZyUZ-LIb1PuCb/view",
