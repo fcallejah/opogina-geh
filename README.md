@@ -8,7 +8,9 @@ Web estática y adaptable con materiales de las oposiciones de Geografía e Hist
 
 No hay frecuencias históricas calculadas.
 
-Los dos botones de la derecha de la cabecera permiten elegir entre seis paletas y alternar el modo claro y el oscuro. La paleta inicial es Petróleo con degradado. «Restablecer» recupera esos colores sin cambiar el modo de lectura. El modo sigue el ajuste del dispositivo hasta que se pulsa la luna o el sol. `apariencia.js` guarda la elección en el navegador (`localStorage`, clave `opogina-geh:apariencia`) para todas las páginas del sitio. Los apuntes se imprimen sobre fondo blanco.
+El botón «?» de la cabecera abre la bienvenida (`tutorial.js` y `tutorial.css`): una pregunta inicial y ventanas cortas. Quien dice que es su primera vez ve también cómo son las oposiciones. Se abre sola una única vez, en la portada o en «Empieza aquí» (`localStorage`, clave `opogina-geh:tutorial`); no aparece al llegar por un enlace directo a un tema o a una práctica.
+
+Los otros dos botones de la derecha de la cabecera permiten elegir entre seis paletas y alternar el modo claro y el oscuro. La paleta inicial es Petróleo con degradado. «Restablecer» recupera esos colores sin cambiar el modo de lectura. El modo sigue el ajuste del dispositivo hasta que se pulsa la luna o el sol. `apariencia.js` guarda la elección en el navegador (`localStorage`, clave `opogina-geh:apariencia`) para todas las páginas del sitio. Los apuntes se imprimen sobre fondo blanco.
 
 El almacén (`almacen.html`) permite explorar las 17 comunidades autónomas, Ceuta y Melilla y los años 1994–2026. Al abrirlo muestra los documentos de todos los territorios para el año más reciente que tenga alguno; el mapa y los años resaltan dónde hay documentos. Los 19 territorios son opciones de consulta, no una afirmación de que haya 19 exámenes al año. Un año pendiente no implica que existiera o dejara de existir una convocatoria. Las fichas verificadas se añaden al array de `data/examenes.js`, por ejemplo:
 

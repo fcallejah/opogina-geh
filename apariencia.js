@@ -31,6 +31,28 @@
     return inicial;
   }
 
+  // La guía de bienvenida se descarga solo cuando hace falta.
+  const rutaTutorial = new URL("tutorial.js", document.currentScript.src).href;
+  const claveTutorial = "opogina-geh:tutorial";
+  function abrirTutorial() {
+    if (window.abrirTutorial) return window.abrirTutorial();
+    if (document.querySelector(`script[src="${rutaTutorial}"]`)) return;
+    const guion = document.createElement("script");
+    guion.src = rutaTutorial;
+    guion.onload = () => window.abrirTutorial();
+    guion.onerror = () => { guion.remove(); console.warn("No se ha podido cargar la guía."); };
+    document.head.append(guion);
+  }
+  // Se abre sola una vez, y solo en la portada o en «Empieza aquí»: quien llega por un enlace directo no la ve.
+  function abrirPrimeraVez() {
+    if (location.hash || !document.querySelector(".bookcase, #paso-temas")) return;
+    try {
+      if (localStorage.getItem(claveTutorial)) return;
+      localStorage.setItem(claveTutorial, "visto");
+    } catch (error) { return; }
+    abrirTutorial();
+  }
+
   let preferencias = leerPreferencias();
   function aplicar() {
     const oscuro = preferencias.oscuro ?? sistema.matches;
@@ -66,6 +88,7 @@
         </div>
         <label class="gradient-option"><input type="checkbox"> Degradado</label>
       </div>
+      <button type="button" class="help-toggle" title="Ver la guía" aria-label="Ver la guía de la web" aria-haspopup="dialog">?</button>
       <button type="button" class="theme-toggle" aria-label="Modo oscuro">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path class="moon" d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>
@@ -152,6 +175,8 @@
         sincronizar();
       }
     });
+    controles.querySelector(".help-toggle").addEventListener("click", abrirTutorial);
     sincronizar();
+    abrirPrimeraVez();
   });
 })();

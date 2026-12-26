@@ -1,0 +1,130 @@
+.tuto { width: min(440px, calc(100vw - 32px)); max-height: calc(100dvh - 24px); padding: 0; overflow: auto; border: 0; background: var(--surface); color: var(--ink); box-shadow: 0 24px 80px #0008; }
+.tuto::backdrop { background: #0b1614b8; }
+.tuto[open] { animation: tuto-in .25s ease-out; }
+.tuto-scene { position: relative; display: grid; place-items: center; height: 240px; overflow: hidden; background: var(--base) linear-gradient(115deg, var(--base), var(--end)); color: #17302a; }
+.tuto-scene > div { animation: tuto-in .4s ease-out; }
+.tuto-close { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; padding: 0; border: 0; background: #0005; color: white; font-size: 25px; line-height: 1; cursor: pointer; }
+.tuto-close:hover { background: #0009; }
+.tuto-body { padding: 24px 24px 22px; text-align: center; }
+.tuto-body h2 { margin: 0 0 8px; font-size: 29px; line-height: 1.15; letter-spacing: -.02em; }
+.tuto-body h2:focus { outline: none; }
+.tuto [hidden] { display: none; }
+.tuto-choices { display: grid; gap: 10px; margin-top: 16px; }
+.tuto-choices button { min-height: 50px; padding: 10px 12px; border: 1px solid var(--green); background: transparent; color: var(--green); font-size: 15px; font-weight: 700; line-height: 1.3; cursor: pointer; }
+.tuto-choices .tuto-yes { background: var(--green); color: var(--on-green); }
+.tuto-choices button:hover, .tuto-actions button:hover { border-color: var(--gold); }
+.tuto-body p { min-height: 3em; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.5; text-wrap: balance; }
+.tuto-dots { display: flex; justify-content: center; margin: 10px 0 14px; }
+.tuto-dots button { width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
+.tuto-dots button::before { content: ""; display: block; width: 9px; height: 9px; margin: auto; background: var(--edge); }
+.tuto-dots button[aria-current]::before { width: 22px; background: var(--green); }
+.tuto-actions { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+.tuto-actions button { min-height: 48px; border: 1px solid var(--edge); background: transparent; color: var(--green); font-size: 15px; font-weight: 700; cursor: pointer; }
+.tuto-actions .tuto-next { border-color: var(--green); background: var(--green); color: var(--on-green); }
+
+.tuto-covers { display: flex; justify-content: center; }
+.tuto-covers img { width: 104px; margin: 0 -21px; box-shadow: 0 8px 22px #0009; animation: tuto-up .5s both ease-out; }
+.tuto-covers img:nth-child(1) { rotate: -14deg; translate: 0 20px; }
+.tuto-covers img:nth-child(2) { rotate: -7deg; translate: 0 5px; animation-delay: .08s; }
+.tuto-covers img:nth-child(3) { z-index: 1; animation-delay: .16s; }
+.tuto-covers img:nth-child(4) { rotate: 7deg; translate: 0 5px; animation-delay: .24s; }
+.tuto-covers img:nth-child(5) { rotate: 14deg; translate: 0 20px; animation-delay: .32s; }
+
+.tuto-stairs { display: flex; align-items: flex-end; gap: 6px; padding-top: 30px; }
+.tuto-stairs span { display: grid; place-items: start center; width: 72px; height: 46px; padding-top: 13px; background: white; font-size: 13px; font-weight: 700; animation: tuto-up .4s both; }
+.tuto-stairs span:nth-child(2) { height: 78px; animation-delay: .2s; }
+.tuto-stairs span:nth-child(3) { height: 110px; animation-delay: .4s; }
+.tuto-stairs span:nth-child(4) { height: 142px; background: var(--accent); animation-delay: .6s; }
+.tuto-pair { display: flex; align-items: center; gap: 14px; color: white; }
+.tuto-pair > div { width: 112px; text-align: center; animation: tuto-up .4s both; }
+.tuto-pair > div:last-child { animation-delay: .3s; }
+.tuto-pair em { padding-bottom: 28px; font: 34px Georgia, serif; }
+.tuto-pair b { display: block; margin-top: 11px; font-size: 15px; }
+.tuto-pair img, .tuto-sheet, .tuto-board { display: block; width: 92px; height: 130px; margin: auto; box-shadow: 0 8px 20px #0006; }
+.tuto-sheet { padding: 13px; background: white; }
+.tuto-sheet u { display: block; width: 60%; height: 10px; margin-bottom: 14px; background: var(--highlight); }
+.tuto-sheet i { height: 6px; margin-bottom: 11px; }
+.tuto-pair .tuto-calendar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.tuto-calendar i { height: auto; margin: 0; }
+.tuto-calendar i:nth-child(3n + 1) { background: var(--highlight); }
+.tuto-pair .tuto-board { display: grid; align-content: center; gap: 12px; width: 112px; height: 84px; margin-block: 23px; padding: 14px; border: 6px solid #a9794a; background: #24473c; }
+.tuto-board i { height: 5px; background: #ffffffb0; }
+.tuto-board i:last-child { width: 60%; }
+.tuto-sum { display: grid; gap: 20px; width: 240px; padding-top: 14px; color: white; }
+.tuto-sum b { font-size: 15px; }
+.tuto-sum span { display: block; height: 32px; margin-top: 6px; background: white; animation: tuto-grow .7s .2s both ease-out; }
+.tuto-sum div:last-child span { width: 50%; background: var(--accent); animation-delay: .7s; }
+
+.tuto-card { position: relative; width: 250px; padding: 15px; background: #fff; box-shadow: 0 10px 28px #0006; }
+.tuto-scene i { display: block; height: 8px; background: #d5ddd8; }
+.tuto-topics p { display: flex; align-items: center; gap: 12px; min-height: 0; margin: 0 0 9px; }
+.tuto-topics img { width: 32px; height: 40px; object-fit: cover; }
+.tuto-topics i { flex: 1; }
+.tuto-topics b { display: grid; place-items: center; width: 26px; height: 26px; background: var(--base); color: var(--accent); }
+.tuto-topics b svg { width: 19px; }
+.tuto-topics .last { animation: tuto-pop .4s .8s both; }
+.tuto-bar { height: 11px; background: #d5ddd8; }
+.tuto-bar span { display: block; width: 66%; height: 100%; background: var(--base); animation: tuto-grow 1s .3s both ease-out; }
+
+.tuto-exams { position: relative; }
+.tuto-chips { display: flex; justify-content: center; gap: 8px; margin-bottom: 18px; }
+.tuto-chips span { padding: 7px 13px; background: #ffffff2e; color: white; font-size: 14px; font-weight: 700; }
+.tuto-chips .on { background: var(--accent); color: #17302a; }
+.tuto-sheets { display: flex; gap: 14px; }
+.tuto-sheets div { width: 80px; height: 108px; padding: 11px; background: white; box-shadow: 0 8px 20px #0006; animation: tuto-up .45s both ease-out; }
+.tuto-sheets div:nth-child(2) { animation-delay: .12s; }
+.tuto-sheets div:nth-child(3) { animation-delay: .24s; }
+.tuto-sheets u { display: block; height: 24px; margin-bottom: 11px; background: var(--highlight); }
+.tuto-sheets i { height: 5px; margin-bottom: 8px; }
+.tuto-hand { position: absolute; width: 32px; filter: drop-shadow(0 2px 3px #0007); animation: tuto-tap 1.8s .5s 2; }
+.tuto-exams .tuto-hand { top: 20px; left: 66px; }
+
+.tuto-practice { display: flex; gap: 13px; }
+.tuto-practice img { width: 104px; height: 147px; object-fit: cover; }
+.tuto-practice > div { flex: 1; }
+.tuto-practice span { display: block; width: fit-content; margin-bottom: 9px; padding: 5px 11px; font-size: 14px; font-weight: 700; }
+.tuto-practice .hint { background: var(--accent); }
+.tuto-practice .script { margin-top: 17px; background: var(--base); color: white; animation: tuto-up .4s .7s both; }
+.tuto-practice ol { margin: 0; padding: 0; list-style: none; }
+.tuto-practice li { height: 8px; margin-bottom: 7px; background: #d5ddd8; transform-origin: left; animation: tuto-grow .4s .9s both; }
+.tuto-practice li:nth-child(2) { animation-delay: 1.1s; }
+.tuto-practice li:nth-child(3) { width: 70%; animation-delay: 1.3s; }
+
+.tuto-plan .select { display: flex; align-items: center; justify-content: space-between; padding: 11px 13px; border: 2px solid var(--base); font-size: 15px; font-weight: 700; }
+.tuto-plan .select svg { width: 19px; }
+.tuto-plan > div { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 11px; }
+.tuto-plan > div span { padding: 13px 4px; background: #e6ece8; font-size: 14px; font-weight: 700; text-align: center; animation: tuto-up .35s .5s both; }
+.tuto-plan > div span:nth-child(2) { animation-delay: .65s; }
+.tuto-plan > div span:nth-child(3) { animation-delay: .8s; }
+.tuto-plan > div span:nth-child(4) { animation-delay: .95s; }
+.tuto-plan .tuto-hand { top: 40px; right: 6px; }
+
+.tuto-colors { display: flex; justify-content: center; gap: 13px; margin-bottom: 25px; }
+.tuto-colors span { width: 42px; height: 42px; border: 2px solid #fffc; background: linear-gradient(115deg, var(--base), var(--end) 65%, var(--accent) 65%); }
+.tuto-buttons { display: flex; justify-content: center; gap: 13px; }
+.tuto-buttons span { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 14px; background: white; box-shadow: 0 6px 18px #0006; font-size: 30px; font-weight: 700; }
+.tuto-buttons svg { width: 35px; }
+.tuto-buttons .moon { background: #1f2937; color: white; }
+.tuto-buttons .help { background: var(--accent); animation: tuto-pop .5s .5s both; }
+
+@keyframes tuto-in { from { opacity: 0; } }
+@keyframes tuto-up { from { opacity: 0; transform: translateY(24px); } }
+@keyframes tuto-pop { from { opacity: 0; transform: scale(.3); } 70% { transform: scale(1.18); } }
+@keyframes tuto-grow { from { transform: scaleX(0); transform-origin: left; } to { transform-origin: left; } }
+@keyframes tuto-tap { 50% { transform: translate(-5px, -7px) scale(.88); } }
+@media (max-width: 350px) {
+  .tuto-scene { height: 215px; }
+  .tuto-scene > div { zoom: .78; }
+}
+/* Móvil apaisado: el dibujo a un lado y el texto al otro. */
+@media (max-height: 500px) and (min-width: 560px) {
+  .tuto { width: min(700px, calc(100vw - 32px)); }
+  .tuto[open] { display: grid; grid-template-columns: 290px 1fr; }
+  .tuto-scene { height: auto; min-height: 290px; }
+  .tuto-scene > div { zoom: .85; }
+  .tuto-body { align-self: center; padding: 46px 20px 16px; }
+  .tuto-close { background: transparent; color: var(--ink); }
+  .tuto-close:hover { background: var(--soft); }
+}
+@media (prefers-reduced-motion: reduce) { .tuto, .tuto * { animation: none !important; } }
+@media print { .tuto { display: none; } }
