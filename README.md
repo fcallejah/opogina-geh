@@ -65,6 +65,8 @@ En el equipo anfitrión, abre `http://localhost:8000`. En otro equipo conectado 
 
 ## Recorrido y programación
 
+Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
+
 `empieza.html` guía en tres pasos. El avance (temas elegidos y estudiados) lo gestiona `progreso.js` y se guarda solo en el navegador (`localStorage`, clave `opogina-geh:progreso`). `apuntes/tema.js` añade a cada tema el botón de estudiado y el visor de la portada en alta resolución (`assets/portadas/grande/`).
 
 `programacion.html` lee `data/programacion.js`, con una ficha por comunidad de su convocatoria de Secundaria más reciente. Un dato que no se ha podido confirmar se dice en la propia ficha. Al publicarse una convocatoria nueva hay que revisar la ficha entera, sus `fuentes` y la fecha `programacionRevisada`. `data/curriculo-estatal.js` reproduce los anexos II de los Reales Decretos 217/2022 y 243/2022.
