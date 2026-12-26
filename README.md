@@ -67,6 +67,10 @@ En el equipo anfitrión, abre `http://localhost:8000`. En otro equipo conectado 
 
 Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). El número va en grande, y mide lo mismo en todas. La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
 
+### Antes de publicar
+
+`python3 herramientas/versiones.py` añade a cada `.js`, `.css` y portada enlazada una versión sacada de su contenido. Sin ese paso, el navegador puede mezclar archivos nuevos con otros guardados durante diez minutos.
+
 ### Marcas y dado
 
 `progreso.js` guarda en el navegador los temas elegidos y estudiados (`opogina-geh:progreso`) y las marcas (`opogina-geh:marcas`): temas y prácticas para repasar, y prácticas estudiadas. `crearMarcas` dibuja los dos botones en los temas y en el banco, que también filtra por ellas. `animaciones.js` y `simulacro.css` dibujan el bombo, el dado y el saquito; cada persona elige la animación. `simulacro.js` sortea de uno a cinco temas, tres prácticas (una por disciplina) o las dos cosas; `banco.html?sorteo=tema`, `ambos` o `practica` tira el dado al entrar.
