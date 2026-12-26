@@ -7,8 +7,8 @@
   const resultado = $(".draw-result");
   const aviso = $(".dice-status");
   // Qué aparato saca los temas y cuál la práctica en cada animación.
-  const aparatos = { mixta: { tema: "bombo", practica: "dados" }, saco: { tema: "saco", practica: "saco" }, dado: { tema: "dado", practica: "dados" } };
-  const ponerAparato = { bombo: ponerBombo, dado: ponerDado, dados: ponerDados, saco: ponerSaco };
+  const aparatos = { mixta: { tema: "bombo", practica: "dado" }, saco: { tema: "saco", practica: "saco" }, dado: { tema: "dado", practica: "dado" } };
+  const ponerAparato = { bombo: ponerBombo, dado: ponerDado, saco: ponerSaco };
   const escenas = {};
   function mostrarAparato(nombre) {
     if (!escenas[nombre]) {
@@ -39,8 +39,7 @@
 
   let sacando = false;
   const pide = parte => modo === "ambos" || modo === parte;
-  // Con «Solo dado», una única tirada de tres dados sirve para todo.
-  const aparatoInicial = () => modo === "practica" || (modo === "ambos" && animacion === "dado") ? aparatos[animacion].practica : aparatos[animacion].tema;
+  const aparatoInicial = () => aparatos[animacion][modo === "practica" ? "practica" : "tema"];
   function pintar() {
     for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.setAttribute("aria-pressed", String(Number(opcion.dataset.bolas) === bolas));
     for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.setAttribute("aria-pressed", String(opcion.dataset.modo === modo));
@@ -48,7 +47,7 @@
     $("#animacion").value = animacion;
     caja.dataset.animacion = animacion;
     if (!sacando) {
-      const nombre = { bombo: "Girar el bombo", dado: "Tirar el dado", dados: "Tirar los dados", saco: "Meter la mano" }[aparatoInicial()];
+      const nombre = { bombo: "Girar el bombo", dado: "Tirar el dado", saco: "Meter la mano" }[aparatoInicial()];
       mostrarAparato(aparatoInicial());
       $(".dice-text").textContent = nombre;
     }
@@ -169,7 +168,7 @@
       const salen = [];
       const total = Math.min(cuantas, temasPosibles.length);
       while (salen.length < total) salen.push(...temasPosibles.splice(azar(temasPosibles.length), 1));
-      await mostrarAparato(conPractica && tema === "dado" ? practica : tema)(salen[0]);
+      await mostrarAparato(tema)(salen[0]);
       resultado.replaceChildren(...salen.map(crearBola));
       const estados = progreso.leer();
       const lleva = Object.values(estados).includes("hecho");
@@ -179,7 +178,7 @@
     }
     if (conPractica) {
       const salen = sacarPracticas(practicasPosibles);
-      // Con los dados basta una tirada para las dos cosas; con el bombo y el saquito, primero salen los temas y luego las prácticas.
+      // Con el dado basta una tirada para las dos cosas; con el bombo y el saquito, primero salen los temas y luego las prácticas.
       if (!conTemas || tema !== "dado") {
         if (conTemas && !sinMovimiento()) await esperar(700 + cuantas * 170);
         await mostrarAparato(practica)();

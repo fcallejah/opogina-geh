@@ -7,14 +7,6 @@
 .draw-device { position: absolute; inset: 0; display: block; animation: device-in .35s ease-out; }
 .draw-device > svg { display: block; width: 100%; height: 100%; }
 .is-dado { display: grid; place-items: center; padding-top: 26px; perspective: 620px; }
-.is-dados { perspective: 700px; }
-.dice-place { --lado: 52px; position: absolute; perspective: 480px; }
-.dice-place:nth-child(1) { left: 14px; top: 92px; }
-.dice-place:nth-child(2) { left: 62px; top: 22px; }
-.dice-place:nth-child(3) { left: 108px; top: 92px; }
-.dice-place[data-disciplina="Geografía"] .dice-face::before { background: radial-gradient(circle at 32% 26%, #f2fbec, #b9dca7 60%, #9cc988); }
-.dice-place[data-disciplina="Historia"] .dice-face::before { background: radial-gradient(circle at 32% 26%, #fffaea, #f0d999 60%, #e0c272); }
-.dice-place[data-disciplina="Historia del Arte"] .dice-face::before { background: radial-gradient(circle at 32% 26%, #fff3f5, #edb9c5 60%, #dd9dad); }
 @keyframes device-in { from { opacity: 0; scale: .85; } }
 .drum text { font-family: Georgia, serif; }
 .drum-ball { animation: drum-out .65s both; }

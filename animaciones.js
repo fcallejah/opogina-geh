@@ -47,21 +47,6 @@ function ponerDado(hueco) {
   };
 }
 
-// Tres dados, uno por disciplina: Geografía, Historia e Historia del Arte.
-function ponerDados(hueco) {
-  const rodar = ["Geografía", "Historia", "Historia del Arte"].map(disciplina => {
-    const sitio = document.createElement("span");
-    sitio.className = "dice-place";
-    sitio.dataset.disciplina = disciplina;
-    hueco.append(sitio);
-    return ponerDado(sitio);
-  });
-  return () => Promise.all(rodar.map(async (tirar, i) => {
-    if (!sinMovimiento()) await esperar(i * 140);
-    return tirar();
-  }));
-}
-
 const coloresBloque = { "Geografía": "#7ebf63", "Historia": "#e2b64e", "Historia del Arte": "#df7f97", "Mundo actual": "#5b9ad6" };
 const bloqueDe = numero => bloques.find(([, desde, hasta]) => numero >= desde && numero <= hasta)[0];
 
