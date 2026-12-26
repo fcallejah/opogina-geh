@@ -119,6 +119,23 @@ h1 { max-width: 650px; margin: 0; font-size: clamp(43px, 5vw, 70px); line-height
 h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .hero-description { max-width: 470px; margin: 24px 0 28px; color: var(--muted); line-height: 1.75; font-size: 15px; }
 .primary-button { display: inline-flex; gap: 35px; align-items: center; justify-content: space-between; background: var(--green); color: var(--on-green); padding: 17px 20px; text-decoration: none; font-size: 13px; font-weight: 650; }
+/* Marcas «Para repasar» y «Estudiado» (progreso.js) */
+.marks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.marks button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px 9px 11px; border: 1px solid var(--edge); background: var(--surface); color: var(--ink); font-size: 13px; font-weight: 700; cursor: pointer; }
+.marks svg, .topic-actions svg { display: block; width: 20px; height: 20px; }
+[data-marca="repasar"] svg { color: #b5651d; }
+[data-marca="hecho"] svg { color: #2e7d4f; }
+.marks button:hover { border-color: currentColor; }
+.marks button[data-marca="repasar"][aria-pressed="true"], .topic-actions button[data-marca="repasar"][aria-pressed="true"] { border-color: #a85a14; background: #f6b45c; color: #2d1a06; }
+.marks button[data-marca="hecho"][aria-pressed="true"] { border-color: #23663f; background: #2e7d4f; color: #fff; }
+[data-marca][aria-pressed="true"] svg { color: inherit; animation: mark-pop .3s ease-out; }
+[data-theme="dark"] [data-marca="repasar"]:not([aria-pressed="true"]) svg { color: #f6b45c; }
+[data-theme="dark"] [data-marca="hecho"]:not([aria-pressed="true"]) svg { color: #7fd6a0; }
+.marks-status { color: var(--muted); font-size: 12px; }
+@keyframes mark-pop { from { scale: .4; } 60% { scale: 1.25; } }
+@media (prefers-reduced-motion: reduce) { [data-marca] svg { animation: none !important; } }
+@media print { .marks { display: none; } }
+
 /* Linterna del titular (linterna.js). En reposo alumbra «transparente» y deja «opaco» en penumbra. */
 @property --torch-giro { syntax: "<angle>"; inherits: true; initial-value: 180deg; }
 .torch-scene { --torch-giro: var(--torch-hasta, 180deg); position: relative; max-width: 650px; }

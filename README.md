@@ -67,6 +67,10 @@ En el equipo anfitrión, abre `http://localhost:8000`. En otro equipo conectado 
 
 Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). El número va en grande, y mide lo mismo en todas. La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
 
+### Marcas y dado
+
+`progreso.js` guarda en el navegador los temas elegidos y estudiados (`opogina-geh:progreso`) y las marcas (`opogina-geh:marcas`): temas y prácticas para repasar, y prácticas estudiadas. `crearMarcas` dibuja los dos botones en los temas y en el banco, que también filtra por ellas. `dado.js` elige una práctica al azar entre todas, sin repetir las últimas 40; `banco.html#dado` lo tira al entrar.
+
 ### Audiolibros
 
 `apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio` (de momento, ninguno: falta elegir la voz). Cada uno necesita `assets/audio/tema-N.mp3` y `assets/audio/tema-N.json`, con los capítulos y el segundo en que empieza cada párrafo. Los genera `herramientas/audiolibro.py`. La voz es sintética y no imita a ninguna persona: modelo Kokoro 82M (licencia Apache 2.0), con tono y ecualización propios. Si se cambia el texto de un tema con audio, hay que volver a generarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de párrafos.

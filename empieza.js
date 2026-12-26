@@ -60,6 +60,18 @@
         });
         acciones.append(boton);
       }
+      const repaso = crear("button");
+      repaso.type = "button";
+      repaso.dataset.marca = "repasar";
+      repaso.title = "Para repasar";
+      repaso.innerHTML = iconosMarca.repasar;
+      repaso.setAttribute("aria-label", `Para repasar: tema ${n}, ${temas[n - 1][0]}`);
+      repaso.addEventListener("click", () => {
+        const si = !marcas.tiene("repasar", `tema-${n}`);
+        $("#aviso-guardado").textContent = marcas.poner("repasar", `tema-${n}`, si) ? "" : "Tu navegador no permite guardar las marcas.";
+        pintar();
+      });
+      acciones.append(repaso);
       fila.append(crear("span", "topic-row-number", n), enlace, acciones);
       filas.append(fila);
     }
@@ -80,10 +92,11 @@
   }
 
   function pintar() {
+    const repasar = marcas.leer().repasar.filter(id => id.startsWith("tema-"));
     const elegidos = cuenta();
     const hechos = cuenta("hecho");
     $("#resumen").textContent = elegidos
-      ? `Has elegido ${elegidos} ${elegidos === 1 ? "tema" : "temas"} y has estudiado ${hechos}.`
+      ? `Has elegido ${elegidos} ${elegidos === 1 ? "tema" : "temas"} y has estudiado ${hechos}.${repasar.length ? ` Tienes ${repasar.length} para repasar.` : ""}`
       : "Todavía no has elegido ningún tema.";
     const barra = $("#barra");
     barra.max = elegidos || 1;
@@ -98,7 +111,8 @@
       fila.dataset.estado = estado || "";
       fila.querySelector('[data-estado="plan"]').setAttribute("aria-pressed", String(Boolean(estado)));
       fila.querySelector('[data-estado="hecho"]').setAttribute("aria-pressed", String(estado === "hecho"));
-      fila.hidden = vista === "elegidos" ? !estado : vista === "pendientes" ? estado !== "plan" : false;
+      fila.hidden = vista === "elegidos" ? !estado : vista === "pendientes" ? estado !== "plan" : vista === "repasar" ? !repasar.includes(`tema-${fila.dataset.tema}`) : false;
+      fila.querySelector('[data-marca="repasar"]').setAttribute("aria-pressed", String(repasar.includes(`tema-${fila.dataset.tema}`)));
     }
     for (const cifra of lista.querySelectorAll(".topic-count")) {
       const { desde, hasta } = cifra.dataset;
@@ -124,6 +138,8 @@
     confirmar = 0;
     borrar.textContent = "Borrar mi avance";
     datos = {};
+    const guardadas = marcas.leer(); // Las marcas de las prácticas se conservan.
+    marcas.guardar({ ...guardadas, repasar: guardadas.repasar.filter(id => !id.startsWith("tema-")) });
     guardar();
   });
 

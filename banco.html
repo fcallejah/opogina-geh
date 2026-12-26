@@ -13,7 +13,9 @@
   <script src="data/examenes.js" defer></script>
   <script src="data/practicas.js" defer></script>
   <script src="data/pautas.js" defer></script>
+  <script src="progreso.js" defer></script>
   <script src="banco.js" defer></script>
+  <script src="dado.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -36,6 +38,15 @@
       </div>
     </section>
     <div class="storage-content">
+      <section class="dice-box" id="dado" aria-label="Práctica al azar">
+        <button type="button" class="dice"><span class="dice-text">Tirar el dado</span></button>
+        <div>
+          <h2>Una práctica al azar</h2>
+          <p>Como en el examen: no sabes cuál te va a tocar.</p>
+          <label><input type="checkbox" id="dado-nuevas"> Saltar las que ya he estudiado</label>
+          <p class="dice-status" role="status"></p>
+        </div>
+      </section>
       <div id="bank-controls">
         <div class="discipline-buttons" role="group" aria-label="Disciplina">
           <button type="button" data-disciplina="" aria-pressed="true">Todas</button>
@@ -55,6 +66,9 @@
           </label>
           <label>Año
             <select id="year"><option value="">Todos</option></select>
+          </label>
+          <label>Mis marcas
+            <select id="mark"><option value="">Todas</option><option value="repasar">Para repasar</option><option value="hechas">Estudiadas</option><option value="nuevas">Sin estudiar</option></select>
           </label>
           <button type="reset"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg> Limpiar filtros</button>
         </form>

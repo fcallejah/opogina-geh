@@ -14,25 +14,10 @@
 
   if (descarga) {
     const caja = crear("div", "topic-progress");
-    const boton = crear("button");
-    boton.type = "button";
-    const aviso = crear("span");
-    aviso.setAttribute("role", "status");
     const enlace = crear("a", "", "Ver mi avance");
     enlace.href = "../empieza.html#temas";
-    const pintar = () => {
-      const hecho = progreso.leer()[numero] === "hecho";
-      boton.setAttribute("aria-pressed", String(hecho));
-      boton.textContent = hecho ? "✓ Tema estudiado" : "Marcar como estudiado";
-    };
-    boton.addEventListener("click", () => {
-      const hecho = progreso.leer()[numero] === "hecho";
-      aviso.textContent = progreso.poner(numero, hecho ? "plan" : "hecho") ? "" : "Tu navegador no permite guardar el avance.";
-      pintar();
-    });
-    caja.append(boton, enlace, aviso);
+    caja.append(crearMarcas({ id: `tema-${numero}`, tema: numero, nombre: `tema ${numero}` }), enlace);
     descarga.after(caja);
-    pintar();
   }
 
   if (!portada) return;

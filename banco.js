@@ -3,6 +3,7 @@ const busqueda = document.querySelector("#query");
 const selectorTipo = document.querySelector("#type");
 const selectorTerritorio = document.querySelector("#territory");
 const selectorAno = document.querySelector("#year");
+const selectorMarca = document.querySelector("#mark");
 const botones = [...document.querySelectorAll("[data-disciplina]")];
 const lista = document.querySelector("#practice-list");
 const recuento = document.querySelector("#results-count");
@@ -167,6 +168,7 @@ function crearFicha(ficha, individual = false) {
     titulo.append(enlace);
     tarjeta.append(titulo);
   }
+  tarjeta.append(crearMarcas({ id: ficha.id, nombre: ficha.titulo }));
   tarjeta.append(crear("p", "practice-count", documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento"));
 
   const conImagen = documentos.filter(item => item.imagen);
@@ -207,10 +209,13 @@ function crearFicha(ficha, individual = false) {
 
 function mostrar() {
   const palabras = normalizar(busqueda.value).split(/\s+/).filter(Boolean);
+  const guardadas = marcas.leer();
+  const conMarca = { "": () => true, repasar: id => guardadas.repasar.includes(id), hechas: id => guardadas.hechas.includes(id), nuevas: id => !guardadas.hechas.includes(id) }[selectorMarca.value];
   const candidatas = fichas.filter(ficha =>
     (!selectorTipo.value || ficha.documentos.some(item => item.tipo === selectorTipo.value)) &&
     (!selectorTerritorio.value || ficha.lugar === selectorTerritorio.value) &&
     (!selectorAno.value || String(ficha.examen.ano) === selectorAno.value) &&
+    conMarca(ficha.id) &&
     palabras.every(palabra => ficha.indice.includes(palabra))
   );
   const deDisciplina = valor => candidatas.filter(ficha => !valor || ficha.disciplina === valor);
@@ -223,7 +228,7 @@ function mostrar() {
   recuento.textContent = `${visibles.length} ${visibles.length === 1 ? "práctica" : "prácticas"}`;
   lista.replaceChildren(...(visibles.length
     ? visibles.map(ficha => crearFicha(ficha))
-    : [crear("p", "no-results", "No hay prácticas que coincidan. Prueba con otros filtros.")]));
+    : [crear("p", "no-results", selectorMarca.value && selectorMarca.value !== "nuevas" ? "No hay prácticas con esa marca. Puedes marcarlas con los botones de cada una." : "No hay prácticas que coincidan. Prueba con otros filtros.")]));
 }
 
 function mostrarPractica(ficha) {
@@ -243,7 +248,7 @@ function mostrarPractica(ficha) {
 // Los filtros van en la dirección para conservarlos al volver desde una práctica.
 function guardarFiltros() {
   const url = new URL(location.href);
-  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: selectorTerritorio.value, ano: selectorAno.value };
+  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: selectorTerritorio.value, ano: selectorAno.value, marca: selectorMarca.value };
   for (const [clave, valor] of Object.entries(filtros)) {
     if (valor) url.searchParams.set(clave, valor);
     else url.searchParams.delete(clave);
@@ -272,7 +277,7 @@ if (parametros.has("practica")) {
 } else {
   const pedida = parametros.get("disciplina");
   if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
-  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorTerritorio, "comunidad"], [selectorAno, "ano"]]) {
+  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorTerritorio, "comunidad"], [selectorAno, "ano"], [selectorMarca, "marca"]]) {
     campo.value = parametros.get(clave) || "";
     if (campo.selectedIndex === -1) campo.value = "";
   }
