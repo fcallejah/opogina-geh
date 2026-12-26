@@ -43,7 +43,7 @@ const fichas = practicas.map(practica => {
   const indice = normalizar([
     practica.titulo, practica.disciplina, practica.parte, lugar, examen.ano, examen.convocatoria,
     ...practica.apartados, ...(practica.lectura || []),
-    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion])
+    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion, ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
   return { ...practica, examen, lugar, documentos, indice };
 });
@@ -119,7 +119,7 @@ function crearFicha(ficha, individual = false) {
 
   const identificados = documentos.filter(item => item.solucion);
   if (identificados.length) {
-    tarjeta.append(crearDesplegable("Ver identificación y créditos", identificados.map(crearSolucion)));
+    tarjeta.append(crearDesplegable("Ver identificación y créditos", identificados.flatMap(item => [crearSolucion(item), ...(item.comentario || []).map(texto => crear("p", "", texto))])));
   }
 
   const enlaces = crear("div", "practice-links");

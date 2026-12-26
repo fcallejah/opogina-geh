@@ -293,9 +293,17 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Arquitectura", texto: "Edificio con un gran volumen amarillo en voladizo sobre muros de hormigón.",
-        solucion: "Centro de Cálculo y Servicios de Caixa Galicia, de Andrés Fernández-Albalat Lois, 1979-1983. Polígono de Pocomaco, A Coruña.",
-        enlaces: [["Ficha en Arquitectura de Galicia", "https://www.arquitectura.gal/obra/centro-de-calculo-e-servizos-de-caixa-galicia"], ["La foto del examen, en el archivo del arquitecto", "https://fernandezalbalat.archivosarquitectos.com/es/original/project/1"]]
+        tipo: "Arquitectura", imagen: "assets/practicas/ga-2026-b-arte-1.jpg", ancho: 1200, alto: 737,
+        alt: "Edificio con un gran volumen amarillo en voladizo sobre muros de hormigón",
+        solucion: "Centro de Cálculo y Servicios de Caixa Galicia, de Andrés Fernández-Albalat Lois, 1979-1983. Polígono de Pocomaco, A Coruña.", credito: "Fotografía del archivo de Andrés Fernández-Albalat, reproducida con permiso; luz y color restaurados.",
+        comentario: [
+          "Entonces: la foto muestra el edificio en su estado original, en los años ochenta. Se construyó en dos etapas entre 1979 y 1983. Destaca el contraste entre el basamento de hormigón visto y el volumen cerrado del centro de cálculo, revestido con paneles de poliéster reforzado con fibra de vidrio y aristas curvas. A su lado se añadió un cuerpo acristalado.",
+          "Ahora: no debe describirse como si siguiera igual. En 2021 ya se consideraba muy alterado y en abril de 2026 Abanca, su propietaria, inauguró otra reforma, que reorganizó 1.600 m² de interior en espacios abiertos y amplió la capacidad un 20 %. Las fuentes consultadas no detallan qué cambió en las fachadas.",
+          "En el comentario: analiza el proyecto original que se ve en la imagen y usa las reformas en la valoración general, para hablar de la fragilidad del patrimonio industrial y terciario reciente."
+        ],
+        enlaces: [["Ficha en Arquitectura de Galicia", "https://www.arquitectura.gal/obra/centro-de-calculo-e-servizos-de-caixa-galicia"], ["La foto del examen, en el archivo del arquitecto", "https://fernandezalbalat.archivosarquitectos.com/es/original/project/1"],
+          ["Historia del edificio (Quincemil, 2021)", "https://www.elespanol.com/quincemil/cultura/conoce-tu-ciudad/20210929/centro-calculo-abanca-coruna-postmodernidad-pocomaco/615690326_0.html"],
+          ["La reforma de 2026 (Abanca)", "https://comunicacion.abanca.com/es/noticias/abanca-transforma-el-edificio-de-su-principal-centro-de-datos-en-un-espacio-mas-funcional-eficiente-y-sostenible/"]]
       }
     ]
   }
