@@ -306,5 +306,44 @@ const practicas = [
           ["La reforma de 2026 (Abanca)", "https://comunicacion.abanca.com/es/noticias/abanca-transforma-el-edificio-de-su-principal-centro-de-datos-en-un-espacio-mas-funcional-eficiente-y-sostenible/"]]
       }
     ]
+  },
+  {
+    id: "md-2018-historia", examen: "md-2018", parte: "Práctico de Historia", disciplina: "Historia",
+    titulo: "Un discurso sobre la guerra y la no intervención",
+    apartados: ["Realice un comentario del documento histórico que a continuación se expone."],
+    documentos: [
+      {
+        tipo: "Texto", texto: "Fragmentos de un discurso sobre la política de no intervención y el final de la guerra de España. El texto completo está en el PDF.",
+        solucion: "Manuel Azaña, discurso «Paz, piedad y perdón», Ayuntamiento de Barcelona, 18 de julio de 1938."
+      }
+    ]
+  },
+  {
+    id: "md-2018-arte", examen: "md-2018", parte: "Práctico de Historia del Arte", disciplina: "Historia del Arte",
+    titulo: "Una escena funeraria ante un paisaje",
+    apartados: ["Comenta la imagen atendiendo a su autor, cronología, contexto, así como sus aspectos formales, estilísticos y técnicos y su posible influencia y proyección."],
+    documentos: [
+      {
+        tipo: "Pintura", imagen: "assets/practicas/md-2018-arte-1.jpg", ancho: 792, alto: 1000,
+        alt: "Grupo de figuras con túnicas en torno a un lecho, ante una ventana abierta a un paisaje con agua",
+        solucion: "Andrea Mantegna, El tránsito de la Virgen, hacia 1462. Museo Nacional del Prado, Madrid.", credito: "Dominio público; imagen tomada del examen.",
+        enlaces: [["Ficha del Museo del Prado", "https://www.museodelprado.es/en/the-collection/art-work/the-death-of-the-virgin/6ebfe544-41dd-44ac-a217-d7ba24fc0d48"]]
+      }
+    ]
+  },
+  {
+    id: "md-2018-geografia", examen: "md-2018", parte: "Práctico de Geografía", disciplina: "Geografía",
+    titulo: "Flechas sobre el mapa de España",
+    apartados: ["Comente la siguiente imagen."],
+    documentos: [
+      {
+        tipo: "Mapa", imagen: "assets/practicas/md-2018-geografia-1.svg", ancho: 1340, alto: 985,
+        alt: "Mapa de España por comunidades autónomas con flechas de doble punta y distinto grosor entre territorios",
+        solucion: "Mapa de flujos de España peninsular. Destacan los ejes mediterráneo y del Ebro, la conexión de Madrid con Andalucía y el eje cantábrico.",
+        credito: "Redibujo vectorial propio del mapa del examen; la posición y el grosor de las flechas son aproximados. Base: Spain SVG Map, de amCharts, CC BY 4.0, modificada.",
+        comentario: ["El examen no da título, leyenda, fuente ni fecha. Por su trazado parece representar flujos de transporte interior, pero no está confirmado: conviene decirlo en el comentario y justificar la interpretación."],
+        enlaces: [["Mapa base", "https://www.amcharts.com/svg-maps/spain/"], ["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
+      }
+    ]
   }
 ];

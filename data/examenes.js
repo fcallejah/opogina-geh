@@ -391,6 +391,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/dpleon/es/personal-docente-laboral/oposiciones-pes-cuerpos-2018/oposiciones-pes-2018-geografia-historia.ficheros/1243017-0590_005_GEOGRAF%C3%8DA%20E%20HISTORIA_%20TEMAS.pdf" }
   },
   {
+    id: "md-2018",
     ccaa: "ES-MD", ano: 2018, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1DBwGjt71oL617_PUpzhwxu25pj-Ibnoq/view",
