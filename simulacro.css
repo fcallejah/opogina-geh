@@ -1,8 +1,34 @@
-/* Dado 3D (dado3d.js): simulacro de examen (simulacro.js) */
+/* Simulacro de examen (simulacro.js) y sus animaciones (animaciones.js) */
 .dice-box { display: flex; align-items: center; gap: 34px; margin-bottom: 34px; padding: 26px 34px; background: var(--base); background-image: var(--banner); color: #fff; }
 .dice-status { font-size: 15px; line-height: 1.5; }
 .dice-box .dice-status:empty { display: none; }
-.dice { --lado: 84px; flex: none; display: grid; justify-items: center; gap: 24px; width: 172px; padding: 24px 0 0; border: 0; background: none; color: #fff; perspective: 620px; cursor: pointer; }
+.dice { --lado: 84px; flex: none; display: grid; justify-items: center; gap: 12px; width: 184px; padding: 0; border: 0; background: none; color: #fff; perspective: 620px; cursor: pointer; }
+.draw-stage { position: relative; display: block; width: 176px; height: 172px; }
+.draw-device { position: absolute; inset: 0; display: block; animation: device-in .35s ease-out; }
+.draw-device > svg { display: block; width: 100%; height: 100%; }
+.is-dado { display: grid; place-items: center; padding-top: 26px; perspective: 620px; }
+@keyframes device-in { from { opacity: 0; scale: .85; } }
+.drum text { font-family: Georgia, serif; }
+.drum-ball { animation: drum-out .65s both; }
+@keyframes drum-out { 0% { transform: translateY(116px); animation-timing-function: ease-in; } 45% { transform: translateY(143px); animation-timing-function: ease-out; } 65% { transform: translateY(135px); animation-timing-function: ease-in; } 85%, 100% { transform: translateY(143px); } }
+.bag { overflow: hidden; }
+.bag-hand { transform: translateY(-14px); }
+.bag-paper { opacity: 0; }
+.bag-body { transform-origin: 88px 160px; }
+.is-picking .bag-hand { animation: bag-hand 2.5s both; }
+.is-picking .bag-paper { animation: bag-paper 2.5s both; }
+.is-picking .bag-body { animation: bag-shake 2.5s both; }
+@keyframes bag-hand {
+  0% { transform: translateY(-14px); animation-timing-function: ease-in-out; }
+  24% { transform: translateY(124px); }
+  32% { transform: translate(-7px, 129px) rotate(2deg); }
+  40% { transform: translate(8px, 122px) rotate(-3deg); }
+  48% { transform: translate(-5px, 131px) rotate(2deg); }
+  54% { transform: translateY(126px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+  78%, 100% { transform: translateY(46px) rotate(-2deg); }
+}
+@keyframes bag-paper { 0%, 50% { opacity: 0; } 51%, 100% { opacity: 1; } }
+@keyframes bag-shake { 0%, 24% { transform: none; } 30% { transform: skewX(-3deg) scaleY(.98); } 38% { transform: skewX(3deg); } 46% { transform: skewX(-2.5deg) scaleY(.985); } 54% { transform: skewX(1deg); } 62%, 100% { transform: none; } }
 .dice[aria-disabled="true"] { cursor: progress; }
 .dice-text { padding: 11px 17px; background: var(--accent); color: #18211d; font-size: 14px; font-weight: 700; }
 .dice-jump { position: relative; display: block; width: var(--lado); height: var(--lado); transform-style: preserve-3d; }
@@ -66,6 +92,13 @@
 .ball[data-bloque="Historia del Arte"] { --bola: #df7f97; }
 .ball[data-bloque="Mundo actual"] { --bola: #5b9ad6; }
 .ball b { display: grid; place-items: center; width: 37px; height: 37px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff 60%, #e4e4de); color: #15231f; font: 700 20px Georgia, serif; font-variant-numeric: lining-nums; }
+/* Con el saquito, los temas salen escritos en papeles. */
+[data-animacion="saco"] .draw-topic { position: relative; background: linear-gradient(#0000 49.4%, #0000001c 49.6%, #0000 53%), #fffaf0; color: #1d2b27; box-shadow: 0 6px 13px -3px #0008; rotate: calc((var(--orden) - 2) * .5deg); animation: paper-in .6s calc(var(--orden) * .16s) both ease-out; }
+[data-animacion="saco"] .draw-topic:hover { background-color: #fff; rotate: 0deg; }
+[data-animacion="saco"] .ball { width: 48px; height: 48px; border-radius: 0; background: none; box-shadow: none; animation: none; }
+[data-animacion="saco"] .ball b { width: auto; height: auto; background: none; color: #a33b22; font-size: 35px; }
+[data-animacion="saco"] .draw-mark:not([data-marca]) { background: #e4ded0; }
+@keyframes paper-in { from { opacity: 0; transform: translate(-60px, -30px) scaleY(.1) rotate(-14deg); } }
 .draw-name { min-width: 0; animation: draw-in .4s calc(.45s + var(--orden) * .16s) both; }
 .draw-name small { display: block; font-size: 11.5px; opacity: .85; }
 .draw-name strong { display: block; font-size: 15px; line-height: 1.3; }
@@ -76,11 +109,15 @@
 .dice-box .draw-mark svg { color: inherit; }
 @keyframes ball-drop { 0% { opacity: 0; transform: translateY(-120px) rotate(-200deg); animation-timing-function: ease-in; } 50% { opacity: 1; transform: none; animation-timing-function: ease-out; } 68% { transform: translateY(-22px) rotate(14deg); animation-timing-function: ease-in; } 84% { transform: none; animation-timing-function: ease-out; } 92% { transform: translateY(-6px); } }
 @keyframes draw-in { from { opacity: 0; transform: translateX(-10px); } }
-@media (prefers-reduced-motion: reduce) { .ball, .draw-name { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .ball, .draw-name, .draw-device, .dice-box .draw-topic { animation: none; } }
 @media (max-width: 520px) {
   .dice-box { gap: 14px; padding: 20px 16px; }
-  .dice { --lado: 66px; width: 128px; }
   .dice-text { padding-inline: 12px; }
   .dice-box { flex-direction: column; align-items: stretch; }
   .dice-box .dice { justify-self: center; align-self: center; width: auto; }
+  .draw-modes { display: grid; grid-template-columns: 1fr 1.25fr 1.1fr; gap: 6px; }
+  .draw-modes button { padding: 8px 4px; font-size: 14px; }
+  .draw-options { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; }
+  .draw-options > div { grid-column: 1 / -1; }
+  .draw-options select { width: 100%; }
 }

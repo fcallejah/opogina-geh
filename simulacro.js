@@ -6,7 +6,20 @@
   const boton = $(".dice");
   const resultado = $(".draw-result");
   const aviso = $(".dice-status");
-  const rodar = ponerDado(boton);
+  // Qué aparato saca los temas y cuál la práctica en cada animación.
+  const aparatos = { mixta: { tema: "bombo", practica: "dado" }, saco: { tema: "saco", practica: "saco" }, dado: { tema: "dado", practica: "dado" } };
+  const ponerAparato = { bombo: ponerBombo, dado: ponerDado, saco: ponerSaco };
+  const escenas = {};
+  function mostrarAparato(nombre) {
+    if (!escenas[nombre]) {
+      const hueco = document.createElement("span");
+      hueco.className = `draw-device is-${nombre}`;
+      $(".draw-stage").append(hueco);
+      escenas[nombre] = { hueco, mover: ponerAparato[nombre](hueco) };
+    }
+    for (const [otro, { hueco }] of Object.entries(escenas)) hueco.hidden = otro !== nombre;
+    return escenas[nombre].mover;
+  }
   const crear = (etiqueta, clase, texto) => {
     const elemento = document.createElement(etiqueta);
     if (clase) elemento.className = clase;
@@ -15,22 +28,32 @@
   };
   const hoja = document.querySelector("#practica-sorteada");
   const clave = "opogina-geh:simulacro";
-  let bolas = 5, modo = "ambos", recientes = [];
+  let bolas = 5, modo = "ambos", animacion = "mixta", recientes = [];
   try {
     const guardado = JSON.parse(localStorage.getItem(clave)) || {};
     if (guardado.bolas >= 1 && guardado.bolas <= 5) bolas = guardado.bolas;
     if (["tema", "ambos", "practica"].includes(guardado.modo)) modo = guardado.modo;
+    if (aparatos[guardado.animacion]) animacion = guardado.animacion;
   } catch (error) { /* Se usan los valores iniciales. */ }
-  const recordar = () => { try { localStorage.setItem(clave, JSON.stringify({ bolas, modo })); } catch (error) { /* Solo no se recuerda. */ } };
+  const recordar = () => { try { localStorage.setItem(clave, JSON.stringify({ bolas, modo, animacion })); } catch (error) { /* Solo no se recuerda. */ } };
 
+  let sacando = false;
   const pide = parte => modo === "ambos" || modo === parte;
   function pintar() {
     for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.setAttribute("aria-pressed", String(Number(opcion.dataset.bolas) === bolas));
     for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.setAttribute("aria-pressed", String(opcion.dataset.modo === modo));
     for (const opcion of caja.querySelectorAll("[data-para]")) opcion.hidden = !pide(opcion.dataset.para);
+    $("#animacion").value = animacion;
+    caja.dataset.animacion = animacion;
+    if (!sacando) {
+      mostrarAparato(aparatos[animacion][pide("tema") ? "tema" : "practica"]);
+      const nombre = { bombo: "Girar el bombo", dado: "Tirar el dado", saco: "Meter la mano" }[aparatos[animacion][pide("tema") ? "tema" : "practica"]];
+      $(".dice-text").textContent = nombre;
+    }
   }
   for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.addEventListener("click", () => { bolas = Number(opcion.dataset.bolas); recordar(); pintar(); });
   for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.addEventListener("click", () => { modo = opcion.dataset.modo; recordar(); pintar(); });
+  $("#animacion").addEventListener("change", evento => { animacion = evento.target.value; recordar(); resultado.replaceChildren(); pintar(); });
 
   function bomboTemas() {
     const todos = temas.map((_, i) => i + 1);
@@ -98,10 +121,9 @@
     "tema:elegidos": "Todavía no has elegido temas. Puedes hacerlo en «Empieza aquí».",
     "tema:repasar": "Todavía no has marcado temas para repasar.",
     "practica:repasar": "Todavía no has marcado prácticas para repasar.",
-    "practica:nuevas": "Ya has estudiado todas las prácticas. Elige otro bombo."
+    "practica:nuevas": "Ya has estudiado todas las prácticas. Elige otro grupo."
   };
 
-  let sacando = false;
   async function sortear() {
     if (sacando) return;
     const temasPosibles = pide("tema") ? bomboTemas() : [];
@@ -114,28 +136,35 @@
     sacando = true;
     boton.setAttribute("aria-disabled", "true");
     const [conTemas, conPractica, cuantas] = [pide("tema"), pide("practica"), bolas]; // Por si se cambia algo mientras rueda.
-    await rodar();
+    const { tema, practica } = aparatos[animacion];
     const partes = [];
     if (conTemas) {
       const salen = [];
       const total = Math.min(cuantas, temasPosibles.length);
       while (salen.length < total) salen.push(...temasPosibles.splice(azar(temasPosibles.length), 1));
+      await mostrarAparato(tema)(salen[0]);
       resultado.replaceChildren(...salen.map(crearBola));
       const estados = progreso.leer();
       const lleva = Object.values(estados).includes("hecho");
       partes.push(frase(`${total === 1 ? "Tema" : "Temas"}: ${salen.join(", ")}.`, lleva ? salen.filter(n => estados[n] === "hecho").length : null, total));
-      if (total < cuantas) partes.push(`En ese bombo solo hay ${total}.`);
+      if (total < cuantas) partes.push(`En ese grupo solo hay ${total}.`);
+      aviso.textContent = partes.join(" ");
     }
     if (conPractica) {
       const ficha = sacarPractica(practicasPosibles);
+      // Con el dado basta una tirada para las dos cosas; con el bombo y el saquito, primero salen los temas y luego la práctica.
+      if (!conTemas || tema !== "dado") {
+        if (conTemas && !sinMovimiento()) await esperar(700 + cuantas * 170);
+        await mostrarAparato(practica)();
+      }
       mostrarHoja(ficha);
       partes.push(`Práctica: ${ficha.titulo}. ${ficha.disciplina}, ${ficha.lugar} ${ficha.examen.ano}.`);
     }
     aviso.textContent = partes.join(" ");
-    $(".dice-text").textContent = "Tirar otra vez";
     if (conPractica && !conTemas) hoja.scrollIntoView({ block: "start", behavior: sinMovimiento() ? "auto" : "smooth" });
     boton.removeAttribute("aria-disabled");
     sacando = false;
+    $(".dice-text").textContent = "Sortear otra vez";
   }
   boton.addEventListener("click", sortear);
 

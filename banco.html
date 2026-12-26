@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="almacen.css">
   <link rel="stylesheet" href="banco.css">
-  <link rel="stylesheet" href="dado.css">
+  <link rel="stylesheet" href="simulacro.css">
   <script src="apariencia.js"></script>
   <script src="data/territorios.js" defer></script>
   <script src="data/examenes.js" defer></script>
@@ -16,7 +16,7 @@
   <script src="data/pautas.js" defer></script>
   <script src="progreso.js" defer></script>
   <script src="banco.js" defer></script>
-  <script src="dado3d.js" defer></script>
+  <script src="animaciones.js" defer></script>
   <script src="data/temas.js" defer></script>
   <script src="simulacro.js" defer></script>
 </head>
@@ -42,18 +42,21 @@
     </section>
     <div class="storage-content">
       <section class="dice-box" id="simulacro" aria-label="Sorteo">
-        <button type="button" class="dice"><span class="dice-text">Tirar el dado</span></button>
+        <button type="button" class="dice"><span class="draw-stage" aria-hidden="true"></span><span class="dice-text">Tirar el dado</span></button>
         <div>
           <div class="draw-modes" role="group" aria-label="Qué quieres sortear"><button type="button" data-modo="tema">Solo tema</button><button type="button" data-modo="ambos">Tema y práctica</button><button type="button" data-modo="practica">Solo práctica</button></div>
           <div class="draw-options">
             <div role="group" aria-label="Número de bolas" data-para="tema"><span aria-hidden="true">Bolas</span>
               <div class="draw-balls"><button type="button" data-bolas="1">1</button><button type="button" data-bolas="2">2</button><button type="button" data-bolas="3">3</button><button type="button" data-bolas="4">4</button><button type="button" data-bolas="5">5</button></div>
             </div>
-            <label data-para="tema">Temas en el bombo
+            <label data-para="tema">Temas que entran
               <select id="bombo"><option value="todos">Los 72 temas</option><option value="elegidos">Solo los que he elegido</option><option value="repasar">Solo los de repasar</option></select>
             </label>
-            <label data-para="practica">Prácticas en el bombo
+            <label data-para="practica">Prácticas que entran
               <select id="bombo-practicas"><option value="todas">Todas</option><option value="Geografía">Solo Geografía</option><option value="Historia">Solo Historia</option><option value="Historia del Arte">Solo Historia del Arte</option><option value="nuevas">Solo las no estudiadas</option><option value="repasar">Solo las de repasar</option></select>
+            </label>
+            <label>Animación
+              <select id="animacion"><option value="mixta">Bombo y dado</option><option value="saco">Saquito con papeles</option><option value="dado">Solo dado</option></select>
             </label>
           </div>
           <p class="dice-status" role="status"></p>
