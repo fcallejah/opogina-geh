@@ -1,0 +1,94 @@
+# Audiolibro de un tema: VOZ=ruta/kokoro-multi-lang-v1_0 python3 herramientas/audiolibro.py 1
+# Crea assets/audio/tema-1.mp3 y tema-1.json. Necesita ffmpeg, sherpa-onnx 1.12.40, numpy, scipy y soundfile.
+# Modelo: https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+import re,html,json,sys,os,subprocess,numpy as np,soundfile as sf
+from html.parser import HTMLParser
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','')
+NOMBRES={ # grafía aproximada para que la voz española pronuncie los nombres extranjeros
+'Harvey':'Járvi','Yi-Fu Tuan':'Yi Fu Tuán','Tuan':'Tuán','Alexander von Humboldt':'Alexánder fon Júmbolt','Humboldt':'Júmbolt','Ritter':'Ríter','Friedrich Ratzel':'Frídrich Rátsel','Ratzel':'Rátsel','Paul Vidal de la Blache':'Pol Vidal de la Blash','Blache':'Blash','Lucien Febvre':'Lusién Fébr','Élisée Reclus':'Elisé Reclú','Kropotkin':'Cropótkin','Richard Hartshorne':'Ríchard Jártsjorn','Hartshorne':'Jártsjorn','Fred K. Schaefer':'Fred Shéfer','Schaefer':'Shéfer','Walter Christaller':'Válter Crístaler','Christaller':'Crístaler','Kevin Lynch':'Kévin Linch','Doreen Massey':'Dorín Mási','Massey':'Mási','Yves Lacoste':'Iv Lacóst','Neil Smith':'Nil Smiz','Goodchild':'Gúdchaild','J. B. Harley':'Jota Be Járli','al-Idrisi':'al Idrísi','Ibn Battuta':'Ibn Batúta','big data':'big déita','Maria Dolors García-Ramon':'María Dolors García Ramón','García-Ramon':'García Ramón','Milton':'Mílton','touroperadores':'turoperadores','SIG':'sig','ESO':'eso'}
+def romano(m):
+    v=dict(I=1,V=5,X=10,L=50,C=100); n=0; s=m.group(1)
+    for a,b in zip(s,s[1:]+' '): n+=-v[a] if b!=' ' and v[b]>v[a] else v[a]
+    return str(n)
+def hablar(t):
+    t=re.sub(r'\s+',' ',t).strip()
+    t=re.sub(r' \((\d{4})(?: \[(\d{4})\])?\)',lambda m:f', {m[2] or m[1]},',t)       # Harvey (1969) -> Harvey, 1969,
+    t=re.sub(r' \([^()]*\b\d{4}\b[^()]*\)','',t)                                      # (Capel, 1981; Santos, 2000) no se lee
+    t=re.sub(r'\b(\d+)/(\d{4})\b',r'\1 de \2',t)
+    t=re.sub(r'\b([IVXLC]{2,})\b',romano,t)
+    t=re.sub(r'^(\d)\.(\d)\. ',r'\1 punto \2. ',t)
+    for a,b in sorted(NOMBRES.items(),key=lambda x:-len(x[0])): t=re.sub(rf'(?<!\w){re.escape(a)}(?!\w)',b,t)
+    t=t.replace('Júmbolt/Ríter','Júmbolt y Ríter').replace('«','').replace('»','')
+    t=re.sub(r' ?[—–] ?',', ',t); t=re.sub(r' ?[()]',', ',t)
+    t=re.sub(r',\s*([,.;:?!])',r'\1',t); t=re.sub(r'([;:.])\s*,',r'\1',t); t=re.sub(r'\s+',' ',t).strip(' ,')
+    return t if t[-1] in '.?!:;' else t+'.'
+FILTRO='asetrate=19381,aresample=48000:resampler=soxr,atempo=1.2383,highpass=f=50,equalizer=f=115:t=q:w=0.9:g=4,equalizer=f=430:t=q:w=1.1:g=-3,equalizer=f=980:t=q:w=1.3:g=-3.5,equalizer=f=2900:t=q:w=0.9:g=4,equalizer=f=6200:t=q:w=0.9:g=4,treble=f=9000:g=2,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160,loudnorm=I=-16.5:TP=-1.5'
+class Lee(HTMLParser):
+    def __init__(s): super().__init__(); s.b=[]; s.p=None; s.fin=False; s.art=False; s.cap=None; s.sec=None; s.caps=[]
+    def handle_starttag(s,t,a):
+        a=dict(a)
+        if t=='article': s.art=True
+        if t=='section':
+            s.sec=a.get('id'); s.fin=s.fin or s.sec=='fuentes'
+        if not s.art or s.fin: return
+        if t in('h2','h3','p','li') and s.p is None and 'topic-notice' not in (a.get('class') or ''): s.p=(t,[])
+        if t=='table': s.p=('table',[]); s.celda=None
+        if s.p and s.p[0]=='table' and t in('caption','th','td','tr'): s.p[1].append([t,''])
+    def handle_endtag(s,t):
+        if s.p and t==s.p[0]: s.b.append((t,s.p[1] if t=='table' else ''.join(s.p[1]),s.sec)); s.p=None
+    def handle_data(s,d):
+        if not s.p: return
+        if s.p[0]=='table':
+            if s.p[1] and s.p[1][-1][0]!='tr': s.p[1][-1][1]+=d.strip('\n')
+        else: s.p[1].append(d)
+def tabla(c):
+    cab=[x for t,x in c if t=='th']; tit=next(x for t,x in c if t=='caption'); f=[]; celdas=[x for t,x in c if t=='td']; n=len(cab)
+    for i in range(0,len(celdas),n): f.append(f'{cab[0]}: {celdas[i]}. '+' '.join(f'{cab[j]}: {celdas[i+j]}'+('' if celdas[i+j][-1] in '?!' else '.') for j in range(1,n)))
+    return [f'Tabla. {tit}.']+f
+def frases(t,mx=230):
+    s=[]
+    for x in re.split(r'(?<=[.?!;:]) (?=[A-ZÁÉÍÓÚÑ¿¡a-zé])',t):
+        if s and len(s[-1])+len(x)<90: s[-1]+=' '+x
+        else: s.append(x)
+    return s
+def tts():
+    import sherpa_onnx as s; d=os.environ.get('VOZ','kokoro-multi-lang-v1_0')  # Kokoro 82M (Apache 2.0), voz española em_alex
+    return s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(kokoro=s.OfflineTtsKokoroModelConfig(model=d+'/model.onnx',voices=d+'/voices.bin',tokens=d+'/tokens.txt',data_dir=d+'/espeak-ng-data',lang='es'),num_threads=2)))
+def recorta(x,sr):
+    e=np.abs(x)>.008; i=np.flatnonzero(e)
+    return x if not len(i) else x[max(0,i[0]-int(.02*sr)):i[-1]+int(.06*sr)]
+def ronca(x,sr,rng=np.random.default_rng(3)):
+    # Ronquera leve: pequeñas irregularidades de intensidad y algo de aire, solo donde hay voz.
+    from scipy.signal import butter,sosfilt
+    n=len(x); mod=sosfilt(butter(2,[28,62],'band',fs=sr,output='sos'),rng.normal(size=n)); mod/=mod.std()
+    env=np.sqrt(np.maximum(sosfilt(butter(2,18,fs=sr,output='sos'),x**2),0))
+    aire=sosfilt(butter(2,[1200,4200],'band',fs=sr,output='sos'),rng.normal(size=n)); aire/=aire.std()
+    y=x*(1+.065*np.clip(mod,-2.2,2.2))+aire*env*.018
+    return np.tanh(y*1.7)/1.7
+def principal(n):
+    pag=open(R+f'apuntes/tema-{n}.html',encoding='utf8').read(); l=Lee(); l.feed(pag); v=tts(); sr=24000
+    tit=html.unescape(re.sub('<[^>]+>','',re.search(r'<h1>(.*?)</h1>',pag,re.S)[1]))
+    sil=lambda s:np.zeros(int(s*sr)); out=[sil(.6)]; pos=len(out[0]); marcas=[]; textos=[]
+    def di(t,vel=.91):
+        nonlocal pos
+        for f in frases(t):
+            a=np.array(v.generate(f,sid=29,speed=vel).samples); a=recorta(a,sr); p=sil(.52 if f[-1] in '.?!' else .30); out.extend((a,p)); pos+=len(a)+len(p)
+    def calla(s):
+        nonlocal pos
+        x=sil(s); out.append(x); pos+=len(x)
+    di(f'Opógina. Tema {n}. {hablar(tit)}',.87); di('Audiolibro con voz sintética.'); calla(.9)
+    for i,(t,x,s) in enumerate(l.b):
+        if t in('h2','h3'): calla(1.0 if t=='h2' else .6)
+        marcas.append(pos); trozos=[re.sub(r'\s+([.:])',r'\1',hablar(y)) for y in tabla(x)] if t=='table' else [hablar(x)]
+        textos.append(' '.join(trozos))
+        for y in trozos: di(y,.87 if t[0]=='h' else .91)
+        calla(.55 if t[0]=='h' else .35)
+    di('Fin del tema. La bibliografía está en la versión escrita.')
+    x=ronca(np.concatenate(out),sr); os.makedirs(R+'assets/audio',exist_ok=True); sf.write('t.wav',x,sr)
+    F=FILTRO; mp=R+f'assets/audio/tema-{n}.mp3'
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i','t.wav','-af',F+',afade=t=in:d=0.1','-ar','32000','-ac','1','-c:a','libmp3lame','-b:a','56k','-metadata',f'title=Tema {n}. {tit}','-metadata','artist=OPÓgina GEH (voz sintética)','-metadata','album=Audiolibros de Geografía e Historia',mp],check=True)
+    d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',mp])); k=d/len(x)
+    caps=[[round(m*k,2),re.sub(r'\s+',' ',b[1]).strip()] for m,b in zip(marcas,l.b) if b[0]=='h2']
+    json.dump(dict(duracion=round(d,1),capitulos=caps,bloques=[round(m*k,2) for m in marcas]),open(R+f'assets/audio/tema-{n}.json','w'),ensure_ascii=False)
+    json.dump(textos,open('textos.json','w'),ensure_ascii=False); print('minutos',round(d/60,1),'MB',round(os.path.getsize(mp)/1e6,1),'bloques',len(marcas))
+if __name__=='__main__': principal(int(sys.argv[1]))

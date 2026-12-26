@@ -18,6 +18,28 @@
 .topic-progress button { padding: 12px 16px; border: 1px solid var(--green); background: transparent; color: var(--green); font-weight: 700; font-size: 13px; cursor: pointer; }
 .topic-progress button[aria-pressed="true"] { background: var(--green); color: var(--on-green); }
 .topic-progress a { color: var(--green); font-weight: 700; }
+/* Audiolibro (audiolibro.js) */
+.audio-start { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+.audio-start button { display: inline-flex; align-items: center; gap: 9px; padding: 11px 17px 11px 13px; border: 0; background: var(--accent); color: #18211d; font-size: 13px; font-weight: 700; box-shadow: inset 0 0 0 1px #152e2e42; cursor: pointer; }
+.audio-start svg { width: 20px; }
+.audio-hint { color: var(--muted); font-size: 12px; }
+.audio-bar { position: fixed; z-index: 5; inset: auto 0 0; padding: 0 max(16px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); background: var(--base); color: #fff; box-shadow: 0 -6px 24px #0004; }
+.audio-bar[hidden] { display: none; }
+.audio-progress { display: block; width: 100%; height: 26px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.audio-row { display: flex; align-items: center; gap: 8px; max-width: 1150px; margin: auto; }
+.audio-row :is(button, select) { min-height: 44px; border: 1px solid #ffffff55; background: transparent; color: #fff; font-size: 14px; font-weight: 700; cursor: pointer; }
+.audio-row button { flex: none; min-width: 44px; padding: 0 8px; }
+.audio-row option { background: var(--surface); color: var(--ink); }
+.audio-row .audio-play { display: grid; place-items: center; width: 54px; border: 0; background: var(--accent); color: #18211d; }
+.audio-play svg { width: 25px; }
+.audio-time { margin: 0 6px; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.audio-chapter { flex: 1; min-width: 0; padding: 0 8px; text-overflow: ellipsis; }
+.audio-speed { padding: 0 6px; }
+.audio-row .audio-close { border: 0; font-size: 25px; font-weight: 400; }
+.audio-error { max-width: 1150px; margin: 6px auto 0; font-size: 13px; }
+.audio-error:empty { display: none; }
+.has-audio { padding-bottom: 96px; }
+.topic-content .is-reading { background: color-mix(in srgb, var(--accent) 26%, transparent); box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent) 26%, transparent); }
 .topic-hero-inner::after { content: ""; display: block; clear: both; }
 .topic-status { margin: 24px 0 0; color: var(--muted); font-size: 12px; }
 .topic-download { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
@@ -62,6 +84,11 @@
 .topic-content .law-note, .law-changes { color: var(--muted); font-size: 12.5px; }
 .law-inline { background: var(--notice-bg); color: var(--notice-ink); }
 @media (max-width: 760px) {
+  .audio-row { flex-wrap: wrap; }
+  .audio-time { flex: 1; text-align: right; }
+  .audio-chapter { order: 1; flex: 1 1 60%; }
+  .audio-speed { order: 2; }
+  .has-audio { padding-bottom: 150px; }
   .topic-cover, .cover-open { width: 104px; margin: 0 0 14px 18px; }
   .topic-layout { grid-template-columns: 1fr; gap: 25px; padding-top: 30px; }
   .topic-index { position: static; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 20px; }
@@ -72,7 +99,7 @@
 @media print {
   @page { margin: 18mm; }
   body { background: white; color: black; }
-  .topbar, .back-link, .topic-download, .topic-progress, .cover-open span, .cover-viewer, .topic-index, .topic-back, .site-footer { display: none; }
+  .audio-start, .audio-bar, .topbar, .back-link, .topic-download, .topic-progress, .cover-open span, .cover-viewer, .topic-index, .topic-back, .site-footer { display: none; }
   .topic-hero { background: none; }
   .topic-hero-inner { padding: 0; }
   .topic-hero .back-link { display: none; }

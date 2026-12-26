@@ -65,7 +65,11 @@ En el equipo anfitrión, abre `http://localhost:8000`. En otro equipo conectado 
 
 ## Recorrido y programación
 
-Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). El número va en grande, con la misma altura que el título. La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
+Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). El número va en grande, y mide lo mismo en todas. La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
+
+### Audiolibros
+
+`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio` (de momento, ninguno: falta elegir la voz). Cada uno necesita `assets/audio/tema-N.mp3` y `assets/audio/tema-N.json`, con los capítulos y el segundo en que empieza cada párrafo. Los genera `herramientas/audiolibro.py`. La voz es sintética y no imita a ninguna persona: modelo Kokoro 82M (licencia Apache 2.0), con tono y ecualización propios. Si se cambia el texto de un tema con audio, hay que volver a generarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de párrafos.
 
 `linterna.js` anima el titular del inicio: una linterna deja «opaco» en sombra e ilumina «transparente». Dura cinco segundos, se repite al pulsar la linterna y no se mueve si el sistema pide menos animaciones.
 
