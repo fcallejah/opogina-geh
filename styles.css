@@ -112,14 +112,14 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .hero-description { max-width: 470px; margin: 24px 0 28px; color: var(--muted); line-height: 1.75; font-size: 15px; }
 .primary-button { display: inline-flex; gap: 35px; align-items: center; justify-content: space-between; background: var(--green); color: var(--on-green); padding: 17px 20px; text-decoration: none; font-size: 13px; font-weight: 650; }
 .hero-art { position: relative; overflow: hidden; background-color: var(--base); background-image: var(--cover); }
-/* Estantería: tres baldas con las portadas de los 72 temas. */
-.bookcase { display: flex; flex-direction: column; justify-content: center; gap: 14px; min-width: 0; padding: 22px 0 22px 26px; }
+/* Estantería: cuatro baldas con las portadas de los 72 temas. */
+.bookcase { display: flex; flex-direction: column; justify-content: center; gap: 11px; min-width: 0; padding: 18px 0 20px 26px; }
 .shelf { min-width: 0; }
-.shelf p { margin: 0 0 7px; color: #f4f6ef; font-size: 11.5px; font-weight: 700; letter-spacing: .03em; }
-.shelf-books { display: flex; align-items: flex-end; gap: 9px; overflow-x: auto; padding: 8px 26px 9px 4px; border-bottom: 9px solid #a9794a; box-shadow: 0 9px 14px -6px #0008; scrollbar-width: thin; scrollbar-color: #ffffff80 transparent; }
+.shelf p { margin: 0 0 4px; color: #f4f6ef; font-size: 11.5px; font-weight: 700; letter-spacing: .03em; }
+.shelf-books { display: flex; align-items: flex-end; gap: 9px; overflow-x: auto; padding: 7px 26px 7px 4px; border-bottom: 8px solid #a9794a; box-shadow: 0 9px 14px -6px #0008; scrollbar-width: thin; scrollbar-color: #ffffff80 transparent; }
 .shelf-books a { flex: none; border-radius: 2px; box-shadow: 0 5px 11px #0007, inset 3px 0 0 #ffffff30; transition: transform .16s; }
 .shelf-books a:hover { transform: translateY(-6px); }
-.shelf-books img { display: block; width: 82px; height: auto; border-radius: 2px; }
+.shelf-books img { display: block; width: 72px; height: auto; border-radius: 2px; }
 @media (prefers-reduced-motion: reduce) { .shelf-books a { transition: none; } }
 .credits-scroll { overflow-x: auto; }
 .principles { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1200px; margin: auto; padding: 32px 24px; }

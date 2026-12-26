@@ -1,7 +1,10 @@
 // Una ficha por práctica: los documentos que cayeron juntos van en la misma ficha.
 const practicas = [
   {
-    id: "cl-2026-t12-historia", examen: "cl-2026-t12", parte: "Ejercicio 1 de 3", disciplina: "Historia",
+    id: "cl-2026-t12-historia",
+    examen: "cl-2026-t12",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
     titulo: "Los republicanos españoles de Mauthausen",
     apartados: [
       "A. Clasifique el documento 1 (texto) y el documento 2 atendiendo a su naturaleza, autoría, tema y contexto histórico.",
@@ -10,21 +13,58 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Texto", texto: "Fragmento sobre los 6.000 «españoles rojos» de Mauthausen.",
+        tipo: "Texto",
+        texto: "Fragmento sobre los 6.000 «españoles rojos» de Mauthausen.",
         lectura: [
           "Preguntad en Mauthausen, junto al Danubio: allí hay un gran campo de concentración. Hay 6.000 españoles rojos, esos revolucionarios españoles que se levantaron contra el fascista, Franco, y lucharon contra España por una España soviética. Ese era su eslogan. Eran dirigidos por generales de la Rusia soviética, oficiales de la Rusia soviética y lucharon con armas de la Rusia soviética. Y cuando España quedó derrotada y Franco venció, se exiliaron a Francia, y cuando ocupamos Francia el año pasado, el señor Pétain nos dio a esos 6.000 españoles rojos y declaró: “No los necesito, no los quiero”. Ofrecimos estos 6.000 españoles al jefe del estado Franco, el caudillo español. Rehusó y declaró que nunca admitiría a esos españoles rojos que lucharon por una España soviética. Entonces ofrecimos los 6.000 españoles rojos a Stalin y a la Rusia soviética, porque son luchadores por una revolución mundial, y el señor Stalin con su Komintern no los aceptó. Ahora están establecidos en Mauthausen estos 6.000 combatientes rojos, trabajadores –trabajadores de fábrica–; allí están para siempre. Al final no podemos iniciar una colonia española. No podemos asentarlos en ninguna parte. ¿Qué se supone que debemos hacer?"
         ],
         solucion: "Discurso de August Eigruber, gobernador nazi de Oberdonau, junio de 1941.",
         enlaces: [["Deportados.es", "https://deportados.es/culpables-stalin"]]
       },
-      { tipo: "Documento de archivo", texto: "Tabla con los distintivos de los prisioneros de los campos nazis (perspectives.ushmm.org)." },
-      { tipo: "Fotografía", texto: "Refugiados ante un «Bureau d’accueil» francés (Arxiu Nacional de Catalunya)." },
-      { tipo: "Prensa", texto: "Noticia del homenaje a los españoles de Mauthausen en el 80.º aniversario de la liberación del campo (RTVE.es)." },
-      { tipo: "Fotografía", texto: "Placa metálica incrustada en una acera.", solucion: "Stolperstein o «piedra de tropiezo», en memoria de una víctima del nazismo." }
+      {
+        tipo: "Documento de archivo",
+        imagen: "assets/practicas/cl-2026-t12-historia-2.jpg",
+        ancho: 693,
+        alto: 976,
+        alt: "Tabla de triángulos de colores con los distintivos de los prisioneros",
+        pie: "Tabla con los distintivos de los prisioneros de los campos nazis (perspectives.ushmm.org).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cl-2026-t12-historia-3.jpg",
+        ancho: 940,
+        alto: 631,
+        alt: "Multitud de refugiados con equipaje ante una oficina francesa de acogida",
+        pie: "Refugiados ante un «Bureau d’accueil» francés (Arxiu Nacional de Catalunya).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Prensa",
+        imagen: "assets/practicas/cl-2026-t12-historia-4.jpg",
+        ancho: 956,
+        alto: 799,
+        alt: "Captura de una noticia de RTVE sobre el homenaje en Mauthausen",
+        pie: "Noticia del homenaje a los españoles de Mauthausen en el 80.º aniversario de la liberación del campo (RTVE.es).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cl-2026-t12-historia-5.jpg",
+        ancho: 607,
+        alto: 1281,
+        alt: "Placa de latón incrustada en el pavimento de una calle",
+        pie: "Placa metálica incrustada en una acera.",
+        solucion: "Stolperstein o «piedra de tropiezo», en memoria de una víctima del nazismo.",
+        credito: "Imagen tomada del examen."
+      }
     ]
   },
   {
-    id: "cl-2026-t12-geografia", examen: "cl-2026-t12", parte: "Ejercicio 2 de 3", disciplina: "Geografía",
+    id: "cl-2026-t12-geografia",
+    examen: "cl-2026-t12",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
     titulo: "Envejecimiento, despoblación e incendios forestales",
     apartados: [
       "A. Identifique, clasifique y contextualice críticamente el documento 1, atendiendo a su naturaleza, temática y escala de análisis.",
@@ -32,15 +72,58 @@ const practicas = [
       "C. Elabore un comentario integrado, a partir de todos los documentos (1 a 5), sobre la problemática territorial planteada. Proponga medidas concretas y fundamentadas que contribuyan a la mitigación de la problemática."
     ],
     documentos: [
-      { tipo: "Mapa", texto: "Índice de envejecimiento por provincias en 1975 y 2025 (INE)." },
-      { tipo: "Gráfico", texto: "Pirámide de población de la provincia de Zamora en 2025, comparada con la nacional (INE)." },
-      { tipo: "Mapa", texto: "Localización de los grandes incendios forestales en España en 2025 (MITECO)." },
-      { tipo: "Fotografía", texto: "Incendio de Puercas, en Zamora (ICAL)." },
-      { tipo: "Fotografía", texto: "Manifestación con el lema «Zamora: aquí no queda nadie más. Somos los que quedamos» (Zamora10)." }
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-t12-geografia-1.jpg",
+        ancho: 1300,
+        alto: 442,
+        alt: "Dos mapas provinciales de España con el índice de envejecimiento en 1975 y 2025",
+        pie: "Índice de envejecimiento por provincias en 1975 y 2025 (INE).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cl-2026-t12-geografia-2.jpg",
+        ancho: 1230,
+        alto: 672,
+        alt: "Pirámide de población de Zamora con la silueta nacional superpuesta",
+        pie: "Pirámide de población de la provincia de Zamora en 2025, comparada con la nacional (INE).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-t12-geografia-3.jpg",
+        ancho: 918,
+        alto: 630,
+        alt: "Mapa de España con los grandes incendios forestales de 2025, concentrados en el noroeste",
+        pie: "Localización de los grandes incendios forestales en España en 2025 (MITECO).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cl-2026-t12-geografia-4.jpg",
+        ancho: 912,
+        alto: 639,
+        alt: "Llamas altas sobre el matorral y una persona del operativo",
+        pie: "Incendio de Puercas, en Zamora (ICAL).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cl-2026-t12-geografia-5.jpg",
+        ancho: 854,
+        alto: 646,
+        alt: "Cabecera de una manifestación con una pancarta sobre Zamora",
+        pie: "Manifestación con el lema «Zamora: aquí no queda nadie más. Somos los que quedamos» (Zamora10).",
+        credito: "Imagen tomada del examen."
+      }
     ]
   },
   {
-    id: "cl-2026-t12-arte", examen: "cl-2026-t12", parte: "Ejercicio 3 de 3", disciplina: "Historia del Arte",
+    id: "cl-2026-t12-arte",
+    examen: "cl-2026-t12",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
     titulo: "Tres obras con calaveras",
     apartados: [
       "A. Identifique y catalogue las tres obras indicando autor, cronología, estilo artístico y contexto histórico.",
@@ -49,27 +132,42 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-t12-arte-1.jpg", ancho: 754, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-t12-arte-1.jpg",
+        ancho: 754,
+        alto: 1000,
         alt: "Esqueleto de medio cuerpo con un cigarrillo encendido entre los dientes",
-        solucion: "Vincent van Gogh, Calavera con un cigarrillo encendido, 1885-1886. Museo Van Gogh, Ámsterdam.", credito: "Dominio público.",
+        solucion: "Vincent van Gogh, Calavera con un cigarrillo encendido, 1885-1886. Museo Van Gogh, Ámsterdam.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Head_of_a_skeleton_with_a_burning_cigarette_-_Google_Art_Project.jpg"]]
       },
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-t12-arte-2.jpg", ancho: 1000, alto: 799,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-t12-arte-2.jpg",
+        ancho: 1000,
+        alto: 799,
         alt: "Varias calaveras amontonadas",
-        solucion: "Paul Cézanne, Pirámide de calaveras, hacia 1901. Colección particular.", credito: "Dominio público.",
+        solucion: "Paul Cézanne, Pirámide de calaveras, hacia 1901. Colección particular.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_Pyramid_of_Skulls,_c._1901.jpg"]]
       },
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-t12-arte-3.jpg", ancho: 988, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-t12-arte-3.jpg",
+        ancho: 988,
+        alto: 1000,
         alt: "Esqueleto que apaga una vela sobre un montón de libros, ropajes y objetos de poder",
-        solucion: "Juan de Valdés Leal, In ictu oculi, 1670-1672. Hospital de la Caridad, Sevilla.", credito: "Dominio público.",
+        solucion: "Juan de Valdés Leal, In ictu oculi, 1670-1672. Hospital de la Caridad, Sevilla.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Valdes_Leal_-_In_Ictu_Oculi.jpg"]]
       }
     ]
   },
   {
-    id: "cl-2026-fm-historia", examen: "cl-2026-fm", parte: "Ejercicio 1 de 3", disciplina: "Historia",
+    id: "cl-2026-fm-historia",
+    examen: "cl-2026-fm",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
     titulo: "El debate sobre la conquista de América",
     apartados: [
       "A. Clasifique el texto 1 indicando su naturaleza, tema, autor y contexto histórico.",
@@ -78,7 +176,9 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Texto 1", tipo: "Texto", texto: "Fragmento de un sermón sobre el trato a los indios.",
+        nombre: "Texto 1",
+        tipo: "Texto",
+        texto: "Fragmento de un sermón sobre el trato a los indios.",
         lectura: [
           "Llegado el domingo y la hora de predicar, subió en el púlpito el susodicho padre fray Antón Montesino y tomó por tema y fundamento de su sermón, que ya llevaba escripto y firmado de los demás: Ego vox clamantis in deserto. Hecha su introducción y dicho algo de lo que tocaba a la materia del tiempo del Adviento, comenzó a encarecer la esterilidad del desierto de las consciencias de los españoles desta isla y la ceguedad en que vivían; con cuánto peligro andaban de su condenación no advirtiendo los pecados gravísimos en que con tanta insensibilidad estaban continuamente zambullidos y en ellos morían. Luego torna sobre su tema, diciendo así: Para os los dar a cognoscer me he sobido aquí, yo que soy voz de Cristo en el desierto desta isla; y, por tanto, conviene que con atención, no cualquiera sino con todo vuestro corazón y con todos vuestros sentidos, la oigáis; la cual os será la más nueva que nunca oísteis, la más áspera y dura y más espantable y peligrosa que jamás no pensasteis oír. […]",
           "Esta voz (dixo él) os dice que todos estáis en pecado mortal y en él vivís y morís por la crueldad y tiranía que usáis con estas inocentes gentes. Decid, ¿con qué derecho y con qué justicia tenéis en tan cruel y horrible servidumbre aquestos indios? ¿Con qué auctoridad habéis hecho tan detestables guerras a estas gentes que estaban en sus tierras mansas y pacíficas, donde tan infinitas dellas, con muerte y estragos nunca oídos habéis consumido? ¿Cómo los tenéis tan opresos y fatigados, sin dalles de comer ni curallos en sus enfermedades en que, de los excesivos trabajos que les dais, incurren y se os mueren y, por mejor decir, los matáis por sacar y adquirir oro cada día? ¿Y qué cuidado tenéis de quien los doctrine y cognozcan a su Dios y criador, sean baptizados, oigan misa, guarden las fiestas y domingos? ¿Éstos, no son hombres? ¿No tienen ánimas racionales? ¿No sois obligados a amallos como a vosotros mismos? ¿Esto no entendéis? ¿Esto no sentís? ¿Cómo estáis en tanta profundidad de sueño tan letárgico dormidos? Tened por cierto, que en el estado que estáis no os podéis más salvar que los moros o turcos que carecen y no quieren la fe de Jesucristo.",
@@ -86,13 +186,30 @@ const practicas = [
         ],
         solucion: "Sermón de fray Antón Montesino en La Española (1511), recogido por Bartolomé de las Casas en la Historia de las Indias."
       },
-      { nombre: "Imagen 1", tipo: "Grabado", texto: "Un hombre atado a un poste en llamas, rodeado de soldados." },
       {
-        nombre: "Imagen 2", tipo: "Ilustración", texto: "Enfermos tendidos en esteras.",
-        solucion: "Enfermos de viruela en el Códice Florentino, libro XII (siglo XVI)."
+        nombre: "Imagen 1",
+        tipo: "Grabado",
+        imagen: "assets/practicas/cl-2026-fm-historia-2.jpg",
+        ancho: 681,
+        alto: 562,
+        alt: "Hombre atado a un poste en llamas, rodeado de soldados y un fraile",
+        credito: "Imagen tomada del examen."
       },
       {
-        nombre: "Texto 2", tipo: "Texto", texto: "Fragmento que defiende la guerra de conquista.",
+        nombre: "Imagen 2",
+        tipo: "Ilustración",
+        imagen: "assets/practicas/cl-2026-fm-historia-3.jpg",
+        ancho: 832,
+        alto: 555,
+        alt: "Viñetas de enfermos tendidos con el cuerpo cubierto de pústulas",
+        pie: "Enfermos tendidos en esteras.",
+        solucion: "Enfermos de viruela en el Códice Florentino, libro XII (siglo XVI).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Texto 2",
+        tipo: "Texto",
+        texto: "Fragmento que defiende la guerra de conquista.",
         lectura: [
           "Con perfecto derecho los españoles imperan sobre estos bárbaros del Nuevo Mundo e islas adyacentes, los cuales en prudencia, ingenio, virtud y humanidad son tan inferiores a los españoles como niños a los adultos y las mujeres a los varones, habiendo entre ellos tanta diferencia como la que va de gentes fieras y crueles a gentes clementísimas.",
           "¿Qué cosa pudo suceder a estos bárbaros más conveniente ni más saludable que el quedar sometidos al imperio de aquellos cuya prudencia, virtud y religión los han de convertir de bárbaros, tales que apenas merecían el nombre de seres humanos, en hombres civilizados en cuanto pueden serlo.",
@@ -104,7 +221,10 @@ const practicas = [
     ]
   },
   {
-    id: "cl-2026-fm-geografia", examen: "cl-2026-fm", parte: "Ejercicio 2 de 3", disciplina: "Geografía",
+    id: "cl-2026-fm-geografia",
+    examen: "cl-2026-fm",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
     titulo: "Gota fría, inundaciones y ocupación del territorio",
     apartados: [
       "A. Identifique, clasifique y contextualice críticamente los documentos 1 y 3 atendiendo a su naturaleza temática y escala de análisis.",
@@ -112,14 +232,49 @@ const practicas = [
       "C. Elabore un comentario integrado, a partir de todos los documentos (1 a 4) sobre la problemática territorial planteada. Proponga medidas concretas y fundamentadas que contribuyan a la mitigación de la problemática."
     ],
     documentos: [
-      { tipo: "Mapa", texto: "Situación atmosférica en superficie el 11 de septiembre de 2019 (Atlas Nacional de España)." },
-      { tipo: "Mapa", texto: "Situación atmosférica en altura, a 500 hPa, el 11 de septiembre de 2019 (Atlas Nacional de España)." },
-      { tipo: "Mapa", texto: "Zonas inundables con alta probabilidad de origen fluvial, T = 10 años (MITECO)." },
-      { tipo: "Imagen de satélite", texto: "Una misma zona urbana en dos momentos (Maxar)." }
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-fm-geografia-1.jpg",
+        ancho: 960,
+        alto: 710,
+        alt: "Mapa de isobaras con un anticiclón en el Atlántico",
+        pie: "Situación atmosférica en superficie el 11 de septiembre de 2019 (Atlas Nacional de España).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-fm-geografia-2.jpg",
+        ancho: 918,
+        alto: 680,
+        alt: "Mapa de altura con una bolsa de aire frío sobre el sureste peninsular",
+        pie: "Situación atmosférica en altura, a 500 hPa, el 11 de septiembre de 2019 (Atlas Nacional de España).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-fm-geografia-3.jpg",
+        ancho: 935,
+        alto: 897,
+        alt: "Mapa con las zonas inundables en rojo junto a la costa valenciana",
+        pie: "Zonas inundables con alta probabilidad de origen fluvial, T = 10 años (MITECO).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Imagen de satélite",
+        imagen: "assets/practicas/cl-2026-fm-geografia-4.jpg",
+        ancho: 767,
+        alto: 1031,
+        alt: "Dos vistas aéreas de la misma zona urbana, antes y después de una inundación",
+        pie: "Una misma zona urbana en dos momentos (Maxar).",
+        credito: "Imagen tomada del examen."
+      }
     ]
   },
   {
-    id: "cl-2026-fm-arte", examen: "cl-2026-fm", parte: "Ejercicio 3 de 3", disciplina: "Historia del Arte",
+    id: "cl-2026-fm-arte",
+    examen: "cl-2026-fm",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
     titulo: "Tres versiones de un mismo tema bíblico",
     apartados: [
       "A. Identifique y catalogue las obras indicando autor, cronología, estilo artístico y contexto histórico.",
@@ -128,27 +283,42 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-fm-arte-1.jpg", ancho: 823, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-fm-arte-1.jpg",
+        ancho: 823,
+        alto: 1000,
         alt: "Dos mujeres sujetan y degüellan a un hombre tendido en una cama",
-        solucion: "Artemisia Gentileschi, Judit decapitando a Holofernes, hacia 1620. Galería de los Uffizi, Florencia.", credito: "Dominio público.",
+        solucion: "Artemisia Gentileschi, Judit decapitando a Holofernes, hacia 1620. Galería de los Uffizi, Florencia.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg"]]
       },
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-fm-arte-2.jpg", ancho: 491, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-fm-arte-2.jpg",
+        ancho: 491,
+        alto: 1000,
         alt: "Mujer de medio cuerpo sobre un fondo dorado",
-        solucion: "Gustav Klimt, Judit I, 1901. Österreichische Galerie Belvedere, Viena.", credito: "Dominio público. En el examen aparece con su marco.",
+        solucion: "Gustav Klimt, Judit I, 1901. Österreichische Galerie Belvedere, Viena.",
+        credito: "Dominio público. En el examen aparece con su marco.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Judith_1_(cropped).jpg"]]
       },
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-fm-arte-3.jpg", ancho: 554, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-fm-arte-3.jpg",
+        ancho: 554,
+        alto: 1000,
         alt: "Mujer con un cuchillo en alto junto a otra figura, en la oscuridad",
-        solucion: "Francisco de Goya, Judit y Holofernes, 1820-1823. Museo del Prado, Madrid.", credito: "Dominio público.",
+        solucion: "Francisco de Goya, Judit y Holofernes, 1820-1823. Museo del Prado, Madrid.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Judith_y_Holofernes_(Goya).jpg"]]
       }
     ]
   },
   {
-    id: "cl-2026-t5-historia", examen: "cl-2026-t5", parte: "Ejercicio 1 de 3", disciplina: "Historia",
+    id: "cl-2026-t5-historia",
+    examen: "cl-2026-t5",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
     titulo: "Un fuero de la Extremadura castellana",
     apartados: [
       "A. Clasifique el documento 1 atendiendo a su naturaleza, autoría, tema y contexto histórico.",
@@ -157,7 +327,8 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Texto", texto: "Fragmentos de un fuero confirmado por el rey Alfonso y la reina Inés. El examen oculta el nombre de la villa.",
+        tipo: "Texto",
+        texto: "Fragmentos de un fuero confirmado por el rey Alfonso y la reina Inés. El examen oculta el nombre de la villa.",
         lectura: [
           "[...] Yo Alfonso, rey y mi mujer Inés, nos place y conviene, no por ningún mandato de gentes ni por ningún artículo de amonestamiento, sino por nuestra libre voluntad, nos place confirmar a [...] su fuero, que tuvo en tiempo antiguo de mi abuelo y en tiempo de los condes Fernán González y del conde Garci Fernández y del conde don Sancho [García], de sus términos y de sus juicios y de sus pleitos y de sus prendas y de sus pobladores y de todos sus fueros que existieron antes, en el tiempo de mi abuelo y de los condes aquí nombrados. Yo don Alfonso rey y mi mujer doña Inés confirmamos lo que aquí oímos de este fuero, así como fue antes de mi.",
           "1. Y estos son sus términos: desde Pirón hasta el Soto de Salcedón, y del requejo de la Moma hasta el castro de Frades y de Fuente Tejuela como tiene con Serrezuela hasta el Linar del Conde y como tiene el río de Aza hasta Aillón derecho a la sierra. [...]",
@@ -183,12 +354,31 @@ const practicas = [
         ],
         solucion: "Fuero de Sepúlveda, confirmado por Alfonso VI en 1076."
       },
-      { tipo: "Mapa", texto: "Concejos de villa y tierra y señoríos entre el Duero y el Tajo (J. M.ª Monsalvo Antón)." },
-      { tipo: "Fotografía", texto: "Galería porticada." }
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-t5-historia-2.jpg",
+        ancho: 1300,
+        alto: 820,
+        alt: "Mapa de concejos y señoríos entre el Duero y el Tajo",
+        pie: "Concejos de villa y tierra y señoríos entre el Duero y el Tajo (J. M.ª Monsalvo Antón).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cl-2026-t5-historia-3.jpg",
+        ancho: 731,
+        alto: 970,
+        alt: "Interior de una galería porticada con arcos sobre columnas pareadas",
+        pie: "Galería porticada.",
+        credito: "Imagen tomada del examen."
+      }
     ]
   },
   {
-    id: "cl-2026-t5-geografia", examen: "cl-2026-t5", parte: "Ejercicio 2 de 3", disciplina: "Geografía",
+    id: "cl-2026-t5-geografia",
+    examen: "cl-2026-t5",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
     titulo: "El clima de España, hoy y a finales de siglo",
     apartados: [
       "A. Identifique, clasifique y contextualice críticamente el documento 1, atendiendo a su naturaleza, temática y escala de análisis.",
@@ -196,12 +386,31 @@ const practicas = [
       "C. Elabore un comentario integrado, a partir de los documentos, sobre la problemática territorial planteada y su efecto en el paisaje. Proponga medidas concretas y fundamentadas que contribuyan a la mitigación de la problemática."
     ],
     documentos: [
-      { tipo: "Mapa", texto: "Clasificación de Köppen, 1980-2016 (El Orden Mundial)." },
-      { tipo: "Mapa", texto: "Clasificación climática de Köppen, 2071-2100, con la proyección más extrema, RCP 8.5 (El Orden Mundial)." }
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-t5-geografia-1.jpg",
+        ancho: 1072,
+        alto: 700,
+        alt: "Mapa climático de España, 1980-2016",
+        pie: "Clasificación de Köppen, 1980-2016 (El Orden Mundial).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2026-t5-geografia-2.jpg",
+        ancho: 1108,
+        alto: 723,
+        alt: "Mapa climático de España proyectado para 2071-2100, con más zonas áridas",
+        pie: "Clasificación climática de Köppen, 2071-2100, con la proyección más extrema, RCP 8.5 (El Orden Mundial).",
+        credito: "Imagen tomada del examen."
+      }
     ]
   },
   {
-    id: "cl-2026-t5-arte", examen: "cl-2026-t5", parte: "Ejercicio 3 de 3", disciplina: "Historia del Arte",
+    id: "cl-2026-t5-arte",
+    examen: "cl-2026-t5",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
     titulo: "Tres figuras que gritan",
     apartados: [
       "A. Identifique y catalogue las tres obras indicando autor, cronología, estilo artístico y contexto histórico.",
@@ -210,48 +419,72 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Escultura", imagen: "assets/practicas/cl-2026-t5-arte-1.jpg", ancho: 544, alto: 1000,
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2026-t5-arte-1.jpg",
+        ancho: 544,
+        alto: 1000,
         alt: "Busto de mármol de un hombre que grita",
         solucion: "Gian Lorenzo Bernini, Alma condenada, hacia 1619. Embajada de España ante la Santa Sede, Roma.",
         credito: "Foto de Sailko; no es la misma toma del examen.",
-        enlaces: [
-          ["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Gianlorenzo_bernini,_anima_dannata,_1619_ca._(roma,_palazzo_di_spagna)_03.jpg"],
-          ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/deed.es"]
-        ]
+        enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Gianlorenzo_bernini,_anima_dannata,_1619_ca._(roma,_palazzo_di_spagna)_03.jpg"], ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/deed.es"]]
       },
       {
-        tipo: "Pintura", texto: "Obra con derechos de autor: se ve en el examen.",
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-t5-arte-2.jpg",
+        ancho: 620,
+        alto: 823,
+        alt: "Figura papal que grita sentada en un trono, entre líneas verticales",
         solucion: "Francis Bacon, Estudio según el retrato del papa Inocencio X de Velázquez, 1953. Des Moines Art Center.",
+        credito: "© The Estate of Francis Bacon. Imagen tomada del examen.",
         enlaces: [["Ver la obra en Flickr", "https://www.flickr.com/photos/artequinvina/9314481329/"]]
       },
       {
-        tipo: "Pintura", imagen: "assets/practicas/cl-2026-t5-arte-3.jpg", ancho: 806, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2026-t5-arte-3.jpg",
+        ancho: 806,
+        alto: 1000,
         alt: "Figura con las manos en la cara sobre un puente, bajo un cielo rojizo",
-        solucion: "Edvard Munch, El grito, 1893. Museo Nacional, Oslo.", credito: "Dominio público.",
+        solucion: "Edvard Munch, El grito, 1893. Museo Nacional, Oslo.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"]]
       }
     ]
   },
   {
-    id: "ga-2026-a-geografia", examen: "ga-2026-a", parte: "Opción A", disciplina: "Geografía",
+    id: "ga-2026-a-geografia",
+    examen: "ga-2026-a",
+    parte: "Opción A",
+    disciplina: "Geografía",
     titulo: "Un mismo lugar visto desde el espacio en dos fechas",
-    apartados: ["Análisis y comentario del siguiente documento geográfico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."],
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."
+    ],
     documentos: [
       {
-        tipo: "Imagen de satélite", imagen: "assets/practicas/ga-2026-a-geografia-1.jpg", ancho: 1024, alto: 870,
+        tipo: "Imagen de satélite",
+        imagen: "assets/practicas/ga-2026-a-geografia-1.jpg",
+        ancho: 1024,
+        alto: 870,
         alt: "Dos imágenes de satélite de un mismo territorio, una junto a otra",
-        solucion: "El mar de Aral en 1989 (izquierda) y en 2014 (derecha).", credito: "NASA; montaje de Producercunningham. Dominio público.",
+        solucion: "El mar de Aral en 1989 (izquierda) y en 2014 (derecha).",
+        credito: "NASA; montaje de Producercunningham. Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:AralSea1989_2014.jpg"]]
       }
     ]
   },
   {
-    id: "ga-2026-a-historia", examen: "ga-2026-a", parte: "Opción A", disciplina: "Historia",
+    id: "ga-2026-a-historia",
+    examen: "ga-2026-a",
+    parte: "Opción A",
+    disciplina: "Historia",
     titulo: "Navegación y pesca en el río Muni",
-    apartados: ["Análisis y comentario del siguiente documento histórico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."],
+    apartados: [
+      "Análisis y comentario del siguiente documento histórico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."
+    ],
     documentos: [
       {
-        tipo: "Texto", texto: "Tres disposiciones sobre la navegación y la pesca en el río Muni.",
+        tipo: "Texto",
+        texto: "Tres disposiciones sobre la navegación y la pesca en el río Muni.",
         lectura: [
           "«Los buques franceses disfrutarán, para la entrada por mar en el río Muni, en las aguas territoriales españolas, de todas las facilidades que tengan los buques españoles. En concepto de reciprocidad, los buques españoles serán objeto del mismo trato en aguas territoriales francesas.",
           "La navegación y la pesca serán libres para los súbditos españoles en los ríos Muni y Utamboni.",
@@ -262,7 +495,10 @@ const practicas = [
     ]
   },
   {
-    id: "ga-2026-a-arte", examen: "ga-2026-a", parte: "Opción A", disciplina: "Historia del Arte",
+    id: "ga-2026-a-arte",
+    examen: "ga-2026-a",
+    parte: "Opción A",
+    disciplina: "Historia del Arte",
     titulo: "Dos pinturas murales de una misma estancia",
     apartados: [
       "Identificación y clasificación de la imagen 1 (hasta 1 punto).",
@@ -272,46 +508,64 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Imagen 1", tipo: "Pintura", imagen: "assets/practicas/ga-2026-a-arte-1.jpg", ancho: 1100, alto: 579,
+        nombre: "Imagen 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ga-2026-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 579,
         alt: "Bóveda pintada con una abertura fingida al cielo a la que se asoman varias figuras",
         solucion: "Andrea Mantegna, óculo de la Cámara de los Esposos, 1465-1474. Palacio Ducal, Mantua.",
         credito: "Foto de Sailko, girada y recortada; no es la misma toma del examen.",
-        enlaces: [
-          ["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Andrea_mantegna,_camera_degli_sposi,_1465-74,_volta,_02.jpg"],
-          ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/deed.es"]
-        ]
+        enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Andrea_mantegna,_camera_degli_sposi,_1465-74,_volta,_02.jpg"], ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/deed.es"]]
       },
       {
-        nombre: "Imagen 2", tipo: "Pintura", imagen: "assets/practicas/ga-2026-a-arte-2.jpg", ancho: 933, alto: 749,
+        nombre: "Imagen 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ga-2026-a-arte-2.jpg",
+        ancho: 933,
+        alto: 749,
         alt: "Grupo de personajes de una corte retratados en un muro",
-        solucion: "Andrea Mantegna, la corte de los Gonzaga, Cámara de los Esposos, 1465-1474. Palacio Ducal, Mantua.", credito: "Dominio público.",
+        solucion: "Andrea Mantegna, la corte de los Gonzaga, Cámara de los Esposos, 1465-1474. Palacio Ducal, Mantua.",
+        credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Camera_picta,_la_corte_02.jpg"]]
       }
     ]
   },
   {
-    id: "ga-2026-b-geografia", examen: "ga-2026-b", parte: "Opción B", disciplina: "Geografía",
+    id: "ga-2026-b-geografia",
+    examen: "ga-2026-b",
+    parte: "Opción B",
+    disciplina: "Geografía",
     titulo: "Un mapa temático del mundo",
-    apartados: ["Análisis y comentario del siguiente documento geográfico."],
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
     documentos: [
       {
-        tipo: "Mapa", imagen: "assets/practicas/ga-2026-b-geografia-1.png", ancho: 1600, alto: 1182,
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2026-b-geografia-1.png",
+        ancho: 1600,
+        alto: 1182,
         alt: "Mapa del mundo que distingue un centro, una periferia y varios núcleos",
-        solucion: "«Centro y periferia. Sistema-mundo», de Abel Gil Lobo (2017).", credito: "Se muestra como en el examen, sin título ni topónimos y con la leyenda en gallego y castellano. El mapa original:",
-        enlaces: [
-          ["El Orden Mundial", "https://elordenmundial.com/mapas-y-graficos/la-teoria-del-centro-periferia/"],
-          ["CC BY-NC-ND 2.5 ES", "https://creativecommons.org/licenses/by-nc-nd/2.5/es/"]
-        ]
+        solucion: "«Centro y periferia. Sistema-mundo», de Abel Gil Lobo (2017).",
+        credito: "Se muestra como en el examen, sin título ni topónimos y con la leyenda en gallego y castellano. El mapa original:",
+        enlaces: [["El Orden Mundial", "https://elordenmundial.com/mapas-y-graficos/la-teoria-del-centro-periferia/"], ["CC BY-NC-ND 2.5 ES", "https://creativecommons.org/licenses/by-nc-nd/2.5/es/"]]
       }
     ]
   },
   {
-    id: "ga-2026-b-historia", examen: "ga-2026-b", parte: "Opción B", disciplina: "Historia",
+    id: "ga-2026-b-historia",
+    examen: "ga-2026-b",
+    parte: "Opción B",
+    disciplina: "Historia",
     titulo: "Elogio de un régimen político",
-    apartados: ["Análisis y comentario del siguiente documento histórico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."],
+    apartados: [
+      "Análisis y comentario del siguiente documento histórico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."
+    ],
     documentos: [
       {
-        tipo: "Texto", texto: "Fragmento de un discurso en honor de los caídos.",
+        tipo: "Texto",
+        texto: "Fragmento de un discurso en honor de los caídos.",
         lectura: [
           "«[...] Antes de pasar a la alabanza de los caídos, describiré primero los principios que nos han llevado a esta posición de poder y las instituciones y las costumbres que nos han hecho grandes. [...] Tenemos un régimen político que no envidia las leyes de nuestros vecinos, pues más bien somos ejemplo para alguno que imitadores de los demás. Se le da el nombre de democracia porque sirve a los intereses de la mayoría y no de unos pocos, pero según las leyes en los litigios privados todos tienen los mismos derechos. En cuanto a la posición, cuando alguien goza de buena reputación el Estado le valora más por sus méritos que porque le toque el turno, y tampoco la pobreza, pese al descrédito que comporta, es óbice para que uno haga bien a su ciudad. [...]»"
         ],
@@ -320,7 +574,10 @@ const practicas = [
     ]
   },
   {
-    id: "ga-2026-b-arte", examen: "ga-2026-b", parte: "Opción B", disciplina: "Historia del Arte",
+    id: "ga-2026-b-arte",
+    examen: "ga-2026-b",
+    parte: "Opción B",
+    disciplina: "Historia del Arte",
     titulo: "Un edificio del siglo XX",
     apartados: [
       "Identificación y clasificación de la imagen (hasta 1 punto).",
@@ -330,27 +587,35 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Arquitectura", imagen: "assets/practicas/ga-2026-b-arte-1.jpg", ancho: 1200, alto: 737,
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2026-b-arte-1.jpg",
+        ancho: 1200,
+        alto: 737,
         alt: "Edificio con un gran volumen amarillo en voladizo sobre muros de hormigón",
-        solucion: "Centro de Cálculo y Servicios de Caixa Galicia, de Andrés Fernández-Albalat Lois, 1979-1983. Polígono de Pocomaco, A Coruña.", credito: "Fotografía del archivo de Andrés Fernández-Albalat, reproducida con permiso; luz y color restaurados.",
+        solucion: "Centro de Cálculo y Servicios de Caixa Galicia, de Andrés Fernández-Albalat Lois, 1979-1983. Polígono de Pocomaco, A Coruña.",
+        credito: "Fotografía del archivo de Andrés Fernández-Albalat, reproducida con permiso; luz y color restaurados.",
         comentario: [
           "Entonces: la foto muestra el edificio en su estado original, en los años ochenta. Se construyó en dos etapas entre 1979 y 1983. Destaca el contraste entre el basamento de hormigón visto y el volumen cerrado del centro de cálculo, revestido con paneles de poliéster reforzado con fibra de vidrio y aristas curvas. A su lado se añadió un cuerpo acristalado.",
           "Ahora: no debe describirse como si siguiera igual. En 2021 ya se consideraba muy alterado y en abril de 2026 Abanca, su propietaria, inauguró otra reforma, que reorganizó 1.600 m² de interior en espacios abiertos y amplió la capacidad un 20 %. Las fuentes consultadas no detallan qué cambió en las fachadas.",
           "En el comentario: analiza el proyecto original que se ve en la imagen y usa las reformas en la valoración general, para hablar de la fragilidad del patrimonio industrial y terciario reciente."
         ],
-        enlaces: [["Ficha en Arquitectura de Galicia", "https://www.arquitectura.gal/obra/centro-de-calculo-e-servizos-de-caixa-galicia"], ["La foto del examen, en el archivo del arquitecto", "https://fernandezalbalat.archivosarquitectos.com/es/original/project/1"],
-          ["Historia del edificio (Quincemil, 2021)", "https://www.elespanol.com/quincemil/cultura/conoce-tu-ciudad/20210929/centro-calculo-abanca-coruna-postmodernidad-pocomaco/615690326_0.html"],
-          ["La reforma de 2026 (Abanca)", "https://comunicacion.abanca.com/es/noticias/abanca-transforma-el-edificio-de-su-principal-centro-de-datos-en-un-espacio-mas-funcional-eficiente-y-sostenible/"]]
+        enlaces: [["Ficha en Arquitectura de Galicia", "https://www.arquitectura.gal/obra/centro-de-calculo-e-servizos-de-caixa-galicia"], ["La foto del examen, en el archivo del arquitecto", "https://fernandezalbalat.archivosarquitectos.com/es/original/project/1"], ["Historia del edificio (Quincemil, 2021)", "https://www.elespanol.com/quincemil/cultura/conoce-tu-ciudad/20210929/centro-calculo-abanca-coruna-postmodernidad-pocomaco/615690326_0.html"], ["La reforma de 2026 (Abanca)", "https://comunicacion.abanca.com/es/noticias/abanca-transforma-el-edificio-de-su-principal-centro-de-datos-en-un-espacio-mas-funcional-eficiente-y-sostenible/"]]
       }
     ]
   },
   {
-    id: "md-2018-historia", examen: "md-2018", parte: "Práctico de Historia", disciplina: "Historia",
+    id: "md-2018-historia",
+    examen: "md-2018",
+    parte: "Práctico de Historia",
+    disciplina: "Historia",
     titulo: "Un discurso sobre la guerra y la no intervención",
-    apartados: ["Realice un comentario del documento histórico que a continuación se expone."],
+    apartados: [
+      "Realice un comentario del documento histórico que a continuación se expone."
+    ],
     documentos: [
       {
-        tipo: "Texto", texto: "Fragmentos de un discurso sobre la política de no intervención y el final de la guerra de España.",
+        tipo: "Texto",
+        texto: "Fragmentos de un discurso sobre la política de no intervención y el final de la guerra de España.",
         lectura: [
           "Las tesis que han prevalecido en el exterior, entre los que se ocupan de nuestro problema, en cuanto problema europeo, consisten en afirmar que es indispensable limitar la guerra de España y extinguir la guerra de España [...] Nosotros no tenemos medios de impedir que desembarquen en España los millares de hombres y millares de toneladas de material de guerra de Italia y Alemania. Incumbe a los demás limitar la guerra de España; extinguir la guerra de España les incumbe a los españoles; pero les incumbe, les incumbirá cuando haya desaparecido de la Península el padrón de ignominia que supone la presencia de los ejércitos extranjeros luchando contra los españoles; antes no.",
           "A todo lo largo de la lamentable historia de la política de no-intervención, está siempre el sacrificio de la República y de los gobiernos republicanos. Del valor moral, de la energía cívica, de la perspicacia política que haya en el fondo de la política de no-intervención, la historia juzgará; pero nosotros estamos autorizados para decir desde ahora que, sin dudar de las buenas intenciones de los demás, tal como ha funcionado y funciona la política de no-intervención ha parecido que el único que no tenía derecho a intervenir en la guerra de España era el Gobierno español. Producto de esta tesis y órgano de esta política son el Comité de Londres y su acuerdo reciente, que todos conocemos.",
@@ -364,29 +629,48 @@ const practicas = [
     ]
   },
   {
-    id: "md-2018-arte", examen: "md-2018", parte: "Práctico de Historia del Arte", disciplina: "Historia del Arte",
+    id: "md-2018-arte",
+    examen: "md-2018",
+    parte: "Práctico de Historia del Arte",
+    disciplina: "Historia del Arte",
     titulo: "Una escena funeraria ante un paisaje",
-    apartados: ["Comenta la imagen atendiendo a su autor, cronología, contexto, así como sus aspectos formales, estilísticos y técnicos y su posible influencia y proyección."],
+    apartados: [
+      "Comenta la imagen atendiendo a su autor, cronología, contexto, así como sus aspectos formales, estilísticos y técnicos y su posible influencia y proyección."
+    ],
     documentos: [
       {
-        tipo: "Pintura", imagen: "assets/practicas/md-2018-arte-1.jpg", ancho: 792, alto: 1000,
+        tipo: "Pintura",
+        imagen: "assets/practicas/md-2018-arte-1.jpg",
+        ancho: 792,
+        alto: 1000,
         alt: "Grupo de figuras con túnicas en torno a un lecho, ante una ventana abierta a un paisaje con agua",
-        solucion: "Andrea Mantegna, El tránsito de la Virgen, hacia 1462. Museo Nacional del Prado, Madrid.", credito: "Dominio público; imagen tomada del examen.",
+        solucion: "Andrea Mantegna, El tránsito de la Virgen, hacia 1462. Museo Nacional del Prado, Madrid.",
+        credito: "Dominio público; imagen tomada del examen.",
         enlaces: [["Ficha del Museo del Prado", "https://www.museodelprado.es/en/the-collection/art-work/the-death-of-the-virgin/6ebfe544-41dd-44ac-a217-d7ba24fc0d48"]]
       }
     ]
   },
   {
-    id: "md-2018-geografia", examen: "md-2018", parte: "Práctico de Geografía", disciplina: "Geografía",
+    id: "md-2018-geografia",
+    examen: "md-2018",
+    parte: "Práctico de Geografía",
+    disciplina: "Geografía",
     titulo: "Flechas sobre el mapa de España",
-    apartados: ["Comente la siguiente imagen."],
+    apartados: [
+      "Comente la siguiente imagen."
+    ],
     documentos: [
       {
-        tipo: "Mapa", imagen: "assets/practicas/md-2018-geografia-1.svg", ancho: 1760, alto: 1300,
+        tipo: "Mapa",
+        imagen: "assets/practicas/md-2018-geografia-1.svg",
+        ancho: 1760,
+        alto: 1300,
         alt: "Mapa de España por comunidades autónomas con flechas de doble punta y distinto grosor entre territorios",
         solucion: "Mapa de flujos de España peninsular. Destacan los ejes mediterráneo y del Ebro, la conexión de Madrid con Andalucía y el eje cantábrico.",
         credito: "Calco vectorial del mapa tal como aparece en el examen, que no indica autor ni fuente.",
-        comentario: ["El examen no da título, leyenda, fuente ni fecha. Por su trazado parece representar flujos de transporte interior, pero no está confirmado: conviene decirlo en el comentario y justificar la interpretación."]
+        comentario: [
+          "El examen no da título, leyenda, fuente ni fecha. Por su trazado parece representar flujos de transporte interior, pero no está confirmado: conviene decirlo en el comentario y justificar la interpretación."
+        ]
       }
     ]
   },
@@ -413,28 +697,44 @@ const practicas = [
         enlaces: [["CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/deed.es"]]
       },
       {
+        nombre: "Imagen 1",
         tipo: "Fotografía",
-        texto: "Ladera cubierta de grandes bloques redondeados.",
+        imagen: "assets/practicas/cl-2024-t12-geografia-2.jpg",
+        ancho: 770,
+        alto: 562,
+        alt: "Ladera cubierta de grandes bloques redondeados",
         solucion: "Modelado granítico: berrocal y bolos.",
-        nombre: "Imagen 1"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen 2",
         tipo: "Fotografía",
-        texto: "Rocas claras, estratificadas y con hendiduras.",
+        imagen: "assets/practicas/cl-2024-t12-geografia-3.jpg",
+        ancho: 761,
+        alto: 600,
+        alt: "Rocas claras, estratificadas y con hendiduras",
         solucion: "Modelado kárstico: calizas y lapiaz.",
-        nombre: "Imagen 2"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen 3",
         tipo: "Fotografía",
-        texto: "Dos elevaciones de cima plana sobre un valle arbolado.",
+        imagen: "assets/practicas/cl-2024-t12-geografia-4.jpg",
+        ancho: 747,
+        alto: 493,
+        alt: "Dos elevaciones de cima plana sobre un valle arbolado",
         solucion: "Relieve horizontal: muelas o mesas.",
-        nombre: "Imagen 3"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen 4",
         tipo: "Fotografía",
-        texto: "Crestas y agujas de roca oscura.",
+        imagen: "assets/practicas/cl-2024-t12-geografia-5.jpg",
+        ancho: 875,
+        alto: 571,
+        alt: "Crestas y agujas de roca oscura",
         solucion: "Relieve volcánico: diques y roques resaltados por la erosión.",
-        nombre: "Imagen 4"
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -460,10 +760,14 @@ const practicas = [
         nombre: "Texto"
       },
       {
+        nombre: "Imagen",
         tipo: "Cartel",
-        texto: "«¿Qué democracia quieres para España? De ti depende. 15 junio. Elecciones Generales a Cortes».",
+        imagen: "assets/practicas/cl-2024-t12-historia-2.jpg",
+        ancho: 824,
+        alto: 632,
+        alt: "Cartel verde: «¿Qué democracia quieres para España? De ti depende. 15 junio»",
         solucion: "Elecciones generales del 15 de junio de 1977, en la Transición.",
-        nombre: "Imagen"
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -566,11 +870,14 @@ const practicas = [
         nombre: "Texto"
       },
       {
-        tipo: "Fotografía",
-        texto: "Pintura mural en la que se besan dos dirigentes políticos.",
-        solucion: "Dmitri Vrúbel, «Dios mío, ayúdame a sobrevivir a este amor mortal», 1990. Muro de Berlín, East Side Gallery. Representa a Brézhnev y Honecker.",
         nombre: "Imagen",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cl-2024-t5-historia-2.jpg",
+        ancho: 845,
+        alto: 537,
+        alt: "Pintura mural de dos dirigentes políticos que se besan",
+        solucion: "Dmitri Vrúbel, «Dios mío, ayúdame a sobrevivir a este amor mortal», 1990. Muro de Berlín, East Side Gallery. Representa a Brézhnev y Honecker.",
+        credito: "© Dmitri Vrúbel. Imagen tomada del examen."
       }
     ]
   },
@@ -586,11 +893,14 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Pintura",
-        texto: "Soldados deshumanizados apuntan a un grupo de mujeres y niños.",
-        solucion: "Pablo Picasso, Masacre en Corea, 1951. Museo Picasso, París.",
         nombre: "Imagen 1",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2024-t5-arte-1.jpg",
+        ancho: 775,
+        alto: 422,
+        alt: "Soldados deshumanizados apuntan a un grupo de mujeres y niños desnudos",
+        solucion: "Pablo Picasso, Masacre en Corea, 1951. Museo Picasso, París.",
+        credito: "© Sucesión Pablo Picasso. Imagen tomada del examen."
       },
       {
         tipo: "Pintura",
@@ -653,16 +963,24 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Imagen n.º 1",
         tipo: "Fotografía",
-        texto: "Montaña de roca clara con los estratos inclinados.",
+        imagen: "assets/practicas/cl-2021-t12-geografia-3.jpg",
+        ancho: 753,
+        alto: 552,
+        alt: "Montaña de roca clara con los estratos inclinados",
         solucion: "Relieve plegado de una cordillera alpina.",
-        nombre: "Imagen n.º 1"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 2",
         tipo: "Fotografía",
-        texto: "Isla con un cono volcánico y un lago interior, vista desde el aire.",
+        imagen: "assets/practicas/cl-2021-t12-geografia-4.jpg",
+        ancho: 747,
+        alto: 546,
+        alt: "Isla con un cono volcánico y un lago interior, vista desde el aire",
         solucion: "Relieve volcánico: cráter o caldera con lago. Parece el volcán Taal (Filipinas), en el Cinturón de Fuego del Pacífico.",
-        nombre: "Imagen n.º 2"
+        credito: "Imagen tomada del examen."
       },
       {
         tipo: "Mapa",
@@ -685,10 +1003,15 @@ const practicas = [
         nombre: "Mapa de los apartados c y d"
       },
       {
+        nombre: "Mapa del apartado e",
         tipo: "Mapa",
-        texto: "«El mapa demográfico de España por provincias»: variación porcentual de la población entre julio de 2015 y julio de 2020 (Cinco Días, con datos del INE).",
+        imagen: "assets/practicas/cl-2021-t12-geografia-5.jpg",
+        ancho: 1300,
+        alto: 942,
+        alt: "Mapa provincial de España con la variación de la población entre 2015 y 2020",
+        pie: "«El mapa demográfico de España por provincias»: variación porcentual de la población entre julio de 2015 y julio de 2020 (Cinco Días, con datos del INE).",
         solucion: "Mapa de coropletas: crecen Madrid, Girona y los archipiélagos; pierden más población León y Zamora.",
-        nombre: "Mapa del apartado e"
+        credito: "© Belén Trincado / Cinco Días, con datos del INE. Imagen tomada del examen."
       }
     ]
   },
@@ -704,28 +1027,44 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Imagen n.º 1",
         tipo: "Arquitectura",
-        texto: "Edificio de madera y vidrio de perfil curvo.",
+        imagen: "assets/practicas/cl-2021-t12-arte-1.jpg",
+        ancho: 732,
+        alto: 483,
+        alt: "Edificio de madera y vidrio de perfil curvo",
         solucion: "ALA Architects, Biblioteca Central Oodi, Helsinki, 2018.",
-        nombre: "Imagen n.º 1"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 2",
         tipo: "Arquitectura",
-        texto: "Vivienda blanca de volúmenes horizontales entre árboles.",
+        imagen: "assets/practicas/cl-2021-t12-arte-2.jpg",
+        ancho: 786,
+        alto: 486,
+        alt: "Vivienda blanca de volúmenes horizontales entre árboles",
         solucion: "Ludwig Mies van der Rohe, villa Tugendhat, Brno, 1928-1930.",
-        nombre: "Imagen n.º 2"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 3",
         tipo: "Escultura",
-        texto: "Busto femenino de cabello suelto y camisa entreabierta.",
+        imagen: "assets/practicas/cl-2021-t12-arte-3.jpg",
+        ancho: 381,
+        alto: 525,
+        alt: "Busto femenino de cabello suelto y camisa entreabierta",
         solucion: "Gian Lorenzo Bernini, Costanza Bonarelli, hacia 1636-1638. Museo del Bargello, Florencia.",
-        nombre: "Imagen n.º 3"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 4",
         tipo: "Relieve",
-        texto: "Relieve dorado con figuras ante una arquitectura en perspectiva.",
+        imagen: "assets/practicas/cl-2021-t12-arte-4.jpg",
+        ancho: 789,
+        alto: 474,
+        alt: "Relieve dorado con figuras ante una arquitectura en perspectiva",
         solucion: "Lorenzo Ghiberti, historia de Jacob y Esaú, Puerta del Paraíso del baptisterio de Florencia, 1425-1452.",
-        nombre: "Imagen n.º 4"
+        credito: "Imagen tomada del examen."
       },
       {
         tipo: "Pintura",
@@ -762,9 +1101,14 @@ const practicas = [
         nombre: "Texto"
       },
       {
+        nombre: "Mapa",
         tipo: "Mapa",
-        texto: "Mapa político de Europa en la época del texto, con países numerados.",
-        nombre: "Mapa"
+        imagen: "assets/practicas/cl-2021-covid-historia-2.jpg",
+        ancho: 1218,
+        alto: 891,
+        alt: "Mapa de Europa en el siglo XVI con la división religiosa en colores",
+        solucion: "Mapa de la división religiosa de Europa en el siglo XVI: en verde, el luteranismo; en ocre, el anglicanismo; en rosa, el calvinismo; en amarillo, el catolicismo; en rojo, Rusia ortodoxa y el Imperio turco. La copia conservada no deja leer la numeración.",
+        credito: "Imagen tomada del examen. El examen cita como fuente jcdonceld.blogspot.com."
       }
     ]
   },
@@ -837,30 +1181,44 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Pintura",
-        texto: "Vista urbana elevada al amanecer.",
-        solucion: "Antonio López, vista de Madrid. El título exacto está por confirmar.",
         nombre: "Imagen n.º 1",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2021-covid-arte-1.jpg",
+        ancho: 783,
+        alto: 486,
+        alt: "Vista elevada de Madrid con un cielo amarillento",
+        solucion: "Antonio López, Madrid desde Torres Blancas, 1974-1982. Realismo.",
+        credito: "© Antonio López, VEGAP. Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 2",
         tipo: "Arquitectura",
-        texto: "Templo sobre podio con pórtico corintio.",
+        imagen: "assets/practicas/cl-2021-covid-arte-2.jpg",
+        ancho: 714,
+        alto: 489,
+        alt: "Templo sobre podio con pórtico corintio",
         solucion: "Maison Carrée, Nimes, finales del siglo I a. C. - principios del I d. C.",
-        nombre: "Imagen n.º 2"
+        credito: "Imagen tomada del examen."
       },
       {
-        tipo: "Escultura",
-        texto: "Piezas planas de colores suspendidas de alambres.",
-        solucion: "Alexander Calder, móvil. Arte cinético, siglo XX.",
         nombre: "Imagen n.º 3",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2021-covid-arte-3.jpg",
+        ancho: 825,
+        alto: 474,
+        alt: "Móvil de piezas planas de colores suspendidas de alambres",
+        solucion: "Alexander Calder, móvil. Arte cinético, siglo XX.",
+        credito: "© Calder Foundation. Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 4",
         tipo: "Relieve",
-        texto: "Imposta de roleos vegetales sobre una pieza triangular con figuras.",
-        solucion: "Identificación pendiente de confirmar.",
-        nombre: "Imagen n.º 4"
+        imagen: "assets/practicas/cl-2021-covid-arte-4.jpg",
+        ancho: 717,
+        alto: 489,
+        alt: "Imposta con aves y roleos sobre un capitel en el que un hombre alza un cuchillo ante un altar",
+        solucion: "Capitel del sacrificio de Isaac, iglesia de San Pedro de la Nave (El Campillo, Zamora), finales del siglo VII. Arte visigodo; la cronología se discute.",
+        credito: "Imagen tomada del examen."
       },
       {
         tipo: "Pintura",
@@ -915,16 +1273,24 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Imagen n.º 1",
         tipo: "Fotografía",
-        texto: "Lengua de hielo que desciende entre montañas hasta el agua.",
+        imagen: "assets/practicas/cl-2021-t5-geografia-3.jpg",
+        ancho: 744,
+        alto: 507,
+        alt: "Lengua de hielo que desciende entre montañas hasta el agua",
         solucion: "Glaciar de valle; zonas de alta latitud o alta montaña.",
-        nombre: "Imagen n.º 1"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 2",
         tipo: "Fotografía",
-        texto: "Ladera cubierta de bloques angulosos.",
+        imagen: "assets/practicas/cl-2021-t5-geografia-4.jpg",
+        ancho: 756,
+        alto: 492,
+        alt: "Ladera cubierta de bloques angulosos",
         solucion: "Acumulación de bloques por gelifracción (canchal o río de piedras), propia de medios periglaciares y de alta montaña.",
-        nombre: "Imagen n.º 2"
+        credito: "Imagen tomada del examen."
       },
       {
         tipo: "Mapa",
@@ -980,17 +1346,24 @@ const practicas = [
         nombre: "Imagen n.º 1"
       },
       {
-        tipo: "Pintura",
-        texto: "Bandas horizontales naranja, negra, blanca y rosa.",
-        solucion: "Mark Rothko, White Center (Yellow, Pink and Lavender on Rose), 1950.",
         nombre: "Imagen n.º 2",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2021-t5-arte-2.jpg",
+        ancho: 636,
+        alto: 927,
+        alt: "Bandas horizontales naranja, negra, blanca y rosa",
+        solucion: "Mark Rothko, White Center (Yellow, Pink and Lavender on Rose), 1950.",
+        credito: "© Kate Rothko Prizel y Christopher Rothko. Imagen tomada del examen."
       },
       {
+        nombre: "Imagen n.º 3",
         tipo: "Escultura",
-        texto: "Felino de piedra con las fauces abiertas.",
+        imagen: "assets/practicas/cl-2021-t5-arte-3.jpg",
+        ancho: 711,
+        alto: 486,
+        alt: "Felino de piedra con las fauces abiertas",
         solucion: "Escultura ibérica de un felino, de carácter funerario. La pieza concreta está por confirmar.",
-        nombre: "Imagen n.º 3"
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1026,16 +1399,24 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Arte A",
         tipo: "Escultura",
-        texto: "Hombre calvo de rostro demacrado, con túnica.",
+        imagen: "assets/practicas/cl-2018-arte-1.jpg",
+        ancho: 490,
+        alto: 805,
+        alt: "Hombre calvo de rostro demacrado, con túnica",
         solucion: "Donatello, el profeta Habacuc, llamado lo Zuccone, hacia 1423-1435. Museo dell’Opera del Duomo, Florencia.",
-        nombre: "Arte A"
+        credito: "Imagen tomada del examen."
       },
       {
+        nombre: "Arte B",
         tipo: "Arquitectura",
-        texto: "Maqueta de un edificio racionalista con una escalera exterior y una escultura alta delante.",
+        imagen: "assets/practicas/cl-2018-arte-2.jpg",
+        ancho: 829,
+        alto: 592,
+        alt: "Maqueta de un edificio racionalista con una escalera exterior",
         solucion: "Josep Lluís Sert y Luis Lacasa, Pabellón de la República Española en la Exposición Internacional de París, 1937.",
-        nombre: "Arte B"
+        credito: "Imagen tomada del examen."
       },
       {
         tipo: "Miniatura",
@@ -1060,10 +1441,14 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Geografía A",
         tipo: "Fotografía",
-        texto: "El agua de un arroyo se precipita por un hundimiento del terreno.",
+        imagen: "assets/practicas/cl-2018-geografia-1.jpg",
+        ancho: 422,
+        alto: 562,
+        alt: "Agua de un arroyo que se precipita por un hundimiento del terreno",
         solucion: "Sumidero o ponor, forma kárstica de absorción.",
-        nombre: "Geografía A"
+        credito: "Imagen tomada del examen."
       },
       {
         tipo: "Gráfico",
@@ -1131,8 +1516,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Fotografía",
-        texto: "Vista desde lo alto de una fortaleza: caserío compacto, vega cultivada, una línea de árboles y llanura al fondo.",
-        solucion: "Paisaje rural de vega fluvial con poblamiento concentrado. El examen no indica el lugar."
+        imagen: "assets/practicas/md-2021-ap-geografia-1.jpg",
+        ancho: 1300,
+        alto: 978,
+        alt: "Caserío compacto, vega cultivada, línea de árboles y llanura, desde una fortaleza",
+        solucion: "Paisaje rural de vega fluvial con poblamiento concentrado. El examen no indica el lugar.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1165,8 +1554,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Fachada entre dos torres y vista interior de la cúpula y las bóvedas.",
-        solucion: "Catedral de Jaén. Trazas de Andrés de Vandelvira, siglo XVI; fachada de Eufrasio López de Rojas, iniciada en 1667."
+        imagen: "assets/practicas/md-2021-arte-1.jpg",
+        ancho: 1013,
+        alto: 1300,
+        alt: "Fachada entre dos torres y vista interior de la cúpula y las bóvedas",
+        solucion: "Catedral de Jaén. Trazas de Andrés de Vandelvira, siglo XVI; fachada de Eufrasio López de Rojas, iniciada en 1667.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1242,8 +1635,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Torre de hormigón formada por cilindros y balcones circulares.",
-        solucion: "Francisco Javier Sáenz de Oiza, Torres Blancas, Madrid, 1964-1969. Organicismo y brutalismo."
+        imagen: "assets/practicas/md-2023-e-arte-1.jpg",
+        ancho: 1300,
+        alto: 1295,
+        alt: "Torre de hormigón formada por cilindros y balcones circulares",
+        solucion: "Francisco Javier Sáenz de Oiza, Torres Blancas, Madrid, 1964-1969. Organicismo y brutalismo.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1259,9 +1656,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        texto: "Multitud y edificios en rojos intensos, con planos que se cruzan.",
+        imagen: "assets/practicas/md-2023-r-arte-1.jpg",
+        ancho: 1300,
+        alto: 1290,
+        alt: "Multitud y edificios en rojos intensos, con planos que se cruzan",
         solucion: "George Grosz, Metrópolis, 1916-1917. Museo Nacional Thyssen-Bornemisza, Madrid.",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        credito: "© Estate of George Grosz. Imagen tomada del examen."
       }
     ]
   },
@@ -1327,8 +1727,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Escultura",
-        texto: "Grupo de bronce de hombres con túnicas y gestos de abatimiento.",
-        solucion: "Auguste Rodin, Los burgueses de Calais, 1884-1889."
+        imagen: "assets/practicas/md-2025-arte-1.jpg",
+        ancho: 1300,
+        alto: 976,
+        alt: "Grupo de bronce de hombres con túnicas y gestos de abatimiento",
+        solucion: "Auguste Rodin, Los burgueses de Calais, 1884-1889.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1430,9 +1834,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Escultura",
-        texto: "Dos figuras fantásticas sentadas: una con cuernos y cetro, otra con cola de sirena.",
+        imagen: "assets/practicas/vc-2025-arte-1.jpg",
+        ancho: 1228,
+        alto: 1300,
+        alt: "Dos figuras fantásticas sentadas, una con cuernos y otra con cola de sirena",
         solucion: "Max Ernst, Capricornio, 1948; fundida en bronce después. Surrealismo.",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        credito: "© Max Ernst, VEGAP. Imagen tomada del examen."
       }
     ]
   },
@@ -1532,8 +1939,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Fachada de piedra dorada con torre central, gran rosetón calado y pórtico de tres arcos apuntados.",
-        solucion: "Iglesia de San Lorenzo, Córdoba, fundada tras la conquista de 1236. Gótico-mudéjar; la torre se transformó en el siglo XVI sobre el alminar."
+        imagen: "assets/practicas/an-2025-a-arte-1.jpg",
+        ancho: 804,
+        alto: 961,
+        alt: "Fachada de piedra dorada con torre, rosetón y pórtico de tres arcos",
+        solucion: "Iglesia de San Lorenzo, Córdoba, fundada tras la conquista de 1236. Gótico-mudéjar; la torre se transformó en el siglo XVI sobre el alminar.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1612,8 +2023,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Fotografía",
-        texto: "Vista aérea de un pueblo compacto al pie de un cerro; detrás, lomas acarcavadas sin apenas vegetación.",
-        solucion: "Paisaje de cárcavas (badlands) del sureste árido. Parece Tabernas (Almería), pero el examen no lo indica."
+        imagen: "assets/practicas/an-2023-a-geografia-1.jpg",
+        ancho: 1300,
+        alto: 758,
+        alt: "Vista aérea de un pueblo al pie de unas lomas acarcavadas sin apenas vegetación",
+        solucion: "Paisaje de cárcavas (badlands) del sureste árido. Parece Tabernas (Almería), pero el examen no lo indica.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1629,8 +2044,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Mapa de las ciudades distinguidas como Capital Verde Europea desde 2010, con sus años.",
-        solucion: "Premio de la Comisión Europea a la sostenibilidad urbana. Vitoria-Gasteiz lo obtuvo en 2012."
+        imagen: "assets/practicas/an-2023-b-geografia-1.jpg",
+        ancho: 1090,
+        alto: 1135,
+        alt: "Mapa de Europa con las ciudades distinguidas como Capital Verde",
+        solucion: "Premio de la Comisión Europea a la sostenibilidad urbana. Vitoria-Gasteiz lo obtuvo en 2012.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1646,8 +2065,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Escultura",
-        texto: "Virgen con el Niño, santa arrodillada con una rueda rota y ángeles, en barro policromado.",
-        solucion: "Luisa Roldán, la Roldana, Los desposorios místicos de santa Catalina, finales del siglo XVII. Hispanic Society, Nueva York."
+        imagen: "assets/practicas/an-2023-a-arte-1.jpg",
+        ancho: 1300,
+        alto: 785,
+        alt: "Grupo de barro policromado con la Virgen, el Niño, santas y ángeles",
+        solucion: "Luisa Roldán, la Roldana, Los desposorios místicos de santa Catalina, finales del siglo XVII. Hispanic Society, Nueva York.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1663,9 +2086,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        texto: "Retrato frontal de una mujer mayor con corona, de pincelada muy empastada.",
+        imagen: "assets/practicas/an-2023-b-arte-1.jpg",
+        ancho: 645,
+        alto: 1017,
+        alt: "Retrato frontal de una mujer mayor con corona, de pincelada muy empastada",
         solucion: "Lucian Freud, Isabel II, 2000-2001. Royal Collection.",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        credito: "© The Lucian Freud Archive. Imagen tomada del examen."
       }
     ]
   },
@@ -1684,8 +2110,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Fotografía",
-        texto: "Rebaño de ovejas que pasta entre hileras de paneles solares.",
-        solucion: "Agrovoltaica: usos ganadero y energético en el mismo suelo."
+        imagen: "assets/practicas/ex-2025-a-geografia-1.jpg",
+        ancho: 1300,
+        alto: 693,
+        alt: "Rebaño de ovejas que pasta entre hileras de paneles solares",
+        solucion: "Agrovoltaica: usos ganadero y energético en el mismo suelo.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1704,9 +2134,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Instalación",
-        texto: "Muro de motocicletas colgadas en hileras dentro de una nave de madera y piedra.",
+        imagen: "assets/practicas/ex-2025-a-arte-1.jpg",
+        ancho: 1300,
+        alto: 867,
+        alt: "Motocicletas colgadas en hileras dentro de una nave de piedra y madera",
         solucion: "Wolf Vostell, El fin de Parzival, según una idea de Salvador Dalí, 1988. Museo Vostell Malpartida (Cáceres).",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        credito: "© Wolf Vostell, VEGAP. Imagen tomada del examen."
       }
     ]
   },
@@ -1800,8 +2233,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Fotografía",
-        texto: "Fotografía en blanco y negro del hemiciclo: un solo hombre sentado en el banco azul, vacío.",
-        solucion: "Adolfo Suárez en el Congreso durante el intento de golpe de Estado del 23 de febrero de 1981."
+        imagen: "assets/practicas/ex-2025-b-historia-1.jpg",
+        ancho: 1300,
+        alto: 378,
+        alt: "Un hombre solo sentado en el banco azul del Congreso, vacío",
+        solucion: "Adolfo Suárez en el Congreso durante el intento de golpe de Estado del 23 de febrero de 1981.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1819,8 +2256,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Mapa oficial de la red ferroviaria española, con las líneas de alta velocidad y convencionales.",
-        solucion: "Red radial de alta velocidad con centro en Madrid, junto a la red convencional de ancho ibérico y la de ancho métrico, sobre todo en el norte. Mapa de Adif."
+        imagen: "assets/practicas/ex-2023-a-geografia-1.jpg",
+        ancho: 1800,
+        alto: 1156,
+        alt: "Mapa de la red ferroviaria española",
+        solucion: "Red radial de alta velocidad con centro en Madrid, junto a la red convencional de ancho ibérico y la de ancho métrico, sobre todo en el norte. Mapa de Adif.",
+        credito: "© Adif. Imagen tomada del examen."
       }
     ]
   },
@@ -1838,8 +2279,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Fachada de gran riqueza decorativa entre torres almenadas, con una fuente en la plaza.",
-        solucion: "Real Monasterio de Santa María de Guadalupe (Cáceres), siglos XIV-XV. Gótico-mudéjar."
+        imagen: "assets/practicas/ex-2023-a-arte-1.jpg",
+        ancho: 1300,
+        alto: 866,
+        alt: "Fachada de gran riqueza decorativa entre torres almenadas",
+        solucion: "Real Monasterio de Santa María de Guadalupe (Cáceres), siglos XIV-XV. Gótico-mudéjar.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -1905,8 +2350,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Arco de granito de cuatro vanos entre ruinas.",
-        solucion: "Arco cuadrifronte (tetrapylon) de Cáparra (Cáceres), finales del siglo I d. C."
+        imagen: "assets/practicas/ex-2023-b-arte-1.jpg",
+        ancho: 1300,
+        alto: 952,
+        alt: "Arco de granito de cuatro vanos entre ruinas",
+        solucion: "Arco cuadrifronte (tetrapylon) de Cáparra (Cáceres), finales del siglo I d. C.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -2123,9 +2572,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        texto: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida.",
+        imagen: "assets/practicas/ex-2021-c-arte-1.jpg",
+        ancho: 1081,
+        alto: 840,
+        alt: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida",
         solucion: "Pablo Picasso, Ciencia y caridad, 1897. Museu Picasso, Barcelona.",
-        credito: "Obra con derechos de autor: se ve en el examen."
+        credito: "© Sucesión Pablo Picasso. Imagen tomada del examen."
       }
     ]
   },
@@ -2178,8 +2630,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        texto: "Composición apaisada de figuras rotas, fuego y animales en colores intensos.",
-        solucion: "Obra contemporánea que recuerda al Guernica de Picasso. La autoría y el título están por confirmar; el examen solo cita como fuente sustatu.eus."
+        imagen: "assets/practicas/pv-2021-arte-1.jpg",
+        ancho: 1300,
+        alto: 538,
+        alt: "Composición apaisada de figuras rotas, fuego y animales en colores intensos",
+        solucion: "José Luis Zumeta, Homenaje al Gernika de Picasso, 1999. La firma se lee en la esquina inferior derecha.",
+        credito: "© José Luis Zumeta. Imagen tomada del examen. El examen cita como fuente sustatu.eus."
       }
     ]
   },
@@ -2237,10 +2693,14 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Documento A",
         tipo: "Fotografía",
-        texto: "Desembocadura de un río en el mar, con meandros, marismas y núcleos de población en las orillas.",
+        imagen: "assets/practicas/pv-2018-geografia-1.jpg",
+        ancho: 1300,
+        alto: 684,
+        alt: "Desembocadura de un río con meandros, marismas y pueblos en las orillas",
         solucion: "Ría de Mundaka o de Urdaibai (Bizkaia), Reserva de la Biosfera. El examen no indica el lugar.",
-        nombre: "Documento A"
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -2256,10 +2716,14 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "Documento B",
         tipo: "Pintura rupestre",
-        texto: "Bisontes dibujados en negro sobre la roca.",
+        imagen: "assets/practicas/pv-2018-arte-1.jpg",
+        ancho: 1300,
+        alto: 896,
+        alt: "Bisontes dibujados en negro sobre la roca",
         solucion: "Arte paleolítico franco-cantábrico, Magdaleniense. Parece la cueva de Santimamiñe (Bizkaia); por confirmar.",
-        nombre: "Documento B"
+        credito: "Imagen tomada del examen."
       }
     ]
   },
