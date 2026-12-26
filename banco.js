@@ -2,6 +2,7 @@ const formulario = document.querySelector("#filters");
 const busqueda = document.querySelector("#query");
 const selectorTipo = document.querySelector("#type");
 const selectorTerritorio = document.querySelector("#territory");
+const selectorAno = document.querySelector("#year");
 const botones = [...document.querySelectorAll("[data-disciplina]")];
 const lista = document.querySelector("#practice-list");
 const recuento = document.querySelector("#results-count");
@@ -66,7 +67,7 @@ function crearGaleria(documentos) {
     const ampliar = crearEnlace("", item.imagen);
     ampliar.append(imagen);
     const figura = crear("figure");
-    figura.append(ampliar, crear("figcaption", "", `${item.nombre} · ${item.tipo}`));
+    figura.append(ampliar, crear("figcaption", "", `${item.nombre} · ${item.tipo} ${item.pie ? `· ${item.pie}` : "(sin descripción)"}`));
     galeria.append(figura);
   }
   return galeria;
@@ -136,6 +137,7 @@ function mostrar() {
   const candidatas = fichas.filter(ficha =>
     (!selectorTipo.value || ficha.documentos.some(item => item.tipo === selectorTipo.value)) &&
     (!selectorTerritorio.value || ficha.lugar === selectorTerritorio.value) &&
+    (!selectorAno.value || String(ficha.examen.ano) === selectorAno.value) &&
     palabras.every(palabra => ficha.indice.includes(palabra))
   );
   const deDisciplina = valor => candidatas.filter(ficha => !valor || ficha.disciplina === valor);
@@ -168,7 +170,7 @@ function mostrarPractica(ficha) {
 // Los filtros van en la dirección para conservarlos al volver desde una práctica.
 function guardarFiltros() {
   const url = new URL(location.href);
-  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: selectorTerritorio.value };
+  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: selectorTerritorio.value, ano: selectorAno.value };
   for (const [clave, valor] of Object.entries(filtros)) {
     if (valor) url.searchParams.set(clave, valor);
     else url.searchParams.delete(clave);
@@ -184,6 +186,7 @@ function elegirDisciplina(valor) {
 
 rellenar(selectorTipo, fichas.flatMap(ficha => ficha.documentos.map(item => item.tipo)));
 rellenar(selectorTerritorio, fichas.map(ficha => ficha.lugar));
+for (const ano of [...new Set(fichas.map(ficha => ficha.examen.ano))].sort((a, b) => b - a)) selectorAno.append(new Option(ano, ano));
 for (const boton of botones) boton.addEventListener("click", () => elegirDisciplina(boton.dataset.disciplina));
 formulario.addEventListener("input", mostrar);
 formulario.addEventListener("change", guardarFiltros);
@@ -196,7 +199,7 @@ if (parametros.has("practica")) {
 } else {
   const pedida = parametros.get("disciplina");
   if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
-  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorTerritorio, "comunidad"]]) {
+  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorTerritorio, "comunidad"], [selectorAno, "ano"]]) {
     campo.value = parametros.get(clave) || "";
     if (campo.selectedIndex === -1) campo.value = "";
   }

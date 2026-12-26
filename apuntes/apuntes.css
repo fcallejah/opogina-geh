@@ -22,6 +22,23 @@
 .topic-notice { padding: 16px 20px; border-left: 3px solid #bd985d; background: var(--notice-bg); color: var(--notice-ink); font-size: 13px; line-height: 1.7; }
 .topic-sources { padding-left: 22px; font-size: 14px; }
 .topic-back { display: inline-block; margin-top: 24px; font-size: 13px; font-weight: 700; }
+.topic-table { width: 100%; margin: 22px 0; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+.topic-table caption { padding-bottom: 8px; color: var(--ink); font-weight: 700; text-align: left; }
+.topic-table th, .topic-table td { padding: 9px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.topic-table thead th { background: var(--soft); color: var(--ink); }
+/* Selector de normativa por comunidad */
+.law-box { margin: 0 0 24px; padding: 18px 20px; border: 1px solid var(--line); background: var(--surface); font-size: 14px; line-height: 1.6; }
+.topic-content .law-title { margin-bottom: 12px; color: var(--ink); font-weight: 700; }
+.law-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.law-options button { padding: 7px 12px; border: 1px solid var(--edge); border-radius: 999px; background: transparent; color: var(--secondary); font-size: 13px; cursor: pointer; }
+.law-options button:hover { border-color: var(--green); color: var(--green); }
+.law-options button[aria-pressed="true"] { border-color: var(--green); background: var(--green); color: var(--on-green); font-weight: 700; }
+.law-detail { margin-top: 14px; }
+.topic-content .law-detail p, .topic-content .law-detail ul { margin: 0 0 6px; }
+.law-detail ul { padding-left: 20px; }
+.topic-content .law-place { color: var(--ink); font-weight: 700; }
+.topic-content .law-note, .law-changes { color: var(--muted); font-size: 12.5px; }
+.law-inline { background: var(--notice-bg); color: var(--notice-ink); }
 @media (max-width: 760px) {
   .topic-layout { grid-template-columns: 1fr; gap: 25px; padding-top: 30px; }
   .topic-index { position: static; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 20px; }
@@ -45,4 +62,7 @@
   .topic-content p, .topic-content li { orphans: 3; widows: 3; }
   .topic-notice { margin-top: 18pt; border: 1px solid #999; background: white; color: black; }
   .topic-sources a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+  .law-title, .law-options, .law-note { display: none; }
+  .law-box { padding: 8pt 10pt; background: white; }
+  .law-inline { background: none; color: inherit; }
 }

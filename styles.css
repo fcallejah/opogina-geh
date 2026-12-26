@@ -68,7 +68,7 @@ a { color: inherit; }
 .topbar { height: 76px; padding: 0 clamp(24px, 7vw, 100px); display: flex; align-items: center; gap: clamp(20px, 2.6vw, 40px); background: var(--paper); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 19px; font-weight: 750; letter-spacing: -.05em; white-space: nowrap; }
 .brand small { color: var(--gold); letter-spacing: .03em; font-size: 11px; }
-.brand-mark { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--base); color: var(--accent); font: 26px Georgia, serif; }
+.brand-mark { flex: none; width: 40px; height: 40px; border-radius: 9px; background: var(--base) url("assets/logo.svg") center / cover no-repeat; font-size: 0; }
 .brand-mark span { display: none; }
 .topbar nav { display: flex; gap: clamp(17px, 2.3vw, 32px); margin-left: auto; }
 .topbar nav a { text-decoration: none; color: var(--secondary); font-size: 13px; font-weight: 600; }
@@ -147,11 +147,12 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .section-heading h2, .insight-intro h2 { margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.13; letter-spacing: -.03em; }
 .section-heading > p { max-width: 340px; margin: 0 0 3px; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .demo-notice { background: var(--notice-bg); border-left: 3px solid #bd985d; color: var(--notice-ink); padding: 14px 17px; font-size: 12px; line-height: 1.6; }
-.catalog-filters { display: grid; grid-template-columns: minmax(200px, 2fr) 1fr 1fr auto; gap: 12px; align-items: end; margin: 25px 0 30px; }
+.catalog-filters { display: grid; grid-template-columns: minmax(200px, 2fr) 1fr 1fr auto auto; gap: 12px; align-items: end; margin: 25px 0 30px; }
 .catalog-filters label { display: grid; gap: 7px; color: var(--secondary); font-weight: 650; font-size: 12px; }
 .catalog-filters input, .catalog-filters select { width: 100%; height: 47px; border: 1px solid var(--edge); border-radius: 2px; padding: 0 12px; background: var(--surface); color: var(--ink); font-size: 13px; }
+.eraser { width: 20px; height: 20px; }
 .catalog-filters input::placeholder { color: var(--muted); }
-.catalog-filters button { min-height: 47px; border: 1px solid var(--edge); background: transparent; padding: 0 16px; color: var(--green); cursor: pointer; font-size: 12px; font-weight: 700; }
+.catalog-filters button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 47px; border: 1px solid var(--edge); background: transparent; padding: 0 16px; color: var(--green); cursor: pointer; font-size: 12px; font-weight: 700; }
 .results-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
 .results-heading h3 { margin: 0; font-size: 16px; }.results-heading span { color: var(--muted); font-size: 12px; }
 .bank-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
