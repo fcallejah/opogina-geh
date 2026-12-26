@@ -44,6 +44,7 @@
   .topic-index { position: static; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 20px; }
   .topic-index strong { grid-column: 1 / -1; }
   .topic-content { font-size: 15px; }
+  .topic-table { display: block; overflow-x: auto; }
 }
 @media print {
   @page { margin: 18mm; }
