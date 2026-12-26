@@ -58,3 +58,9 @@ python -m http.server 8000 --bind 0.0.0.0
 ```
 
 En el equipo anfitrión, abre `http://localhost:8000`. En otro equipo conectado a la misma red, utiliza `http://IP_DEL_EQUIPO:8000`. El acceso depende de la dirección IP actual, la configuración de la red y el cortafuegos; el servidor no tiene autenticación.
+
+## Recorrido y programación
+
+`empieza.html` guía en tres pasos. El avance (temas elegidos y estudiados) lo gestiona `progreso.js` y se guarda solo en el navegador (`localStorage`, clave `opogina-geh:progreso`). `apuntes/tema.js` añade a cada tema el botón de estudiado y el visor de la portada en alta resolución (`assets/portadas/grande/`).
+
+`programacion.html` lee `data/programacion.js`, con una ficha por comunidad de su convocatoria de Secundaria más reciente. Un dato que no se ha podido confirmar se dice en la propia ficha. Al publicarse una convocatoria nueva hay que revisar la ficha entera, sus `fuentes` y la fecha `programacionRevisada`. `data/curriculo-estatal.js` reproduce los anexos II de los Reales Decretos 217/2022 y 243/2022.

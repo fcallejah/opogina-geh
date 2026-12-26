@@ -70,13 +70,13 @@ const programacion = {
     fuentes: [["Anexo VII: criterios y penalización", "https://www.educa.jcyl.es/profesorado/es/oposiciones/oposiciones-secundaria-cuerpos/oposiciones-pes-cuerpos-2026/oposiciones-2026-secundaria-cuerpos-convocatoria.ficheros/1855931-ANEXO%20VII_Criterios%20de%20evaluaci%C3%B3n%20y%20penalizaci%C3%B3n.pdf"], ["Convocatoria 2026 (Junta)", "https://www.educa.jcyl.es/profesorado/es/oposiciones/oposiciones-secundaria-cuerpos/oposiciones-pes-cuerpos-2026/oposiciones-2026-secundaria-cuerpos-convocatoria"], ["Resumen de un preparador", "https://oposicionesgeografiahistoria.es/convocatoria-de-oposiciones-castilla-y-leon-2026/"]]
   },
   "ES-CM": {
-    convocatoria: "Convocatoria de Enseñanzas Medias de 2025", estado: "2025. La siguiente se espera entre enero y abril de 2027.",
-    paginas: [null, 60], cuenta: "Folios a una cara. Los anexos y los índices cuentan. Fuera: la portada.", formato: "A4, Arial 12, interlineado sencillo.",
+    convocatoria: "Resolución de 23 de enero de 2025", estado: "2025. La siguiente se espera entre enero y abril de 2027.",
+    paginas: [null, 60], cuenta: "Folios a una cara. Los anexos y los índices cuentan. Fuera: la portada.", formato: "A4, Arial 12, interlineado sencillo. Encabezado y notas al pie pueden ir en letra menor.",
     unidades: [12, null], detalleUnidades: "Unidades numeradas en un índice.",
     defensa: "Hasta 30 minutos.", exposicion: "1 hora de preparación. Defensa y unidad comparten 1 hora. Guion de un folio.",
-    peso: "Nota global de 0 a 10; no se detalla un reparto.", penalizacion: "No la hemos podido confirmar.",
-    notaRubrica: "Hay criterios de calificación propios de Geografía e Historia de 2025, pero no los hemos podido abrir: descárgalos en el enlace de abajo.",
-    fuentes: [["Criterios de Geografía e Historia 2025 (ZIP)", "https://educacion.castillalamancha.es/sites/default/files/2025-06/GEOGRAF%C3%8DA%20E%20HISTORIA.zip"], ["Guía de CCOO", "https://castillalamancha.fe.ccoo.es/c5a85007ef5d23a2466985ee162efbec000063.pdf"], ["Portal oficial", "https://educacion.castillalamancha.es/profesorado/oposiciones/concurso-oposicion-ensenanzas-medias-2025"]]
+    peso: "Nota global de 0 a 10; no se detalla un reparto.", penalizacion: "Que no sea personal e individual se valora negativamente. Los criterios no fijan descuentos por formato.",
+    criterios: { titulo: "Lo que valoró Geografía e Historia en 2025 (sin puntos)", lista: ["Programación, documento: presentación, organización, estructura y coherencia interna.", "Programación, exposición: orden y claridad, vocabulario didáctico, comunicación y ajuste al tiempo.", "Programación, contenido: justificación, marco legislativo, objetivos, competencias, saberes temporalizados, criterios, metodología, inclusión, actividades complementarias, evaluación del alumnado y de la enseñanza, relación con los planes del centro, conclusión y bibliografía.", "Unidad: contextualización, objetivos, competencias, saberes, metodología y actividades, evaluación y exposición."] },
+    fuentes: [["Criterios oficiales de Geografía e Historia 2025 (ZIP)", "https://educacion.castillalamancha.es/sites/default/files/2025-06/GEOGRAF%C3%8DA%20E%20HISTORIA.zip"], ["Portal de la convocatoria", "https://educacion.castillalamancha.es/profesorado/oposiciones/concurso-oposicion-ensenanzas-medias-2025"]]
   },
   "ES-CT": {
     convocatoria: "Resolución EDF/4211/2026", estado: "Pruebas de 2027, ya convocadas: 40 plazas de Geografía e Historia.",
