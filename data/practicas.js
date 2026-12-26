@@ -2832,8 +2832,9 @@ const practicas = [
         imagen: "assets/practicas/ga-2025-b-geografia-1.jpg",
         ancho: 908,
         alto: 1148,
-        alt: "Mapa de África en tramas de grises, con siete casillas de leyenda sin rotular",
-        solucion: "Mapa geológico de África, de Pierre Gourou. Hay que deducir la leyenda: zócalo precámbrico, coberteras sedimentarias, volcanismo del Rift…",
+        alt: "Mapa de África en tramas de grises, con seis casillas de leyenda sin rotular",
+        pie: "Fuente impresa en el examen: Mapa geológico de África, P. Gourou.",
+        solucion: "Mapa geológico de África, de Pierre Gourou. Lectura propuesta de la leyenda, de lo más reciente a lo más antiguo: volcánico, cuaternario, terciario, secundario, primario y zócalo precámbrico. Es una deducción de OPÓgina, por confirmar.",
         credito: "Imagen tomada del examen. Pierre Gourou."
       }
     ]

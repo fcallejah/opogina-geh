@@ -127,6 +127,30 @@ function crearSolucion(item) {
   return linea;
 }
 
+// Dos desplegables: la pista no desvela la respuesta; el guion, sí.
+function crearPauta(pauta) {
+  const pasos = crear("ol");
+  pasos.append(...pauta.pasos.map(texto => crear("li", "", texto)));
+  const terminos = crear("ul");
+  terminos.append(...pauta.terminos.map(([palabra, significado]) => {
+    const linea = crear("li");
+    linea.append(crear("strong", "", `${palabra}: `), significado);
+    return linea;
+  }));
+  const error = crear("p");
+  error.append(crear("strong", "", "Error habitual. "), pauta.error);
+  const nota = pauta.nota && crear("p", "", Array.isArray(pauta.nota) ? "" : pauta.nota);
+  if (Array.isArray(pauta.nota)) nota.append(crearEnlace(...pauta.nota));
+  const guion = crearDesplegable("Guion para resolverla (desvela la respuesta)", [
+    pasos, crear("p", "practice-guide-name", "Palabras que conviene usar"), terminos, error,
+    ...(nota ? [nota] : []),
+    crear("p", "practice-note", "Pauta orientativa de OPÓgina. No es la corrección oficial.")
+  ]);
+  const bloque = crear("div", "practice-guide");
+  bloque.append(crearDesplegable("Pista para empezar", [crear("p", "", pauta.pista)]), guion);
+  return bloque;
+}
+
 function crearFicha(ficha, individual = false) {
   const { examen, documentos } = ficha;
   const tarjeta = crear("article", "practice-card");
@@ -161,6 +185,8 @@ function crearFicha(ficha, individual = false) {
   const tareas = crear("ul", "practice-tasks");
   tareas.append(...ficha.apartados.map(texto => crear("li", "", texto)));
   tarjeta.append(crear(individual ? "h2" : "h4", "practice-heading", "Qué se pide"), tareas);
+
+  if (pautas[ficha.id]) tarjeta.append(crearPauta(pautas[ficha.id]));
 
   const identificados = documentos.filter(item => item.solucion);
   if (identificados.length) {

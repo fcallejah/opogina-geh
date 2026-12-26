@@ -25,6 +25,12 @@
 .practice-card details { margin-top: 12px; }
 .practice-card summary { padding: 8px 0; color: var(--green); font-size: 13px; font-weight: 700; cursor: pointer; }
 .practice-card details p { margin: 0 0 10px; color: var(--prose); font-size: 14px; line-height: 1.7; }
+.practice-guide { margin-top: 18px; padding: 2px 18px 8px; border: 1px solid var(--edge); }
+.practice-guide details + details { margin-top: 0; border-top: 1px solid var(--edge); }
+.practice-guide ol, .practice-guide ul { max-width: 850px; margin: 0 0 14px; padding-left: 22px; color: var(--prose); font-size: 14px; line-height: 1.7; }
+.practice-guide li { margin-bottom: 6px; }
+.practice-guide details p { max-width: 850px; }
+.practice-guide .practice-guide-name { margin-bottom: 6px; font-weight: 700; }
 .practice-text { margin-bottom: 18px; padding: 18px 20px; border-left: 3px solid var(--tono); background: var(--soft); }
 .practice-text p { max-width: 850px; margin: 0 0 10px; color: var(--prose); font: 15.5px/1.7 Georgia, serif; }
 .practice-text .practice-text-name { color: var(--muted); font: 700 12px/1.5 "Segoe UI", Arial, sans-serif; }

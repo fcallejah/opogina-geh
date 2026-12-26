@@ -39,6 +39,8 @@ El Banco lee `data/practicas.js`, con **una ficha por práctica**: si cayeron va
 }
 ```
 
+Cada práctica lleva además una pauta en `data/pautas.js`, con el mismo `id` como clave. `pista` dice por dónde empezar **sin desvelar la respuesta**; `pasos` es el guion, `terminos` reúne parejas de palabra y significado, `error` avisa del fallo más habitual y `nota` es opcional. Son orientaciones propias, no correcciones oficiales. Al añadir una práctica conviene escribir también su pauta; si falta, la ficha se muestra sin ella.
+
 Cada práctica tiene su propio enlace: `banco.html?practica=` seguido de su `id` (por ejemplo, `banco.html?practica=cl-2026-t5-arte`). Si se cambia el `id` de una práctica publicada, los enlaces ya compartidos dejan de funcionar.
 
 Solo se alojan imágenes de dominio público o con una licencia que lo permita, con su crédito. Las demás se describen con `texto` y se consultan en el examen o en la fuente enlazada.
