@@ -65,7 +65,9 @@ En el equipo anfitrión, abre `http://localhost:8000`. En otro equipo conectado 
 
 ## Recorrido y programación
 
-Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
+Las portadas usan un color por bloque: verde (Geografía), crema tostado (Historia), rosa (Historia del Arte) y azul (Mundo actual). El número va en grande, con la misma altura que el título. La estantería del inicio lleva una textura propia (`assets/madera.webp`), igual en todas las paletas; el modo oscuro la oscurece desde `styles.css`.
+
+`linterna.js` anima el titular del inicio: una linterna deja «opaco» en sombra e ilumina «transparente». Dura cinco segundos, se repite al pulsar la linterna y no se mueve si el sistema pide menos animaciones.
 
 `empieza.html` guía en tres pasos. El avance (temas elegidos y estudiados) lo gestiona `progreso.js` y se guarda solo en el navegador (`localStorage`, clave `opogina-geh:progreso`). `apuntes/tema.js` añade a cada tema el botón de estudiado y el visor de la portada en alta resolución (`assets/portadas/grande/`).
 

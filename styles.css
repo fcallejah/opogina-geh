@@ -108,7 +108,7 @@ a { color: inherit; }
 .appearance-notice { position: fixed; z-index: 6; bottom: 12px; right: 12px; max-width: min(310px, 100vw - 24px); margin: 0; padding: 12px; background: var(--notice-bg); color: var(--notice-ink); border: 1px solid #bd985d; border-radius: 8px; pointer-events: none; }
 @media print { .appearance { display: none; } }
 
-.hero { min-height: 472px; display: grid; grid-template-columns: 55% 45%; background: var(--cream); }
+.hero { overflow: hidden; min-height: 472px; display: grid; grid-template-columns: 55% 45%; background: var(--cream); }
 .hero-copy { padding: 78px 40px 58px clamp(24px, 9vw, 130px); }
 .hero-copy h1 { text-wrap: balance; }
 .hero-copy h1 em { display: block; }
@@ -119,19 +119,46 @@ h1 { max-width: 650px; margin: 0; font-size: clamp(43px, 5vw, 70px); line-height
 h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .hero-description { max-width: 470px; margin: 24px 0 28px; color: var(--muted); line-height: 1.75; font-size: 15px; }
 .primary-button { display: inline-flex; gap: 35px; align-items: center; justify-content: space-between; background: var(--green); color: var(--on-green); padding: 17px 20px; text-decoration: none; font-size: 13px; font-weight: 650; }
+/* Linterna del titular (linterna.js). En reposo alumbra «transparente» y deja «opaco» en penumbra. */
+@property --torch-giro { syntax: "<angle>"; inherits: true; initial-value: 180deg; }
+.torch-scene { --torch-giro: var(--torch-hasta, 180deg); position: relative; max-width: 650px; }
+.torch-title, .hero-copy > :is(.eyebrow, .hero-description, .primary-button) { position: relative; z-index: 1; }
+.torch-scene { z-index: 0; }
+.word-opaque, .word-clear { position: relative; display: inline-block; }
+.word-clear { display: block; width: fit-content; }
+.word-opaque::after { content: ""; position: absolute; z-index: 1; inset: .02em -.28em -.12em; border-radius: 45%; background: #101a18; filter: blur(.13em); opacity: .16; pointer-events: none; }
+.torch-scene .word-clear { filter: drop-shadow(0 0 .16em #ffd95a99); }
+.torch { position: absolute; z-index: 2; left: var(--torch-x); top: var(--torch-y); width: clamp(50px, 5vw, 66px); height: 44px; margin: -22px 0 0 -10px; padding: 0; border: 0; background: none; cursor: pointer; transform-origin: 10px 50%; transform: rotate(var(--torch-giro)); }
+.torch svg { display: block; width: 100%; filter: drop-shadow(0 2px 2px #0005); }
+.torch-beam { position: absolute; z-index: 0; left: var(--torch-x); top: var(--torch-y); width: var(--torch-largo); height: calc(var(--torch-largo) * .72); margin-top: calc(var(--torch-largo) * -.36); transform-origin: 0 50%; transform: rotate(var(--torch-giro)); background: linear-gradient(90deg, #ffd23fd9 12%, #ffe07a99 55%, #ffe99a00 98%); clip-path: polygon(38px 46%, 38px 54%, 100% 100%, 100% 0); filter: blur(5px); pointer-events: none; }
+[data-theme="dark"] .torch-beam { opacity: .42; }
+[data-theme="dark"] .word-opaque::after { background: #05090a; opacity: .5; }
+.is-playing { animation: torch-giro 5s ease-in-out both; }
+.is-playing .word-opaque::after { animation: torch-sombra 5s ease-in-out both; }
+.is-playing .word-clear { animation: torch-luz 5s ease-in-out both; }
+.is-playing .torch-beam { animation: torch-encendido 5s linear both; }
+@keyframes torch-giro { 0%, 22% { --torch-giro: var(--torch-desde); } 27% { --torch-giro: calc(var(--torch-desde) + 5deg); } 50%, 100% { --torch-giro: var(--torch-hasta); } }
+@keyframes torch-sombra { 0%, 24% { opacity: 0; transform: translateX(45%) scaleX(.2); } 48%, 74% { opacity: 1; transform: none; } }
+@keyframes torch-luz { 0%, 30% { opacity: .28; filter: none; } 52% { opacity: 1; filter: drop-shadow(0 0 .3em #ffc928); } 74% { opacity: 1; filter: drop-shadow(0 0 .2em #ffd95a); } }
+@keyframes torch-encendido { 0% { opacity: 0; } 5% { opacity: .9; } 7% { opacity: .2; } 10% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .is-playing, .is-playing * , .is-playing .word-opaque::after { animation: none; } .torch { pointer-events: none; } }
+@media print { .torch, .torch-beam, .word-opaque::after { display: none; } }
 .hero-art { position: relative; overflow: hidden; background-color: var(--base); background-image: var(--cover); }
 /* Estantería: cuatro baldas con las portadas de los 72 temas. La madera es la misma en todas las paletas. */
-:root .bookcase { display: flex; flex-direction: column; justify-content: center; gap: 13px; min-width: 0; padding: 18px 0 22px 26px; background: #fff url("assets/madera.webp") 0 0 / 360px 450px; background-blend-mode: multiply; box-shadow: inset 9px 0 14px -10px #4a35204d; }
-.shelf { min-width: 0; }
+:root .bookcase { display: flex; flex-direction: column; justify-content: center; gap: 13px; min-width: 0; margin-left: -110px; padding: 18px 0 22px 136px; background: #fbf6ee url("assets/madera.webp") 0 0 / 360px 450px; background-blend-mode: multiply; }
+/* El fondo del texto se funde con la madera. */
+.bookcase::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 150px; background: linear-gradient(90deg, var(--cream), color-mix(in srgb, var(--cream) 82%, transparent) 30%, color-mix(in srgb, var(--cream) 30%, transparent) 70%, transparent); pointer-events: none; }
+.hero-copy { position: relative; z-index: 1; }
+.shelf { position: relative; min-width: 0; }
 .shelf p { margin: 0 0 4px; color: #4a3826; font-size: 11.5px; font-weight: 700; letter-spacing: .03em; }
 .shelf-books { display: flex; align-items: flex-end; gap: 10px; overflow-x: auto; padding: 7px 26px 0 4px; scrollbar-width: thin; scrollbar-color: #8a735980 transparent; }
-.shelf::after { content: ""; display: block; height: 11px; background: linear-gradient(#fffdf9 0 12%, #eadfce 13%, #d9c9b1 82%, #b9a486); box-shadow: 0 10px 12px -5px #4a352073; }
+.shelf::after { content: ""; display: block; height: 12px; background: repeating-linear-gradient(91deg, #5a331400 0 23px, #5a33142e 24px 26px, #5a331400 28px 41px, #ffe0b01f 43px 47px), linear-gradient(#c99763 0 15%, #a9743f 16%, #935f30 80%, #6d4320); box-shadow: 0 10px 12px -5px #4a352080; }
 .shelf-books a { position: relative; flex: none; border-radius: 1px 3px 3px 1px; box-shadow: 0 0 0 .5px #4a352030, 0 5px 9px -1px #4a352066; transition: transform .16s; }
 /* Lomo del libro: brillo y hendidura en el borde izquierdo. */
 .shelf-books a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, #0002 0, #fff8 1px, #fff0 2px, #0004 2.8px, #fff6 3.6px, #fff0 4.4px); pointer-events: none; }
 :root[data-theme="dark"] .bookcase { background-color: #4b3a2c; }
 [data-theme="dark"] .shelf p { color: #f3e9da; }
-[data-theme="dark"] .shelf::after { background: linear-gradient(#a58a6c 0 12%, #80674d 13%, #6b543d 82%, #46362a); box-shadow: 0 10px 12px -5px #000b; }
+[data-theme="dark"] .shelf::after { background: linear-gradient(#b98a5a 0 15%, #94673b 16%, #7d532d 80%, #573719); box-shadow: 0 10px 12px -5px #000b; }
 [data-theme="dark"] .shelf-books a { box-shadow: 0 5px 10px #0009; }
 .shelf-books a:hover { transform: translateY(-6px); }
 .shelf-books img { display: block; width: 72px; height: auto; border-radius: 2px; }
@@ -240,6 +267,8 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 @media (max-width: 820px) {
   .topbar { padding-inline: 24px; }
   .hero { grid-template-columns: 1fr; }.hero-copy { padding: 60px 24px; }
+  :root .bookcase { margin: -30px 0 0; padding: 96px 0 24px 24px; }
+  .bookcase::before { inset: 0 0 auto; width: auto; height: 110px; background: linear-gradient(var(--cream), color-mix(in srgb, var(--cream) 82%, transparent) 30%, color-mix(in srgb, var(--cream) 30%, transparent) 70%, transparent); }
   .principles { gap: 16px; }.principles > div { padding: 0 10px; }.catalog-filters { grid-template-columns: 1fr 1fr; }.insights { grid-template-columns: 1fr; gap: 25px; }.content { padding: 60px 24px; }
 }
 @media (max-width: 700px) {
@@ -249,6 +278,9 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
   .topbar nav { order: 1; width: 100%; margin: 0; justify-content: space-between; flex-wrap: wrap; row-gap: 12px; }
 }
 @media (max-width: 380px) {
+  .topbar { column-gap: 8px; }
+  .appearance { gap: 6px; }
+  .palette-toggle, .help-toggle, .theme-toggle { width: 36px; }
   .topbar { padding-inline: 14px; }
   .topbar nav { column-gap: 8px; }
   .topbar nav a { font-size: 12px; }
