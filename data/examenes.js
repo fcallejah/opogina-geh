@@ -37,7 +37,7 @@ const examenes = [
     id: "ga-2026-a",
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: práctico, opción A",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
-    drive: "https://drive.google.com/drive/folders/14GM6E43m1BJNLEGNTR24qoMel8n2sQvy",
+    drive: "https://drive.google.com/file/d/1oX9GVbFol32s2DcJSpRjVYB9ISewUsrB/view",
     reconstruccion: "documentos/2026-Galicia-examen-geh.pdf",
     fuente: { tipo: "Enunciado oficial · Xunta de Galicia", url: "https://www.edu.xunta.gal/oposicions/" },
     nota: "La reconstrucción parte de fotografías del examen y no está cotejada con el original, que se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción A prácticos»."
@@ -46,7 +46,7 @@ const examenes = [
     id: "ga-2026-b",
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: práctico, opción B",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
-    drive: "https://drive.google.com/drive/folders/14GM6E43m1BJNLEGNTR24qoMel8n2sQvy",
+    drive: "https://drive.google.com/file/d/1oX9GVbFol32s2DcJSpRjVYB9ISewUsrB/view",
     reconstruccion: "documentos/2026-Galicia-examen-geh.pdf",
     fuente: { tipo: "Enunciado oficial · Xunta de Galicia", url: "https://www.edu.xunta.gal/oposicions/" },
     nota: "La reconstrucción parte de fotografías del examen y no está cotejada con el original, que se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción B prácticos»."
