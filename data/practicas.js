@@ -2748,5 +2748,1214 @@ const practicas = [
         ]
       }
     ]
+  },
+  {
+    id: "ga-2025-a-geografia",
+    examen: "ga-2025-a",
+    parte: "Opción A",
+    disciplina: "Geografía",
+    titulo: "Seis minerales y once países",
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2025-a-geografia-1.jpg",
+        ancho: 1400,
+        alto: 744,
+        alt: "Barras con el porcentaje de producción de seis minerales por países",
+        solucion: "Concentración de la producción de minerales críticos para la transición energética en 2022: China domina las tierras raras y el grafito; Australia, el litio; la República Democrática del Congo, el cobalto; Indonesia, el níquel; Chile, el cobre.",
+        credito: "Imagen tomada del examen. Datos de la Agencia Internacional de la Energía."
+      }
+    ]
+  },
+  {
+    id: "ga-2025-a-historia",
+    examen: "ga-2025-a",
+    parte: "Opción A",
+    disciplina: "Historia",
+    titulo: "La consagración de un rey",
+    apartados: [
+      "Análisis y comentario del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Relato de la unción de un rey franco y su familia.",
+        lectura: [
+          "El muy floreciente señor Pipino, rey piadoso por la autoridad y el imperio del Papa Zacarías, de santa memoria, y por la unción del santo crisma por mano de los santos sacerdotes de las Galias y por la elección de todos los francos, desde hace tres años que ha sido elevado al trono del reino.",
+          "Después, por mano del pontífice Esteban, en un solo día, en la iglesia de los santos mártires (...) como rey y patricio, junto a sus hijos (...), fue ungido y bendecido en nombre de la Santa Trinidad.",
+          "Y, en la misma iglesia de los dichos santos mártires, en este único y mismo día, la nobilísima y devotísima (...) cónyuge del ya nombrado florentísimo rey, Berta, ha sido bendecida por el dicho venerable pontífice, revestida de ornamentos reales, por la gracia del Espíritu septiforme.",
+          "Al mismo tiempo, ha confirmado por la bendición y la gracia del Espíritu Santo a los príncipes de los francos, conminándolos a todos, so pena de entredicho y excomunión, a nunca pretender elegir rey de otro linaje, sino únicamente de este, que la divina piedad se ha dignado exaltar y, por la intercesión de los santos apóstoles y por la mano de su vicario, el santo pontífice, consagrar y confirmar."
+        ],
+        solucion: "Clausula de unctione Pippini, atribuida a un monje de Saint-Denis, hacia 767. Narra la elección y la unción de Pipino el Breve entre 751 y 754.",
+        enlaces: [["Clausula de Pippino (Wikipedia, en inglés)", "https://en.wikipedia.org/wiki/Clausula_de_Pippino"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2025-a-arte",
+    examen: "ga-2025-a",
+    parte: "Opción A",
+    disciplina: "Historia del Arte",
+    titulo: "Una pintura mural con escena de baño",
+    apartados: [
+      "Identificación.",
+      "Encuadre en su contexto histórico, cultural y artístico.",
+      "Análisis y comentario estilístico."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ga-2025-a-arte-1.jpg",
+        ancho: 1400,
+        alto: 859,
+        alt: "Fresco muy deteriorado con una mujer casi desnuda junto a una piscina y figuras que miran",
+        solucion: "Pinturas murales de Qusayr Amra (Jordania), primera mitad del siglo VIII. Arte omeya.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ga-2025-b-geografia",
+    examen: "ga-2025-b",
+    parte: "Opción B",
+    disciplina: "Geografía",
+    titulo: "Un mapa de África con la leyenda en blanco",
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2025-b-geografia-1.jpg",
+        ancho: 908,
+        alto: 1148,
+        alt: "Mapa de África en tramas de grises, con siete casillas de leyenda sin rotular",
+        solucion: "Mapa geológico de África, de Pierre Gourou. Hay que deducir la leyenda: zócalo precámbrico, coberteras sedimentarias, volcanismo del Rift…",
+        credito: "Imagen tomada del examen. Pierre Gourou."
+      }
+    ]
+  },
+  {
+    id: "ga-2025-b-historia",
+    examen: "ga-2025-b",
+    parte: "Opción B",
+    disciplina: "Historia",
+    titulo: "Un proyecto para reformar los impuestos",
+    apartados: [
+      "Análisis y comentario del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de un decreto real sobre las Rentas Provinciales.",
+        lectura: [
+          "“Bien informado de lo perjudiciales que son al común de mis vasallos las Rentas comprendidas bajo el nombre de Provinciales [...]: hice examinar este importantísimo asumpto [...]. Y haviéndoseme propuesto bien digeridas, controvertidas y aclaradas las reglas, que la prudencia humana ha dictado, con el fin de reducir a una sola contribución las de Millones, Alcavalas, Cientos, Servicio ordinario y sus agregados, contribuyendo cada vasallo a proporción de lo que tiene, con equidad y justicia [...]: he resuelto, que los intendentes, que separadamente nombrare, pongan en práctica la Instrucción que se insertará a continuación de este Decreto”."
+        ],
+        solucion: "Real Decreto de Fernando VI de 10 de octubre de 1749, para establecer la Única Contribución. Origen del Catastro de Ensenada."
+      }
+    ]
+  },
+  {
+    id: "ga-2025-b-arte",
+    examen: "ga-2025-b",
+    parte: "Opción B",
+    disciplina: "Historia del Arte",
+    titulo: "Una figura velada",
+    apartados: [
+      "Identificación.",
+      "Encuadre en su contexto histórico, cultural y artístico.",
+      "Análisis y comentario estilístico."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2025-b-arte-1.jpg",
+        ancho: 1350,
+        alto: 1399,
+        alt: "Busto femenino de mármol cubierto por un velo muy fino que se pega al cuerpo",
+        solucion: "Antonio Corradini, La Pudicia (o La Modestia), 1752. Capilla Sansevero, Nápoles.",
+        credito: "Imagen tomada del examen.",
+        enlaces: [["Museo Cappella Sansevero", "https://www.museosansevero.it/en/the-chapel-and-the-veiled-christ/the-statues/modesty"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2024-a-geografia",
+    examen: "ga-2024-a",
+    parte: "Opción A",
+    disciplina: "Geografía",
+    titulo: "Flujos hacia el golfo Pérsico",
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2024-a-geografia-1.jpg",
+        ancho: 1400,
+        alto: 699,
+        alt: "Mapa de flechas y círculos proporcionales que convergen en el golfo Pérsico",
+        solucion: "Inmigración en los países del golfo Pérsico: mano de obra sobre todo del sur de Asia.",
+        credito: "Imagen tomada del examen. Cartografía de J. Piqueras (Universitat de València, 2012), con datos del Banco Mundial de 2011."
+      }
+    ]
+  },
+  {
+    id: "ga-2024-a-historia",
+    examen: "ga-2024-a",
+    parte: "Opción A",
+    disciplina: "Historia",
+    titulo: "Un juramento ante el altar",
+    apartados: [
+      "Análisis y comentario del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Relato de las preguntas y promesas de una coronación.",
+        lectura: [
+          "Después, el de Colonia (...) habló al César de esta manera: “¿Queréis profesar la Santa Fe enseñada a los católicos vivos y guardarla con obras justas?” A lo que respondió el César: “Quiero”. “¿Queréis ser un fiel tutor y defensor de la Santa Iglesia y de sus ministros?” Respondió: “Quiero”. “¿Queréis regir y gobernar el reino, que Dios os ha concedido, según la justicia de vuestros predecesores y defenderle eficazmente?” Respondió: “Quiero”. (...) “¿Queréis prestar reverentemente la debida sumisión y fidelidad a nuestro Santísimo Padre y Señor en Cristo el Romano Pontífice y la Santa Iglesia Romana?” Responde: “Quiero”. (...). Dicho esto, el Maguntino y el de Tréveris llevan al César al altar mayor, en el cual promete con juramento cumplir caballerosamente todo cuanto había dicho."
+        ],
+        solucion: "Coronación de Carlos V como rey de Romanos en Aquisgrán, 23 de octubre de 1520."
+      }
+    ]
+  },
+  {
+    id: "ga-2024-a-arte",
+    examen: "ga-2024-a",
+    parte: "Opción A",
+    disciplina: "Historia del Arte",
+    titulo: "Dos figuras en un bloque",
+    apartados: [
+      "Identificación.",
+      "Encuadre en su contexto histórico, cultural y artístico.",
+      "Análisis y comentario estilístico."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2024-a-arte-1.jpg",
+        ancho: 1400,
+        alto: 1351,
+        alt: "Bloque de piedra con dos figuras abrazadas, frente contra frente",
+        solucion: "Constantin Brancusi, El beso, 1907-1908. Existen varias versiones.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ga-2024-b-geografia",
+    examen: "ga-2024-b",
+    parte: "Opción B",
+    disciplina: "Geografía",
+    titulo: "Un mapa de riesgo y un paisaje",
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2024-b-geografia-1.jpg",
+        ancho: 1400,
+        alto: 972,
+        alt: "Mapa de España por zonas, de amarillo a rojo, con el riesgo mayor en el sureste y Canarias",
+        solucion: "Riesgo de desertificación en España.",
+        credito: "Imagen tomada del examen. Instituto Geográfico Nacional."
+      },
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ga-2024-b-geografia-2.jpg",
+        ancho: 1400,
+        alto: 716,
+        alt: "Ladera casi sin vegetación cortada por zanjas profundas",
+        solucion: "Cárcavas: erosión hídrica del suelo.",
+        credito: "Imagen tomada del examen. Instituto de Agricultura Sostenible (IAS-CSIC)."
+      }
+    ]
+  },
+  {
+    id: "ga-2024-b-historia",
+    examen: "ga-2024-b",
+    parte: "Opción B",
+    disciplina: "Historia",
+    titulo: "Libertades concedidas por carta",
+    apartados: [
+      "Análisis y comentario del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de una carta real inglesa.",
+        lectura: [
+          "“…/…hemos, en primer lugar, asentido ante Dios, y por esta nuestra presente carta, confirmada por nosotros y nuestros herederos para siempre. I. Que la Iglesia de Inglaterra será libre, y gozará inviolablemente de todos sus derechos y libertades. Y haremos que unos y otros sean por tanto observados; en consecuencia la libertad de elecciones, que se ha creído muy necesaria para la Iglesia de Inglaterra, y por nuestra libre voluntad y agrado la hemos concedido y confirmado por nuestra carta, y obtenido la confirmación de ella por el papa Inocencio III, antes de la discordia entre Nos y nuestros barones; la cual carta observaremos y haremos que sea observada plenamente por nuestros herederos para siempre”."
+        ],
+        solucion: "Carta Magna de Juan sin Tierra, 1215."
+      }
+    ]
+  },
+  {
+    id: "ga-2024-b-arte",
+    examen: "ga-2024-b",
+    parte: "Opción B",
+    disciplina: "Historia del Arte",
+    titulo: "Un edificio de bóvedas y azulejos",
+    apartados: [
+      "Identificación.",
+      "Encuadre en su contexto histórico, cultural y artístico.",
+      "Análisis y comentario estilístico."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2024-b-arte-1.jpg",
+        ancho: 924,
+        alto: 645,
+        alt: "Iglesia de bóvedas parabólicas con un mural de azulejos azules",
+        solucion: "Oscar Niemeyer, iglesia de San Francisco de Asís, Pampulha (Belo Horizonte), 1943. Murales de Cândido Portinari.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ga-2022-a-geografia",
+    examen: "ga-2022-a",
+    parte: "Opción A",
+    disciplina: "Geografía",
+    titulo: "La riqueza de las regiones europeas",
+    apartados: [
+      "Clasificación, análisis y comentario del siguiente mapa."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2022-a-geografia-1.jpg",
+        ancho: 1400,
+        alto: 941,
+        alt: "Mapa de Europa por regiones según el PIB por habitante, con dos ejes señalados",
+        solucion: "PIB por habitante en las regiones europeas, con la dorsal europea o «banana azul».",
+        credito: "Imagen tomada del examen. Cartografía de Abel Gil Lobo (2019), con datos de Eurostat de 2016."
+      }
+    ]
+  },
+  {
+    id: "ga-2022-a-historia",
+    examen: "ga-2022-a",
+    parte: "Opción A",
+    disciplina: "Historia",
+    titulo: "Una llamada en nombre de una ciudad",
+    apartados: [
+      "Análisis y comentario del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de un discurso que pide ayuda para una ciudad cautiva.",
+        lectura: [
+          "“Esta ciudad real, por lo tanto, situada en el centro del mundo, está ahora cautiva de sus enemigos y está sometida a aquellos que no conocen a Dios, al culto de los paganos. Ella busca, por lo tanto, y desea ser liberada, y no deja de implorar que vengas en su ayuda. De ti, especialmente, ella pide ayuda, porque, como ya hemos dicho, Dios te ha conferido sobre todas las naciones una gran gloria en armas. En consecuencia, emprende este camino para la remisión de tus pecados, con la seguridad de la gloria imperecedera del reino de los cielos”."
+        ],
+        solucion: "Discurso de Urbano II en el concilio de Clermont (1095), en la versión de Roberto el Monje. Llamada a la primera cruzada."
+      }
+    ]
+  },
+  {
+    id: "ga-2022-a-arte",
+    examen: "ga-2022-a",
+    parte: "Opción A",
+    disciplina: "Historia del Arte",
+    titulo: "Un retrato con cartel",
+    apartados: [
+      "Identificación.",
+      "Encuadre en su contexto histórico, cultural y artístico.",
+      "Análisis y comentario estilístico."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ga-2022-a-arte-1.jpg",
+        ancho: 1138,
+        alto: 1400,
+        alt: "Mujer sentada de rostro amarillo con un cartel en francés sobre el pecho",
+        solucion: "Luis Seoane, Emigrante, 1967. Museo de Belas Artes da Coruña.",
+        credito: "Imagen tomada del examen.",
+        enlaces: [["Museo de Belas Artes da Coruña", "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/emigrante"], ["La historia detrás del cuadro (Xesús Fraga)", "https://xesusfraga.substack.com/p/virtudes-y-manuela-y-dolores"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2022-b-historia",
+    examen: "ga-2022-b",
+    parte: "Opción B",
+    disciplina: "Historia",
+    titulo: "Un reino que pide representación",
+    apartados: [
+      "Análisis y comentario del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de las actas de una Junta del Reino.",
+        lectura: [
+          "“Para efecto de conferir, resolver y votar en razón de los negocios propuestos (...), havindo primero oydo missa de Spiritu Santus (...) y considerando que la pretensión que el Reino tiene de que su Magestad le haga merced de mandarle restituir el voto que solía thener en Cortes, ha corrido desde su principio el señor Don Pedro Fernández de Castro, conde de Lemos y de Andrade (...). Para facilitar el buen subcesso desta pretensión se ofreciesse servir a su Magestad con cien mil ducados (...) representando las conveniencias que había para que el Reino viniesse en ello, que son las conthenidas en un memorial que (...) se mandó poner con los autos desta Junta (..).",
+          "Es cosa muy de sentir que un Reino tan grande y de tanta nobleza y de tanta ymportancia por ser frontera de todas las probincias del norte y que ha tantos años que tubo reis de por sí, que se sacan del tan gruesas rentas reales, no tenga en Cortes procurador propio que vuelva por sus causas y proponga sus conveniencias (...) y los cobradores y ejecutores que bienen de Zamora por lo procedido de las sissas hacen las bejaciones y costas que el Reino save y al cabo todo biene a salir de la sangre de los pobres”."
+        ],
+        solucion: "Junta del Reino de Galicia, hacia 1621: petición de recuperar el voto en Cortes, que hasta entonces ejercía Zamora. Se concedió en 1623, tras el pago de 100.000 ducados. La fecha exacta del acta está por confirmar."
+      }
+    ]
+  },
+  {
+    id: "ga-2022-b-geografia",
+    examen: "ga-2022-b",
+    parte: "Opción B",
+    disciplina: "Geografía",
+    titulo: "Dos laderas de una montaña",
+    apartados: [
+      "Clasificación, análisis y comentario del siguiente gráfico."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2022-b-geografia-1.jpg",
+        ancho: 1400,
+        alto: 627,
+        alt: "Perfil de una montaña con vegetación distinta en la ladera sur y la norte",
+        solucion: "Cliserie de una montaña con pinsapar en la umbría: pisos de vegetación de las sierras béticas occidentales.",
+        credito: "Imagen tomada del examen. IGN (2019), España en mapas."
+      }
+    ]
+  },
+  {
+    id: "ga-2022-b-arte",
+    examen: "ga-2022-b",
+    parte: "Opción B",
+    disciplina: "Historia del Arte",
+    titulo: "Una figura envuelta en su cabello",
+    apartados: [
+      "Identificación.",
+      "Encuadre en su contexto histórico, cultural y artístico.",
+      "Análisis y comentario estilístico."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2022-b-arte-1.jpg",
+        ancho: 1029,
+        alto: 1400,
+        alt: "Figura de yeso muy envejecida, enredada en una larga cabellera",
+        solucion: "Camille Claudel, Cloto, 1893. Yeso. Museo Rodin, París.",
+        credito: "Imagen tomada del examen.",
+        enlaces: [["Museo Rodin", "https://www.musee-rodin.fr/en/musee/collections/oeuvres/clotho"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2021-a-geografia",
+    examen: "ga-2021",
+    parte: "Opción A",
+    disciplina: "Geografía",
+    titulo: "Dos mapas de Brasil",
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2021-a-geografia-1.jpg",
+        ancho: 1134,
+        alto: 1128,
+        alt: "Mapa de Brasil por estados según las toneladas de soja",
+        pie: "Producción de soja en Brasil por estado, 2017.",
+        credito: "Imagen tomada del examen. Agrofy News."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2021-a-geografia-2.jpg",
+        ancho: 1338,
+        alto: 1130,
+        alt: "Mapa físico de Brasil",
+        pie: "Brasil, mapa físico.",
+        credito: "Imagen tomada del examen. El Orden Mundial."
+      }
+    ]
+  },
+  {
+    id: "ga-2021-a-historia",
+    examen: "ga-2021",
+    parte: "Opción A",
+    disciplina: "Historia",
+    titulo: "Un mineral gallego en la guerra mundial",
+    apartados: [
+      "La situación geopolítica de España y las relaciones internacionales durante la II Guerra Mundial.",
+      "La importancia del wolframio gallego durante la II Guerra Mundial: la guerra del wolframio."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Texto sobre la presión aliada a Franco en 1942 y 1943: los servicios secretos perciben su cambio de postura, la guerrilla ataca las minas de Casaio (Ourense) y Hoare le exige en Meirás que deje de apoyar al Eje. El fragmento completo está en el examen original.",
+        solucion: "Emilio Grandío Seoane, No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la segunda Guerra Mundial."
+      }
+    ]
+  },
+  {
+    id: "ga-2021-a-arte",
+    examen: "ga-2021",
+    parte: "Opción A",
+    disciplina: "Historia del Arte",
+    titulo: "Tres esculturas para comparar",
+    apartados: [
+      "Identificación y clasificación de las obras propuestas.",
+      "Análisis.",
+      "Comentario comparado de los siguientes aspectos: finalidad; inspiración y legado; valor y evolución del espacio."
+    ],
+    documentos: [
+      {
+        nombre: "Obra A",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2021-a-arte-1.jpg",
+        ancho: 670,
+        alto: 1125,
+        alt: "Figura de bronce con huecos, un brazo en alto y un bastón",
+        solucion: "Pablo Gargallo, El profeta, 1933.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra B",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2021-a-arte-2.jpg",
+        ancho: 619,
+        alto: 1115,
+        alt: "Hombre barbado con un ternero sobre los hombros",
+        solucion: "Moscóforo, hacia 570-560 a. C. Museo de la Acrópolis, Atenas.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra C",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2021-a-arte-3.jpg",
+        ancho: 680,
+        alto: 1136,
+        alt: "Hombre que levanta a una mujer que se resiste",
+        solucion: "Gian Lorenzo Bernini, El rapto de Proserpina, 1621-1622. Galería Borghese, Roma.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ga-2021-b-geografia",
+    examen: "ga-2021",
+    parte: "Opción B",
+    disciplina: "Geografía",
+    titulo: "Un mapa temático de España",
+    apartados: [
+      "Análisis y comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2021-b-geografia-1.jpg",
+        ancho: 1400,
+        alto: 993,
+        alt: "Mapa de España con los tipos de suelo en colores y la leyenda en gallego",
+        solucion: "Los suelos de España.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ga-2021-b-historia",
+    examen: "ga-2021",
+    parte: "Opción B",
+    disciplina: "Historia",
+    titulo: "Un gobierno de los padres en América",
+    apartados: [
+      "Clasifique el texto e identifique el contexto histórico sugerido.",
+      "Analice los antecedentes y las implicaciones económicas, sociales y geopolíticas que se desenvuelven en el mismo."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Diálogo entre Cándido y Cacambo sobre el Paraguay.",
+        lectura: [
+          "“Con que tú ya estuviste en el Paraguay? le dijo Cándido. Replicó Cacambo: sí estuve. Fui pinche en el colegio de la Asunción, y conozco el gobierno de los padres lo mismo que las calles de Cádiz. Es un portento lo de tal gobierno. Ya tiene más de trescientas leguas de diámetro, se divide en treinta provincias. Los padres son dueños de todo, y los pueblos no tienen nada: es la obra maestra de la razón y la justicia. Yo por mí no veo más divina cosa que los padres, que aquí están haciendo la guerra a los reyes de España y Portugal, y confesándolos en Europa; aquí matan a los españoles, y en Madrid les abren de par en par el cielo”."
+        ],
+        solucion: "Voltaire, Cándido, 1759. Sátira de las reducciones jesuíticas del Paraguay, tras la guerra guaranítica."
+      }
+    ]
+  },
+  {
+    id: "ga-2021-b-arte",
+    examen: "ga-2021",
+    parte: "Opción B",
+    disciplina: "Historia del Arte",
+    titulo: "Tres plantas para comparar",
+    apartados: [
+      "Identificación y clasificación de las obras propuestas.",
+      "Análisis.",
+      "Comentario comparado de los siguientes aspectos: finalidad; valor del espacio interno/externo; principales aportaciones/peculiaridades de las obras propuestas."
+    ],
+    documentos: [
+      {
+        nombre: "Obra A",
+        tipo: "Plano",
+        imagen: "assets/practicas/ga-2021-b-arte-1.jpg",
+        ancho: 614,
+        alto: 1147,
+        alt: "Planta de un templo períptero con rampa de acceso",
+        solucion: "Templo de Zeus en Olimpia, siglo V a. C.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra B",
+        tipo: "Plano",
+        imagen: "assets/practicas/ga-2021-b-arte-2.jpg",
+        ancho: 521,
+        alto: 1049,
+        alt: "Planta de una iglesia de una nave con capillas y cúpula",
+        solucion: "Iglesia del Gesù, Roma. Vignola y Della Porta, desde 1568.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra C",
+        tipo: "Plano",
+        imagen: "assets/practicas/ga-2021-b-arte-3.jpg",
+        ancho: 568,
+        alto: 732,
+        alt: "Planta de contornos curvos con un muro de huecos irregulares",
+        solucion: "Le Corbusier, capilla de Notre-Dame-du-Haut, Ronchamp, 1950-1955.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "mc-2025-historia",
+    examen: "mc-2025",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "De las barricadas a la república",
+    apartados: [
+      "Analice y comente el siguiente documento histórico (4 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento sobre las jornadas de febrero.",
+        lectura: [
+          "“Todos los elementos que habían preparado o determinado la revolución, la oposición antidinástica, la burguesía republicana, la pequeña burguesía democrático-republicana, el proletariado social-democrático, encontraron provisionalmente su puesto en el gobierno de febrero.",
+          "No podía ser de otro modo. Las jornadas de febrero proponíanse primitivamente como objetivo una reforma electoral, que había de ensanchar el círculo de los privilegiados políticos dentro de la misma clase poseedora y derribar la dominación exclusiva de la aristocracia financiera. Pero cuando estalló el conflicto real, y el pueblo subió a las barricadas, la Guardia Nacional se mantuvo en una actitud pasiva, el ejército no opuso resistencia seria y la monarquía huyó, la República pareció la evidencia por sí misma. Cada partido la interpretó a su manera. Arrancada por el proletariado con las armas en la mano, éste le imprimió su sello, y la proclamó república social. Con esto se indicaba el contenido general de la moderna revolución (…). De otra parte, las pretensiones de todos los demás elementos que habían cooperado con la revolución de febrero fueron reconocidos en la parte leonina que obtuvieron en el gobierno. Mientras el proletariado de París se deleitaba aún en la visión de la gran perspectiva que se había abierto ante él, las viejas fuerzas de la sociedad se habían agrupado y encontrado un apoyo inesperado en los campesinos y los pequeños burgueses, que se precipitaron todos de golpe a la escena política, después de caer las barreras de la monarquía de julio…”."
+        ],
+        solucion: "Karl Marx, El 18 Brumario de Luis Bonaparte, 1852. Trata la revolución de febrero de 1848 en Francia."
+      }
+    ]
+  },
+  {
+    id: "mc-2025-geografia",
+    examen: "mc-2025",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Un fenómeno en un mapa y un gráfico",
+    apartados: [
+      "Identifique, analice y comente el fenómeno representado en los dos documentos, explicando las causas y las consecuencias del mismo, las áreas más afectadas con especial incidencia en la Región de Murcia, así como las medidas y políticas de prevención (3 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2025-geografia-1.jpg",
+        ancho: 1178,
+        alto: 736,
+        alt: "Mapa de España con manchas rojas concentradas en el sureste",
+        solucion: "Desertificación.",
+        credito: "Imagen tomada del examen. Ministerio para la Transición Ecológica y el Reto Demográfico."
+      },
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/mc-2025-geografia-2.jpg",
+        ancho: 1400,
+        alto: 659,
+        alt: "Barras por comunidades autónomas, de Murcia, la más alta, al País Vasco",
+        credito: "Imagen tomada del examen. MAPA."
+      }
+    ]
+  },
+  {
+    id: "mc-2025-arte",
+    examen: "mc-2025",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una escena bíblica en perspectiva",
+    apartados: [
+      "Analice y comente la siguiente representación artística (3 puntos)."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/mc-2025-arte-1.jpg",
+        ancho: 1400,
+        alto: 535,
+        alt: "Gran sala con una mesa, figuras dispersas, un perro y arquitecturas al fondo",
+        solucion: "Tintoretto, El lavatorio, 1548-1549. Museo del Prado, Madrid.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2025-geografia",
+    examen: "nc-2025",
+    parte: "Práctico 1",
+    disciplina: "Geografía",
+    titulo: "Un globo con flechas y letras",
+    apartados: [
+      "Realice un comentario de la siguiente imagen, identificándola."
+    ],
+    documentos: [
+      {
+        tipo: "Esquema",
+        imagen: "assets/practicas/nc-2025-geografia-1.jpg",
+        ancho: 1400,
+        alto: 712,
+        alt: "Globo terráqueo con bandas de anticiclones y borrascas y flechas de viento",
+        solucion: "Circulación general de la atmósfera: células, cinturones de presión y vientos.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2025-historia",
+    examen: "nc-2025",
+    parte: "Práctico 2",
+    disciplina: "Historia",
+    titulo: "Un mapa de la represión",
+    apartados: [
+      "Realice un comentario del siguiente documento histórico, identificándolo."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/nc-2025-historia-1.jpg",
+        ancho: 1400,
+        alto: 1146,
+        alt: "Mapa municipal en cuatro tonos de gris, más oscuro en el sur",
+        pie: "Índice de fusilados por cada 1.000 personas.",
+        solucion: "La represión franquista en Navarra desde 1936, por municipios. La publicación de la que procede el mapa está por confirmar.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2025-arte",
+    examen: "nc-2025",
+    parte: "Práctico 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una escultura y su réplica",
+    apartados: [
+      "Realice un comentario comparado de las siguientes obras, identificándolas."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/nc-2025-arte-1.jpg",
+        ancho: 827,
+        alto: 1400,
+        alt: "Figura femenina de mármol sin brazos, con el torso desnudo",
+        solucion: "Venus de Milo, siglo II a. C. Museo del Louvre, París.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/nc-2025-arte-2.jpg",
+        ancho: 700,
+        alto: 1400,
+        alt: "La misma figura con cajones abiertos en el cuerpo",
+        solucion: "Salvador Dalí, Venus de Milo con cajones, 1936.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2021-a-arte",
+    examen: "nc-2021-a",
+    parte: "19 de junio",
+    disciplina: "Historia del Arte",
+    titulo: "Un conjunto en vista aérea y en planta",
+    apartados: [
+      "A. Contextualización: coordenadas histórico-artísticas e identificación.",
+      "B. Análisis formal: tipología, materiales, sistema constructivo, organización espacial a través de la planta y el alzado, lenguaje formal, función, influencias…",
+      "C. Conclusiones y trascendencia."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/nc-2021-a-arte-1.jpg",
+        ancho: 1400,
+        alto: 1048,
+        alt: "Vista aérea de dos iglesias de piedra adosadas, con una cúpula y un cimborrio",
+        solucion: "Catedrales Nueva y Vieja de Salamanca.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Plano",
+        imagen: "assets/practicas/nc-2021-a-arte-2.jpg",
+        ancho: 1400,
+        alto: 1275,
+        alt: "Planta de dos iglesias unidas, una mucho mayor que la otra, y un claustro",
+        solucion: "Planta del conjunto: la Vieja, románica (siglos XII-XIII); la Nueva, gótica tardía con partes renacentistas y barrocas (1513-1733).",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2021-a-historia",
+    examen: "nc-2021-a",
+    parte: "19 de junio",
+    disciplina: "Historia",
+    titulo: "Una ley para Navarra",
+    apartados: [
+      "A. Naturaleza y clasificación del documento.",
+      "B. Situar y explicar la fuente en su contexto histórico.",
+      "C. Conclusiones y trascendencia."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Artículos de una ley de 1841.",
+        lectura: [
+          "“Artículo 5 Los Ayuntamientos se elegirán y organizarán por las reglas generales que rigen o se adopten en lo sucesivo para toda la Nación.",
+          "Artículo 6 Las atribuciones de los Ayuntamientos, relativas a la administración económica interior de los fondos, derechos y propiedades de los pueblos, se ejercerán bajo la dependencia de la Diputación provincial, con arreglo a su legislación especial.",
+          "Artículo 8 Habrá una Diputación provincial, que se compondrá de siete individuos nombrados por las cinco merindades, esto es, uno por cada una de las tres de menor población, y dos por las de Pamplona y Estella, que la tienen mayor, pudiendo hacerse en esto la variación consiguiente si se alterasen los partidos judiciales de la provincia.",
+          "Artículo 10 La Diputación provincial, en cuanto a la administración de productos de los Propios, rentas, efectos vecinales, arbitrios y propiedades de los pueblos y de la provincia, tendrá las mismas facultades que ejercían el Consejo de Navarra y la Diputación del Reino, y además las que, siendo compatibles con éstas, tengan o tuvieren las otras Diputaciones provinciales de la Monarquía.",
+          "Artículo 14 No se hará novedad alguna en el goce y disfrute de montes y pastos de Andía, Urbasa, Bardenas ni otros comunes, con arreglo a lo establecido en las leyes de Navarra y privilegios de los pueblos.",
+          "Artículo 15 Siendo obligación de todos los españoles defender la Patria con las armas en la mano cuando fueren llamados por la Ley, Navarra, como todas las provincias del Reino, está obligada, en los casos de quintas o reemplazos ordinarios o extraordinarios del Ejército, a presentar el cupo de hombres que le corresponda, quedando al arbitrio de su Diputación los medios de llenar este servicio.",
+          "Artículo 16 Permanecerán las aduanas en la frontera de los Pirineos, sujetándose a los aranceles generales que rijan en las demás aduanas de la Monarquía, bajo las condiciones siguientes:(...).",
+          "Artículo 25 Navarra pagará, además de los impuestos antes expresados, por única contribución directa, la cantidad de 1.800.000 reales anuales. Se abonarán a su Diputación provincial 300.000 reales de los expresados 1.800.000 por gastos de recaudación y quiebra que quedan a su cargo.",
+          "Por tanto, mandamos a todos los Tribunales, Justicias, Jefes, Gobernadores y demás autoridades, así civiles como militares y eclesiásticas, de cualquier clase y dignidad, que guarden y hagan guardar, cumplir y ejecutar la presente ley en todas sus partes. Tendréislo entendido para su cumplimiento y dispondréis se imprima, publique y circule.- El Duque de la Victoria, Regente del Reino.- Madrid, 16 de Agosto de 1841”."
+        ],
+        solucion: "Ley de Modificación de Fueros de Navarra, o Ley Paccionada, 16 de agosto de 1841, durante la regencia de Espartero."
+      }
+    ]
+  },
+  {
+    id: "nc-2021-a-geografia",
+    examen: "nc-2021-a",
+    parte: "19 de junio",
+    disciplina: "Geografía",
+    titulo: "Un clima por identificar",
+    apartados: [
+      "A. Tipo de gráfica y descripción de la misma.",
+      "B. Análisis y evolución de los elementos climáticos a lo largo del año.",
+      "C. Explica los factores que influyen en dicho clima.",
+      "D. Clasificación y localización de lo representado en la gráfica.",
+      "E. Relación con la red hidrográfica, la vegetación y actividad agraria según su localización."
+    ],
+    documentos: [
+      {
+        tipo: "Climograma",
+        imagen: "assets/practicas/nc-2021-a-geografia-1.jpg",
+        ancho: 1397,
+        alto: 1400,
+        alt: "Climograma y tabla: máximo de lluvia en junio y mínimo térmico en julio",
+        solucion: "Clima mediterráneo del hemisferio sur: el mes más frío es julio (9 °C) y el verano, seco, cae en enero. Suma 517 mm al año, con 15,7 °C de media y 13,2 °C de amplitud. El examen no indica la localidad.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2021-b-arte",
+    examen: "nc-2021-b",
+    parte: "11 de julio",
+    disciplina: "Historia del Arte",
+    titulo: "Un mismo episodio en dos épocas",
+    apartados: [
+      "A. Contextualización: coordenadas histórico-artísticas e identificación.",
+      "B. Análisis formal de cada obra: tipología, técnica y peculiaridades temáticas; tratamiento de las formas, recursos técnicos, composición, función, significado, influencias…",
+      "C. Comparar el tratamiento estilístico y temático de ambas obras."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/nc-2021-b-arte-1.jpg",
+        ancho: 1400,
+        alto: 1028,
+        alt: "Un hombre mete el dedo en la herida del costado de otro ante dos testigos",
+        solucion: "Caravaggio, La incredulidad de santo Tomás, hacia 1601-1602. Palacio de Sanssouci, Potsdam.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Escultura",
+        imagen: "assets/practicas/nc-2021-b-arte-2.jpg",
+        ancho: 927,
+        alto: 1400,
+        alt: "Relieve de piedra con figuras alineadas en tres filas bajo un arco",
+        solucion: "La duda de santo Tomás, claustro del monasterio de Santo Domingo de Silos (Burgos), hacia 1100. Románico.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "nc-2021-b-historia",
+    examen: "nc-2021-b",
+    parte: "11 de julio",
+    disciplina: "Historia",
+    titulo: "La despedida de un presidente",
+    apartados: [
+      "A. Naturaleza e identificación de la fuente.",
+      "B. Vinculación de la fuente con el contexto histórico.",
+      "C. Trascendencia y conclusiones."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de un discurso de dimisión.",
+        lectura: [
+          "“He llegado al convencimiento de que hoy, y, en las actuales circunstancias, mi marcha es más beneficiosa para España que mi permanencia en la Presidencia (...)",
+          "No me voy por cansancio. No me voy porque haya sufrido un revés superior a mi capacidad de encaje. No me voy por temor al futuro. Me voy porque ya las palabras parecen no ser suficientes y es preciso demostrar con hechos lo que somos y lo que queremos.",
+          "Nada más lejos de la realidad que la imagen que se ha querido dar de mí con la de una persona aferrada al cargo. Todo político ha de tener vocación de poder, voluntad de continuidad y de permanencia en el marco de unos principios(...)",
+          "He sufrido un importante desgaste durante mis casi cinco años de presidente. Ninguna otra persona, a lo largo de los últimos 150 años, ha permanecido tanto tiempo gobernando democráticamente en España.",
+          "Mi desgaste personal ha permitido articular un sistema de libertades, un nuevo modelo de convivencia social y un nuevo modelo de Estado. Creo, por tanto, que ha merecido la pena. Pero, como frecuentemente ocurre en la historia, la continuidad de una obra exige un cambio de personas y yo no quiero que el sistema democrático de convivencia sea, una vez más, un paréntesis en la historia de España...",
+          "Trato de que mi decisión sea un acto de estricta lealtad. De lealtad hacia España, cuya vida libre ha de ser el fundamento irrenunciable para superar una historia repleta de traumas y de frustraciones; de lealtad hacia la idea de un centro político que se estructure en forma de partido interclasista, reformista y progresista, y que tiene comprometido su esfuerzo en una tarea de erradicación de tantas injusticias como todavía perviven en nuestro país; de lealtad a la Corona, a cuya causa he dedicado todos mis esfuerzos, por entender que sólo en torno a ella es posible la reconciliación de los españoles y una patria de todos, y de lealtad, si me lo permiten, hacia mi propia obra(…)”."
+        ],
+        solucion: "Discurso de dimisión de Adolfo Suárez, 29 de enero de 1981."
+      }
+    ]
+  },
+  {
+    id: "nc-2021-b-geografia",
+    examen: "nc-2021-b",
+    parte: "11 de julio",
+    disciplina: "Geografía",
+    titulo: "Una ciudad desde el aire",
+    apartados: [
+      "A. Identificación.",
+      "B. Descripción, análisis y explicación: morfología, estructura y planificación urbanística.",
+      "C. Conclusiones: valoración sobre la calidad de vida; problemas urbanos; previsiones justificadas sobre el posible crecimiento y evolución de la ciudad."
+    ],
+    documentos: [
+      {
+        tipo: "Imagen de satélite",
+        imagen: "assets/practicas/nc-2021-b-geografia-1.jpg",
+        ancho: 1400,
+        alto: 885,
+        alt: "Trama urbana en cuadrícula junto al mar, cortada por una gran diagonal",
+        solucion: "Barcelona: el Ensanche de Ildefonso Cerdà (1859), junto al casco antiguo y el litoral.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "vc-2025-acceso-historia",
+    examen: "vc-2025-acceso",
+    parte: "Acceso a otro cuerpo",
+    disciplina: "Historia",
+    titulo: "La ciudad que cambió de leyes",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento sobre el cambio de gobierno de Valencia.",
+        lectura: [
+          "«Y no menos entretanto las cosas que se referían a la paz y a la administración de la ciudad se divulgaban ante la tempestad de la ira del Rey que se cernía. Porque se había cambiado por real decreto como venganza a la débil fidelidad la forma de gobierno no solo de la ciudad entera sino también de toda la provincia. Se abolió el derecho municipal y comenzó a llamarse de los castellanos: y todas las cosas se administraban de modo semejante a las costumbres de ese pueblo ya por valencianos y también por castellanos. También por mandato real se nombraron los Jurats, cosa que antes se hacía por sorteo, para administrar la ciudad (...) suprimidos unos meses después, se instituyeron no sólo en la propia ciudad sino también en el resto de la provincia Regidores con un Corregidor (esta clase de magistrados ordinaria para gobernar las ciudades en Castilla); y por último oprimida la antigua libertad de los valencianos y alejados de su ancestral privilegio, quienes antes regían sus propios derechos semejantes a un pueblo libre fueron obligados a soportar la suerte común de toda España siendo inútiles sus quejas. (...)",
+          "Entonces por primera vez los valencianos se dieron cuenta del inevitable daño de la libertad perdida y de que se había precipitado en la lamentabilísima esclavitud miserable. De ahí que entre las quejas se escuchó más de una vez el secreto de la esclavitud, que (...) no hubo la oposición a las sublevaciones de la provincia de modo que, al cambiar la fidelidad a causa de la ambición de unos pocos y la estupidez de los campesinos, los valencianos con toda razón como unos rebeldes fueron obligados a soportar la esclavitud total: precipitándose contra el pueblo la desgracia y el odio de los otros. A estas desgracias se añadía que se había ordenado que los jefes de tropas que estaban de guardia en la ciudad (pues la opinión del pueblo era diferente de la de los soldados) fuesen hospedados y alimentados gratuita y abundantemente en las casas de los ciudadanos que eran contradictorios al Rey; y lo que de todo soportaban muy mal: que se investigase sobre aquellas personas que habían favorecido con más energía la rebelión y habían soportado de mala manera la rendición (...) Por estos motivos los delegados reales eran difamados por doquier por las habladurías del vulgo (...) Indudablemente estas cosas no parecían ni nuevas ni admirables a los previsores porque no ignoraban que en sediciones de este tipo ésta era la forma habitual de venganza, cuando se han castigado con las armas de la guerra las sediciones de los pueblos»"
+        ],
+        solucion: "Abolición de los fueros de Valencia tras la batalla de Almansa (Decreto de Nueva Planta de 1707). El examen no cita la obra; por el tono y el contenido puede ser De bello rustico valentino, de José Manuel Miñana: por confirmar."
+      }
+    ]
+  },
+  {
+    id: "vc-2025-acceso-geografia",
+    examen: "vc-2025-acceso",
+    parte: "Acceso a otro cuerpo",
+    disciplina: "Geografía",
+    titulo: "Dos índices que se separan",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/vc-2025-acceso-geografia-1.jpg",
+        ancho: 1400,
+        alto: 1004,
+        alt: "Dos líneas de 2000 a 2022: la de envejecimiento sube y la de juventud baja",
+        pie: "Evolución de los índices de juventud y envejecimiento, 2000-2022.",
+        credito: "Imagen tomada del examen. Atlas Nacional de España (IGN), CC BY 4.0."
+      }
+    ]
+  },
+  {
+    id: "vc-2025-acceso-arte",
+    examen: "vc-2025-acceso",
+    parte: "Acceso a otro cuerpo",
+    disciplina: "Historia del Arte",
+    titulo: "Una santa con un crucifijo",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/vc-2025-acceso-arte-1.jpg",
+        ancho: 552,
+        alto: 1400,
+        alt: "Figura de madera policromada de cabello largo, vestida de estera, que mira un crucifijo",
+        solucion: "Pedro de Mena, Magdalena penitente, 1664. Museo Nacional de Escultura, Valladolid (depósito del Museo del Prado).",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cn-2025-1",
+    examen: "cn-2025",
+    parte: "Supuesto 1 de 6",
+    disciplina: "Geografía",
+    titulo: "El volcán de La Palma",
+    apartados: [
+      "A partir de la siguiente imagen, realice un comentario sobre las teorías que existen del origen del archipiélago canario, haciendo referencia a las consecuencias que puede generar. Debe describirse el proceso, tipologías asociadas a los flujos de lava que se identifican, tipo de volcanismo vinculado, etc.",
+      "Intervención didáctica. Partiendo del ejercicio anterior, diseñe la siguiente intervención didáctica, razonada, fundamentada e inclusiva: Usted imparte clase en un grupo de 1º ESO, en un centro educativo en un entorno eminentemente rural, dentro de una isla no capitalina. El nivel socioeconómico de las familias es bajo. La clase está compuesta por veinticuatro discentes de los cuales, uno/a tiene diagnosticado TGC, uno/a presenta DEA y tiene adaptación curricular en la materia y dos alumnos son migrantes subsaharianos. El centro participa en PROMECO y además es un centro PROA+, donde se ejecuta entre otras actividades la palanca A211 donde el objetivo principal es “implementar programas de participación y de apertura del centro a la comunidad y al entorno, que permitan al alumnado la adquisición de habilidades sociales y emocionales necesarias para su formación”."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cn-2025-1-1.jpg",
+        ancho: 1062,
+        alto: 678,
+        alt: "Cono volcánico en erupción con una columna de ceniza sobre un pueblo",
+        pie: "Volcán Tajogaite.",
+        credito: "Imagen tomada del examen. Gobierno de Canarias, Shutterstock."
+      }
+    ]
+  },
+  {
+    id: "cn-2025-2",
+    examen: "cn-2025",
+    parte: "Supuesto 2 de 6",
+    disciplina: "Historia",
+    titulo: "El pleito insular",
+    apartados: [
+      "A partir de la siguiente imagen y el texto propuesto, realice un comentario histórico conjunto.",
+      "Intervención didáctica. Partiendo del ejercicio anterior, diseñe la siguiente intervención didáctica, razonada, fundamentada e inclusiva: Usted imparte clase en un grupo de 2º de Bachillerato, en un centro situado en una isla capitalina en un entorno urbano. El nivel socioeconómico de las familias de su grupo es muy heterogéneo. En su clase hay veinticinco discentes, en el grupo se ha activado el protocolo de violencia de género, no hay repetidores, pero sí un/a alumno TDAH, uno/a con discapacidad motórica y uno/a con disfemia. Además, parte del periodo lectivo se desarrollará en modalidad telemática debido a la activación del protocolo por altas temperaturas. Usted es la persona coordinadora de Patrimonio Natural, Social y Cultural canario."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cn-2025-2-1.jpg",
+        ancho: 792,
+        alto: 575,
+        alt: "Multitud ante un edificio público con una gran pancarta",
+        pie: "Ayuntamiento de Las Palmas de Gran Canaria.",
+        credito: "Imagen tomada del examen. FEDAC / Cabildo de Gran Canaria."
+      },
+      {
+        tipo: "Texto",
+        texto: "Texto sobre la rivalidad por la capitalidad de Canarias: no hubo capital única hasta el siglo XIX, el pleito nace con la provincia creada tras la Constitución de 1812 y se aplaza con la división de 1927. El fragmento completo está en el examen original.",
+        solucion: "Marcos Guimerá Peraza, El pleito insular (1989)."
+      }
+    ]
+  },
+  {
+    id: "cn-2025-3",
+    examen: "cn-2025",
+    parte: "Supuesto 3 de 6",
+    disciplina: "Historia del Arte",
+    titulo: "Un artista de Lanzarote",
+    apartados: [
+      "Identifique la siguiente imagen, así como a su autor. Señale las características principales de la obra arquitectónica, escultórica y pictórica del artista.",
+      "Intervención didáctica. Partiendo del ejercicio anterior, diseñe la siguiente intervención didáctica, razonada, fundamentada e inclusiva: Usted imparte clase en un grupo de 3º ESO, en un centro educativo en un entorno turístico, dentro de una isla no capitalina. El nivel socioeconómico de las familias es medio. La clase está compuesta por veintitrés discentes de los cuales, uno/a es repetidor/a, uno/a tiene diagnóstico TEA, uno/a presenta discapacidad visual y en el grupo se ha activado el protocolo trans. El Centro cuenta con los cinco ejes de la Red InnovAS Canarias. Además, la propuesta debe plantearse desde la interdisciplinariedad y contribuir al desarrollo de los ODS."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cn-2025-3-1.jpg",
+        ancho: 496,
+        alto: 765,
+        alt: "Móvil de esferas y semiesferas de colores sobre un pedestal oscuro",
+        solucion: "César Manrique, uno de sus Juguetes del viento. Fundación César Manrique, Lanzarote.",
+        credito: "Imagen tomada del examen.",
+        enlaces: [["Imagen citada en el examen (Wikimedia Commons)", "https://commons.wikimedia.org/wiki/File:ES-lanza-fcm-11.jpg"]]
+      }
+    ]
+  },
+  {
+    id: "cn-2025-4",
+    examen: "cn-2025",
+    parte: "Supuesto 4 de 6",
+    disciplina: "Historia del Arte",
+    titulo: "La torre del asedio",
+    apartados: [
+      "Identifique la siguiente imagen, y desarrolle un comentario de la obra de la imagen atendiendo a sus características formales y del texto que la acompaña.",
+      "Intervención didáctica. Partiendo del ejercicio anterior, diseñe la siguiente intervención didáctica, razonada, fundamentada e inclusiva: Usted imparte clase en un grupo de 2º ESO, en un centro educativo en un entorno rural, dentro de una isla no capitalina. El nivel socioeconómico de las familias es medio. La clase está compuesta por veinticinco discentes de los cuales, tres son repetidores, uno/a es absentista, uno/a requiere adaptación curricular y dos tienen diagnóstico TDAH. Usted es el tutor/a del grupo."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/cn-2025-4-1.jpg",
+        ancho: 506,
+        alto: 471,
+        alt: "Torre prismática encalada con esquinas de piedra roja",
+        pie: "Torre del Conde.",
+        solucion: "Torre del Conde, San Sebastián de La Gomera, mediados del siglo XV.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Texto",
+        texto: "Relato de un asedio en La Gomera.",
+        lectura: [
+          "“Procurando los cercadores entrar la torre, los de dentro se defendían con ánimo, tirando piedras y con ballestas que tenían dentro. Hautacuperche, matador de Hernán Peraza, era tan ligero que las saetas que le tiraban recogía con la mano y se desviaba, y era el que más prisa daba a entrar en la torre. Viendo Alonso Docampo que no lo podían matar armó una ballesta de garrucha, e hizo que Antonio de la Peña se subiese en el terrado de la torre con otra ballesta, y le amagasen cuando acometiesen para descuidarlo, y él por bajo por una saetera le tiró y le dio por el costado con un pasador, y cayó muerto. Los gomeros como vieron muerto su caudillo se fueron todos a lugares fuertes. (…)”."
+        ],
+        solucion: "Juan de Abreu Galindo, Historia de la conquista de las siete islas de Gran Canaria. Rebelión de los gomeros, 1488."
+      }
+    ]
+  },
+  {
+    id: "cn-2025-5",
+    examen: "cn-2025",
+    parte: "Supuesto 5 de 6",
+    disciplina: "Historia",
+    titulo: "Puertos francos y comercio",
+    apartados: [
+      "Identifique la imagen y el texto propuesto y, a partir de ellos, realice un comentario histórico conjunto.",
+      "Intervención didáctica. Partiendo del ejercicio anterior, diseñe la siguiente intervención didáctica, razonada, fundamentada e inclusiva: Usted imparte clase en un grupo de 4º ESO, en un centro situado en una isla capitalina. El nivel socioeconómico de las familias de su grupo es heterogéneo. En su clase hay veintiún discentes, de los cuales, tres son inmigrantes subsaharianos, uno/a tiene diagnóstico ALCAIN, uno/a presenta discapacidad auditiva y uno/a es INTARSE. El Centro cuenta con una radio escolar y participa en el programa de radios escolares."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cn-2025-5-1.jpg",
+        ancho: 849,
+        alto: 528,
+        alt: "Barcas cargadas junto al costado de un barco en un puerto",
+        pie: "Cambulloneros en el Puerto de Las Palmas.",
+        credito: "Imagen tomada del examen. FEDAC / Cabildo de Gran Canaria."
+      },
+      {
+        tipo: "Texto",
+        texto: "Texto sobre la economía canaria del siglo XIX: caen el vino, la barrilla y la orchilla, crece la cochinilla y los puertos francos de 1852 animan el comercio. El fragmento completo está en el examen original.",
+        solucion: "Informe consular británico, recogido por Francisco Quintana Navarro, Informes consulares británicos sobre Canarias (1856-1914), 1992."
+      }
+    ]
+  },
+  {
+    id: "cn-2025-6",
+    examen: "cn-2025",
+    parte: "Supuesto 6 de 6",
+    disciplina: "Geografía",
+    titulo: "Agua y turismo en Tenerife",
+    apartados: [
+      "A partir de las siguientes imágenes, realice un comentario donde aparezcan la relación entre ellas y las variables que se tienen en cuenta. Debe analizar las causas, agentes que intervienen y externalidades que se producen de estos procesos relacionados con el consumo de agua y otros que indirectamente intervienen (afección al turismo), planteando posibles alternativas.",
+      "Intervención didáctica. Partiendo del ejercicio anterior, diseñe la siguiente intervención didáctica, razonada, fundamentada e inclusiva: Usted imparte clase en un grupo de 3º ESO, en un centro educativo de una isla capitalina, dentro de un entorno turístico. El nivel socioeconómico de las familias es muy heterogéneo. La clase está compuesta por veinticuatro discentes de los cuales, cinco están fuertemente desmotivados frente a los estudios, uno/a es repetidor y tres proceden de países miembros de la Unión Europea. Durante el desarrollo de las sesiones debe realizar una actividad complementaria."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cn-2025-6-1.jpg",
+        ancho: 1178,
+        alto: 732,
+        alt: "Mapa de Tenerife con desaladoras, depuradoras y comarcas de saneamiento",
+        credito: "Imagen tomada del examen. Ruiz de la Rosa y otros (2019), Agua y turismo en Tenerife."
+      },
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cn-2025-6-2.jpg",
+        ancho: 1185,
+        alto: 460,
+        alt: "Dos nubes de puntos: consumo de agua frente a estrellas y a ocupación",
+        credito: "Imagen tomada del examen. Ruiz de la Rosa y otros (2019), Agua y turismo en Tenerife."
+      }
+    ]
+  },
+  {
+    id: "cn-2021-1",
+    examen: "cn-2021",
+    parte: "Supuesto 1 de 3",
+    disciplina: "Historia",
+    titulo: "Los antiguos habitantes de una isla",
+    apartados: [
+      "Identifique la imagen y el texto propuesto y, a partir de ellos, realice un comentario histórico conjunto.",
+      "Intervención didáctica. Integre tanto las imágenes como el texto aportado en el ejercicio 1 en su intervención partiendo del siguiente contexto educativo: usted imparte clase en un grupo de 2º ESO en un centro situado en el sur de las islas Canarias en un entorno rural, pero en el que, con el desarrollo turístico, el sector agrario se ha ido abandonando con el paso de los años. El nivel socioeconómico de las familias de su grupo es bajo. En su clase hay veintidós discentes, diez alumnos y doce alumnas; en el grupo hay cuatro discentes repetidores, tres discentes NEAE (1 INTARSE, 1 PADIC, 1 DEA). El centro participa en todos los ejes PIDAS de la Red Canaria de Centros Educativos para la Innovación."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cn-2021-1-1.jpg",
+        ancho: 1133,
+        alto: 729,
+        alt: "Roca con incisiones de siluetas alargadas",
+        solucion: "Grabados podomorfos aborígenes. Por el texto que los acompaña, probablemente los de Tindaya (Fuerteventura): por confirmar.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        tipo: "Texto",
+        texto: "Crónica sobre dos mujeres de la isla.",
+        lectura: [
+          "Había en esta isla dos mujeres que hablaban con el demonio, la una se decía Tibiabin, y la otra Tamonante. Y quiere decir eran madre e hija, y la una servía de apaciguar las disensiones y cuestiones que sucedían entre los reyes y capitanes, a la cual tenían mucho respeto, y la otra, era por quien se regían en sus ceremonias. Estas les decían muchas cosas que les sucedían."
+        ],
+        solucion: "Juan de Abreu Galindo, sobre Fuerteventura (el examen cita la edición de 1977, pp. 59-60)."
+      }
+    ]
+  },
+  {
+    id: "cn-2021-2",
+    examen: "cn-2021",
+    parte: "Supuesto 2 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una catedral por dentro y por fuera",
+    apartados: [
+      "Identifique las imágenes y el texto propuesto y, a partir de ellos, realice un análisis iconográfico e iconológico integrando el texto.",
+      "Intervención didáctica. Integre tanto las imágenes como el texto aportado en el ejercicio 1 en su intervención partiendo del siguiente contexto educativo: usted imparte clase en un grupo de 3º ESO en un centro situado en el sur de las islas Canarias en un entorno turístico. El nivel socioeconómico de las familias de su grupo es muy variado. En su clase hay veinticinco discentes: diez alumnos y quince alumnas; en ese grupo se ha activado el protocolo de acompañamiento trans. Hay en el grupo dos discentes repetidores y tres discentes NEAE (1 INTARSE, 1 PADIC, 1 DEA). El centro participa en todos los ejes PIDAS de la Red Canaria de Centros Educativos para la Innovación y Calidad del Aprendizaje Sostenible."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/cn-2021-2-1.jpg",
+        ancho: 935,
+        alto: 701,
+        alt: "Interior de tres naves con pilares esbeltos que se abren en nervaduras",
+        solucion: "Catedral de Santa Ana, Las Palmas de Gran Canaria. Interior gótico, iniciado hacia 1500.",
+        credito: "Imagen tomada del examen. CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/cn-2021-2-2.jpg",
+        ancho: 1154,
+        alto: 702,
+        alt: "Fachada de piedra oscura con dos torres y un arco entre ellas",
+        solucion: "Fachada neoclásica de la misma catedral, de finales del siglo XVIII y el XIX.",
+        credito: "Imagen tomada del examen. Alejandroclemente, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Texto",
+        texto: "Texto sobre la arquitectura canaria de los siglos XV y XVI: la levantan maestros llegados de fuera, con pocos medios, y se consolida con el Renacimiento. El fragmento completo está en el examen original.",
+        solucion: "Juan S. López García, Historia del Arte en Canarias, 1982."
+      }
+    ]
+  },
+  {
+    id: "cn-2021-3",
+    examen: "cn-2021",
+    parte: "Supuesto 3 de 3",
+    disciplina: "Geografía",
+    titulo: "Vegetación e incendios en Tenerife",
+    apartados: [
+      "A partir de la imagen y el texto propuesto realice un comentario geográfico conjunto.",
+      "Intervención didáctica. Integre tanto las imágenes como el texto aportado en el ejercicio 1 en su intervención partiendo del siguiente contexto educativo: usted imparte clase en un grupo de 1º ESO en un centro situado en el ámbito capitalino. El centro se encuentra en el área periférica de la ciudad. El nivel socioeconómico de las familias de su grupo es bajo. En su clase hay veintiún discentes: diez alumnos y once alumnas; en el grupo no hay discentes repetidores, tres discentes NEAE (1 INTARSE, 2 TDH). El centro participa en todos los ejes PIDAS de la Red Canaria de Centros Educativos para la Innovación."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cn-2021-3-1.jpg",
+        ancho: 1161,
+        alto: 616,
+        alt: "Mapa y perfil de Tenerife con franjas de vegetación según la altitud",
+        solucion: "Pisos de vegetación de Tenerife.",
+        credito: "Imagen tomada del examen. Gobierno de Canarias."
+      },
+      {
+        tipo: "Texto",
+        texto: "Texto sobre los grandes incendios forestales de Canarias: dependen de pocos episodios con sequía, tiempo del sur y relieve difícil, aunque los de 2007 no siguieron ese patrón. El fragmento completo está en el examen original.",
+        solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, Tiempo, clima y grandes incendios forestales en las islas Canarias."
+      }
+    ]
   }
 ];

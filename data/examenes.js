@@ -58,6 +58,188 @@ const examenes = [
     nota: "Se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1."
   },
   {
+    ccaa: "ES-CB", ano: 2026, titulo: "Supuestos prácticos",
+    convocatoria: "Orden EDU/12/2025", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documentos/SUPUESTOS-PRACTICOS_EDU_12_2025.zip" },
+    nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
+  },
+  {
+    id: "ga-2025-a",
+    ccaa: "ES-GA", ano: 2025, titulo: "Práctico, opción A",
+    convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1IjngkVYZdWtByK2osqsWSVL9bkqni1eh/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/9c92d615-e1ce-4d5d-8fc1-9e897cb2517e/" }
+  },
+  {
+    id: "ga-2025-b",
+    ccaa: "ES-GA", ano: 2025, titulo: "Práctico, opción B",
+    convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1lmRRTy2iPO7hxGFlx7869TrsPmOtAPsm/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/7d46e888-1617-4eb6-9652-8813fbfb1f66/" }
+  },
+  {
+    id: "nc-2025",
+    ccaa: "ES-NC", ano: 2025, titulo: "Práctico (castellano)",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1ZQzxiETbMP1mGaq4aJb4SEYpPx1scqiS/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/99b357c6-be57-4de4-8030-4f7f83f51311/" }
+  },
+  {
+    id: "nc-2025-eu",
+    ccaa: "ES-NC", ano: 2025, titulo: "Práctico (euskera)",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1nN2UfF8o9SHgJHqbkS37uwCWj9oTtzY9/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/b04fae28-5e9c-403c-b400-18861f4fb420/" }
+  },
+  {
+    id: "cn-2025",
+    ccaa: "ES-CN", ano: 2025, titulo: "Primera prueba, parte A: práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1_wOF1agENdXdjSIGkVWA7fOEYgPBWt_Y/view",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Canarias", url: "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/personal/docente/oferta/oposiciones/secundaria-y-otros-cuerpos/2025/_doc/20251006_205.pdf" }
+  },
+  {
+    id: "vc-2025-acceso",
+    ccaa: "ES-VC", ano: 2025, titulo: "Prueba B: práctico, acceso a otro cuerpo",
+    convocatoria: "Acceso a cuerpo docente de subgrupo superior", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1-ascAcOwYf4Zq6cw6UqaX7824KlT-sHB/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/f5110520-6eeb-436d-9b1d-26ea5065115f/" }
+  },
+  {
+    ccaa: "ES-AS", ano: 2025, titulo: "Prueba 0590005",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/23366747/PRUEBA+0590005+GEOGRAFI%CC%81A+E+HISTORIA.pdf/2fe5641e-af5f-75e9-2541-d27ce774d8e8" },
+    nota: "No se ha podido guardar copia: el archivo se abre en la web oficial."
+  },
+  {
+    ccaa: "ES-AR", ano: 2025, titulo: "Rúbricas de Geografía e Historia",
+    convocatoria: "Proceso selectivo 2025", tipo: "Rúbricas",
+    fuente: { tipo: "Documento oficial · Gobierno de Aragón", url: "https://educa.aragon.es/documents/20126/0/Para+WEB-R%C3%9ABRICAS+GEOGRAF%C3%8DA+E+HISTORIA.pdf/1ad98077-0b52-77d2-e7e3-dd462ef39cc8?t=1751632148023" },
+    nota: "Son los criterios de corrección, no el enunciado. Se abre en la web oficial."
+  },
+  {
+    ccaa: "ES-RI", ano: 2025, titulo: "Pruebas del proceso selectivo",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    fuente: { tipo: "Página oficial · Gobierno de La Rioja", url: "https://www.larioja.org/edu-recursos-humanos/es/convocatorias-oposiciones/historico-convocatorias" },
+    nota: "Histórico de convocatorias: hay que buscar en él el año y la especialidad."
+  },
+  {
+    id: "ga-2024-a",
+    ccaa: "ES-GA", ano: 2024, titulo: "Práctico, opción A",
+    convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1BJeovQx2ta9rIeTpXJsCqmxh7OpwrDm3/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/490e5241-6927-4615-ac43-6a89a77f4879/" }
+  },
+  {
+    id: "ga-2024-b",
+    ccaa: "ES-GA", ano: 2024, titulo: "Práctico, opción B",
+    convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1ptrTCA5FWwmBAGBEThqAOz9xBMwddHKP/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/e5979f2c-fefc-4f44-8528-b43043471c9f/" }
+  },
+  {
+    id: "ct-2024",
+    ccaa: "ES-CT", ano: 2024, titulo: "Primera prueba, parte A: práctico, opciones A y B",
+    convocatoria: "Resolución EDU/4103/2022", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1Gam70Ml_zlpeLBW-PQ_GFLh9NSiu3W5I/view",
+    fuente: { tipo: "Enunciado oficial · Generalitat de Catalunya", url: "https://educacio.gencat.cat/web/.content/home/serveis-tramits/treballa-amb-nosaltres/oposicions/personal-docent/concurs-oposicio-ordinari/enunciats-suposits-practics/cos-professors-secundaria/geografia-historia.pdf" },
+    nota: "En catalán."
+  },
+  {
+    ccaa: "ES-CB", ano: 2024, titulo: "Supuestos prácticos de Secundaria",
+    convocatoria: "Proceso selectivo 2024", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/54326798/SECUNDARIA+Y+OTROS+CUERPOS.zip/9678ebb0-9739-2c5c-74c7-b09e4b3a64b8" },
+    nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
+  },
+  {
+    ccaa: "ES-RI", ano: 2023, titulo: "Pruebas del proceso selectivo",
+    convocatoria: "Proceso selectivo 2023", tipo: "Práctico",
+    fuente: { tipo: "Página oficial · Gobierno de La Rioja", url: "https://www.larioja.org/edu-recursos-humanos/es/convocatorias-oposiciones/historico-convocatorias" },
+    nota: "Histórico de convocatorias: hay que buscar en él el año y la especialidad."
+  },
+  {
+    ccaa: "ES-MC", ano: 2023, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2023", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Región de Murcia", url: "https://www.carm.es/web/pagina?IDCONTENIDO=72927&IDTIPO=100" },
+    nota: "La web puede pedir una comprobación antes de abrir el archivo."
+  },
+  {
+    id: "ga-2022-a",
+    ccaa: "ES-GA", ano: 2022, titulo: "Práctico, opción A",
+    convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1udVG-ExK7UkCg37oOU6YnKpV7sFzJhT1/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/975abd0b-6765-4cb7-96d2-e2fdaea19634/" }
+  },
+  {
+    id: "ga-2022-b",
+    ccaa: "ES-GA", ano: 2022, titulo: "Práctico, opción B",
+    convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1JbnuNKwJcEdV-eHtudNQj_PPPvNOr_Wd/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/d6037252-c631-4e3a-85f9-f11a559c1141/" }
+  },
+  {
+    id: "ga-2021",
+    ccaa: "ES-GA", ano: 2021, titulo: "Práctico, opciones A y B",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1_1yhWKAokJSCSS3ZCnWnGbLYdnUf4vle/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/33d790f6-7b64-4e48-929c-3d903b8a3f8b/" }
+  },
+  {
+    id: "nc-2021-a",
+    ccaa: "ES-NC", ano: 2021, titulo: "Práctico, 19 de junio",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1hLbuoqB9mpXNDWmS8-IBeRgY69_LwX_A/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/019cca19-da18-46e2-a547-668bcb9f4575/" }
+  },
+  {
+    id: "nc-2021-b",
+    ccaa: "ES-NC", ano: 2021, titulo: "Práctico, 11 de julio",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/17XpRo1d-AY9E5BoJhe49VLCdVy9S_Kgb/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/66935434-3bbe-46b1-81f2-1b65a96a0c2f/" }
+  },
+  {
+    id: "nc-2021-eu",
+    ccaa: "ES-NC", ano: 2021, titulo: "Práctico, 20 de junio (euskera)",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1h9kSTSxLS0qd3LdzWELNzSFPfbbXSvQU/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/6ad92bd0-34ec-4a9e-b2b5-0b735db2165c/" }
+  },
+  {
+    id: "nc-2021-c",
+    ccaa: "ES-NC", ano: 2021, titulo: "Práctico, segundo examen (euskera)",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1vqRBmT2QB0IV51qfgScbCpqhk9Q31gra/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/70f30950-cfb9-489c-a7c3-cdddd43c6aba/" }
+  },
+  {
+    id: "cn-2021",
+    ccaa: "ES-CN", ano: 2021, titulo: "Primera prueba, parte A: práctico",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/14FyXfje8ANH-eAWmzHDMDuzvYZ0LTBPv/view",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Canarias", url: "https://www.gobiernodecanarias.org/cmsweb/export/sites/educacion/web/personal/docente/oferta/oposiciones/secundaria-y-otros-cuerpos/2021/_docs/20210927_205_geografia_historia.pdf" }
+  },
+  {
+    id: "ct-2021",
+    ccaa: "ES-CT", ano: 2021, titulo: "Segunda prueba, parte A: práctico",
+    convocatoria: "Resolución EDU/17/2020", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1RBZc3te3HpW4R9qWPKCwHA9uz8ech0HR/view",
+    fuente: { tipo: "Enunciado oficial · Generalitat de Catalunya", url: "https://educacio.gencat.cat/web/.content/home/serveis-tramits/treballa-amb-nosaltres/oposicions/personal-docent/que-cal-consultar/convocatories-anteriors/2019/enunciats-suposits-practics/cos-professors-secundaria/geografia-historia.pdf" },
+    nota: "En catalán."
+  },
+  {
+    ccaa: "ES-CB", ano: 2021, titulo: "Supuestos prácticos",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" },
+    nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
+  },
+  {
+    ccaa: "ES-AS", ano: 2021, titulo: "Pruebas de Geografía e Historia",
+    convocatoria: "Convocatoria 2020", tipo: "Práctico",
+    fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/430284/2020+0590005+GEOGRAF%C3%8DA+E+HISTORIA.zip/93626142-ed29-5ae6-a033-10ded38026b2" },
+    nota: "ZIP. No se ha podido guardar copia: el archivo se abre en la web oficial."
+  },
+  {
     id: "cl-2018",
     ccaa: "ES-CL", ano: 2018, titulo: "Primera prueba: práctico",
     convocatoria: "Turnos 1 y 2", tipo: "Práctico",
@@ -146,10 +328,11 @@ const examenes = [
     nota: "Página de un preparador; incluye referencias o comentarios para la solución."
   },
   {
-    ccaa: "ES-MC", ano: 2025, titulo: "Práctico",
-    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
-    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/murcia/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    id: "mc-2025",
+    ccaa: "ES-MC", ano: 2025, titulo: "Prueba práctica",
+    convocatoria: "Orden de 20/11/2024", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1QKolk68tsboLN-0vWgV0GytJbf7ojBkD/view",
+    fuente: { tipo: "Enunciado oficial · Región de Murcia", url: "https://www.carm.es/web/pagina?IDCONTENIDO=74645&IDTIPO=100" }
   },
   {
     ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción A",
@@ -436,6 +619,20 @@ const examenes = [
     nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas."
   },
   {
+    id: "cn-2018",
+    ccaa: "ES-CN", ano: 2018, titulo: "Primera prueba, parte A: práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1h-tGZbnQdPcQ8JyWrsCNIpNi0TnaK2OP/view",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Canarias", url: "https://www.gobiernodecanarias.org/cmsweb/export/sites/educacion/web/personal/docente/oferta/oposiciones/secundaria-y-otros-cuerpos/2018/_docs/GEOGRAFIA-E-HISTORIA.pdf" }
+  },
+  {
+    id: "nc-2018-eu",
+    ccaa: "ES-NC", ano: 2018, titulo: "Práctico (euskera)",
+    convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/10bVyPSEk4YGQygm1-x-QX6JKaFR5dKQw/view",
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/c4316d95-efdb-4b20-b953-36a1e9926776/" }
+  },
+  {
     ccaa: "ES-GA", ano: 2017, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2017", tipo: "Tema y práctico",
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6363612.htm" },
@@ -452,6 +649,12 @@ const examenes = [
     convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, en El Faradio", url: "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf" },
     nota: "Transcripción de un preparador, no el documento original."
+  },
+  {
+    ccaa: "ES-AN", ano: 2016, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes (copia en Internet Archive)", url: "http://web.archive.org/web/20161020132544/http://www.rafaelmontes.net:80/public/uploads/wysiwyg/files/Examenes%20de%20oposiciones/Examen%20oposiciones%20geograf%C3%ADa%20e%20historia%20Andaluc%C3%ADa%202016.pdf" },
+    nota: "Copia archivada de la web de un preparador."
   },
   {
     ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
