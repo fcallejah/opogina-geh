@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d34">
+  <title>Empieza aquí · OPÓgina GEH</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="almacen.css">
+  <link rel="stylesheet" href="recorrido.css">
+  <script src="apariencia.js"></script>
+  <script src="data/territorios.js" defer></script>
+  <script src="data/temas.js" defer></script>
+  <script src="data/programacion.js" defer></script>
+  <script src="progreso.js" defer></script>
+  <script src="empieza.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a aria-current="page" href="empieza.html">Empieza aquí</a>
+      <a href="index.html#apuntes">Apuntes</a>
+      <a href="almacen.html">Almacén de exámenes</a>
+      <a href="banco.html">Banco de prácticas</a>
+      <a href="guias.html">Cómo comentar</a>
+      <a href="programacion.html">Programación</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+  <main>
+    <section class="storage-hero">
+      <div class="storage-hero-inner">
+        <a class="back-link" href="index.html#inicio">← Volver al inicio</a>
+        <h1>Empieza <em>aquí.</em></h1>
+      </div>
+    </section>
+    <div class="storage-content">
+      <p class="start-lead">Una oposición de Geografía e Historia tiene tres piezas: los temas, la parte práctica y la programación con su unidad didáctica. Ve paso a paso; tu avance se guarda en este navegador.</p>
+      <nav class="steps" aria-label="Pasos">
+        <a href="#temas" data-paso="temas"><span>1</span><strong>Elige y estudia temas</strong></a>
+        <a href="#practica" data-paso="practica"><span>2</span><strong>Practica el comentario</strong></a>
+        <a href="#programacion" data-paso="programacion"><span>3</span><strong>Programación y unidad</strong></a>
+      </nav>
+      <section class="step" id="paso-temas">
+        <h2 tabindex="-1">1. Elige y estudia temas</h2>
+        <p>El temario tiene 72 temas. Marca «Elegido» en los que vas a preparar y «Estudiado» cuando los domines. También puedes marcarlos desde la página de cada tema.</p>
+        <div class="progress-box">
+          <p id="resumen" role="status"></p>
+          <progress id="barra" value="0" max="1" aria-labelledby="resumen"></progress>
+          <p class="odds"><label for="bolas">Probabilidad de que salga uno de tus temas si se sortean</label>
+            <select id="bolas"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option></select>
+            <span id="probabilidad"></span></p>
+          <p class="fine">El Real Decreto 276/2007 prevé cinco bolas para temarios de más de 50 temas. Comprueba cuántas fija tu convocatoria.</p>
+          <p id="aviso-guardado" class="fine" role="status"></p>
+        </div>
+        <div class="topic-tools">
+          <div role="group" aria-label="Qué temas ver"><button type="button" data-vista="todos">Todos</button><button type="button" data-vista="elegidos">Elegidos</button><button type="button" data-vista="pendientes">Por estudiar</button></div>
+          <button type="button" id="borrar">Borrar mi avance</button>
+        </div>
+        <div id="lista-temas"></div>
+        <p id="sin-temas" hidden>No hay temas en esta vista.</p>
+        <a class="next-step" href="#practica">Siguiente: la parte práctica →</a>
+      </section>
+      <section class="step" id="paso-practica" hidden>
+        <h2 tabindex="-1">2. Practica el comentario</h2>
+        <p>En la parte práctica analizas documentos que no has visto antes. No hace falta acabar el temario para empezar: con unos cuantos temas ya puedes hacer el primero.</p>
+        <p class="suggestion" id="sugerencia" role="status"></p>
+        <div class="example-cards">
+          <article><h3>Historia</h3><p class="fine" data-bloque="Historia"></p><p>Una ley de 1841 sobre Navarra, comentada paso a paso.</p><a class="strong-link" href="guias/ejemplos.html#historia">Ver el ejemplo</a><a href="guias/comentario-historia.html">Leer el método</a><a href="banco.html?disciplina=Historia">Practicar con exámenes</a></article>
+          <article><h3>Historia del Arte</h3><p class="fine" data-bloque="Historia del Arte"></p><p>Las dos catedrales de Salamanca, en fotografía y en planta.</p><a class="strong-link" href="guias/ejemplos.html#arte">Ver el ejemplo</a><a href="guias/comentario-arte.html">Leer el método</a><a href="banco.html?disciplina=Historia+del+Arte">Practicar con exámenes</a></article>
+          <article><h3>Geografía</h3><p class="fine" data-bloque="Geografía"></p><p>Un climograma sin nombre: cómo saber de dónde es.</p><a class="strong-link" href="guias/ejemplos.html#geografia">Ver el ejemplo</a><a href="guias/comentario-geografia.html">Leer el método</a><a href="banco.html?disciplina=Geograf%C3%ADa">Practicar con exámenes</a></article>
+        </div>
+        <h3>Cómo hacer tu primera práctica</h3>
+        <ol class="plain-steps"><li>Lee uno de los tres ejemplos entero.</li><li>Elige en el banco una práctica de la misma disciplina.</li><li>Escríbela a mano y con reloj, sin mirar la identificación.</li><li>Abre «Ver identificación y créditos» y corrige con otro color.</li></ol>
+        <a class="next-step" href="#programacion">Siguiente: programación y unidad didáctica →</a>
+      </section>
+      <section class="step" id="paso-programacion" hidden>
+        <h2 tabindex="-1">3. Programación y unidad didáctica</h2>
+        <p>La programación es el plan de un curso entero. La unidad didáctica es una de sus partes, y es la que expones ante el tribunal. Los límites cambian mucho de una comunidad a otra, así que empieza por ahí.</p>
+        <label class="field" for="comunidad">Tu comunidad</label>
+        <select id="comunidad"><option value="">Elige una</option></select>
+        <div id="limites" aria-live="polite"></div>
+        <a class="next-step" href="programacion.html">Ver rúbricas, currículo y cómo organizarla →</a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit" id="firma">
+      <p><span>Página web creada por <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">Francisco Calleja Hidalgo</a></span> con mucho cariño desde<br>
+        <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 <img src="assets/aceituna.svg" width="18" height="18" alt="🫒"> 🏞️</a>
+      <a class="credit-social" href="https://x.com/fcallejah" target="_blank" rel="noopener noreferrer" aria-label="Perfil de @fcallejah en X (se abre en una pestaña nueva)" title="Perfil de @fcallejah en X (se abre en una pestaña nueva)"><span class="social-icon" aria-hidden="true">𝕏</span> <span>@fcallejah</span></a>
+    </div>
+    <span>EMPIEZA AQUÍ</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d34">
+  <title>Programación y unidad didáctica · OPÓgina GEH</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="almacen.css">
+  <link rel="stylesheet" href="apuntes/apuntes.css">
+  <link rel="stylesheet" href="recorrido.css">
+  <script src="apariencia.js"></script>
+  <script src="data/territorios.js" defer></script>
+  <script src="data/curriculos.js" defer></script>
+  <script src="data/curriculo-estatal.js" defer></script>
+  <script src="data/programacion.js" defer></script>
+  <script src="programacion.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="empieza.html">Empieza aquí</a>
+      <a href="index.html#apuntes">Apuntes</a>
+      <a href="almacen.html">Almacén de exámenes</a>
+      <a href="banco.html">Banco de prácticas</a>
+      <a href="guias.html">Cómo comentar</a>
+      <a aria-current="page" href="programacion.html">Programación</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+  <main>
+    <section class="storage-hero">
+      <div class="storage-hero-inner">
+        <a class="back-link" href="index.html#inicio">← Volver al inicio</a>
+        <h1>Programación y <em>unidad didáctica.</em></h1>
+      </div>
+    </section>
+    <div class="storage-content">
+      <section id="comunidad-programacion">
+        <h2 class="program-title">Elige tu comunidad</h2>
+        <div class="law-options" id="comunidades" role="group" aria-label="Comunidades"></div>
+        <p id="elige">Al elegirla verás el límite de páginas, el formato, las unidades y la rúbrica de su última convocatoria. Tu elección se recuerda en toda la web.</p>
+      </section>
+      <div id="contenido" hidden>
+        <section id="requisitos" aria-live="polite">
+          <h2 class="program-title" id="nombre-comunidad"></h2>
+          <p id="convocatoria"></p>
+          <p class="program-warning" id="aviso-ficha" hidden></p>
+          <dl class="limits" id="limites"></dl>
+        </section>
+        <section id="calificacion">
+          <h3 class="program-subtitle">Cómo se califica</h3>
+          <div id="rubricas"></div>
+        </section>
+        <section id="fuentes-programacion">
+          <h3 class="program-subtitle">Fuentes</h3>
+          <ul id="fuentes"></ul>
+          <p class="fine">Datos revisados el <span id="revision"></span>. Las bases cambian en cada convocatoria: léelas siempre antes de entregar.</p>
+        </section>
+      </div>
+      <section id="curriculo">
+        <h2 class="program-title">Competencias, criterios y saberes</h2>
+        <div class="curriculum-fields">
+          <label for="materia">Materia <select id="materia"></select></label>
+          <label for="curso" id="campo-curso">Cursos <select id="curso"></select></label>
+        </div>
+        <div class="switch" role="group" aria-label="Apartado del currículo"><button type="button" data-apartado="competencias">Competencias específicas</button><button type="button" data-apartado="criterios">Criterios de evaluación</button><button type="button" data-apartado="saberes">Saberes básicos</button></div>
+        <p class="fine">Texto común a toda España: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975" target="_blank" rel="noopener noreferrer">Real Decreto 217/2022</a> (ESO) y <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521" target="_blank" rel="noopener noreferrer">Real Decreto 243/2022</a> (Bachillerato).</p>
+        <p class="program-warning" id="norma"></p>
+        <div id="curriculo-texto" aria-live="polite"></div>
+      </section>
+      <section id="organizacion">
+        <h2 class="program-title">Cómo organizar la programación</h2>
+        <p>Una propuesta sencilla: la primera mitad, texto; la segunda, una tabla por unidad. No es obligatoria: si tu convocatoria fija otros apartados, mandan los suyos.</p>
+        <div class="split"><p><strong id="reparto-texto"></strong><span>Los nueve apartados de abajo</span></p><p><strong id="reparto-tablas"></strong><span>La misma plantilla para todas</span></p></div>
+        <div class="table-scroll"><table class="topic-table">
+          <caption id="reparto-titulo"></caption>
+          <thead><tr><th scope="col">Apartado</th><th scope="col">Páginas</th><th scope="col">Qué incluye</th></tr></thead>
+          <tbody>
+<tr><td>1. Introducción y justificación</td><td data-peso="2">2</td><td>Curso, materia y por qué la planteas así.</td></tr>
+<tr><td>2. Marco normativo</td><td data-peso="2">2</td><td>Ley orgánica, real decreto y el decreto de tu comunidad.</td></tr>
+<tr><td>3. Contexto educativo</td><td data-peso="3">3</td><td>Centro, entorno, y perfil del grupo.</td></tr>
+<tr><td>4. Objetivos, competencias y saberes</td><td data-peso="6">6</td><td>Competencias específicas unidas a sus criterios y saberes.</td></tr>
+<tr><td>5. Temporalización</td><td data-peso="2">2</td><td>Las unidades repartidas en los tres trimestres.</td></tr>
+<tr><td>6. Metodología y recursos</td><td data-peso="5">5</td><td>Situaciones de aprendizaje, agrupamientos, espacios y TIC.</td></tr>
+<tr><td>7. Atención a la diversidad</td><td data-peso="4">4</td><td>Medidas generales y específicas, y diseño universal.</td></tr>
+<tr><td>8. Evaluación</td><td data-peso="5">5</td><td>Criterios, instrumentos, calificación y evaluación de tu práctica.</td></tr>
+<tr><td>9. Bibliografía y cierre</td><td data-peso="1">1</td><td>Lo que has usado de verdad.</td></tr>
+          </tbody>
+        </table></div>
+        <h3 class="program-subtitle">La tabla de cada unidad</h3>
+        <div class="table-scroll"><table class="topic-table">
+          <caption>Ejemplo: «La ciudad que heredamos», Geografía e Historia, 3.º de ESO</caption>
+          <tbody>
+            <tr><th scope="row">Situación de aprendizaje</th><td>El ayuntamiento quiere señalizar una ruta por el barrio. ¿Qué lugares merecen un panel y por qué?</td></tr>
+            <tr><th scope="row">Temporalización</th><td>Segundo trimestre, 8 sesiones.</td></tr>
+            <tr><th scope="row">Competencias específicas</th><td>4 (paisaje) y 7 (identidades y patrimonio).</td></tr>
+            <tr><th scope="row">Criterios de evaluación</th><td>4.1, 4.2 y 7.2 de tercero y cuarto.</td></tr>
+            <tr><th scope="row">Saberes básicos</th><td>Interpretación del territorio y del paisaje; el patrimonio como bien y como recurso.</td></tr>
+            <tr><th scope="row">Secuencia</th><td>Activar con fotos antiguas; explorar en una salida; elaborar una ficha por lugar; presentar los paneles.</td></tr>
+            <tr><th scope="row">Metodología y recursos</th><td>Trabajo por proyectos en equipos de cuatro. Plano, móvil y visor del Instituto Geográfico Nacional.</td></tr>
+            <tr><th scope="row">Diversidad</th><td>Fichas con dos niveles de apoyo y varias formas de presentar el resultado.</td></tr>
+            <tr><th scope="row">Evaluación</th><td>Rúbrica del panel, ficha de campo y coevaluación del equipo, cada una ligada a su criterio.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="fine">El ejemplo usa la numeración estatal. Cambia los criterios por los del decreto de tu comunidad.</p>
+        <h3 class="program-subtitle">Cómo exponer la unidad</h3>
+        <ol class="plain-steps"><li>Sitúala: curso, trimestre y qué se ha visto antes.</li><li>Plantea el reto de la situación de aprendizaje.</li><li>Di qué criterios vas a evaluar y con qué saberes.</li><li>Cuenta la secuencia sesión a sesión, con una actividad contada en detalle.</li><li>Explica la atención a la diversidad dentro de esas actividades.</li><li>Cierra con la evaluación y con lo que mejorarías.</li></ol>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit" id="firma">
+      <p><span>Página web creada por <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">Francisco Calleja Hidalgo</a></span> con mucho cariño desde<br>
+        <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 <img src="assets/aceituna.svg" width="18" height="18" alt="🫒"> 🏞️</a>
+      <a class="credit-social" href="https://x.com/fcallejah" target="_blank" rel="noopener noreferrer" aria-label="Perfil de @fcallejah en X (se abre en una pestaña nueva)" title="Perfil de @fcallejah en X (se abre en una pestaña nueva)"><span class="social-icon" aria-hidden="true">𝕏</span> <span>@fcallejah</span></a>
+    </div>
+    <span>PROGRAMACIÓN</span>
+  </footer>
+</body>
+</html>
