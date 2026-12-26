@@ -1,0 +1,159 @@
+// Simulacro de examen: un dado que sortea temas (de una a cinco bolas), una práctica o las dos cosas.
+(() => {
+  const caja = document.querySelector("#simulacro");
+  if (caja.hidden) return; // Página de una sola práctica.
+  const $ = selector => caja.querySelector(selector);
+  const boton = $(".dice");
+  const resultado = $(".draw-result");
+  const aviso = $(".dice-status");
+  const rodar = ponerDado(boton);
+  const crear = (etiqueta, clase, texto) => {
+    const elemento = document.createElement(etiqueta);
+    if (clase) elemento.className = clase;
+    if (texto !== undefined) elemento.textContent = texto;
+    return elemento;
+  };
+  const hoja = document.querySelector("#practica-sorteada");
+  const clave = "opogina-geh:simulacro";
+  let bolas = 5, modo = "ambos", recientes = [];
+  try {
+    const guardado = JSON.parse(localStorage.getItem(clave)) || {};
+    if (guardado.bolas >= 1 && guardado.bolas <= 5) bolas = guardado.bolas;
+    if (["tema", "ambos", "practica"].includes(guardado.modo)) modo = guardado.modo;
+  } catch (error) { /* Se usan los valores iniciales. */ }
+  const recordar = () => { try { localStorage.setItem(clave, JSON.stringify({ bolas, modo })); } catch (error) { /* Solo no se recuerda. */ } };
+
+  const pide = parte => modo === "ambos" || modo === parte;
+  function pintar() {
+    for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.setAttribute("aria-pressed", String(Number(opcion.dataset.bolas) === bolas));
+    for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.setAttribute("aria-pressed", String(opcion.dataset.modo === modo));
+    for (const opcion of caja.querySelectorAll("[data-para]")) opcion.hidden = !pide(opcion.dataset.para);
+  }
+  for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.addEventListener("click", () => { bolas = Number(opcion.dataset.bolas); recordar(); pintar(); });
+  for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.addEventListener("click", () => { modo = opcion.dataset.modo; recordar(); pintar(); });
+
+  function bomboTemas() {
+    const todos = temas.map((_, i) => i + 1);
+    const estados = progreso.leer();
+    const { repasar } = marcas.leer();
+    return { todos, elegidos: todos.filter(n => estados[n]), repasar: todos.filter(n => repasar.includes(`tema-${n}`)) }[$("#bombo").value];
+  }
+
+  function crearBola(numero, orden) {
+    const [nombre] = bloques.find(([, desde, hasta]) => numero >= desde && numero <= hasta);
+    const linea = crear("li");
+    linea.style.setProperty("--orden", orden);
+    const enlace = crear("a", "draw-topic");
+    enlace.href = `apuntes/tema-${numero}.html`;
+    const bola = crear("span", "ball");
+    bola.dataset.bloque = nombre;
+    bola.append(crear("b", "", numero));
+    const texto = crear("span", "draw-name");
+    texto.append(crear("small", "", nombre), crear("strong", "", temas[numero - 1][0]));
+    const estado = progreso.leer()[numero];
+    const notas = [estado === "hecho" ? ["hecho", "Estudiado"] : estado ? ["", "Elegido"] : null, marcas.tiene("repasar", `tema-${numero}`) ? ["repasar", "Para repasar"] : null].filter(Boolean);
+    for (const [tipo, palabra] of notas) {
+      const nota = crear("span", "draw-mark");
+      if (tipo) { nota.dataset.marca = tipo; nota.innerHTML = iconosMarca[tipo]; }
+      nota.append(palabra);
+      texto.append(nota);
+    }
+    enlace.append(bola, texto);
+    linea.append(enlace);
+    return linea;
+  }
+
+  function bomboPracticas() {
+    const { repasar, hechas } = marcas.leer();
+    const opcion = $("#bombo-practicas").value;
+    if (opcion === "todas") return fichas;
+    if (opcion === "nuevas") return fichas.filter(ficha => !hechas.includes(ficha.id));
+    if (opcion === "repasar") return fichas.filter(ficha => repasar.includes(ficha.id));
+    return fichas.filter(ficha => ficha.disciplina === opcion);
+  }
+
+  // Evita repetir las últimas prácticas mientras queden otras.
+  function sacarPractica(bombo) {
+    let nuevas = bombo.filter(ficha => !recientes.includes(ficha.id));
+    if (!nuevas.length) { nuevas = bombo.length > 1 ? bombo.filter(ficha => ficha.id !== recientes.at(-1)) : bombo; recientes = recientes.slice(-1); }
+    const ficha = nuevas[azar(nuevas.length)];
+    recientes = [...recientes, ficha.id].slice(-40);
+    return ficha;
+  }
+
+  function mostrarHoja(ficha) {
+    const tarjeta = crearFicha(ficha, true);
+    tarjeta.removeAttribute("id"); // La misma práctica está también en el listado.
+    const titulo = crear("h2", "draw-practice-title", ficha.titulo);
+    titulo.tabIndex = -1;
+    const abrir = crear("a", "", "Abrir en su página");
+    abrir.href = `banco.html?practica=${ficha.id}`;
+    hoja.replaceChildren(crear("p", "draw-practice-label", "Tu práctica"), titulo, tarjeta, abrir);
+    hoja.dataset.practica = ficha.id;
+    hoja.hidden = false;
+  }
+
+  const frase = (texto, sabidos, total) => sabidos === null ? texto : `${texto} Has estudiado ${sabidos} de ${total}.`;
+  const vacios = {
+    "tema:elegidos": "Todavía no has elegido temas. Puedes hacerlo en «Empieza aquí».",
+    "tema:repasar": "Todavía no has marcado temas para repasar.",
+    "practica:repasar": "Todavía no has marcado prácticas para repasar.",
+    "practica:nuevas": "Ya has estudiado todas las prácticas. Elige otro bombo."
+  };
+
+  let sacando = false;
+  async function sortear() {
+    if (sacando) return;
+    const temasPosibles = pide("tema") ? bomboTemas() : [];
+    const practicasPosibles = pide("practica") ? bomboPracticas() : [];
+    const falta = pide("tema") && !temasPosibles.length ? vacios[`tema:${$("#bombo").value}`] : pide("practica") && !practicasPosibles.length ? vacios[`practica:${$("#bombo-practicas").value}`] : "";
+    resultado.replaceChildren();
+    hoja.hidden = true;
+    aviso.textContent = falta;
+    if (falta) return;
+    sacando = true;
+    boton.setAttribute("aria-disabled", "true");
+    const [conTemas, conPractica, cuantas] = [pide("tema"), pide("practica"), bolas]; // Por si se cambia algo mientras rueda.
+    await rodar();
+    const partes = [];
+    if (conTemas) {
+      const salen = [];
+      const total = Math.min(cuantas, temasPosibles.length);
+      while (salen.length < total) salen.push(...temasPosibles.splice(azar(temasPosibles.length), 1));
+      resultado.replaceChildren(...salen.map(crearBola));
+      const estados = progreso.leer();
+      const lleva = Object.values(estados).includes("hecho");
+      partes.push(frase(`${total === 1 ? "Tema" : "Temas"}: ${salen.join(", ")}.`, lleva ? salen.filter(n => estados[n] === "hecho").length : null, total));
+      if (total < cuantas) partes.push(`En ese bombo solo hay ${total}.`);
+    }
+    if (conPractica) {
+      const ficha = sacarPractica(practicasPosibles);
+      mostrarHoja(ficha);
+      partes.push(`Práctica: ${ficha.titulo}. ${ficha.disciplina}, ${ficha.lugar} ${ficha.examen.ano}.`);
+    }
+    aviso.textContent = partes.join(" ");
+    $(".dice-text").textContent = "Tirar otra vez";
+    if (conPractica && !conTemas) hoja.scrollIntoView({ block: "start", behavior: sinMovimiento() ? "auto" : "smooth" });
+    boton.removeAttribute("aria-disabled");
+    sacando = false;
+  }
+  boton.addEventListener("click", sortear);
+
+  // La práctica sorteada y su ficha del listado comparten las marcas.
+  hoja.addEventListener("click", evento => { if (evento.target.closest("[data-marca]")) mostrar(); });
+  document.querySelector("#practice-list").addEventListener("click", evento => {
+    const marca = evento.target.closest("button[data-marca]");
+    if (marca && marca.closest(".practice-card").id === hoja.dataset.practica) hoja.querySelector(`button[data-marca="${marca.dataset.marca}"]`).setAttribute("aria-pressed", marca.getAttribute("aria-pressed"));
+  });
+
+  // Desde otras páginas: banco.html?sorteo=tema | ambos | practica tira el dado al entrar.
+  const direccion = new URL(location.href);
+  const pedido = direccion.searchParams.get("sorteo");
+  if (["tema", "ambos", "practica"].includes(pedido)) {
+    modo = pedido;
+    direccion.searchParams.delete("sorteo");
+    history.replaceState(null, "", direccion);
+    setTimeout(sortear, 400);
+  }
+  pintar();
+})();

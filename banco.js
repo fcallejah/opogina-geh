@@ -234,12 +234,13 @@ function mostrar() {
 function mostrarPractica(ficha) {
   const volver = document.querySelector(".back-link");
   volver.href = "banco.html";
-  volver.textContent = "← Volver al banco de prácticas";
+  volver.textContent = "← Volver al simulacro y al banco";
   const titulo = document.querySelector("h1");
   titulo.className = "practice-title";
   titulo.textContent = ficha ? ficha.titulo : "Práctica no encontrada";
   document.title = `${titulo.textContent}${ficha ? ` · ${ficha.lugar} ${ficha.examen.ano}` : ""} · OPÓgina GEH`;
   document.querySelector("#bank-controls").hidden = true;
+  document.querySelector("#simulacro").hidden = true;
   lista.replaceChildren(ficha
     ? crearFicha(ficha, true)
     : crear("p", "no-results", "Este enlace no corresponde a ninguna práctica del banco."));

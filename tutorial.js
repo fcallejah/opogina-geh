@@ -40,7 +40,7 @@ window.abrirTutorial = (() => {
         <div class="tuto-chips"><span class="on">Galicia</span><span>Madrid</span><span>2025</span></div>
         <div class="tuto-sheets">${"<div><u></u><i></i><i></i><i></i><i></i></div>".repeat(3)}</div>${flecha}
       </div>`],
-    ["Practica con ayuda", "Primero la pista. Después, el guion.",
+    ["Haz un simulacro", "Tira el dado: te toca un tema, una práctica o las dos cosas, con pistas para resolverla.",
       `<div class="tuto-card tuto-practice"><img src="${ruta("assets/portadas/tema-60.webp")}" alt="">
         <div><span class="hint">Pista</span><i></i><span class="script">Guion</span><ol><li></li><li></li><li></li></ol></div>
       </div>`],

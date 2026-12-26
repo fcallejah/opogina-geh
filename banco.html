@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123d34">
-  <title>Banco de prácticas · OPÓgina GEH</title>
+  <title>Simulacro de examen · OPÓgina GEH</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="almacen.css">
   <link rel="stylesheet" href="banco.css">
+  <link rel="stylesheet" href="dado.css">
   <script src="apariencia.js"></script>
   <script src="data/territorios.js" defer></script>
   <script src="data/examenes.js" defer></script>
@@ -15,7 +16,9 @@
   <script src="data/pautas.js" defer></script>
   <script src="progreso.js" defer></script>
   <script src="banco.js" defer></script>
-  <script src="dado.js" defer></script>
+  <script src="dado3d.js" defer></script>
+  <script src="data/temas.js" defer></script>
+  <script src="simulacro.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -24,7 +27,7 @@
       <a href="empieza.html">Empieza aquí</a>
       <a href="index.html#apuntes">Apuntes</a>
       <a href="almacen.html">Almacén de exámenes</a>
-      <a aria-current="page" href="banco.html">Banco de prácticas</a>
+      <a aria-current="page" href="banco.html">Simulacro de examen</a>
       <a href="guias.html">Cómo comentar</a>
       <a href="programacion.html">Programación</a>
     </nav>
@@ -34,20 +37,33 @@
     <section class="storage-hero">
       <div class="storage-hero-inner">
         <a class="back-link" href="index.html#inicio">← Volver al inicio</a>
-        <h1>Banco de <em>prácticas.</em></h1>
+        <h1>Simulacro de <em>examen.</em></h1>
       </div>
     </section>
     <div class="storage-content">
-      <section class="dice-box" id="dado" aria-label="Práctica al azar">
+      <section class="dice-box" id="simulacro" aria-label="Sorteo">
         <button type="button" class="dice"><span class="dice-text">Tirar el dado</span></button>
         <div>
-          <h2>Una práctica al azar</h2>
-          <p>Como en el examen: no sabes cuál te va a tocar.</p>
-          <label><input type="checkbox" id="dado-nuevas"> Saltar las que ya he estudiado</label>
+          <div class="draw-modes" role="group" aria-label="Qué quieres sortear"><button type="button" data-modo="tema">Solo tema</button><button type="button" data-modo="ambos">Tema y práctica</button><button type="button" data-modo="practica">Solo práctica</button></div>
+          <div class="draw-options">
+            <div role="group" aria-label="Número de bolas" data-para="tema"><span aria-hidden="true">Bolas</span>
+              <div class="draw-balls"><button type="button" data-bolas="1">1</button><button type="button" data-bolas="2">2</button><button type="button" data-bolas="3">3</button><button type="button" data-bolas="4">4</button><button type="button" data-bolas="5">5</button></div>
+            </div>
+            <label data-para="tema">Temas en el bombo
+              <select id="bombo"><option value="todos">Los 72 temas</option><option value="elegidos">Solo los que he elegido</option><option value="repasar">Solo los de repasar</option></select>
+            </label>
+            <label data-para="practica">Prácticas en el bombo
+              <select id="bombo-practicas"><option value="todas">Todas</option><option value="Geografía">Solo Geografía</option><option value="Historia">Solo Historia</option><option value="Historia del Arte">Solo Historia del Arte</option><option value="nuevas">Solo las no estudiadas</option><option value="repasar">Solo las de repasar</option></select>
+            </label>
+          </div>
           <p class="dice-status" role="status"></p>
+          <ol class="draw-result"></ol>
         </div>
       </section>
+      <section class="draw-practice" id="practica-sorteada" aria-label="Práctica del simulacro" hidden></section>
       <div id="bank-controls">
+        <h2 class="bank-title">Banco de prácticas</h2>
+        <p class="bank-lead">Las prácticas que han caído, para buscarlas y estudiarlas a tu ritmo.</p>
         <div class="discipline-buttons" role="group" aria-label="Disciplina">
           <button type="button" data-disciplina="" aria-pressed="true">Todas</button>
           <button type="button" data-disciplina="Geografía" aria-pressed="false">Geografía</button>
@@ -72,7 +88,7 @@
           </label>
           <button type="reset"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg> Limpiar filtros</button>
         </form>
-        <div class="results-heading"><h2>Prácticas que han caído</h2><span id="results-count" role="status" aria-live="polite"></span></div>
+        <div class="results-heading"><span id="results-count" role="status" aria-live="polite"></span></div>
       </div>
       <div class="practice-list" id="practice-list"></div>
     </div>
