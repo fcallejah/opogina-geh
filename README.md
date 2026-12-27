@@ -79,7 +79,9 @@ Las portadas usan un color por bloque: verde (Geografía), crema tostado (Histor
 
 ### Audiolibros
 
-`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio` (de momento, ninguno: falta elegir la voz). Cada uno necesita `assets/audio/tema-N.mp3` y `assets/audio/tema-N.json`, con los capítulos y el segundo en que empieza cada párrafo. Los genera `herramientas/audiolibro.py`. La voz es sintética y no imita a ninguna persona: modelo Kokoro 82M (licencia Apache 2.0), con tono y ecualización propios. Si se cambia el texto de un tema con audio, hay que volver a generarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de párrafos.
+`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio`, con sus voces (de momento, el tema 1). Cada voz necesita `assets/audio/tema-N-voz.mp3` y `assets/audio/tema-N-voz.json`, con los capítulos y el segundo en que empieza cada bloque.
+
+Las voces son sintéticas, creadas con Qwen3-TTS (licencia Apache 2.0); no imitan a ninguna persona. `herramientas/audiolibro.py` prepara el guion: lee siglos, cifras, siglas y porcentajes como se dicen. La narración se comprueba transcribiéndola y comparándola con el texto. Si cambia un tema con audio, hay que volver a narrarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de bloques.
 
 `linterna.js` anima el titular del inicio: una linterna deja «opaco» en sombra e ilumina «transparente». Dura cinco segundos, se repite al pulsar la linterna y no se mueve si el sistema pide menos animaciones.
 
