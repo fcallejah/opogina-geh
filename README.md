@@ -69,6 +69,8 @@ Las portadas usan un color por bloque: verde (Geografía), crema tostado (Histor
 
 ### Antes de publicar
 
+`python3 herramientas/ortografia.py` revisa la ortotipografía según la RAE y, con `--corrige`, la aplica: títulos de obras en cursiva, cifras sin punto y con espacio desde cinco dígitos, `%` y `°C` separados y mayúsculas dudosas. En `data/practicas.js` y `data/pautas.js` los títulos van `_entre guiones bajos_`; `banco.js` los pinta en cursiva. Los textos literales de los exámenes no se corrigen.
+
 `python3 herramientas/versiones.py` añade a cada `.js`, `.css` y portada enlazada una versión sacada de su contenido. Sin ese paso, el navegador puede mezclar archivos nuevos con otros guardados durante diez minutos.
 
 ### Marcas y dado

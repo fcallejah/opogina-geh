@@ -14,7 +14,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Fragmento sobre los 6.000 «españoles rojos» de Mauthausen.",
+        texto: "Fragmento sobre los 6000 «españoles rojos» de Mauthausen.",
         lectura: [
           "Preguntad en Mauthausen, junto al Danubio: allí hay un gran campo de concentración. Hay 6.000 españoles rojos, esos revolucionarios españoles que se levantaron contra el fascista, Franco, y lucharon contra España por una España soviética. Ese era su eslogan. Eran dirigidos por generales de la Rusia soviética, oficiales de la Rusia soviética y lucharon con armas de la Rusia soviética. Y cuando España quedó derrotada y Franco venció, se exiliaron a Francia, y cuando ocupamos Francia el año pasado, el señor Pétain nos dio a esos 6.000 españoles rojos y declaró: “No los necesito, no los quiero”. Ofrecimos estos 6.000 españoles al jefe del estado Franco, el caudillo español. Rehusó y declaró que nunca admitiría a esos españoles rojos que lucharon por una España soviética. Entonces ofrecimos los 6.000 españoles rojos a Stalin y a la Rusia soviética, porque son luchadores por una revolución mundial, y el señor Stalin con su Komintern no los aceptó. Ahora están establecidos en Mauthausen estos 6.000 combatientes rojos, trabajadores –trabajadores de fábrica–; allí están para siempre. Al final no podemos iniciar una colonia española. No podemos asentarlos en ninguna parte. ¿Qué se supone que debemos hacer?"
         ],
@@ -55,7 +55,7 @@ const practicas = [
         alto: 1281,
         alt: "Placa de latón incrustada en el pavimento de una calle",
         pie: "Placa metálica incrustada en una acera.",
-        solucion: "Stolperstein o «piedra de tropiezo», en memoria de una víctima del nazismo.",
+        solucion: "_Stolperstein_ o «piedra de tropiezo», en memoria de una víctima del nazismo.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -137,7 +137,7 @@ const practicas = [
         ancho: 754,
         alto: 1000,
         alt: "Esqueleto de medio cuerpo con un cigarrillo encendido entre los dientes",
-        solucion: "Vincent van Gogh, Calavera con un cigarrillo encendido, 1885-1886. Museo Van Gogh, Ámsterdam.",
+        solucion: "Vincent van Gogh, _Calavera con un cigarrillo encendido_, 1885-1886. Museo Van Gogh, Ámsterdam.",
         credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Head_of_a_skeleton_with_a_burning_cigarette_-_Google_Art_Project.jpg"]]
       },
@@ -147,7 +147,7 @@ const practicas = [
         ancho: 1000,
         alto: 799,
         alt: "Varias calaveras amontonadas",
-        solucion: "Paul Cézanne, Pirámide de calaveras, hacia 1901. Colección particular.",
+        solucion: "Paul Cézanne, _Pirámide de calaveras_, hacia 1901. Colección particular.",
         credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_Pyramid_of_Skulls,_c._1901.jpg"]]
       },
@@ -157,7 +157,7 @@ const practicas = [
         ancho: 988,
         alto: 1000,
         alt: "Esqueleto que apaga una vela sobre un montón de libros, ropajes y objetos de poder",
-        solucion: "Juan de Valdés Leal, In ictu oculi, 1670-1672. Hospital de la Caridad, Sevilla.",
+        solucion: "Juan de Valdés Leal, _In ictu oculi_, 1670-1672. Hospital de la Caridad, Sevilla.",
         credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Valdes_Leal_-_In_Ictu_Oculi.jpg"]]
       }
@@ -184,7 +184,7 @@ const practicas = [
           "Esta voz (dixo él) os dice que todos estáis en pecado mortal y en él vivís y morís por la crueldad y tiranía que usáis con estas inocentes gentes. Decid, ¿con qué derecho y con qué justicia tenéis en tan cruel y horrible servidumbre aquestos indios? ¿Con qué auctoridad habéis hecho tan detestables guerras a estas gentes que estaban en sus tierras mansas y pacíficas, donde tan infinitas dellas, con muerte y estragos nunca oídos habéis consumido? ¿Cómo los tenéis tan opresos y fatigados, sin dalles de comer ni curallos en sus enfermedades en que, de los excesivos trabajos que les dais, incurren y se os mueren y, por mejor decir, los matáis por sacar y adquirir oro cada día? ¿Y qué cuidado tenéis de quien los doctrine y cognozcan a su Dios y criador, sean baptizados, oigan misa, guarden las fiestas y domingos? ¿Éstos, no son hombres? ¿No tienen ánimas racionales? ¿No sois obligados a amallos como a vosotros mismos? ¿Esto no entendéis? ¿Esto no sentís? ¿Cómo estáis en tanta profundidad de sueño tan letárgico dormidos? Tened por cierto, que en el estado que estáis no os podéis más salvar que los moros o turcos que carecen y no quieren la fe de Jesucristo.",
           "Finalmente, de tal manera explicó la voz que antes había muy encarecido, que los dexó atónitos […]. Concluído su sermón, báxase del púlpito […] y con su compañero vase a su casa pajiza […]."
         ],
-        solucion: "Sermón de fray Antón Montesino en La Española (1511), recogido por Bartolomé de las Casas en la Historia de las Indias."
+        solucion: "Sermón de fray Antón Montesino en La Española (1511), recogido por Bartolomé de las Casas en la _Historia de las Indias_."
       },
       {
         nombre: "Imagen 1",
@@ -216,7 +216,7 @@ const practicas = [
           "Por muchas causas, pues y muy graves, están obligados estos bárbaros a recibir el imperio de los españoles [...] y a ellos ha de serles todavía más provechoso que a los españoles [...] y si rehusan nuestro imperio (imperium) podrán ser compelidos por las armas a aceptarle, y será esta guerra, como antes hemos declarado con autoridad de grandes filósofos y teólogos, justa por ley natural.",
           "La primera [razón de la justicia de esta guerra de conquista] es que siendo por naturaleza bárbaros, incultos e inhumanos, se niegan a admitir el imperio de los que son más prudentes, poderosos y perfectos que ellos; imperio que les traería grandísimas utilidades, magnas comodidades, siendo además cosa justa por derecho natural que la materia obedezca a la forma."
         ],
-        solucion: "Juan Ginés de Sepúlveda, Demócrates segundo o De las justas causas de la guerra contra los indios (década de 1540)."
+        solucion: "Juan Ginés de Sepúlveda, _Demócrates segundo o De las justas causas de la guerra contra los indios_ (década de 1540)."
       }
     ]
   },
@@ -288,7 +288,7 @@ const practicas = [
         ancho: 823,
         alto: 1000,
         alt: "Dos mujeres sujetan y degüellan a un hombre tendido en una cama",
-        solucion: "Artemisia Gentileschi, Judit decapitando a Holofernes, hacia 1620. Galería de los Uffizi, Florencia.",
+        solucion: "Artemisia Gentileschi, _Judit decapitando a Holofernes_, hacia 1620. Galería de los Uffizi, Florencia.",
         credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg"]]
       },
@@ -298,7 +298,7 @@ const practicas = [
         ancho: 491,
         alto: 1000,
         alt: "Mujer de medio cuerpo sobre un fondo dorado",
-        solucion: "Gustav Klimt, Judit I, 1901. Österreichische Galerie Belvedere, Viena.",
+        solucion: "Gustav Klimt, _Judit I_, 1901. Österreichische Galerie Belvedere, Viena.",
         credito: "Dominio público. En el examen aparece con su marco.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Judith_1_(cropped).jpg"]]
       },
@@ -308,7 +308,7 @@ const practicas = [
         ancho: 554,
         alto: 1000,
         alt: "Mujer con un cuchillo en alto junto a otra figura, en la oscuridad",
-        solucion: "Francisco de Goya, Judit y Holofernes, 1820-1823. Museo del Prado, Madrid.",
+        solucion: "Francisco de Goya, _Judit y Holofernes_, 1820-1823. Museo del Prado, Madrid.",
         credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Judith_y_Holofernes_(Goya).jpg"]]
       }
@@ -424,7 +424,7 @@ const practicas = [
         ancho: 544,
         alto: 1000,
         alt: "Busto de mármol de un hombre que grita",
-        solucion: "Gian Lorenzo Bernini, Alma condenada, hacia 1619. Embajada de España ante la Santa Sede, Roma.",
+        solucion: "Gian Lorenzo Bernini, _Alma condenada_, hacia 1619. Embajada de España ante la Santa Sede, Roma.",
         credito: "Foto de Sailko; no es la misma toma del examen.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Gianlorenzo_bernini,_anima_dannata,_1619_ca._(roma,_palazzo_di_spagna)_03.jpg"], ["CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/deed.es"]]
       },
@@ -434,7 +434,7 @@ const practicas = [
         ancho: 620,
         alto: 823,
         alt: "Figura papal que grita sentada en un trono, entre líneas verticales",
-        solucion: "Francis Bacon, Estudio según el retrato del papa Inocencio X de Velázquez, 1953. Des Moines Art Center.",
+        solucion: "Francis Bacon, _Estudio según el retrato del papa Inocencio X de Velázquez_, 1953. Des Moines Art Center.",
         credito: "© The Estate of Francis Bacon. Imagen tomada del examen.",
         enlaces: [["Ver la obra en Flickr", "https://www.flickr.com/photos/artequinvina/9314481329/"]]
       },
@@ -444,7 +444,7 @@ const practicas = [
         ancho: 806,
         alto: 1000,
         alt: "Figura con las manos en la cara sobre un puente, bajo un cielo rojizo",
-        solucion: "Edvard Munch, El grito, 1893. Museo Nacional, Oslo.",
+        solucion: "Edvard Munch, _El grito_, 1893. Museo Nacional, Oslo.",
         credito: "Dominio público.",
         enlaces: [["Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"]]
       }
@@ -547,7 +547,7 @@ const practicas = [
         ancho: 1600,
         alto: 1182,
         alt: "Mapa del mundo que distingue un centro, una periferia y varios núcleos",
-        solucion: "«Centro y periferia. Sistema-mundo», de Abel Gil Lobo (2017).",
+        solucion: "_Centro y periferia. Sistema-mundo_, de Abel Gil Lobo (2017).",
         credito: "Se muestra como en el examen, sin título ni topónimos y con la leyenda en gallego y castellano. El mapa original:",
         enlaces: [["El Orden Mundial", "https://elordenmundial.com/mapas-y-graficos/la-teoria-del-centro-periferia/"], ["CC BY-NC-ND 2.5 ES", "https://creativecommons.org/licenses/by-nc-nd/2.5/es/"]]
       }
@@ -569,7 +569,7 @@ const practicas = [
         lectura: [
           "«[...] Antes de pasar a la alabanza de los caídos, describiré primero los principios que nos han llevado a esta posición de poder y las instituciones y las costumbres que nos han hecho grandes. [...] Tenemos un régimen político que no envidia las leyes de nuestros vecinos, pues más bien somos ejemplo para alguno que imitadores de los demás. Se le da el nombre de democracia porque sirve a los intereses de la mayoría y no de unos pocos, pero según las leyes en los litigios privados todos tienen los mismos derechos. En cuanto a la posición, cuando alguien goza de buena reputación el Estado le valora más por sus méritos que porque le toque el turno, y tampoco la pobreza, pese al descrédito que comporta, es óbice para que uno haga bien a su ciudad. [...]»"
         ],
-        solucion: "Discurso fúnebre de Pericles, en la Historia de la guerra del Peloponeso de Tucídides (libro II)."
+        solucion: "Discurso fúnebre de Pericles, en la _Historia de la guerra del Peloponeso_ de Tucídides (libro II)."
       }
     ]
   },
@@ -644,7 +644,7 @@ const practicas = [
         ancho: 792,
         alto: 1000,
         alt: "Grupo de figuras con túnicas en torno a un lecho, ante una ventana abierta a un paisaje con agua",
-        solucion: "Andrea Mantegna, El tránsito de la Virgen, hacia 1462. Museo Nacional del Prado, Madrid.",
+        solucion: "Andrea Mantegna, _El tránsito de la Virgen_, hacia 1462. Museo Nacional del Prado, Madrid.",
         credito: "Dominio público; imagen tomada del examen.",
         enlaces: [["Ficha del Museo del Prado", "https://www.museodelprado.es/en/the-collection/art-work/the-death-of-the-virgin/6ebfe544-41dd-44ac-a217-d7ba24fc0d48"]]
       }
@@ -788,7 +788,7 @@ const practicas = [
         ancho: 745,
         alto: 507,
         alt: "Mujer desnuda recostada que mira de frente; detrás, una sirvienta negra con un ramo",
-        solucion: "Édouard Manet, Olympia, 1863. Museo de Orsay, París.",
+        solucion: "Édouard Manet, _Olympia_, 1863. Museo de Orsay, París.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Imagen 1"
       },
@@ -798,7 +798,7 @@ const practicas = [
         ancho: 652,
         alto: 554,
         alt: "Desnudo sobre una nube blanca contemplado por un hombre vestido de negro",
-        solucion: "Paul Cézanne, Una moderna Olympia, 1873-1874. Museo de Orsay, París.",
+        solucion: "Paul Cézanne, _Una moderna Olympia_, 1873-1874. Museo de Orsay, París.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Imagen 2"
       },
@@ -808,7 +808,7 @@ const practicas = [
         ancho: 1191,
         alto: 844,
         alt: "Mujer desnuda recostada con un ramillete y un perro a los pies",
-        solucion: "Tiziano, Venus de Urbino, 1538. Galería Uffizi, Florencia.",
+        solucion: "Tiziano, _Venus de Urbino_, 1538. Galería Uffizi, Florencia.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Imagen 3"
       }
@@ -830,7 +830,7 @@ const practicas = [
         ancho: 800,
         alto: 400,
         alt: "Mapas del 20 de marzo de 1982: superficie y altura",
-        solucion: "Anticiclón centrado en las islas británicas y, en altura, una depresión fría aislada (DANA) sobre el sureste peninsular: riesgo de precipitaciones intensas en el Mediterráneo.",
+        solucion: "Anticiclón centrado en las islas Británicas y, en altura, una depresión fría aislada (DANA) sobre el sureste peninsular: riesgo de precipitaciones intensas en el Mediterráneo.",
         credito: "Imagen tomada del examen, que no indica la fuente.",
         nombre: "Mapa 1"
       },
@@ -876,7 +876,7 @@ const practicas = [
         ancho: 845,
         alto: 537,
         alt: "Pintura mural de dos dirigentes políticos que se besan",
-        solucion: "Dmitri Vrúbel, «Dios mío, ayúdame a sobrevivir a este amor mortal», 1990. Muro de Berlín, East Side Gallery. Representa a Brézhnev y Honecker.",
+        solucion: "Dmitri Vrúbel, _Dios mío, ayúdame a sobrevivir a este amor mortal_, 1990. Muro de Berlín, East Side Gallery. Representa a Brézhnev y Honecker.",
         credito: "© Dmitri Vrúbel. Imagen tomada del examen."
       }
     ]
@@ -899,7 +899,7 @@ const practicas = [
         ancho: 775,
         alto: 422,
         alt: "Soldados deshumanizados apuntan a un grupo de mujeres y niños desnudos",
-        solucion: "Pablo Picasso, Masacre en Corea, 1951. Museo Picasso, París.",
+        solucion: "Pablo Picasso, _Masacre en Corea_, 1951. Museo Picasso, París.",
         credito: "© Sucesión Pablo Picasso. Imagen tomada del examen."
       },
       {
@@ -908,7 +908,7 @@ const practicas = [
         ancho: 284,
         alto: 190,
         alt: "Pelotón de espaldas ante un hombre de camisa blanca con los brazos en alto",
-        solucion: "Francisco de Goya, El 3 de mayo en Madrid o Los fusilamientos, 1814. Museo del Prado, Madrid.",
+        solucion: "Francisco de Goya, _El 3 de mayo en Madrid o Los fusilamientos_, 1814. Museo del Prado, Madrid.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Imagen 2"
       },
@@ -918,7 +918,7 @@ const practicas = [
         ancho: 500,
         alto: 303,
         alt: "Pelotón uniformado que dispara a tres hombres ante un muro",
-        solucion: "Édouard Manet, La ejecución del emperador Maximiliano, 1868-1869. Kunsthalle, Mannheim.",
+        solucion: "Édouard Manet, _La ejecución del emperador Maximiliano_, 1868-1869. Kunsthalle, Mannheim.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Imagen 3"
       }
@@ -938,7 +938,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Informe sobre la enajenación de los baldíos.",
-        solucion: "Gaspar Melchor de Jovellanos, Informe de la Sociedad Económica de Madrid en el expediente de Ley Agraria, 1795.",
+        solucion: "Gaspar Melchor de Jovellanos, _Informe de la Sociedad Económica de Madrid en el expediente de Ley Agraria_, 1795.",
         lectura: [
           "«Si el interés individual es el primer instrumento de la prosperidad de la agricultura, sin duda que ningunas leyes serán mas contrarias á los principios de la Sociedad que aquellas que, en vez de multiplicar, han disminuido este interés, disminuyendo la cantidad de propiedad individual y el número de propietarios particulares. Tales son las que, por una especie de desidia política, han dejado sin dueños ni colonos una preciosa porcion de las tierras cultivables de España, y alejando de ellas el trabajo de sus individuos han defraudado al Estado de todo el producto que el interés individual pudiera sacar de ellas. Tales son los baldíos.",
           "(...) Para esta enajenacion no propondrá la Sociedad ninguno de aquellos planes y sistemas de que tanto se habla en el expediente de Ley Agraria. Redúzcanse á propiedad particular los baldíos, y el Estado logrará un bien incalculable. Vendidos á dinero ó á renta, repartidos en enfiteusis ó en foro, enajenados en grandes ó en pequeñas porciones, la utilidad de la operacion puede ser mas ó menos grande ó mas ó menos pronta pero siempre será infalible, porque el interés de los adquirientes establecerá al cabo en estas tierras aquella division, aquel cultivo que según sus fondos y sus fuerzas y según las circunstancias del clima y suelo en que estuvieren sean mas convenientes; y cierto que si las leyes les dejaren obrar, no hay que temer que tomen el partido menos provechoso.",
@@ -997,8 +997,8 @@ const practicas = [
         imagen: "assets/practicas/cl-2021-t12-geografia-2.svg",
         ancho: 1100,
         alto: 1160,
-        alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78.000.000",
-        solucion: "8 cm × 78.000.000 = 624.000.000 cm, es decir, 6.240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78 000 000",
+        solucion: "8 cm × 78 000 000 = 624 000 000 cm, es decir, 6240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Mapa de los apartados c y d"
       },
@@ -1053,7 +1053,7 @@ const practicas = [
         ancho: 381,
         alto: 525,
         alt: "Busto femenino de cabello suelto y camisa entreabierta",
-        solucion: "Gian Lorenzo Bernini, Costanza Bonarelli, hacia 1636-1638. Museo del Bargello, Florencia.",
+        solucion: "Gian Lorenzo Bernini, _Costanza Bonarelli_, hacia 1636-1638. Museo del Bargello, Florencia.",
         credito: "Imagen tomada del examen."
       },
       {
@@ -1072,7 +1072,7 @@ const practicas = [
         ancho: 1300,
         alto: 884,
         alt: "Bodegón con flores, copa dorada, frutos secos, rosquillas y jarra de peltre",
-        solucion: "Clara Peeters, Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre, 1611. Museo del Prado, Madrid.",
+        solucion: "Clara Peeters, _Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre_, 1611. Museo del Prado, Madrid.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Obra del apartado b"
       }
@@ -1187,7 +1187,7 @@ const practicas = [
         ancho: 783,
         alto: 486,
         alt: "Vista elevada de Madrid con un cielo amarillento",
-        solucion: "Antonio López, Madrid desde Torres Blancas, 1974-1982. Realismo.",
+        solucion: "Antonio López, _Madrid desde Torres Blancas_, 1974-1982. Realismo.",
         credito: "© Antonio López, VEGAP. Imagen tomada del examen."
       },
       {
@@ -1226,7 +1226,7 @@ const practicas = [
         ancho: 1300,
         alto: 974,
         alt: "Tren que avanza por un puente envuelto en lluvia y vapor",
-        solucion: "J. M. W. Turner, Lluvia, vapor y velocidad. El gran ferrocarril del Oeste, 1844. National Gallery, Londres.",
+        solucion: "J. M. W. Turner, _Lluvia, vapor y velocidad. El gran ferrocarril del Oeste_, 1844. National Gallery, Londres.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Obra del apartado b"
       }
@@ -1246,7 +1246,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Declaración de gobierno sobre las relaciones entre las dos Alemanias.",
-        solucion: "Willy Brandt, declaración de gobierno ante el Bundestag, 28 de octubre de 1969: la Ostpolitik.",
+        solucion: "Willy Brandt, declaración de gobierno ante el Bundestag, 28 de octubre de 1969: la _Ostpolitik_.",
         lectura: [
           "Estamos decididos a salvaguardar la seguridad de la RFA y la cohesión de la nación alemana, a mantener la paz y a cooperar en un orden de paz europeo, a extender los derechos de bienestar de nuestro pueblo, así como a desarrollar nuestro país de forma que su posición en el mundo de mañana sea reconocida y asegurada. La política de este gobierno se sitúa bajo el signo de continuidad y bajo el signo de la renovación.",
           "Este gobierno presupone que solo se puede responder de una manera definitiva a las preguntas que han nacido, para el pueblo alemán, desde la segunda guerra mundial y de traición nacional del régimen hitleriano sino en el cuadro (marco) de un orden de paz europeo. (...)",
@@ -1307,8 +1307,8 @@ const practicas = [
         imagen: "assets/practicas/cl-2021-t12-geografia-2.svg",
         ancho: 1100,
         alto: 1160,
-        alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78.000.000",
-        solucion: "8 cm × 78.000.000 = 6.240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78 000 000",
+        solucion: "8 cm × 78 000 000 = 6240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Mapa de los apartados c y d"
       },
@@ -1318,7 +1318,7 @@ const practicas = [
         ancho: 1100,
         alto: 625,
         alt: "Pirámide de población de España en 2020",
-        solucion: "Pirámide regresiva: base estrecha, máxima anchura entre los 40 y los 49 años por la generación del baby boom y la inmigración, y cúspide ancha con predominio femenino.",
+        solucion: "Pirámide regresiva: base estrecha, máxima anchura entre los 40 y los 49 años por la generación del _baby boom_ y la inmigración, y cúspide ancha con predominio femenino.",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Pirámide"
       }
@@ -1341,7 +1341,7 @@ const practicas = [
         ancho: 1011,
         alto: 648,
         alt: "Dos perros atados junto a unas escopetas",
-        solucion: "Francisco de Goya, Perros en traílla, 1775. Museo del Prado, Madrid.",
+        solucion: "Francisco de Goya, _Perros en traílla_, 1775. Museo del Prado, Madrid.",
         credito: "Dominio público; imagen tomada del examen.",
         nombre: "Imagen n.º 1"
       },
@@ -1352,7 +1352,7 @@ const practicas = [
         ancho: 636,
         alto: 927,
         alt: "Bandas horizontales naranja, negra, blanca y rosa",
-        solucion: "Mark Rothko, White Center (Yellow, Pink and Lavender on Rose), 1950.",
+        solucion: "Mark Rothko, _White Center (Yellow, Pink and Lavender on Rose)_, 1950.",
         credito: "© Kate Rothko Prizel y Christopher Rothko. Imagen tomada del examen."
       },
       {
@@ -1475,7 +1475,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Memorial dirigido al rey.",
-        solucion: "Gran Memorial del conde-duque de Olivares a Felipe IV, 1624.",
+        solucion: "_Gran Memorial_ del conde-duque de Olivares a Felipe IV, 1624.",
         lectura: [
           "“Tenga Vuestra Majestad por el negocio más importante de su monarquía el hacerse rey de España; quiero decir, Señor, que no se contente Vuestra Majestad con ser rey de Portugal, de Aragón, de Valencia, conde de Barcelona, sino que trabaje y piense con consejo maduro y secreto por reducir estos reinos de que se compone España al estilo y las leyes de Castilla [...].",
           "Tres son, Señor, los caminos que a Vuestra Majestad le puede ofrecer la ocasión y la atención en esta parte, y aunque muy diferentes, podría la disposición de Vuestra Majestad juntarlos y que, sin parecerlo, se ayudasen el uno al otro. El primero, señor, y el más dificultoso de conseguir, pero el mejor pudiendo ser, sería que Vuestra Majestad favoreciese los de aquellos reinos introduciéndolos en Castilla, casándolos en ella y los de acá allá. [...] por la admisión a los oficios y dignidades de Castilla se olvidasen de los corazones de manera que aquellos privilegios [...]. El segundo sería si hallándose Vuestra Majestad con alguna gruesa armada y gente desocupada introdujese el tratar de estas materias por vía de negociación, dándole la mano a aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere, disponiendo como sucedido acaso, lo que tocare a las armas y al poder. El tercer camino, aunque no con medio tan justificadero pero el más eficaz, sería que, hallándose Vuestra Majestad con esta fuerza que dije, fuera en persona como a visitar aquel reino donde hubiere de hacer el efecto y hacer que se ocasione algún tumulto popular grande, y con este pretexto meter la gente, y con ocasión de sosiego general y prevención en adelante, como por nueva conquista, asentar y disponer las leyes en la conformidad de las de Castilla, y de esta misma manera irlo ejecutando en los otros reinos.”"
@@ -1601,7 +1601,7 @@ const practicas = [
         tipo: "Estudio arqueológico",
         texto: "La casa «C» organiza el espacio con conocimientos nuevos en el mundo vettón, en la etapa final de sus castros, cuando se transforman en oppida. Las novedades no parecen locales, sino de aire oriental: la tradición de la zona eran muros de adobe y tapial con las estancias bajo un solo techo, como en El Raso. Apoyada en la muralla sur del primer recinto, supera los 250 m²: sería la mayor vivienda vettona conocida. (Resumen de OPÓgina.)",
         pagina: 2,
-        solucion: "Francisco Javier González-Tablas Sastre, 2008, según el propio examen. Trata del proceso de formación de los oppida. El examen no nombra el yacimiento."
+        solucion: "Francisco Javier González-Tablas Sastre, 2008, según el propio examen. Trata del proceso de formación de los _oppida_. El examen no nombra el yacimiento."
       },
       {
         nombre: "Planta de la vivienda",
@@ -1673,7 +1673,7 @@ const practicas = [
         ancho: 1300,
         alto: 1290,
         alt: "Multitud y edificios en rojos intensos, con planos que se cruzan",
-        solucion: "George Grosz, Metrópolis, 1916-1917. Museo Nacional Thyssen-Bornemisza, Madrid.",
+        solucion: "George Grosz, _Metrópolis_, 1916-1917. Museo Nacional Thyssen-Bornemisza, Madrid.",
         credito: "© Estate of George Grosz. Imagen tomada del examen."
       }
     ]
@@ -1744,7 +1744,7 @@ const practicas = [
         ancho: 1300,
         alto: 976,
         alt: "Grupo de bronce de hombres con túnicas y gestos de abatimiento",
-        solucion: "Auguste Rodin, Los burgueses de Calais, 1884-1889.",
+        solucion: "Auguste Rodin, _Los burgueses de Calais_, 1884-1889.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -1787,7 +1787,7 @@ const practicas = [
         ancho: 650,
         alto: 338,
         alt: "Corte geológico desde los Montes Carpetanos hasta Arganda, con su leyenda",
-        solucion: "Corte geológico de la sierra de Guadarrama y la cuenca de Madrid: bloques del zócalo levantados y hundidos por fallas (horst y graben) y relleno sedimentario horizontal rematado por la caliza del páramo.",
+        solucion: "Corte geológico de la sierra de Guadarrama y la cuenca de Madrid: bloques del zócalo levantados y hundidos por fallas (_horst_ y _graben_) y relleno sedimentario horizontal rematado por la caliza del páramo.",
         credito: "Imagen tomada del examen, que no indica la fuente."
       }
     ]
@@ -1805,7 +1805,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Reflexión sobre la conquista de América.",
-        solucion: "Michel de Montaigne, «De los carruajes», Ensayos, libro III, 1588.",
+        solucion: "Michel de Montaigne, «De los carruajes», _Ensayos_, libro III, 1588.",
         lectura: [
           "“…Nos hemos servido de la ignorancia de los indígenas para mejor plegarlos a la tradición, la lujuria, la avaricia y toda suerte de inhumanidad y crueldad, a imagen y ejemplo de nuestras costumbres. ¿Quién puso nunca tan alto precio al servicio de la mercadería y del negocio? Tantas ciudades arrasadas, tantas naciones exterminadas, tantos millones de personas acuchilladas, la más rica y bella parte del Mundo destruida en aras del comercio de las perlas y la pimienta.",
           "Algunos españoles, navegando en busca de riquezas mineras, desembarcaron en una comarca fértil y agradable, muy poblada, y dirigieron a sus habitantes los discursos acostumbrados: ellos eran gentes pacíficas que venían de lejos, enviados por el Rey de Castilla, a quien el Papa, representante de Dios en la Tierra, había otorgado el dominio sobre las Indias. Que si ellos querían ser tributarios suyos serían bien tratados. También les hablaban de la creencia en un solo dios y de la verdad de nuestra religión, aconsejándoles que la aceptaran y añadiendo algunas amenazas.",
@@ -1830,7 +1830,7 @@ const practicas = [
         ancho: 960,
         alto: 1040,
         alt: "Barras con el porcentaje de menores en riesgo de pobreza por países de la Unión Europea en 2023",
-        solucion: "Indicador AROPE para menores de 18 años. España, con el 34,5 %, es la segunda tras Rumanía y supera en casi diez puntos la media de la Unión (24,8 %).",
+        solucion: "Indicador AROPE para menores de 18 años. España, con el 34,5 %, es la segunda tras Rumanía y supera en casi diez puntos la media de la Unión (24,8 %).",
         credito: "Redibujo vectorial propio, con los países en castellano. Datos: Eurostat (ilc_pecs01), CC BY 4.0."
       }
     ]
@@ -1851,7 +1851,7 @@ const practicas = [
         ancho: 1228,
         alto: 1300,
         alt: "Dos figuras fantásticas sentadas, una con cuernos y otra con cola de sirena",
-        solucion: "Max Ernst, Capricornio, 1947-1948; fundida en bronce después. Surrealismo.",
+        solucion: "Max Ernst, _Capricornio_, 1947-1948; fundida en bronce después. Surrealismo.",
         credito: "© Max Ernst, VEGAP. Imagen tomada del examen."
       }
     ]
@@ -1869,7 +1869,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Intervención parlamentaria en respuesta a las derechas.",
-        solucion: "Dolores Ibárruri, Cortes, 16 de junio de 1936 (Diario de Sesiones).",
+        solucion: "Dolores Ibárruri, Cortes, 16 de junio de 1936 (_Diario de Sesiones_).",
         lectura: [
           "[…] Pero antes permítame Su Señoría poner al descubierto la dualidad del juego, es decir, las maniobras de las derechas, que mientras en las calles realizan la provocación, envían aquí unos hombres que, con cara de niños ingenuos, vienen a preguntarle al Gobierno qué pasa y a dónde vamos. Señores de las derechas, vosotros venís aquí a rasgar vuestras vestiduras escandalizados y a cubrir vuestras frentes de ceniza, mientras, [...] alguien, que vosotros conocéis y que nosotros no desconocemos tampoco, manda elaborar uniformes de la Guardia civil con intenciones que vosotros sabéis y que nosotros no ignoramos, y mientras, también, por la frontera de Navarra, Sr. Calvo Sotelo, envueltas en la bandera española, entran armas y municiones […] Como digo, los hechos son mucho más convincentes que las palabras. Yo he de referirme, no solamente a los ocurridos desde el 16 de febrero, sino un poco tiempo más atrás, porque las tempestades de hoy son consecuencia de los vientos de ayer.",
           "¿Qué ocurrió desde el momento en que abandonaron el Poder los elementos verdaderamente republicanos y los socialistas? ¿Qué ocurrió desde el momento en que hombres que, barnizados de un republicanismo embustero, pretextaban querer ampliar la base de la República, ligándoos a vosotros, que sois antirrepublicanos, al Gobierno de España? Pues ocurrió lo siguiente: Los desahucios en el campo se realizaban de manera colectiva; se perseguía a los Ayuntamientos vascos; se restringía el Estatuto de Cataluña; se machacaban y se aplastaban todas las libertades democráticas; no se cumplían las leyes de trabajo; se derogaba, como decía el compañero De Francisco, la ley de Términos municipales; se maltrataba a los trabajadores, y todo esto iba acumulando una cantidad enorme de odios, una cantidad enorme de descontento, que necesariamente tenía que culminar en algo, y ese algo fue el octubre glorioso, el octubre del cual nos enorgullecemos todos los ciudadanos españoles que tenemos sentido político, que tenemos dignidad, que tenemos noción de la responsabilidad de los destinos de España frente a los intentos del fascismo. […] Se produce, como decía antes, el estallido de octubre; octubre glorioso, que significó la defensa instintiva del pueblo frente al peligro fascista; porque el pueblo, con certero instinto de conservación, sabía lo que el fascismo significaba: sabía que le iba en ello, no solamente la vida, sino la libertad y la dignidad, que son siempre más preciadas que la misma vida."
@@ -2016,7 +2016,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Discurso sobre el reparto del mundo.",
-        solucion: "Lord Salisbury, Albert Hall, 4 de mayo de 1898 (The Times, 5 de mayo de 1898).",
+        solucion: "Lord Salisbury, Albert Hall, 4 de mayo de 1898 (_The Times_, 5 de mayo de 1898).",
         lectura: [
           "Podemos dividir las naciones del mundo, groso modo, en vivas y moribundas. Por un lado, tenemos grandes países cuyo enorme poder aumenta de año en año, aumentando su riqueza, aumentando su poder, aumentando la perfección de su organización…. Junto a estas espléndidas organizaciones, cuya fuerza nada parece capaz de disminuir…existen un número de comunidades que solo puedo describir como moribundas…principalmente no cristianas",
           "….Por una u otra razón, por necesidades políticas o bajo presiones filantrópicas, las naciones vivas se irán apropiando gradualmente de los territorios de las moribundas y surgirán rápidamente las semillas y las causas de conflicto entre las naciones civilizadas….naturalmente no debemos suponer que a una sola de las naciones vivas se le permita tener el beneficioso monopolio de curar o desmenuzar a esos desafortunados pacientes (risas)…estas cuestiones pueden ocasionar diferencias fatales entre las grandes naciones cuyos poderosos ejércitos se encuentran frente a frente amenazándose….indudablemente no vamos a permitir que Inglaterra quede en situación desventajosa en cualquier reajuste que pueda tener lugar (aplausos). Por otro lado, no sentiremos envidia si el engrandecimiento de un rival elimina la desolación y la esterilidad de regiones en las que nuestros brazos no pueden alargarse. (…)"
@@ -2040,7 +2040,7 @@ const practicas = [
         ancho: 1300,
         alto: 758,
         alt: "Vista aérea de un pueblo al pie de unas lomas acarcavadas sin apenas vegetación",
-        solucion: "Paisaje de cárcavas (badlands) del sureste árido. Parece Tabernas (Almería), pero el examen no lo indica.",
+        solucion: "Paisaje de cárcavas (_badlands_) del sureste árido. Parece Tabernas (Almería), pero el examen no lo indica.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -2082,7 +2082,7 @@ const practicas = [
         ancho: 1300,
         alto: 785,
         alt: "Grupo de barro policromado con la Virgen, el Niño, santas y ángeles",
-        solucion: "Luisa Roldán, la Roldana, Los desposorios místicos de santa Catalina, finales del siglo XVII. Hispanic Society, Nueva York.",
+        solucion: "Luisa Roldán, la Roldana, _Los desposorios místicos de santa Catalina_, finales del siglo XVII. Hispanic Society, Nueva York.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -2103,7 +2103,7 @@ const practicas = [
         ancho: 645,
         alto: 1017,
         alt: "Retrato frontal de una mujer mayor con corona, de pincelada muy empastada",
-        solucion: "Lucian Freud, Isabel II, 2000-2001. Royal Collection.",
+        solucion: "Lucian Freud, _Isabel II_, 2000-2001. Royal Collection.",
         credito: "© The Lucian Freud Archive. Imagen tomada del examen."
       }
     ]
@@ -2151,7 +2151,7 @@ const practicas = [
         ancho: 1300,
         alto: 867,
         alt: "Motocicletas colgadas en hileras dentro de una nave de piedra y madera",
-        solucion: "Wolf Vostell, El fin de Parzival, según una idea de Salvador Dalí, 1988. Museo Vostell Malpartida (Cáceres).",
+        solucion: "Wolf Vostell, _El fin de Parzival, según una idea de Salvador Dalí_, 1988. Museo Vostell Malpartida (Cáceres).",
         credito: "© Wolf Vostell, VEGAP. Imagen tomada del examen."
       }
     ]
@@ -2250,7 +2250,7 @@ const practicas = [
         ancho: 1300,
         alto: 378,
         alt: "Un hombre solo sentado en el banco azul del Congreso, vacío",
-        solucion: "Adolfo Suárez, presidente del Gobierno, solo en el banco azul del Congreso el 25 de septiembre de 1979. Fotografía de Marisa Flórez, El País. No es del 23-F, con el que suele confundirse.",
+        solucion: "Adolfo Suárez, presidente del Gobierno, solo en el banco azul del Congreso el 25 de septiembre de 1979. Fotografía de Marisa Flórez, _El País_. No es del 23-F, con el que suele confundirse.",
         credito: "© Marisa Flórez / El País. Imagen tomada del examen."
       }
     ]
@@ -2316,7 +2316,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Disposiciones adicionales de una ley fundamental.",
-        solucion: "Constitución Española de 1978, disposiciones adicionales.",
+        solucion: "Constitución española de 1978, disposiciones adicionales.",
         lectura: [
           "Primera: La Constitución ampara y respeta los derechos históricos de los territorios forales. La actualización general de dicho régimen foral se llevará a cabo, en su caso, en el marco de la Constitución y de los Estatutos de Autonomía.",
           "Segunda: La declaración de mayoría de edad contenida en el artículo 12 de esta Constitución no perjudica las situaciones amparadas por los derechos forales en el ámbito del Derecho privado.",
@@ -2344,7 +2344,7 @@ const practicas = [
         ancho: 2573,
         alto: 1592,
         alt: "Pirámides de población de España en 1950 y 2022",
-        solucion: "De una pirámide aún joven, con las muescas de la Guerra Civil y la posguerra, a otra regresiva y envejecida, ensanchada entre los 40 y los 59 años.",
+        solucion: "De una pirámide aún joven, con las muescas de la guerra civil y la posguerra, a otra regresiva y envejecida, ensanchada entre los 40 y los 59 años.",
         credito: "PopulationPyramid.net, CC BY 3.0 IGO; imagen tomada del examen."
       }
     ]
@@ -2367,7 +2367,7 @@ const practicas = [
         ancho: 1300,
         alto: 952,
         alt: "Arco de granito de cuatro vanos entre ruinas",
-        solucion: "Arco cuadrifronte (tetrapylon) de Cáparra (Cáceres), finales del siglo I d. C.",
+        solucion: "Arco cuadrifronte (_tetrapylon_) de Cáparra (Cáceres), finales del siglo I d. C.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -2457,7 +2457,7 @@ const practicas = [
         ancho: 501,
         alto: 417,
         alt: "Niña vestida de rojo dormida con la cabeza en la mano y un libro en el regazo",
-        solucion: "Francisco de Zurbarán, La Virgen niña dormida, hacia 1655. Catedral de Jerez de la Frontera.",
+        solucion: "Francisco de Zurbarán, _La Virgen niña dormida_, hacia 1655. Catedral de Jerez de la Frontera.",
         credito: "Dominio público; imagen tomada del examen."
       }
     ]
@@ -2524,7 +2524,7 @@ const practicas = [
         ancho: 626,
         alto: 420,
         alt: "Hombre de pie envuelto en una manta, con grilletes, junto a otros presos en la penumbra",
-        solucion: "Francisco de Goya, Escena de prisión, hacia 1808-1812. Óleo sobre tabla. Monasterio de Santa María de Guadalupe (Cáceres). La imagen coincide con la descripción de la Fundación Goya en Aragón.",
+        solucion: "Francisco de Goya, _Escena de prisión_, hacia 1808-1812. Óleo sobre tabla. Monasterio de Santa María de Guadalupe (Cáceres). La imagen coincide con la descripción de la Fundación Goya en Aragón.",
         enlaces: [["Fundación Goya en Aragón", "https://fundaciongoyaenaragon.es/eng/obra/escena-de-prision/560"]],
         credito: "Dominio público; imagen tomada del examen."
       }
@@ -2542,7 +2542,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Alocución militar al comienzo de la Guerra Civil.",
+        texto: "Alocución militar al comienzo de la guerra civil.",
         solucion: "Francisco Franco, alocución dirigida a la Guardia Civil, verano de 1936. Texto de propaganda de los sublevados: conviene analizar su lenguaje y su intención.",
         lectura: [
           "“Empiezo por deciros que habéis quedado para el último lugar en mi alocución porque sois precisamente los más preciados en el corazón de los españoles y merecéis ser el broche que cierre mis palabras con España […]",
@@ -2590,7 +2590,7 @@ const practicas = [
         ancho: 1081,
         alto: 840,
         alt: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida",
-        solucion: "Pablo Picasso, Ciencia y caridad, 1897. Museu Picasso, Barcelona.",
+        solucion: "Pablo Picasso, _Ciencia y caridad_, 1897. Museu Picasso, Barcelona.",
         credito: "© Sucesión Pablo Picasso. Imagen tomada del examen."
       }
     ]
@@ -2612,7 +2612,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Descripción de los ríos, las tierras y las gentes de un camino de peregrinación.",
-        solucion: "Liber Peregrinationis, libro V del Liber Sancti Iacobi o Códice Calixtino, siglo XII; el examen lo atribuye a Aymeric Picaud.",
+        solucion: "_Liber Peregrinationis_, libro V del _Liber Sancti Iacobi_ o Códice Calixtino, siglo XII; el examen lo atribuye a Aymeric Picaud.",
         lectura: [
           "CAPÍTULO VI. Ríos buenos y malos en el Camino. Por Logroño pasa un río enorme llamado Ebro, de agua sana y rico en peces. Todos los ríos entre Estella y Logroño son malsanos para beber las personas y animales, y sus peces son nocivos. [...]",
           "Los ríos de agua dulce y sana para beber se conocen vulgarmente por estos nombres: el Pisuerga, que pasa por el puente de Itero; el Carrión, que pasa por Carrión; el Cea, por Sahagún; el Esla, por Mansilla; el Porma, por un enorme puente entre Mansilla y León; el Torío, que pasa por León [...]; el Bernesga, en la misma ciudad, pero por la otra parte, es decir, en dirección a Astorga [...]"
@@ -2648,7 +2648,7 @@ const practicas = [
         ancho: 1300,
         alto: 538,
         alt: "Composición apaisada de figuras rotas, fuego y animales en colores intensos",
-        solucion: "José Luis Zumeta, Homenaje al Gernika de Picasso, 1999. La firma se lee en la esquina inferior derecha.",
+        solucion: "José Luis Zumeta, _Homenaje al Gernika de Picasso_, 1999. La firma se lee en la esquina inferior derecha.",
         credito: "© José Luis Zumeta. Imagen tomada del examen. El examen cita como fuente sustatu.eus."
       }
     ]
@@ -2713,7 +2713,7 @@ const practicas = [
         ancho: 1300,
         alto: 684,
         alt: "Desembocadura de un río con meandros, marismas y pueblos en las orillas",
-        solucion: "Ría de Mundaka o de Urdaibai (Bizkaia), Reserva de la Biosfera. El examen no indica el lugar.",
+        solucion: "Ría de Mundaka o de Urdaibai (Bizkaia), reserva de la biosfera. El examen no indica el lugar.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -2803,7 +2803,7 @@ const practicas = [
           "Y, en la misma iglesia de los dichos santos mártires, en este único y mismo día, la nobilísima y devotísima (...) cónyuge del ya nombrado florentísimo rey, Berta, ha sido bendecida por el dicho venerable pontífice, revestida de ornamentos reales, por la gracia del Espíritu septiforme.",
           "Al mismo tiempo, ha confirmado por la bendición y la gracia del Espíritu Santo a los príncipes de los francos, conminándolos a todos, so pena de entredicho y excomunión, a nunca pretender elegir rey de otro linaje, sino únicamente de este, que la divina piedad se ha dignado exaltar y, por la intercesión de los santos apóstoles y por la mano de su vicario, el santo pontífice, consagrar y confirmar."
         ],
-        solucion: "Clausula de unctione Pippini, atribuida a un monje de Saint-Denis, hacia 767. Narra la elección y la unción de Pipino el Breve entre 751 y 754.",
+        solucion: "_Clausula de unctione Pippini_, atribuida a un monje de Saint-Denis, hacia 767. Narra la elección y la unción de Pipino el Breve entre 751 y 754.",
         enlaces: [["Clausula de Pippino (Wikipedia, en inglés)", "https://en.wikipedia.org/wiki/Clausula_de_Pippino"]]
       }
     ]
@@ -2891,7 +2891,7 @@ const practicas = [
         ancho: 1350,
         alto: 1399,
         alt: "Busto femenino de mármol cubierto por un velo muy fino que se pega al cuerpo",
-        solucion: "Antonio Corradini, La Pudicia (o La Modestia), 1752. Capilla Sansevero, Nápoles.",
+        solucion: "Antonio Corradini, _La Pudicia_ (o _La Modestia_), 1752. Capilla Sansevero, Nápoles.",
         credito: "Imagen tomada del examen.",
         enlaces: [["Museo Cappella Sansevero", "https://www.museosansevero.it/en/the-chapel-and-the-veiled-christ/the-statues/modesty"]]
       }
@@ -2934,7 +2934,7 @@ const practicas = [
         lectura: [
           "Después, el de Colonia (...) habló al César de esta manera: “¿Queréis profesar la Santa Fe enseñada a los católicos vivos y guardarla con obras justas?” A lo que respondió el César: “Quiero”. “¿Queréis ser un fiel tutor y defensor de la Santa Iglesia y de sus ministros?” Respondió: “Quiero”. “¿Queréis regir y gobernar el reino, que Dios os ha concedido, según la justicia de vuestros predecesores y defenderle eficazmente?” Respondió: “Quiero”. (...) “¿Queréis prestar reverentemente la debida sumisión y fidelidad a nuestro Santísimo Padre y Señor en Cristo el Romano Pontífice y la Santa Iglesia Romana?” Responde: “Quiero”. (...). Dicho esto, el Maguntino y el de Tréveris llevan al César al altar mayor, en el cual promete con juramento cumplir caballerosamente todo cuanto había dicho."
         ],
-        solucion: "Coronación de Carlos V como rey de Romanos en Aquisgrán, 23 de octubre de 1520."
+        solucion: "Coronación de Carlos V como rey de romanos en Aquisgrán, 23 de octubre de 1520."
       }
     ]
   },
@@ -2956,7 +2956,7 @@ const practicas = [
         ancho: 1400,
         alto: 1351,
         alt: "Bloque de piedra con dos figuras abrazadas, frente contra frente",
-        solucion: "Constantin Brancusi, El beso, 1907-1908. Existen varias versiones.",
+        solucion: "Constantin Brancusi, _El beso_, 1907-1908. Existen varias versiones.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -3093,7 +3093,7 @@ const practicas = [
         ancho: 1138,
         alto: 1400,
         alt: "Mujer sentada de rostro amarillo con un cartel en francés sobre el pecho",
-        solucion: "Luis Seoane, Emigrante, 1967. Museo de Belas Artes da Coruña.",
+        solucion: "Luis Seoane, _Emigrante_, 1967. Museo de Belas Artes da Coruña.",
         credito: "Imagen tomada del examen.",
         enlaces: [["Museo de Belas Artes da Coruña", "https://museobelasartescoruna.xunta.gal/es/coleccion/obras/emigrante"], ["La historia detrás del cuadro (Xesús Fraga)", "https://xesusfraga.substack.com/p/virtudes-y-manuela-y-dolores"]]
       }
@@ -3116,7 +3116,7 @@ const practicas = [
           "“Para efecto de conferir, resolver y votar en razón de los negocios propuestos (...), havindo primero oydo missa de Spiritu Santus (...) y considerando que la pretensión que el Reino tiene de que su Magestad le haga merced de mandarle restituir el voto que solía thener en Cortes, ha corrido desde su principio el señor Don Pedro Fernández de Castro, conde de Lemos y de Andrade (...). Para facilitar el buen subcesso desta pretensión se ofreciesse servir a su Magestad con cien mil ducados (...) representando las conveniencias que había para que el Reino viniesse en ello, que son las conthenidas en un memorial que (...) se mandó poner con los autos desta Junta (..).",
           "Es cosa muy de sentir que un Reino tan grande y de tanta nobleza y de tanta ymportancia por ser frontera de todas las probincias del norte y que ha tantos años que tubo reis de por sí, que se sacan del tan gruesas rentas reales, no tenga en Cortes procurador propio que vuelva por sus causas y proponga sus conveniencias (...) y los cobradores y ejecutores que bienen de Zamora por lo procedido de las sissas hacen las bejaciones y costas que el Reino save y al cabo todo biene a salir de la sangre de los pobres”."
         ],
-        solucion: "Junta del Reino de Galicia, 1621: petición de recuperar el voto en Cortes, que hasta entonces ejercía Zamora, a cambio de 100.000 ducados. La oferta se trató en la junta de A Coruña del 1 de octubre de 1621. Felipe IV la aceptó en 1622, y la concesión suele fecharse en 1623."
+        solucion: "Junta del Reino de Galicia, 1621: petición de recuperar el voto en Cortes, que hasta entonces ejercía Zamora, a cambio de 100 000 ducados. La oferta se trató en la junta de A Coruña del 1 de octubre de 1621. Felipe IV la aceptó en 1622, y la concesión suele fecharse en 1623."
       }
     ]
   },
@@ -3159,7 +3159,7 @@ const practicas = [
         ancho: 1029,
         alto: 1400,
         alt: "Figura de yeso muy envejecida, enredada en una larga cabellera",
-        solucion: "Camille Claudel, Cloto, 1893. Yeso. Museo Rodin, París.",
+        solucion: "Camille Claudel, _Cloto_, 1893. Yeso. Museo Rodin, París.",
         credito: "Imagen tomada del examen.",
         enlaces: [["Museo Rodin", "https://www.musee-rodin.fr/en/musee/collections/oeuvres/clotho"]]
       }
@@ -3210,7 +3210,7 @@ const practicas = [
         tipo: "Texto",
         texto: "Texto sobre la presión aliada a Franco en 1942 y 1943: los servicios secretos perciben su cambio de postura, la guerrilla ataca las minas de Casaio (Ourense) y Hoare le exige en Meirás que deje de apoyar al Eje. El fragmento completo está en el examen original.",
         pagina: 2,
-        solucion: "Emilio Grandío Seoane, No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la segunda Guerra Mundial."
+        solucion: "Emilio Grandío Seoane, _No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la segunda Guerra Mundial_."
       }
     ]
   },
@@ -3233,7 +3233,7 @@ const practicas = [
         ancho: 670,
         alto: 1125,
         alt: "Figura de bronce con huecos, un brazo en alto y un bastón",
-        solucion: "Pablo Gargallo, El profeta, 1933.",
+        solucion: "Pablo Gargallo, _El profeta_, 1933.",
         credito: "Imagen tomada del examen."
       },
       {
@@ -3253,7 +3253,7 @@ const practicas = [
         ancho: 680,
         alto: 1136,
         alt: "Hombre que levanta a una mujer que se resiste",
-        solucion: "Gian Lorenzo Bernini, El rapto de Proserpina, 1621-1622. Galería Borghese, Roma.",
+        solucion: "Gian Lorenzo Bernini, _El rapto de Proserpina_, 1621-1622. Galería Borghese, Roma.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -3296,7 +3296,7 @@ const practicas = [
         lectura: [
           "“Con que tú ya estuviste en el Paraguay? le dijo Cándido. Replicó Cacambo: sí estuve. Fui pinche en el colegio de la Asunción, y conozco el gobierno de los padres lo mismo que las calles de Cádiz. Es un portento lo de tal gobierno. Ya tiene más de trescientas leguas de diámetro, se divide en treinta provincias. Los padres son dueños de todo, y los pueblos no tienen nada: es la obra maestra de la razón y la justicia. Yo por mí no veo más divina cosa que los padres, que aquí están haciendo la guerra a los reyes de España y Portugal, y confesándolos en Europa; aquí matan a los españoles, y en Madrid les abren de par en par el cielo”."
         ],
-        solucion: "Voltaire, Cándido, 1759. Sátira de las reducciones jesuíticas del Paraguay, tras la guerra guaranítica."
+        solucion: "Voltaire, _Cándido_, 1759. Sátira de las reducciones jesuíticas del Paraguay, tras la guerra guaranítica."
       }
     ]
   },
@@ -3361,7 +3361,7 @@ const practicas = [
           "“Todos los elementos que habían preparado o determinado la revolución, la oposición antidinástica, la burguesía republicana, la pequeña burguesía democrático-republicana, el proletariado social-democrático, encontraron provisionalmente su puesto en el gobierno de febrero.",
           "No podía ser de otro modo. Las jornadas de febrero proponíanse primitivamente como objetivo una reforma electoral, que había de ensanchar el círculo de los privilegiados políticos dentro de la misma clase poseedora y derribar la dominación exclusiva de la aristocracia financiera. Pero cuando estalló el conflicto real, y el pueblo subió a las barricadas, la Guardia Nacional se mantuvo en una actitud pasiva, el ejército no opuso resistencia seria y la monarquía huyó, la República pareció la evidencia por sí misma. Cada partido la interpretó a su manera. Arrancada por el proletariado con las armas en la mano, éste le imprimió su sello, y la proclamó república social. Con esto se indicaba el contenido general de la moderna revolución (…). De otra parte, las pretensiones de todos los demás elementos que habían cooperado con la revolución de febrero fueron reconocidos en la parte leonina que obtuvieron en el gobierno. Mientras el proletariado de París se deleitaba aún en la visión de la gran perspectiva que se había abierto ante él, las viejas fuerzas de la sociedad se habían agrupado y encontrado un apoyo inesperado en los campesinos y los pequeños burgueses, que se precipitaron todos de golpe a la escena política, después de caer las barreras de la monarquía de julio…”."
         ],
-        solucion: "Karl Marx, El 18 Brumario de Luis Bonaparte, 1852. Trata la revolución de febrero de 1848 en Francia."
+        solucion: "Karl Marx, _El 18 Brumario de Luis Bonaparte_, 1852. Trata la revolución de febrero de 1848 en Francia."
       }
     ]
   },
@@ -3410,7 +3410,7 @@ const practicas = [
         ancho: 1400,
         alto: 535,
         alt: "Gran sala con una mesa, figuras dispersas, un perro y arquitecturas al fondo",
-        solucion: "Tintoretto, El lavatorio, 1548-1549. Museo del Prado, Madrid.",
+        solucion: "Tintoretto, _El lavatorio_, 1548-1549. Museo del Prado, Madrid.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -3483,7 +3483,7 @@ const practicas = [
         ancho: 700,
         alto: 1400,
         alt: "La misma figura con cajones abiertos en el cuerpo",
-        solucion: "Salvador Dalí, Venus de Milo con cajones, 1936.",
+        solucion: "Salvador Dalí, _Venus de Milo con cajones_, 1936.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -3594,7 +3594,7 @@ const practicas = [
         ancho: 1400,
         alto: 1028,
         alt: "Un hombre mete el dedo en la herida del costado de otro ante dos testigos",
-        solucion: "Caravaggio, La incredulidad de santo Tomás, hacia 1601-1602. Palacio de Sanssouci, Potsdam.",
+        solucion: "Caravaggio, _La incredulidad de santo Tomás_, hacia 1601-1602. Palacio de Sanssouci, Potsdam.",
         credito: "Imagen tomada del examen."
       },
       {
@@ -3604,7 +3604,7 @@ const practicas = [
         ancho: 927,
         alto: 1400,
         alt: "Relieve de piedra con figuras alineadas en tres filas bajo un arco",
-        solucion: "La duda de santo Tomás, claustro del monasterio de Santo Domingo de Silos (Burgos), hacia 1100. Románico.",
+        solucion: "_La duda de santo Tomás_, claustro del monasterio de Santo Domingo de Silos (Burgos), hacia 1100. Románico.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -3676,7 +3676,7 @@ const practicas = [
           "«Y no menos entretanto las cosas que se referían a la paz y a la administración de la ciudad se divulgaban ante la tempestad de la ira del Rey que se cernía. Porque se había cambiado por real decreto como venganza a la débil fidelidad la forma de gobierno no solo de la ciudad entera sino también de toda la provincia. Se abolió el derecho municipal y comenzó a llamarse de los castellanos: y todas las cosas se administraban de modo semejante a las costumbres de ese pueblo ya por valencianos y también por castellanos. También por mandato real se nombraron los Jurats, cosa que antes se hacía por sorteo, para administrar la ciudad (...) suprimidos unos meses después, se instituyeron no sólo en la propia ciudad sino también en el resto de la provincia Regidores con un Corregidor (esta clase de magistrados ordinaria para gobernar las ciudades en Castilla); y por último oprimida la antigua libertad de los valencianos y alejados de su ancestral privilegio, quienes antes regían sus propios derechos semejantes a un pueblo libre fueron obligados a soportar la suerte común de toda España siendo inútiles sus quejas. (...)",
           "Entonces por primera vez los valencianos se dieron cuenta del inevitable daño de la libertad perdida y de que se había precipitado en la lamentabilísima esclavitud miserable. De ahí que entre las quejas se escuchó más de una vez el secreto de la esclavitud, que (...) no hubo la oposición a las sublevaciones de la provincia de modo que, al cambiar la fidelidad a causa de la ambición de unos pocos y la estupidez de los campesinos, los valencianos con toda razón como unos rebeldes fueron obligados a soportar la esclavitud total: precipitándose contra el pueblo la desgracia y el odio de los otros. A estas desgracias se añadía que se había ordenado que los jefes de tropas que estaban de guardia en la ciudad (pues la opinión del pueblo era diferente de la de los soldados) fuesen hospedados y alimentados gratuita y abundantemente en las casas de los ciudadanos que eran contradictorios al Rey; y lo que de todo soportaban muy mal: que se investigase sobre aquellas personas que habían favorecido con más energía la rebelión y habían soportado de mala manera la rendición (...) Por estos motivos los delegados reales eran difamados por doquier por las habladurías del vulgo (...) Indudablemente estas cosas no parecían ni nuevas ni admirables a los previsores porque no ignoraban que en sediciones de este tipo ésta era la forma habitual de venganza, cuando se han castigado con las armas de la guerra las sediciones de los pueblos»"
         ],
-        solucion: "Abolición de los fueros de Valencia tras la batalla de Almansa (Decreto de Nueva Planta de 1707). El examen no cita la obra; por el tono y el contenido puede ser De bello rustico valentino, de José Manuel Miñana: por confirmar."
+        solucion: "Abolición de los fueros de Valencia tras la batalla de Almansa (Decreto de Nueva Planta de 1707). El examen no cita la obra; por el tono y el contenido puede ser _De bello rustico valentino_, de José Manuel Miñana: por confirmar."
       }
     ]
   },
@@ -3717,7 +3717,7 @@ const practicas = [
         ancho: 552,
         alto: 1400,
         alt: "Figura de madera policromada de cabello largo, vestida de estera, que mira un crucifijo",
-        solucion: "Pedro de Mena, Magdalena penitente, 1664. Museo Nacional de Escultura, Valladolid (depósito del Museo del Prado).",
+        solucion: "Pedro de Mena, _Magdalena penitente_, 1664. Museo Nacional de Escultura, Valladolid (depósito del Museo del Prado).",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -3768,7 +3768,7 @@ const practicas = [
         tipo: "Texto",
         texto: "Texto sobre la rivalidad por la capitalidad de Canarias: no hubo capital única hasta el siglo XIX, el pleito nace con la provincia creada tras la Constitución de 1812 y se aplaza con la división de 1927. El fragmento completo está en el examen original.",
         pagina: 2,
-        solucion: "Marcos Guimerá Peraza, El pleito insular (1989)."
+        solucion: "Marcos Guimerá Peraza, _El pleito insular_ (1989)."
       }
     ]
   },
@@ -3789,7 +3789,7 @@ const practicas = [
         ancho: 496,
         alto: 765,
         alt: "Móvil de esferas y semiesferas de colores sobre un pedestal oscuro",
-        solucion: "César Manrique, uno de sus Juguetes del viento. Fundación César Manrique, Lanzarote.",
+        solucion: "César Manrique, uno de sus _Juguetes del viento_. Fundación César Manrique, Lanzarote.",
         credito: "Imagen tomada del examen.",
         enlaces: [["Imagen citada en el examen (Wikimedia Commons)", "https://commons.wikimedia.org/wiki/File:ES-lanza-fcm-11.jpg"]]
       }
@@ -3822,7 +3822,7 @@ const practicas = [
         lectura: [
           "“Procurando los cercadores entrar la torre, los de dentro se defendían con ánimo, tirando piedras y con ballestas que tenían dentro. Hautacuperche, matador de Hernán Peraza, era tan ligero que las saetas que le tiraban recogía con la mano y se desviaba, y era el que más prisa daba a entrar en la torre. Viendo Alonso Docampo que no lo podían matar armó una ballesta de garrucha, e hizo que Antonio de la Peña se subiese en el terrado de la torre con otra ballesta, y le amagasen cuando acometiesen para descuidarlo, y él por bajo por una saetera le tiró y le dio por el costado con un pasador, y cayó muerto. Los gomeros como vieron muerto su caudillo se fueron todos a lugares fuertes. (…)”."
         ],
-        solucion: "Juan de Abreu Galindo, Historia de la conquista de las siete islas de Gran Canaria. Rebelión de los gomeros, 1488."
+        solucion: "Juan de Abreu Galindo, _Historia de la conquista de las siete islas de Gran Canaria_. Rebelión de los gomeros, 1488."
       }
     ]
   },
@@ -3850,7 +3850,7 @@ const practicas = [
         tipo: "Texto",
         texto: "Texto sobre la economía canaria del siglo XIX: caen el vino, la barrilla y la orchilla, crece la cochinilla y los puertos francos de 1852 animan el comercio. El fragmento completo está en el examen original.",
         pagina: 6,
-        solucion: "Informe consular británico, recogido por Francisco Quintana Navarro, Informes consulares británicos sobre Canarias (1856-1914), 1992."
+        solucion: "Informe consular británico, recogido por Francisco Quintana Navarro, _Informes consulares británicos sobre Canarias (1856-1914)_, 1992."
       }
     ]
   },
@@ -3946,7 +3946,7 @@ const practicas = [
         tipo: "Texto",
         texto: "Texto sobre la arquitectura canaria de los siglos XV y XVI: la levantan maestros llegados de fuera, con pocos medios, y se consolida con el Renacimiento. El fragmento completo está en el examen original.",
         pagina: 4,
-        solucion: "Juan S. López García, Historia del Arte en Canarias, 1982."
+        solucion: "Juan S. López García, _Historia del Arte en Canarias_, 1982."
       }
     ]
   },
@@ -3974,7 +3974,7 @@ const practicas = [
         tipo: "Texto",
         texto: "Texto sobre los grandes incendios forestales de Canarias: dependen de pocos episodios con sequía, tiempo del sur y relieve difícil, aunque los de 2007 no siguieron ese patrón. El fragmento completo está en el examen original.",
         pagina: 6,
-        solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, Tiempo, clima y grandes incendios forestales en las islas Canarias."
+        solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, _Tiempo, clima y grandes incendios forestales en las islas Canarias_."
       }
     ]
   },
@@ -3999,7 +3999,7 @@ const practicas = [
           "He pronunciado también yo en este discurso, según la costumbre, cuanto era conveniente, y los ahora enterrados han recibido ya de hecho en parte sus honras; a su vez la ciudad va a criar a expensas públicas a sus hijos hasta la juventud, ofreciendo una útil corona a éstos y a los supervivientes de estos combates. Pues es entre quienes disponen de premios mayores a la virtud donde se dan ciudadanos más nobles.",
           "Y ahora, después de haber concluido los lamentos fúnebres, cada cual en honor de los suyos, marchaos.”"
         ],
-        solucion: "Discurso fúnebre de Pericles por los caídos en el primer año de la guerra del Peloponeso (431-430 a. C.), según Tucídides, Historia de la guerra del Peloponeso, II, 37-46."
+        solucion: "Discurso fúnebre de Pericles por los caídos en el primer año de la guerra del Peloponeso (431-430 a. C.), según Tucídides, _Historia de la guerra del Peloponeso_, II, 37-46."
       }
     ]
   },
@@ -4052,7 +4052,7 @@ const practicas = [
         ancho: 874,
         alto: 1005,
         alt: "Fachada de un jardín con arco tapiado por tablones, balaustrada y cipreses",
-        solucion: "Diego Velázquez, Vista del jardín de la Villa Medici en Roma («La tarde»). Museo del Prado, Madrid.",
+        solucion: "Diego Velázquez, _Vista del jardín de la Villa Medici en Roma_ (_La tarde_). Museo del Prado, Madrid.",
         credito: "Imagen tomada del examen."
       },
       {
@@ -4062,7 +4062,7 @@ const practicas = [
         ancho: 893,
         alto: 1000,
         alt: "Arquería abierta de un jardín con una estatua tendida y dos hombres",
-        solucion: "Diego Velázquez, Vista del jardín de la Villa Medici de Roma con la estatua de Ariadna («El mediodía»). Museo del Prado, Madrid.",
+        solucion: "Diego Velázquez, _Vista del jardín de la Villa Medici de Roma con la estatua de Ariadna_ (_El mediodía_). Museo del Prado, Madrid.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -4118,7 +4118,7 @@ const practicas = [
           "Lo tercero, es que encubren tal pecado atroz y abominable con el evangelio, se llaman hermanos cristianos, se hacen jurar fidelidad y lealtad, y obligan a la gente a participar con ellos en estas abominaciones. Con esto se convierten en los más grandes blasfemadores contra Dios y profanadores de su santo nombre, y honran y sirven así al diablo cobijándose con el evangelio, por lo cual tienen merecida por lo menos décupla muerte en cuerpo y alma (…)",
           "De nada les vale tampoco a los campesinos alegar que, conforme a Génesis 1 y 2, todas las cosas fueron creadas para el uso libre y común, y que todos fuimos bautizados con el mismo bautismo (…) El bautismo, en efecto, hace libre no el cuerpo y los bienes, sino el alma. El evangelio por su parte tampoco establece comunidad de bienes, excepto entre aquellos que quieran practicarla libre y espontáneamente, como lo hicieron los apóstoles (…)"
         ],
-        solucion: "Martín Lutero, Contra las hordas ladronas y asesinas de los campesinos, mayo de 1525."
+        solucion: "Martín Lutero, _Contra las hordas ladronas y asesinas de los campesinos_, mayo de 1525."
       }
     ]
   },
@@ -4159,7 +4159,7 @@ const practicas = [
         ancho: 705,
         alto: 849,
         alt: "Portada antigua de la revista Time con la cabeza de un hombre con gorro y bigote",
-        solucion: "Mohamed ben Abd el-Krim el Jatabi, dirigente de la República del Rif, en la portada de Time del 17 de agosto de 1925.",
+        solucion: "Mohamed ben Abd el-Krim el Jatabi, dirigente de la República del Rif, en la portada de _Time_ del 17 de agosto de 1925.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -4264,7 +4264,7 @@ const practicas = [
         ancho: 513,
         alto: 738,
         alt: "Ventana rota cuyos cristales caídos conservan pintado el paisaje",
-        solucion: "René Magritte, La llave de los campos, 1936. Museo Nacional Thyssen-Bornemisza, Madrid.",
+        solucion: "René Magritte, _La llave de los campos_, 1936. Museo Nacional Thyssen-Bornemisza, Madrid.",
         credito: "© René Magritte, sus herederos. Imagen tomada del examen."
       }
     ]
@@ -4290,7 +4290,7 @@ const practicas = [
         ancho: 1300,
         alto: 778,
         alt: "Desembarco de tropas en una costa con barcos, humo y soldados",
-        solucion: "José Moreno Carbonero, El desembarco de Alhucemas, 1929. Representa la operación hispano-francesa del 8 de septiembre de 1925.",
+        solucion: "José Moreno Carbonero, _El desembarco de Alhucemas_, 1929. Representa la operación hispano-francesa del 8 de septiembre de 1925.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -4342,7 +4342,7 @@ const practicas = [
         ancho: 1300,
         alto: 714,
         alt: "Cuatro recipientes alineados sobre una repisa y fondo negro",
-        solucion: "Francisco de Zurbarán, Bodegón con cacharros, hacia 1650. Museo del Prado, Madrid.",
+        solucion: "Francisco de Zurbarán, _Bodegón con cacharros_, hacia 1650. Museo del Prado, Madrid.",
         credito: "Imagen tomada del examen."
       },
       {
@@ -4352,7 +4352,7 @@ const practicas = [
         ancho: 1300,
         alto: 926,
         alt: "Mesa con jarrón de flores, copa dorada, frutos secos, rosquillas y jarra de metal",
-        solucion: "Clara Peeters, Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre, 1611. Museo del Prado, Madrid.",
+        solucion: "Clara Peeters, _Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre_, 1611. Museo del Prado, Madrid.",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -4564,7 +4564,7 @@ const practicas = [
         ancho: 1021,
         alto: 1187,
         alt: "Mujer joven vestida de oscuro que pinta en un caballete una Virgen con el Niño",
-        solucion: "Sofonisba Anguissola, Autorretrato ante el caballete, hacia 1556. Museo-castillo de Łańcut (Polonia).",
+        solucion: "Sofonisba Anguissola, _Autorretrato ante el caballete_, hacia 1556. Museo-castillo de Łańcut (Polonia).",
         credito: "Imagen tomada del examen."
       }
     ]
@@ -4711,7 +4711,7 @@ const practicas = [
         lectura: [
           "“Él, entretanto, procedió al reclutamiento de los soldados, no conforme a la antigua práctica, siguiendo el orden de las clases, sino inscribiendo indistintamente a cuantos se presentaban, en su mayoría, proletarios. Procedió así, según unos, en vista de que las primeras clases no le suministraban el número suficiente, y según otros, por afán de popularidad, pues debía su crédito y elevación a aquella gente, y porque para un hombre que aspira al poder los más pobres son los más a propósito, pues no poseyendo bienes nada tienen tampoco que defender y repuntan [sic] por honesto lo que sea, con tal de que haya ganancia de por medio.”"
         ],
-        solucion: "Salustio, La guerra de Jugurta, 86: el reclutamiento de Cayo Mario, 107 a. C."
+        solucion: "Salustio, _La guerra de Jugurta_, 86: el reclutamiento de Cayo Mario, 107 a. C."
       }
     ]
   },
@@ -4784,7 +4784,7 @@ const practicas = [
         ancho: 1200,
         alto: 930,
         alt: "Montaña azul sobre un valle de manchas verdes y ocres",
-        solucion: "Paul Cézanne, La montaña Sainte-Victoire, una de las últimas versiones, hacia 1902-1906.",
+        solucion: "Paul Cézanne, _La montaña Sainte-Victoire_, una de las últimas versiones, hacia 1902-1906.",
         credito: "Imagen tomada de una fotografía del examen."
       }
     ]
@@ -4827,7 +4827,7 @@ const practicas = [
         lectura: [
           "«Tenemos un régimen político que no imita las leyes de los vecinos: más que seguir a otros, somos nosotros un modelo para algunos. Su nombre es democracia, porque no se gobierna para unos pocos, sino para la mayoría. En los pleitos privados, la ley da a todos los mismos derechos; en la estima pública, cada cual es preferido por aquello en que destaca, y no por turno, sino por mérito. Y a nadie, por ser pobre, si puede hacer algún bien a la ciudad, se lo impide la oscuridad de su condición.»"
         ],
-        solucion: "Discurso fúnebre de Pericles, según Tucídides, Historia de la guerra del Peloponeso, II, 37. Traducción de OPÓgina."
+        solucion: "Discurso fúnebre de Pericles, según Tucídides, _Historia de la guerra del Peloponeso_, II, 37. Traducción de OPÓgina."
       }
     ]
   },
@@ -4868,7 +4868,7 @@ const practicas = [
         ancho: 1081,
         alto: 840,
         alt: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida",
-        solucion: "Pablo Picasso, Ciencia y caridad, 1897. Museu Picasso, Barcelona.",
+        solucion: "Pablo Picasso, _Ciencia y caridad_, 1897. Museu Picasso, Barcelona.",
         credito: "© Sucesión Pablo Picasso."
       }
     ]
@@ -4933,7 +4933,7 @@ const practicas = [
         ancho: 452,
         alto: 926,
         alt: "Escultura de un hombre con corona de espinas, manto rojo y una caña en la mano",
-        solucion: "Luisa Roldán, la Roldana, Ecce Homo, 1684. Catedral de Cádiz.",
+        solucion: "Luisa Roldán, la Roldana, _Ecce Homo_, 1684. Catedral de Cádiz.",
         credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
       }
     ]
@@ -4997,7 +4997,7 @@ const practicas = [
         ancho: 628,
         alto: 721,
         alt: "Figura con barba larga, manto y tablas en un pilar con ángeles",
-        solucion: "Claus Sluter, Pozo de Moisés, 1395-1405. Cartuja de Champmol, Dijon: Moisés.",
+        solucion: "Claus Sluter, _Pozo de Moisés_, 1395-1405. Cartuja de Champmol, Dijon: Moisés.",
         credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
       },
       {
@@ -5099,7 +5099,7 @@ const practicas = [
           "Mallorquines, si deseáis el bien de vuestra patria, abrid a todos sus hijos el derecho de instruirse, multiplicad las escuelas de primeras letras; no haya pueblo, no haya rincón donde los niños, de cualquier clase y sexo que sean, carezcan de este beneficio.",
           "(…) donde apenas es conocida la propiedad pública, donde la propiedad individual está acumulada en pocas manos y dividida en grandes suertes, y donde el cultivo de estas suertes corre a cargo de sus dueños, ¿a qué podrá aspirar un pueblo sin educación, sino a la servil y precaria condición de jornalero? Ilustradle, pues, en las primeras letras y refundid en ellas toda la educación que conviene a su clase (…). Abridle así la entrada a las profesiones industriosas y ponedle a los senderos de la virtud y de la fortuna (…)."
         ],
-        solucion: "Gaspar Melchor de Jovellanos, Memoria sobre educación pública, 1802."
+        solucion: "Gaspar Melchor de Jovellanos, _Memoria sobre educación pública_, 1802."
       }
     ]
   },
@@ -5182,7 +5182,7 @@ const practicas = [
         ancho: 460,
         alto: 345,
         alt: "Mujer tumbada con una túnica corta de color rojizo",
-        solucion: "Tamara de Lempicka, La túnica rosa, 1927.",
+        solucion: "Tamara de Lempicka, _La túnica rosa_, 1927.",
         credito: "© Tamara de Lempicka Estate. Imagen de la transcripción de un preparador; puede no ser la misma del examen."
       }
     ]

@@ -9,7 +9,7 @@ const pautas = {
       "Usa el documento 2 para explicar el triángulo azul de los apátridas y el 3 para el exilio. El texto dice que Franco los rechazó.",
       "Cierra con los documentos 4 y 5: homenajes y piedras de tropiezo como memoria pública, y para qué sirve en el aula."
     ],
-    terminos: [["Triángulo azul", "distintivo de los apátridas, que llevaron los españoles, con una S."], ["Kommando", "grupo de trabajo forzado que dependía de un campo."], ["Stolperstein", "placa en la acera ante la última casa de una víctima."]],
+    terminos: [["Triángulo azul", "distintivo de los apátridas, que llevaron los españoles, con una S."], ["Kommando", "grupo de trabajo forzado que dependía de un campo."], ["_Stolperstein_", "placa en la acera ante la última casa de una víctima."]],
     error: "Dar por buenas las cifras y las etiquetas del discurso. «Rojos» es el lenguaje del verdugo: hay que entrecomillarlo y explicarlo."
   },
   "cl-2026-t12-geografia": {
@@ -31,7 +31,7 @@ const pautas = {
       "Van Gogh: esqueleto de academia con un cigarrillo, irónico, de pincelada suelta. Cézanne: calaveras tratadas como volúmenes.",
       "Compara la función: mensaje religioso, burla del estudio académico y meditación privada sobre la forma y la muerte."
     ],
-    terminos: [["Vanitas", "imagen que recuerda lo pasajero de la vida y los bienes."], ["In ictu oculi", "«en un abrir y cerrar de ojos»."], ["Memento mori", "«recuerda que morirás»."]],
+    terminos: [["Vanitas", "imagen que recuerda lo pasajero de la vida y los bienes."], ["_In ictu oculi_", "«en un abrir y cerrar de ojos»."], ["Memento mori", "«recuerda que morirás»."]],
     error: "Leer las tres como vanitas religiosas. En Van Gogh y Cézanne ya no hay un programa de Iglesia detrás."
   },
   "cl-2026-fm-historia": {
@@ -180,7 +180,7 @@ const pautas = {
   "md-2018-arte": {
     pista: "Mira la ventana antes que las figuras. Ese paisaje es un lugar real y ayuda a saber para quién se pintó.",
     pasos: [
-      "Identifica: El tránsito de la Virgen, de Mantegna, hacia 1462, en el Prado. Pintado para los Gonzaga de Mantua.",
+      "Identifica: _El tránsito de la Virgen_, de Mantegna, hacia 1462, en el Prado. Pintado para los Gonzaga de Mantua.",
       "Analiza el espacio: el suelo en damero y las pilastras llevan la vista a la ventana, con los lagos de Mantua al fondo.",
       "Analiza las figuras: apóstoles de dibujo firme y pliegues duros, casi de estatua. Es la huella de la escultura antigua y de Donatello.",
       "Proyección: difunde la perspectiva en el norte de Italia e influye en Giovanni Bellini, su cuñado, y en Durero."
@@ -230,13 +230,13 @@ const pautas = {
       "Cézanne cita a Manet y mete al espectador dentro del cuadro. Cierra con el paso de diosa a mujer real y a imagen que se cuestiona a sí misma."
     ],
     terminos: [["Venus púdica", "diosa que se tapa con la mano."], ["Colorismo veneciano", "construir la forma con color antes que con dibujo."], ["Mirada masculina", "idea de que la imagen se hace para un hombre que mira."]],
-    error: "Ignorar a la sirvienta negra de Olympia. Fue modelo real, se llamaba Laure, y su presencia forma parte del significado."
+    error: "Ignorar a la sirvienta negra de _Olympia_. Fue modelo real, se llamaba Laure, y su presencia forma parte del significado."
   },
   "cl-2024-t5-geografia": {
     pista: "En cada pareja, empieza por el mapa de altura. Busca una B rodeada de líneas cerradas y mira dónde está.",
     pasos: [
-      "Explica qué compara el ejercicio: presión en superficie y topografía de 500 mb, a unos 5.500 metros.",
-      "Mapa 1, 20 de marzo de 1982: anticiclón en las islas británicas y bolsa fría aislada en el sureste. Riesgo de lluvia fuerte en el Mediterráneo.",
+      "Explica qué compara el ejercicio: presión en superficie y topografía de 500 mb, a unos 5500 metros.",
+      "Mapa 1, 20 de marzo de 1982: anticiclón en las islas Británicas y bolsa fría aislada en el sureste. Riesgo de lluvia fuerte en el Mediterráneo.",
       "Mapa 2, verano: poca diferencia de presión en superficie y aire cálido en altura. Calor y tiempo seco, con tormentas locales posibles.",
       "Compara: la primera situación bloquea el paso normal del oeste; la segunda es el verano típico de la península."
     ],
@@ -252,7 +252,7 @@ const pautas = {
       "Relaciona el mural: Brézhnev y Honecker, pintado en 1990 sobre el muro ya abierto. Del símbolo de la división al recuerdo."
     ],
     terminos: [["Telón de acero", "frontera política entre las dos Europas."], ["Contención", "estrategia de Estados Unidos para frenar el avance soviético."], ["RDA", "República Democrática Alemana, el Estado comunista."]],
-    error: "Fechar la imagen por los personajes. El beso fue en 1979, pero la pintura es de 1990."
+    error: "Fechar la imagen por los personajes. _El beso_ fue en 1979, pero la pintura es de 1990."
   },
   "cl-2024-t5-arte": {
     pista: "Tapa las caras y mira solo cómo se reparten los dos grupos. El mismo esquema aparece tres veces.",
@@ -281,16 +281,16 @@ const pautas = {
     pasos: [
       "Relieves: estratos inclinados en una cordillera joven, y volcán con lago interior. Da un ejemplo real de cada uno.",
       "Asia central: Uzbekistán, Kazajistán, Kirguistán, Tayikistán y Turkmenistán, con sus capitales. Menciona Afganistán, que limita y no lleva número.",
-      "Escala: 8 cm por 78 millones son 6.240 km entre Dakar y Nairobi. Escribe la operación entera.",
+      "Escala: 8 cm por 78 millones son 6240 km entre Dakar y Nairobi. Escribe la operación entera.",
       "Mapa demográfico: coropletas de variación entre 2015 y 2020. Ganan Madrid, Girona y las islas; pierden más León y Zamora."
     ],
-    terminos: [["Escala numérica", "1:78.000.000 significa que 1 cm son 780 km."], ["Coropletas", "mapa que colorea unidades según un valor."], ["Astaná", "capital de Kazajistán; se llamó Nursultán entre 2019 y 2022."]],
+    terminos: [["Escala numérica", "1:78 000 000 significa que 1 cm son 780 km."], ["Coropletas", "mapa que colorea unidades según un valor."], ["Astaná", "capital de Kazajistán; se llamó Nursultán entre 2019 y 2022."]],
     error: "Confundir variación con población total. Una provincia puede crecer mucho y seguir teniendo poca gente."
   },
   "cl-2021-t12-arte": {
     pista: "Reserva el tiempo para el bodegón: es la única obra que se comenta. Busca en la jarra y en la copa unos reflejos muy pequeños.",
     pasos: [
-      "Identifica con cuatro datos cada una: autor, título, estilo y fecha. Oodi, villa Tugendhat, Costanza Bonarelli y Puerta del Paraíso.",
+      "Identifica con cuatro datos cada una: autor, título, estilo y fecha. Oodi, villa Tugendhat, _Costanza Bonarelli_ y Puerta del Paraíso.",
       "Clara Peeters: bodegón flamenco de 1611, óleo sobre tabla. Una de las pocas pintoras con obra firmada de su tiempo.",
       "Analiza: mesa vista de cerca, fondo oscuro, luz lateral y texturas distintas del metal, las flores y los frutos secos.",
       "Interpreta: lujo burgués, comercio y gusto por el detalle. Se autorretrata en los reflejos del metal, casi como una firma."
@@ -323,7 +323,7 @@ const pautas = {
   "cl-2021-covid-arte": {
     pista: "Reserva el tiempo para el último cuadro. ¿Qué se ve con nitidez y qué se disuelve?",
     pasos: [
-      "Identifica las cuatro: Madrid desde Torres Blancas, Maison Carrée, un móvil de Calder y el capitel de Isaac en San Pedro de la Nave.",
+      "Identifica las cuatro: _Madrid desde Torres Blancas_, Maison Carrée, un móvil de Calder y el capitel de Isaac en San Pedro de la Nave.",
       "Turner: romanticismo inglés, 1844. Un tren cruza el puente de Maidenhead bajo la lluvia.",
       "Analiza: diagonal que acelera, pincelada suelta y luz que borra los contornos. Lo único sólido es la locomotora.",
       "Interpreta: la máquina en la naturaleza, entre fascinación e inquietud. Influye en los impresionistas, sobre todo en Monet."
@@ -339,16 +339,16 @@ const pautas = {
       "Contexto: distensión tras la crisis de los misiles, muro desde 1961 y fin de la doctrina que aislaba a la RDA.",
       "Consecuencias: tratados con Moscú y Varsovia (1970) y Tratado Básico (1972). Prepara el camino de Helsinki, en 1975."
     ],
-    terminos: [["Ostpolitik", "política de apertura hacia el Este."], ["Doctrina Hallstein", "la RFA rompía relaciones con quien reconociera a la RDA."], ["Distensión", "etapa de menor tensión en la Guerra Fría."]],
+    terminos: [["_Ostpolitik_", "política de apertura hacia el Este."], ["Doctrina Hallstein", "la RFA rompía relaciones con quien reconociera a la RDA."], ["Distensión", "etapa de menor tensión en la Guerra Fría."]],
     error: "Decir que Brandt reconoció a la RDA como un país extranjero cualquiera. Insiste en que son relaciones especiales dentro de una nación."
   },
   "cl-2021-t5-geografia": {
     pista: "La pirámide es lo único que pide un comentario largo. Localiza primero su parte más ancha y calcula en qué años nació esa gente.",
     pasos: [
       "Relieves: lengua de un glaciar, y ladera de bloques partidos por el hielo. Da un ejemplo de cada uno.",
-      "Mapa: Líbano, Jordania, Irak, Siria y Catar, con sus capitales. Escala: 8 cm por 78 millones, 6.240 km entre Dakar y Nairobi.",
+      "Mapa: Líbano, Jordania, Irak, Siria y Catar, con sus capitales. Escala: 8 cm por 78 millones, 6240 km entre Dakar y Nairobi.",
       "Pirámide: base estrecha, máximo entre 40 y 49 años y cúspide ancha con más mujeres. Es regresiva.",
-      "Explica: baby boom, caída de la natalidad desde finales de los setenta, inmigración y esperanza de vida. Cierra con pensiones y cuidados."
+      "Explica: _baby boom_, caída de la natalidad desde finales de los setenta, inmigración y esperanza de vida. Cierra con pensiones y cuidados."
     ],
     terminos: [["Gelifracción", "el agua se hiela en las grietas y rompe la roca."], ["Fecundidad", "hijos por mujer; el reemplazo está en 2,1."], ["Baby boom", "muchos nacimientos; en España, sobre todo entre 1957 y 1977."]],
     error: "Leer la pirámide de abajo arriba como si fuera el tiempo. Cada barra es una generación nacida en un momento distinto."
@@ -356,7 +356,7 @@ const pautas = {
   "cl-2021-t5-arte": {
     pista: "Los perros están quietos, y eso es raro en una escena de caza. Piensa dónde iba a colgarse el cuadro.",
     pasos: [
-      "Identifica las tres: Perros en traílla, de Goya; una obra de Rothko de 1950; y la Leona de Baena, escultura ibérica.",
+      "Identifica las tres: _Perros en traílla_, de Goya; una obra de Rothko de 1950; y la Leona de Baena, escultura ibérica.",
       "Goya: cartón para tapiz de la Real Fábrica, 1775, para El Escorial, de los primeros que hizo.",
       "Analiza: formato apaisado, figuras grandes en primer plano, pocas distancias y contornos claros que ayudan al tejedor.",
       "Valora: pieza decorativa y de encargo, aún cerca de los Bayeu. Compárala con la libertad de su obra posterior."
@@ -379,7 +379,7 @@ const pautas = {
     pista: "Tres obras sin relación aparente. Trata cada una como un comentario corto e independiente, con el tiempo repartido.",
     pasos: [
       "Donatello: profeta para el campanile de Florencia, pensado para verse desde abajo. Rostro vivo, sin idealizar: Quattrocento.",
-      "Pabellón de 1937: Sert y Lacasa, arquitectura racionalista en plena guerra. Dentro estuvieron el Guernica, Calder, Miró y Julio González.",
+      "Pabellón de 1937: Sert y Lacasa, arquitectura racionalista en plena guerra. Dentro estuvieron el _Guernica_, Calder, Miró y Julio González.",
       "Miniatura: David y Goliat, colores planos y contorno negro, propia del románico hispano. Lo más probable es que sea la Biblia de San Isidoro de León, de 1162.",
       "Cierra cada una con su función: devoción cívica, propaganda de la República y enseñanza religiosa."
     ],
@@ -484,7 +484,7 @@ const pautas = {
       "Interpreta: caudal medio de 26,58 m³/s y relativo de 19,10 l/s/km², abundante. Apunta a una cabecera de montaña."
     ],
     terminos: [["Módulo", "caudal medio anual."], ["Caudal relativo", "litros por segundo y kilómetro cuadrado de cuenca."], ["Estiaje", "nivel más bajo del río."]],
-    error: "Leer K como metros cúbicos. Un valor de 1,53 significa un 53 % más que la media."
+    error: "Leer K como metros cúbicos. Un valor de 1,53 significa un 53 % más que la media."
   },
   "md-2023-e-arte": {
     pista: "Olvida las fachadas planas. ¿A qué se parece visto desde lejos: a una caja o a un árbol?",
@@ -500,7 +500,7 @@ const pautas = {
   "md-2023-r-arte": {
     pista: "El color dominante te dice el tono. Ahora busca una línea recta: casi no hay, y eso también significa algo.",
     pasos: [
-      "Identifica: Metrópolis, de George Grosz, 1916-1917, Museo Thyssen de Madrid.",
+      "Identifica: _Metrópolis_, de George Grosz, 1916-1917, Museo Thyssen de Madrid.",
       "Analiza: rojo casi total, planos que se cruzan y perspectivas rotas. Toma la simultaneidad del futurismo y el cubismo.",
       "Describe la multitud: figuras que se atropellan, luces y tranvías. La ciudad es caos, no progreso.",
       "Contexto: Grosz ha pasado por el Ejército en la Primera Guerra Mundial. Está entre el expresionismo y dadá, antes de la nueva objetividad."
@@ -533,7 +533,7 @@ const pautas = {
   "md-2025-arte": {
     pista: "Seis hombres, pero ninguno manda. Mira las manos, los pies y la soga antes de buscar al protagonista.",
     pasos: [
-      "Identifica: Los burgueses de Calais, de Rodin, encargo de 1884 terminado en 1889 e instalado en 1895.",
+      "Identifica: _Los burgueses de Calais_, de Rodin, encargo de 1884 terminado en 1889 e instalado en 1895.",
       "Explica la historia: en 1347, durante la guerra de los Cien Años, seis notables se ofrecen a morir para salvar la ciudad.",
       "Analiza: cada figura vive su miedo por separado. Pies y manos enormes, superficie rugosa y hueco en el centro del grupo.",
       "Valora: rompe el monumento heroico. Rodin quería ponerlo casi a ras de suelo, entre la gente."
@@ -560,7 +560,7 @@ const pautas = {
       "Cuenca: relleno del Mioceno. Junto a la sierra, material grueso; más lejos, arcillas, yesos y, arriba, la caliza del páramo.",
       "Relaciona con el paisaje: berrocales, rampa, campiña y páramo. Añade usos: canteras, arcilla, yeso y embalses."
     ],
-    terminos: [["Horst y graben", "bloque levantado y bloque hundido entre fallas."], ["Pedimento", "rampa suave al pie de una montaña."], ["Evaporitas", "sales y yesos que quedan al secarse el agua."]],
+    terminos: [["Horst y _graben_", "bloque levantado y bloque hundido entre fallas."], ["Pedimento", "rampa suave al pie de una montaña."], ["Evaporitas", "sales y yesos que quedan al secarse el agua."]],
     error: "Decir que el granito es alpino. La roca es paleozoica; lo alpino es la fractura que la levantó."
   },
   "vc-2025-historia": {
@@ -578,17 +578,17 @@ const pautas = {
     pista: "Busca la barra negra antes que la de España. Todo se compara con ella.",
     pasos: [
       "Clasifica: gráfico de barras ordenadas, menores de 18 años en riesgo de pobreza o exclusión, 2023. Fuente: Eurostat.",
-      "Lee: Rumanía 39 %, España 34,5 % y media de la Unión 24,8 %. En el otro extremo, Eslovenia, con 10,7 %.",
+      "Lee: Rumanía 39 %, España 34,5 % y media de la Unión 24,8 %. En el otro extremo, Eslovenia, con 10,7 %.",
       "Explica: paro y empleo precario, precio de la vivienda y poco gasto en ayudas a familias. El orden no coincide con la riqueza del país.",
       "Enfoque competencial: buscar el dato de la Comunitat Valenciana, unirlo al ODS 1 y proponer medidas a su alcance."
     ],
-    terminos: [["AROPE", "indicador que suma baja renta, carencia material y poco empleo en el hogar."], ["Umbral de pobreza", "60 % de la renta mediana del país."], ["Transmisión de la pobreza", "paso de la desventaja de padres a hijos."]],
+    terminos: [["AROPE", "indicador que suma baja renta, carencia material y poco empleo en el hogar."], ["Umbral de pobreza", "60 % de la renta mediana del país."], ["Transmisión de la pobreza", "paso de la desventaja de padres a hijos."]],
     error: "Decir que un tercio de los niños pasa hambre. Es riesgo de pobreza relativa: se mide frente a la renta del propio país."
   },
   "vc-2025-arte": {
     pista: "Están sentados como dos reyes, pero son animales, peces y juguetes. Piensa en qué movimiento se monta así una figura.",
     pasos: [
-      "Identifica: Capricornio, de Max Ernst, 1947-1948. Surrealismo, en su etapa de Arizona con Dorothea Tanning.",
+      "Identifica: _Capricornio_, de Max Ernst, 1947-1948. Surrealismo, en su etapa de Arizona con Dorothea Tanning.",
       "Analiza: figura con cuernos y cetro, compañera con cola de sirena. Composición frontal y solemne, como un retrato real.",
       "Técnica: primero la hizo en cemento y hierro, con moldes de objetos cotidianos. Se fundió en bronce desde 1964.",
       "Interpreta: familia o pareja mítica, con ironía sobre el poder. Relaciónala con las estatuas de faraones sentados."
@@ -604,8 +604,8 @@ const pautas = {
       "Contexto: Gobierno del Frente Popular, violencia en la calle y sesión en la que hablan también Gil-Robles y Calvo Sotelo.",
       "Alcance: Calvo Sotelo es asesinado el 13 de julio; el golpe empieza el 17. Úsalo para mostrar la rotura del diálogo."
     ],
-    terminos: [["Bienio radical-cedista", "gobiernos de 1933 a 1935, con reformas frenadas."], ["Diario de Sesiones", "transcripción oficial de las Cortes."], ["CEDA", "gran partido de la derecha católica."]],
-    error: "Atribuirle una amenaza de muerte a Calvo Sotelo. La frase que se suele citar no figura en el Diario de Sesiones."
+    terminos: [["Bienio radical-cedista", "gobiernos de 1933 a 1935, con reformas frenadas."], ["_Diario de Sesiones_", "transcripción oficial de las Cortes."], ["CEDA", "gran partido de la derecha católica."]],
+    error: "Atribuirle una amenaza de muerte a Calvo Sotelo. La frase que se suele citar no figura en el _Diario de Sesiones_."
   },
   "an-2025-b-historia": {
     pista: "Sigue una sola ruta con el dedo, ida y vuelta. No es la misma línea: ¿por qué vuelven más al norte?",
@@ -676,7 +676,7 @@ const pautas = {
   "an-2023-b-historia": {
     pista: "El orador no nombra a España, pero en Madrid se dieron por aludidos. Mira qué pasó tres días antes del discurso.",
     pasos: [
-      "Clasifica: discurso político de lord Salisbury, primer ministro británico, 4 de mayo de 1898, publicado en The Times.",
+      "Clasifica: discurso político de lord Salisbury, primer ministro británico, 4 de mayo de 1898, publicado en _The Times_.",
       "Analiza: divide las naciones en vivas y moribundas, y da por natural que las primeras ocupen el territorio de las segundas.",
       "Contexto: derrota española en Cavite el 1 de mayo, reparto de China y de África, y rivalidad entre potencias.",
       "Alcance: darwinismo social al servicio del imperio. Anuncia los choques que llevan a 1914; en España alimenta el regeneracionismo."
@@ -709,7 +709,7 @@ const pautas = {
   "an-2023-a-arte": {
     pista: "El tamaño importa: es un grupo pequeño, hecho para verse de cerca. Piensa en una casa o un oratorio, no en un paso.",
     pasos: [
-      "Identifica: Los desposorios místicos de santa Catalina, de Luisa Roldán, la Roldana. Hispanic Society, Nueva York.",
+      "Identifica: _Los desposorios místicos de santa Catalina_, de Luisa Roldán, la Roldana. Hispanic Society, Nueva York.",
       "Analiza: barro policromado, composición en torno a la Virgen y el Niño, gestos dulces y detalle en telas y rostros.",
       "Contexto: barroco andaluz. Aprende en el taller de su padre, Pedro Roldán, y llega a escultora de cámara de Carlos II.",
       "Valora: devoción privada y tránsito hacia el gusto rococó. Señala la dificultad de ser mujer y artista reconocida."
@@ -742,7 +742,7 @@ const pautas = {
   "ex-2025-a-arte": {
     pista: "No es una escultura con un pedestal: hay que entrar en ella. ¿Qué cambia cuando la obra es toda la sala?",
     pasos: [
-      "Identifica: El fin de Parzival, de Wolf Vostell, 1988, a partir de una idea de Dalí. Museo Vostell Malpartida.",
+      "Identifica: _El fin de Parzival_, de Wolf Vostell, 1988, a partir de una idea de Dalí. Museo Vostell Malpartida.",
       "Analiza: motocicletas colgadas en filas en una nave de un antiguo lavadero de lanas. Objetos industriales en un edificio tradicional.",
       "Relaciona: Fluxus y happening. El objeto ya hecho se vuelve signo, y el espectador forma parte de la obra.",
       "Aplicación didáctica: visitar el museo, reconstruir con objetos del aula y hablar de arte y vida rural en Extremadura."
@@ -786,7 +786,7 @@ const pautas = {
   "ex-2025-b-historia": {
     pista: "Es fácil pensar en el 23-F. Mira bien: ¿hay alguna señal de asalto o solo un hombre sentado entre asientos vacíos?",
     pasos: [
-      "Clasifica: fotografía de prensa, fuente primaria. Marisa Flórez, El País. Congreso de los Diputados, 25 de septiembre de 1979.",
+      "Clasifica: fotografía de prensa, fuente primaria. Marisa Flórez, _El País_. Congreso de los Diputados, 25 de septiembre de 1979.",
       "Describe: Suárez en un extremo y el banco azul vacío ocupa casi toda la imagen. El encuadre convierte un instante en una idea: la soledad.",
       "Sitúa: Suárez gobierna sin mayoría absoluta tras las elecciones de marzo de 1979. Esos días se debate el programa económico, con crisis del petróleo, paro y terrorismo de ETA.",
       "Alcance: la división de UCD, la moción de censura de mayo de 1980 y su dimisión en enero de 1981 hicieron de la foto un símbolo. En el aula, sirve para trabajar fecha, autor y encuadre."
@@ -802,7 +802,7 @@ const pautas = {
       "Explica: trazado del XIX centrado en Madrid, relieve que encarece las obras y ancho ibérico distinto del europeo.",
       "Interpreta: acerca grandes ciudades y deja huecos en el oeste, como Extremadura. Cierra con el corredor Mediterráneo y las mercancías."
     ],
-    terminos: [["Ancho ibérico", "1.668 mm entre raíles; el internacional mide 1.435."], ["Red radial", "líneas que salen de un centro."], ["Efecto túnel", "la vía rápida cruza un territorio sin darle servicio."]],
+    terminos: [["Ancho ibérico", "1668 mm entre raíles; el internacional mide 1435."], ["Red radial", "líneas que salen de un centro."], ["Efecto túnel", "la vía rápida cruza un territorio sin darle servicio."]],
     error: "Valorar la red solo por los kilómetros de alta velocidad. Las cercanías mueven a muchos más viajeros."
   },
   "ex-2023-a-arte": {
@@ -832,8 +832,8 @@ const pautas = {
     pasos: [
       "Clasifica: dos pirámides de población de España, 1950 y 2022, con porcentajes por sexo y grupos de cinco años.",
       "1950: 28 millones, base ancha con muescas en los nacidos entre 1936 y 1945. Son la guerra y la posguerra.",
-      "2022: 47,5 millones, base de un 2 % por sexo y ensanche entre 40 y 59 años. Más mujeres arriba.",
-      "Explica: transición demográfica, baby boom, caída de la fecundidad e inmigración. Cierra con cuidados, pensiones y despoblación."
+      "2022: 47,5 millones, base de un 2 % por sexo y ensanche entre 40 y 59 años. Más mujeres arriba.",
+      "Explica: transición demográfica, _baby boom_, caída de la fecundidad e inmigración. Cierra con cuidados, pensiones y despoblación."
     ],
     terminos: [["Transición demográfica", "paso de natalidad y mortalidad altas a bajas."], ["Generación hueca", "la que tiene menos nacidos de lo esperado."], ["Sobremortalidad masculina", "los hombres mueren antes que las mujeres."]],
     error: "Explicarlo todo por la guerra. El envejecimiento de 2022 viene de la baja fecundidad y de vivir más."
@@ -857,7 +857,7 @@ const pautas = {
       "Contexto: crisis de la hacienda, malas cosechas y convocatoria de los Estados Generales por Luis XVI.",
       "Alcance: anuncia medidas reales, como la abolición de privilegios en agosto y la nacionalización de los bienes del clero en noviembre."
     ],
-    terminos: [["Talla", "impuesto directo del que se libraban los privilegiados."], ["Vigésimo", "impuesto de la vigésima parte de la renta, un 5 %; los privilegiados lo esquivaban."], ["Tercer estado", "todos los que no eran nobles ni clérigos."]],
+    terminos: [["Talla", "impuesto directo del que se libraban los privilegiados."], ["Vigésimo", "impuesto de la vigésima parte de la renta, un 5 %; los privilegiados lo esquivaban."], ["Tercer estado", "todos los que no eran nobles ni clérigos."]],
     error: "Ver aquí un texto republicano. Se dirigen al rey con respeto y confían en él."
   },
   "ex-2021-a-historia": {
@@ -874,7 +874,7 @@ const pautas = {
   "ex-2021-a-geografia": {
     pista: "Antes de mirar la lluvia, busca el mes más frío. Te dice en qué mitad del mundo estás.",
     pasos: [
-      "Calcula y da los datos: media de 18,2 °C, amplitud de 14 °C y 1.224 mm al año.",
+      "Calcula y da los datos: media de 18,2 °C, amplitud de 14 °C y 1224 mm al año.",
       "Interpreta: mínimo en julio, hemisferio sur. Ningún mes seco; llueve más de octubre a abril.",
       "Clasifica: subtropical húmedo, Cfa. Fachada oriental de un continente, abierta a aire cálido y húmedo del océano.",
       "Localiza con prudencia: compatible con Buenos Aires y la región del Plata. Une con la pradera pampeana, la soja y el ganado."
@@ -885,7 +885,7 @@ const pautas = {
   "ex-2021-a-arte": {
     pista: "Nada indica que sea una santa: ni halo grande ni ángeles. Mira las flores y el gesto de la mano.",
     pasos: [
-      "Identifica: La Virgen niña dormida, de Zurbarán, hacia 1655. Catedral de Jerez.",
+      "Identifica: _La Virgen niña dormida_, de Zurbarán, hacia 1655. Catedral de Jerez.",
       "Analiza: figura grande sobre fondo oscuro, rojo y azul intensos, silla baja y mesa con flores. Quietud total.",
       "Símbolos: rosa, azucena y clavel; el rojo puede anunciar la Pasión. El libro alude a la oración.",
       "Contexto: Sevilla, devoción a la infancia de María y etapa final del pintor, más suave, cuando triunfa Murillo."
@@ -918,9 +918,9 @@ const pautas = {
   "ex-2021-b-arte": {
     pista: "¿De dónde viene la luz y quién queda en la sombra? Fíjate luego en los pies del hombre que está de pie.",
     pasos: [
-      "Identifica: Escena de prisión, de Goya, hacia 1808-1812. Óleo sobre tabla, 31 x 40 cm. Monasterio de Guadalupe, Cáceres.",
+      "Identifica: _Escena de prisión_, de Goya, hacia 1808-1812. Óleo sobre tabla, 31 x 40 cm. Monasterio de Guadalupe, Cáceres.",
       "Analiza: tres presos. Uno de pie con manta y grilletes; otro sentado, con las manos atadas; el tercero, tumbado. Fondo oscuro, tonos pardos y pincelada suelta.",
-      "Relaciona: años de la Guerra de la Independencia y de Los desastres de la guerra. Goya trató las cárceles en otros cuadros y grabados.",
+      "Relaciona: años de la guerra de la Independencia y de _Los desastres de la guerra_. Goya trató las cárceles en otros cuadros y grabados.",
       "Interpreta: crítica ilustrada al castigo cruel, en línea con Beccaria. Los presos no actúan: esperan. Esa quietud es la denuncia."
     ],
     terminos: [["Grillete", "hierro que sujeta los pies del preso."], ["Claroscuro", "juego de luces y sombras."], ["Beccaria", "autor de De los delitos y las penas (1764), contra la tortura y los castigos desmedidos."]],
@@ -951,7 +951,7 @@ const pautas = {
   "ex-2021-c-arte": {
     pista: "A la enferma la cuidan dos personas, una a cada lado. El título del cuadro está en esa simetría.",
     pasos: [
-      "Identifica: Ciencia y caridad, de Picasso, 1897. Lo pintó con quince años. Museu Picasso de Barcelona.",
+      "Identifica: _Ciencia y caridad_, de Picasso, 1897. Lo pintó con quince años. Museu Picasso de Barcelona.",
       "Analiza: composición clásica, colores apagados y cama en diagonal. El médico es un retrato de su padre.",
       "Contexto: realismo social, pintura de salón y formación académica. Ganó una mención en Madrid.",
       "Valora: demuestra que dominaba la norma antes de romperla. Diez años después pinta Las señoritas de Aviñón."
@@ -973,24 +973,24 @@ const pautas = {
   "pv-2021-arte": {
     pista: "La forma alargada y el tema te recordarán a otro cuadro muy famoso. ¿Qué ha cambiado en el color?",
     pasos: [
-      "Identifica: Homenaje al Gernika de Picasso, de José Luis Zumeta, 1999. Busca la firma abajo a la derecha.",
+      "Identifica: _Homenaje al Gernika de Picasso_, de José Luis Zumeta, 1999. Busca la firma abajo a la derecha.",
       "Analiza: formato mural, figuras rotas, fuego y animales. Color intenso y pincelada agresiva, frente al gris de Picasso.",
       "Relaciona: bombardeo del 26 de abril de 1937, expresionismo y arte vasco de la segunda mitad del siglo XX.",
       "Interpreta: no copia, responde. Actualiza la denuncia y la hace local."
     ],
     terminos: [["Apropiación", "tomar una obra anterior para crear otra."], ["Escuela vasca", "renovación artística de los años sesenta, con grupos como Gaur."], ["Expresividad", "fuerza emocional del color y el trazo."]],
-    error: "Comentar el Guernica en lugar de este cuadro. Úsalo como referencia, no como tema."
+    error: "Comentar el _Guernica_ en lugar de este cuadro. Úsalo como referencia, no como tema."
   },
   "pv-2021-geografia": {
     pista: "El gráfico no muestra cuánta población extranjera hay, sino cuánto cambia cada año. Relee el título.",
     pasos: [
       "Clasifica: gráfico de líneas, valores absolutos, 1998-2021. Dato de crecimiento interanual.",
-      "Divide en etapas: subida hasta 2008 (20.288), caída, saldos negativos en 2013 y 2014, recuperación y desplome en 2021 (4.777).",
+      "Divide en etapas: subida hasta 2008 (20 288), caída, saldos negativos en 2013 y 2014, recuperación y desplome en 2021 (4777).",
       "Explica: empleo en la construcción y los servicios, crisis de 2008, recuperación y cierre de fronteras por la pandemia.",
       "Interpreta: la inmigración compensa el saldo natural negativo de Euskadi. Cierra con convivencia, vivienda y empleo."
     ],
     terminos: [["Saldo migratorio", "entradas menos salidas."], ["Crecimiento interanual", "diferencia con el año anterior."], ["Origen extranjero", "nacidos fuera, aunque ya tengan la nacionalidad."]],
-    error: "Decir que en 2009 bajó la población extranjera. Siguió creciendo, 17.153 personas, pero menos que en 2008."
+    error: "Decir que en 2009 bajó la población extranjera. Siguió creciendo, 17 153 personas, pero menos que en 2008."
   },
   "pv-2021-historia": {
     pista: "El autor dice que lleva muchos años pidiendo lo mismo. ¿Qué dos «tiranías» denuncia?",
@@ -1011,7 +1011,7 @@ const pautas = {
       "Explica: valle fluvial inundado al subir el mar tras la última glaciación. La marea y el río reparten los sedimentos.",
       "Didáctica para 1.º de ESO: unir ría, cueva pintada y paisaje en una salida. Preguntar cómo ha cambiado la costa."
     ],
-    terminos: [["Ría", "valle de río invadido por el mar."], ["Marisma", "terreno bajo que se inunda con la marea."], ["Reserva de la Biosfera", "título de la Unesco; Urdaibai lo tiene desde 1984."]],
+    terminos: [["Ría", "valle de río invadido por el mar."], ["Marisma", "terreno bajo que se inunda con la marea."], ["Reserva de la biosfera", "título de la Unesco; Urdaibai lo tiene desde 1984."]],
     error: "Llamarla estuario y ría como si no hubiera relación. Es una ría que funciona como estuario."
   },
   "pv-2018-arte": {
@@ -1022,7 +1022,7 @@ const pautas = {
       "Explica la técnica: carbón o manganeso, luz de grasa y lugares de acceso difícil.",
       "Interpreta con prudencia: magia de caza, chamanismo o signos de grupo. En el aula, comparar hipótesis y no elegir una sin pruebas."
     ],
-    terminos: [["Magdaleniense", "última gran etapa del Paleolítico superior, hace unos 17.000-12.000 años."], ["Arte parietal", "el que se hace en las paredes."], ["Policromía", "uso de varios colores; aquí domina el negro."]],
+    terminos: [["Magdaleniense", "última gran etapa del Paleolítico superior, hace unos 17 000-12 000 años."], ["Arte parietal", "el que se hace en las paredes."], ["Policromía", "uso de varios colores; aquí domina el negro."]],
     error: "Hablar de «arte primitivo» o de torpeza. El dibujo es preciso y responde a una intención."
   },
   "pv-2018-historia": {
@@ -1040,7 +1040,7 @@ const pautas = {
     pista: "No sumes barras. Busca, para cada color, qué país gana y con cuánto porcentaje.",
     pasos: [
       "Clasifica: gráfico de barras, producción mundial de seis minerales en 2022. Fuente: Agencia Internacional de la Energía.",
-      "Describe: China ronda el 70 % en tierras raras y grafito; Congo pasa del 70 % en cobalto; Indonesia, cerca de la mitad del níquel.",
+      "Describe: China ronda el 70 % en tierras raras y grafito; Congo pasa del 70 % en cobalto; Indonesia, cerca de la mitad del níquel.",
       "Explica para qué sirven: baterías, imanes, cables y renovables. Pocos países controlan piezas clave.",
       "Interpreta: dependencia de Europa, China también en el refinado, y coste social y ambiental, como en las minas del Congo."
     ],
@@ -1095,7 +1095,7 @@ const pautas = {
   "ga-2025-b-arte": {
     pista: "Tapa y a la vez descubre. Piensa cómo se hace una tela transparente con un bloque de mármol.",
     pasos: [
-      "Identifica: La Pudicia, de Antonio Corradini, 1752. Capilla Sansevero de Nápoles.",
+      "Identifica: _La Pudicia_, de Antonio Corradini, 1752. Capilla Sansevero de Nápoles.",
       "Encuadra: encargo del príncipe Raimondo di Sangro en memoria de su madre. Barroco tardío.",
       "Analiza: velo pegado al cuerpo como si estuviera mojado, contraste entre rostro y tela y lápida rota.",
       "Relaciona: paños mojados griegos y el Cristo velado de Sanmartino, 1753, en la misma capilla."
@@ -1107,7 +1107,7 @@ const pautas = {
     pista: "Fíjate en el círculo más grande y en el destino. ¿Qué tienen los países del Golfo que no tiene la India, y al revés?",
     pasos: [
       "Clasifica: mapa de flujos con círculos proporcionales, en miles de personas. Banco Mundial, 2011.",
-      "Describe: India, 4.505; Pakistán, 1.702; Bangladés, 936; Filipinas, 906. También Egipto, Sri Lanka y Yemen.",
+      "Describe: India, 4505; Pakistán, 1702; Bangladés, 936; Filipinas, 906. También Egipto, Sri Lanka y Yemen.",
       "Explica: petróleo, poca población nacional y obras enormes, frente a paro y salarios bajos en origen.",
       "Interpreta: remesas, mayoría de hombres jóvenes y derechos muy limitados. Cierra con el Mundial de Catar y las protestas por las condiciones."
     ],
@@ -1128,7 +1128,7 @@ const pautas = {
   "ga-2024-a-arte": {
     pista: "Cuenta cuántas líneas necesitó el escultor para dibujar dos caras. Ahora busca dónde acaba una figura y empieza la otra.",
     pasos: [
-      "Identifica: El beso, de Constantin Brancusi, 1907-1908. Hay varias versiones: dilo.",
+      "Identifica: _El beso_, de Constantin Brancusi, 1907-1908. Hay varias versiones: dilo.",
       "Analiza: un solo bloque, simetría, ojos y bocas compartidos y brazos planos que abrazan. Talla directa.",
       "Relaciona: rechaza el modelado de Rodin, con quien trabajó un tiempo, y mira al arte arcaico y africano.",
       "Valora: busca la idea del beso, no un beso concreto. Abre paso a la escultura moderna."
@@ -1173,7 +1173,7 @@ const pautas = {
     pista: "Hay una curva dibujada sobre los colores. Mira qué une y por qué no pasa por Madrid ni por Varsovia.",
     pasos: [
       "Clasifica: coropletas por regiones, PIB por habitante en paridad de compra, Eurostat 2016, con ejes superpuestos.",
-      "Describe: riqueza de Inglaterra al norte de Italia, y en Escandinavia. Por debajo del 75 %, el este y parte del sur.",
+      "Describe: riqueza de Inglaterra al norte de Italia, y en Escandinavia. Por debajo del 75 %, el este y parte del sur.",
       "Explica: industria temprana, Rin, puertos y finanzas. Al este, medio siglo de economía planificada.",
       "Interpreta: las capitales destacan sobre su entorno. Cierra con los fondos de cohesión y los límites de la media regional."
     ],
@@ -1194,7 +1194,7 @@ const pautas = {
   "ga-2022-a-arte": {
     pista: "Lee el cartel que lleva la mujer. ¿Lo ha escrito ella? ¿Y por qué está en francés?",
     pasos: [
-      "Identifica: Emigrante, de Luis Seoane, 1967. Museo de Belas Artes da Coruña.",
+      "Identifica: _Emigrante_, de Luis Seoane, 1967. Museo de Belas Artes da Coruña.",
       "Analiza: figura frontal, colores planos que no coinciden con el dibujo y línea negra gruesa. Recuerda al grabado y al cartel.",
       "Contexto: emigración gallega a Europa en los sesenta. Seoane, nacido en Buenos Aires, vivió el exilio.",
       "Interpreta: el cartel la nombra y dice que no sabe leer: dignidad y denuncia a la vez. Relaciónalo con Castelao."
@@ -1217,7 +1217,7 @@ const pautas = {
     pista: "A un lado, un solo color hasta arriba; al otro, dos bosques distintos. Mira las letras S y N.",
     pasos: [
       "Clasifica: cliserie, perfil de vegetación de una montaña con dos vertientes.",
-      "Describe: encinar en toda la ladera sur; al norte, encinar con quejigo abajo y pinsapar arriba, que pasa de los 1.500 m.",
+      "Describe: encinar en toda la ladera sur; al norte, encinar con quejigo abajo y pinsapar arriba, que pasa de los 1500 m.",
       "Explica: más sol y sequedad al sur; sombra, humedad del Atlántico y nieblas al norte.",
       "Localiza: sierras de Cádiz y Málaga, como Grazalema. El pinsapo es una reliquia de climas más fríos y está amenazado."
     ],
@@ -1227,7 +1227,7 @@ const pautas = {
   "ga-2022-b-arte": {
     pista: "Podría ser una anciana cualquiera, pero algo la envuelve y la atrapa. ¿Pelo, hilos o las dos cosas?",
     pasos: [
-      "Identifica: Cloto, de Camille Claudel, 1893. Yeso. Museo Rodin de París.",
+      "Identifica: _Cloto_, de Camille Claudel, 1893. Yeso. Museo Rodin de París.",
       "Explica el tema: una de las tres Parcas, la que hila la vida, atrapada en su propio hilo.",
       "Analiza: cuerpo muy viejo, sin idealizar, postura inestable y masa de cabello que pesa más que ella.",
       "Relaciona: simbolismo y realismo extremo, cerca de Rodin y con voz propia. Recupera su nombre frente a la leyenda de alumna y amante."
@@ -1260,7 +1260,7 @@ const pautas = {
   "ga-2021-a-arte": {
     pista: "Compara los huecos. En una casi no los hay, en otra se abren entre los cuerpos y en la tercera son la propia figura.",
     pasos: [
-      "Identifica: A, El profeta, de Gargallo; B, Moscóforo, arte griego arcaico; C, El rapto de Proserpina, de Bernini.",
+      "Identifica: A, _El profeta_, de Gargallo; B, Moscóforo, arte griego arcaico; C, _El rapto de Proserpina_, de Bernini.",
       "Analiza una por una: B, frontal y compacto; C, giro, dedos hundidos en la carne y varios puntos de vista; A, metal y vacío.",
       "Compara la finalidad: ofrenda religiosa, colección de un cardenal y obra autónoma de vanguardia.",
       "Compara el espacio: cerrado, invadido y convertido en materia. Añade el legado: el Buen Pastor, el Barroco y la escultura en hierro."
@@ -1282,7 +1282,7 @@ const pautas = {
   "ga-2021-b-historia": {
     pista: "«Los padres lo tienen todo y los pueblos nada: es la obra maestra de la razón». ¿Lo dice en serio?",
     pasos: [
-      "Clasifica: texto literario, Cándido, de Voltaire, 1759. Es sátira: sirve para conocer ideas, no para describir las misiones.",
+      "Clasifica: texto literario, _Cándido_, de Voltaire, 1759. Es sátira: sirve para conocer ideas, no para describir las misiones.",
       "Contexto: reducciones guaraníes, Tratado de Madrid de 1750 y guerra guaranítica de 1754-1756.",
       "Analiza la ironía: jesuitas que combaten a los reyes en América y los confiesan en Europa.",
       "Implicaciones: economía propia y mano de obra protegida de encomenderos. Expulsión de Portugal en 1759 y de España en 1767."
@@ -1316,17 +1316,17 @@ const pautas = {
     pista: "En el gráfico, Murcia llega a 100. ¿Cien de qué? Mira la unidad antes de comentar.",
     pasos: [
       "Identifica: desertificación. Mapa de riesgo y gráfico de barras por comunidades, en porcentaje de superficie.",
-      "Localiza: manchas rojas en el sureste, sobre todo Murcia, Alicante y Almería. En el gráfico, el País Vasco apenas pasa del 5 %.",
+      "Localiza: manchas rojas en el sureste, sobre todo Murcia, Alicante y Almería. En el gráfico, el País Vasco apenas pasa del 5 %.",
       "Explica en Murcia: lluvia por debajo de 350 mm en gran parte, suelos blandos, acuíferos sobreexplotados y regadío intensivo.",
       "Propón: agricultura de conservación, agua regenerada, restaurar ramblas y ordenar el regadío. Cita la Estrategia Nacional contra la Desertificación."
     ],
     terminos: [["Desertificación", "pérdida de suelo productivo en zonas secas."], ["Índice de aridez", "lluvia dividida entre evapotranspiración potencial."], ["Sobreexplotación", "sacar más agua de la que entra."]],
-    error: "Decir que toda Murcia es ya un desierto. El 100 % parece referirse a la superficie expuesta por su clima; el examen no da el título del indicador."
+    error: "Decir que toda Murcia es ya un desierto. El 100 % parece referirse a la superficie expuesta por su clima; el examen no da el título del indicador."
   },
   "mc-2025-arte": {
     pista: "La escena principal no está en el centro. Colócate mentalmente a la derecha del cuadro y vuelve a mirar.",
     pasos: [
-      "Identifica: El lavatorio, de Tintoretto, 1548-1549. Museo del Prado. Pintado para San Marcuola, en Venecia.",
+      "Identifica: _El lavatorio_, de Tintoretto, 1548-1549. Museo del Prado. Pintado para San Marcuola, en Venecia.",
       "Explica el tema: Cristo lava los pies a Pedro antes de la Última Cena.",
       "Analiza: suelo en perspectiva, gran vacío central, perro y apóstoles dispersos. Se pensó para verse desde un lado.",
       "Relaciona: manierismo veneciano, color de Tiziano y fondo de arquitectura teatral. Llegó a la colección de Felipe IV."
@@ -1359,7 +1359,7 @@ const pautas = {
   "nc-2025-arte": {
     pista: "La segunda es la primera con algo añadido. ¿Qué ideas abre un cajón en un cuerpo?",
     pasos: [
-      "Identifica: Venus de Milo, siglo II a. C., Louvre; y Venus de Milo con cajones, de Dalí, 1936.",
+      "Identifica: Venus de Milo, siglo II a. C., Louvre; y _Venus de Milo con cajones_, de Dalí, 1936.",
       "Analiza la griega: mármol, giro suave, paño que resbala y contraste entre piel y tela. Helenismo que mira al clasicismo.",
       "Analiza la de Dalí: copia en yeso con cajones y tiradores de piel. Surrealismo y lectura de Freud.",
       "Compara: ideal de belleza frente a deseo oculto; diosa única frente a objeto reproducido. Es homenaje y burla."
@@ -1456,12 +1456,12 @@ const pautas = {
       "Consecuencias: pensiones, sanidad, cuidados y pueblos sin niños. Añade políticas de conciliación y acogida."
     ],
     terminos: [["Número índice", "valor comparado con un año base que vale 100."], ["Tasa de dependencia", "inactivos por edad frente a quienes están en edad de trabajar."], ["Fecundidad", "hijos por mujer."]],
-    error: "Leer 124 como 124 mayores por cada 100 jóvenes. Es un 24 % más que en 2000."
+    error: "Leer 124 como 124 mayores por cada 100 jóvenes. Es un 24 % más que en 2000."
   },
   "vc-2025-acceso-arte": {
     pista: "Lleva una estera atada con una cuerda y no mira a nadie, solo la cruz. ¿Qué ha dejado atrás?",
     pasos: [
-      "Identifica: Magdalena penitente, de Pedro de Mena, 1664. Museo Nacional de Escultura.",
+      "Identifica: _Magdalena penitente_, de Pedro de Mena, 1664. Museo Nacional de Escultura.",
       "Analiza: madera policromada, figura alargada, mano en el pecho y mirada fija. Contraste entre piel, pelo y estera.",
       "Contexto: encargo de los jesuitas de Madrid. Contrarreforma: conmover y dar ejemplo de arrepentimiento.",
       "Relaciona: aprende de Alonso Cano en Granada y conoce la imaginería castellana. Compárala con la de Donatello."
@@ -1593,7 +1593,7 @@ const pautas = {
   "as-2025-arte": {
     pista: "Son dos cuadros pequeños sin historia que contar. ¿Qué queda como tema cuando no pasa nada?",
     pasos: [
-      "Identifica: Velázquez, dos óleos de la Villa Medici, en Roma. Prado. Se suelen conocer como «La tarde» y «El mediodía».",
+      "Identifica: Velázquez, dos óleos de la Villa Medici, en Roma. Prado. Se suelen conocer como _La tarde_ y _El mediodía_.",
       "Plantea la fecha con cautela: se han situado en su primer viaje a Italia, hacia 1630, y también en el segundo, de 1649 a 1651.",
       "Analiza: pincelada suelta, luz cambiante, verdes y pardos, arquitectura clásica en uso y figuras apenas sugeridas.",
       "Valora: parecen tomados del natural, algo raro en la época. Por eso se han comparado con el impresionismo, sin que lo sean."
@@ -1681,10 +1681,10 @@ const pautas = {
   "mc-2023-arte": {
     pista: "Mira los cristales del suelo. ¿Por qué llevan pintado el paisaje?",
     pasos: [
-      "Identifica: René Magritte, La llave de los campos, 1936. Museo Thyssen, Madrid.",
+      "Identifica: René Magritte, _La llave de los campos_, 1936. Museo Thyssen, Madrid.",
       "Describe: ventana de frente, cortinas simétricas, dibujo preciso, color plano y luz tranquila. Lo extraño está en la lógica, no en la técnica.",
       "Interpreta: el cristal se confundía con el paisaje que dejaba ver. Magritte pregunta si vemos las cosas o su imagen.",
-      "Sitúa: surrealismo belga, figurativo y conceptual. Compáralo con La condición humana y con el automatismo de Miró o Masson."
+      "Sitúa: surrealismo belga, figurativo y conceptual. Compáralo con _La condición humana_ y con el automatismo de Miró o Masson."
     ],
     terminos: [["Surrealismo", "movimiento que explora lo inconsciente y lo irracional, desde 1924."], ["Automatismo", "creación sin control consciente."], ["Llave de los campos", "expresión francesa para «libertad» o «vía libre»."]],
     error: "Buscar un símbolo fijo para cada objeto. Magritte rechazaba esas claves."
@@ -1703,7 +1703,7 @@ const pautas = {
   "cb-2026-a-geografia": {
     pista: "Hay una N y una S sobre el dibujo. ¿Los árboles cambian a la misma altura en los dos lados?",
     pasos: [
-      "Clasifica: cliserie o diagrama de vegetación, con altitud hasta 3.000 m y dos vertientes. Parece la cordillera Cantábrica.",
+      "Clasifica: cliserie o diagrama de vegetación, con altitud hasta 3000 m y dos vertientes. Parece la cordillera Cantábrica.",
       "Describe los pisos: basal con roble al norte y encina al sur, montano con haya, rebollo y robledales, subalpino de landa y alpino de prados.",
       "Explica: la temperatura baja con la altura, el norte recibe humedad y sombra, y el sur es más seco y soleado.",
       "Compara: Pirineos, con pino negro en el piso subalpino; Sistema Central, con piorno; y Canarias, por el mar de nubes. Añade la acción humana."
@@ -1714,7 +1714,7 @@ const pautas = {
   "cb-2026-a-arte": {
     pista: "En una mesa sobran cosas y en la otra casi no hay. ¿Qué dice esa diferencia?",
     pasos: [
-      "Identifica: Zurbarán, Bodegón con cacharros, hacia 1650; Clara Peeters, bodegón de flores y copa dorada, 1611. Los dos, en el Prado.",
+      "Identifica: Zurbarán, _Bodegón con cacharros_, hacia 1650; Clara Peeters, bodegón de flores y copa dorada, 1611. Los dos, en el Prado.",
       "Zurbarán: cuatro piezas en fila, punto de vista frontal, luz lateral y fondo negro. Silencio, volumen y materia.",
       "Peeters: objetos caros, texturas y reflejos. En la copa dorada aparece su propio rostro reflejado.",
       "Compara: austeridad española y lujo de Amberes; el mismo interés por lo real. Añade el lugar de una mujer pintora en el siglo XVII."
@@ -1780,7 +1780,7 @@ const pautas = {
   "cb-2021-a-arte": {
     pista: "No es una modelo que posa: está trabajando y nos mira. ¿Qué quiere demostrar?",
     pasos: [
-      "Identifica: Sofonisba Anguissola, Autorretrato ante el caballete, hacia 1556. Łańcut, Polonia.",
+      "Identifica: Sofonisba Anguissola, _Autorretrato ante el caballete_, hacia 1556. Łańcut, Polonia.",
       "Analiza: media figura, fondo oscuro, luz en el rostro y las manos, vestido sobrio y tacto de los materiales.",
       "Interpreta: el cuadro dentro del cuadro es una Virgen con el Niño. Recuerda a san Lucas, patrón de los pintores, y da dignidad al oficio.",
       "Contextualiza: Cremona, familia noble que le dio formación, elogio de Vasari y corte de Felipe II como dama de Isabel de Valois."
@@ -1835,7 +1835,7 @@ const pautas = {
   "ar-2025-a2": {
     pista: "Alguien alista soldados pobres y el autor sospecha de sus motivos. ¿Quién gana con ese cambio?",
     pasos: [
-      "Clasifica: texto historiográfico antiguo. Salustio, La guerra de Jugurta, capítulo 86, escrito unos sesenta años después.",
+      "Clasifica: texto historiográfico antiguo. Salustio, _La guerra de Jugurta_, capítulo 86, escrito unos sesenta años después.",
       "Explica: Cayo Mario, cónsul en 107 a. C., admite voluntarios sin propiedades. El autor da dos razones: falta de gente y ambición.",
       "Contextualiza: ejército de propietarios en crisis, guerras largas, concentración de la tierra y reformas fallidas de los Gracos.",
       "Saca consecuencias: soldado de oficio, botín y tierras a cambio de lealtad al general, y camino a Sila, Pompeyo y César."
@@ -1868,7 +1868,7 @@ const pautas = {
   "ar-2025-c1": {
     pista: "Entorna los ojos: ¿ves un paisaje o manchas ordenadas? Las dos respuestas valen.",
     pasos: [
-      "Identifica: Paul Cézanne, La montaña Sainte-Victoire, una de las últimas versiones, hacia 1902-1906.",
+      "Identifica: Paul Cézanne, _La montaña Sainte-Victoire_, una de las últimas versiones, hacia 1902-1906.",
       "Analiza: pinceladas en planos, azules y ocres que crean el espacio sin perspectiva clásica, y montaña y cielo de la misma materia.",
       "Interpreta: no busca el instante, sino la estructura. Repitió el motivo muchas veces, desde puntos cercanos a Aix.",
       "Relaciona: viene del impresionismo y abre camino al cubismo de Picasso y Braque, y a la abstracción."
@@ -1913,7 +1913,7 @@ const pautas = {
   "cm-2025-arte": {
     pista: "Un médico mira el reloj y una monja ofrece una taza. ¿Quién ayuda más a la enferma, según el cuadro?",
     pasos: [
-      "Identifica: Pablo Picasso, Ciencia y caridad, 1897. Lo pintó con 15 años. Museu Picasso, Barcelona.",
+      "Identifica: Pablo Picasso, _Ciencia y caridad_, 1897. Lo pintó con 15 años. Museu Picasso, Barcelona.",
       "Analiza: composición en diagonal hacia la cama, luz desde un lado, tonos pardos y dibujo académico.",
       "Interpreta: la ciencia, a la izquierda; la caridad, a la derecha. Es realismo social, un tema de éxito en los concursos.",
       "Relaciona: formación con su padre, que posó como médico, mención en la Exposición Nacional de 1897 y ruptura posterior con la academia."
@@ -1946,7 +1946,7 @@ const pautas = {
   "cm-2021-arte": {
     pista: "Lleva manto, corona y cetro, pero nadie lo trata como a un rey. ¿Qué momento es?",
     pasos: [
-      "Identifica: Ecce Homo de Luisa Roldán, la Roldana, 1684. Madera policromada. Catedral de Cádiz.",
+      "Identifica: _Ecce Homo_ de Luisa Roldán, la Roldana, 1684. Madera policromada. Catedral de Cádiz.",
       "Analiza: figura de pie de 165 cm, cuerpo girado, talla minuciosa, heridas y mirada baja. Hecha para verse de cerca.",
       "Interpreta: Pilato muestra a Cristo tras los azotes. Busca la compasión del fiel, según el espíritu de la Contrarreforma.",
       "Contextualiza: taller sevillano de Pedro Roldán, encargos en Cádiz y cargo de escultora de cámara en Madrid."
@@ -1970,7 +1970,7 @@ const pautas = {
     pasos: [
       "Clasifica: pirámide de población en porcentajes, por sexo y grupos de cinco años. España, 2019.",
       "Describe: base estrecha, máximo entre 40 y 49 años y cúspide ancha, con más mujeres. Forma regresiva, de urna o bulbo.",
-      "Explica por generaciones: baby boom de 1960 a 1975, caída de la natalidad desde 1975 e inmigración, sobre todo entre adultos jóvenes.",
+      "Explica por generaciones: _baby boom_ de 1960 a 1975, caída de la natalidad desde 1975 e inmigración, sobre todo entre adultos jóvenes.",
       "Proyecta: jubilación de los más numerosos, dependencia, cuidados y diferencias entre regiones. Propón políticas posibles."
     ],
     terminos: [["Índice de dependencia", "relación entre población no activa por edad y población en edad de trabajar."], ["Generación hueca", "cohorte pequeña por un hecho que redujo nacimientos."], ["Esperanza de vida", "años que se espera vivir al nacer."]],
@@ -1979,7 +1979,7 @@ const pautas = {
   "mc-2021-arte": {
     pista: "Se llama pozo, pero lo que ves son profetas. ¿Qué falta en lo alto?",
     pasos: [
-      "Identifica: Pozo de Moisés, de Claus Sluter y su taller, 1395-1405. Cartuja de Champmol, Dijon.",
+      "Identifica: _Pozo de Moisés_, de Claus Sluter y su taller, 1395-1405. Cartuja de Champmol, Dijon.",
       "Describe: pedestal hexagonal con seis profetas de tamaño casi natural y ángeles que lloran. Sostenía un Calvario, hoy perdido salvo fragmentos.",
       "Analiza: rostros con carácter, paños pesados y cuerpos que ocupan el espacio. Tenía color, obra de Jean Malouel.",
       "Contextualiza: panteón de los duques de Borgoña y monjes cartujos. Su realismo influye en la escultura y la pintura flamencas."
@@ -2003,7 +2003,7 @@ const pautas = {
     pista: "Suma la columna de población antes de comentar. ¿Te sale la población de España?",
     pasos: [
       "Clasifica: tabla estadística con ocho tramos por tamaño. La fuente la relaciona con un informe de la FEMP, de 2017.",
-      "Calcula: 4.955 de los 8.125 municipios no pasan de 1.000 habitantes. Son el 61 % y reúnen a menos de 1,5 millones de personas.",
+      "Calcula: 4955 de los 8125 municipios no pasan de 1000 habitantes. Son el 61 % y reúnen a menos de 1,5 millones de personas.",
       "Explica: herencia medieval del norte, éxodo rural, industria, turismo y áreas metropolitanas. El sur tiene menos municipios y más grandes.",
       "Debate: servicios en pueblos pequeños, mancomunidades, diputaciones, despoblación y fusión de municipios."
     ],
@@ -2024,7 +2024,7 @@ const pautas = {
   "an-2021-1a": {
     pista: "El autor no pide más sabios. ¿Qué pide, y para quién?",
     pasos: [
-      "Clasifica: texto ensayístico e ilustrado. Jovellanos, Memoria sobre educación pública, 1802, escrita preso en Mallorca.",
+      "Clasifica: texto ensayístico e ilustrado. Jovellanos, _Memoria sobre educación pública_, 1802, escrita preso en Mallorca.",
       "Explica: la instrucción es útil si se reparte bien. Pide primeras letras para todos los niños, «de cualquier clase y sexo».",
       "Contextualiza: Ilustración, sociedades económicas, reformas de Carlos III, caída de los ilustrados con Carlos IV y destierro del autor.",
       "Valora sus límites: educación ligada al trabajo y a cada clase social. Relaciona con Cádiz, el informe Quintana y la ley Moyano."
@@ -2068,7 +2068,7 @@ const pautas = {
   "an-2021-3b": {
     pista: "El cuerpo llena todo el lienzo. ¿La luz que recibe es natural o parece de metal?",
     pasos: [
-      "Identifica: Tamara de Lempicka, La túnica rosa, 1927. Art déco.",
+      "Identifica: Tamara de Lempicka, _La túnica rosa_, 1927. Art déco.",
       "Analiza: figura tumbada en diagonal, volúmenes duros y pulidos, pocos colores y encuadre muy cercano.",
       "Relaciona: cubismo suavizado de André Lhote, manierismo italiano, Ingres, cine y publicidad.",
       "Contextualiza: París de entreguerras, mujer moderna y mercado del lujo. Compara con la Venus y la odalisca pintadas por hombres."

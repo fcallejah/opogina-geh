@@ -20,6 +20,16 @@ function crear(etiqueta, clase, contenido) {
   return elemento;
 }
 
+// Los títulos de obras van _entre guiones bajos_ en los datos y aquí se pintan en cursiva (norma de la RAE).
+function conCursivas(texto) {
+  return texto.split("_").map((parte, i) => i % 2 ? crear("em", "", parte) : parte);
+}
+function crearTexto(etiqueta, texto) {
+  const elemento = crear(etiqueta);
+  elemento.append(...conCursivas(texto));
+  return elemento;
+}
+
 function crearEnlace(contenido, url, clase) {
   const enlace = crear("a", clase, contenido);
   enlace.href = url;
@@ -45,7 +55,7 @@ const fichas = practicas.map(practica => {
   const indice = normalizar([
     practica.titulo, practica.disciplina, practica.parte, lugar, examen.ano, examen.convocatoria,
     ...practica.apartados,
-    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion, ...(item.lectura || []), ...(item.comentario || [])])
+    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion?.replaceAll("_", ""), ...(item.lectura || []), ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
   return { ...practica, examen, lugar, documentos, indice };
 }).sort((a, b) => b.examen.ano - a.examen.ano);
@@ -147,7 +157,7 @@ function crearCompartir(ficha) {
 
 function crearSolucion(item) {
   const linea = crear("p");
-  linea.append(crear("strong", "", `${item.nombre}. `), [item.solucion, item.credito].filter(Boolean).join(" "));
+  linea.append(crear("strong", "", `${item.nombre}. `), ...conCursivas(item.solucion), ...(item.credito ? [` ${item.credito}`] : []));
   for (const [texto, url] of item.enlaces || []) linea.append(" ", crearEnlace(texto, url));
   return linea;
 }
@@ -155,16 +165,18 @@ function crearSolucion(item) {
 // Dos desplegables: la pista no desvela la respuesta; el guion, sí.
 function crearPauta(pauta) {
   const pasos = crear("ol");
-  pasos.append(...pauta.pasos.map(texto => crear("li", "", texto)));
+  pasos.append(...pauta.pasos.map(texto => crearTexto("li", texto)));
   const terminos = crear("ul");
   terminos.append(...pauta.terminos.map(([palabra, significado]) => {
     const linea = crear("li");
-    linea.append(crear("strong", "", `${palabra}: `), significado);
+    const termino = crearTexto("strong", palabra);
+    termino.append(": ");
+    linea.append(termino, ...conCursivas(significado));
     return linea;
   }));
   const error = crear("p");
-  error.append(crear("strong", "", "Error habitual. "), pauta.error);
-  const nota = pauta.nota && crear("p", "", Array.isArray(pauta.nota) ? "" : pauta.nota);
+  error.append(crear("strong", "", "Error habitual. "), ...conCursivas(pauta.error));
+  const nota = pauta.nota && crearTexto("p", Array.isArray(pauta.nota) ? "" : pauta.nota);
   if (Array.isArray(pauta.nota)) nota.append(crearEnlace(...pauta.nota));
   const guion = crearDesplegable("Guion para resolverla (desvela la respuesta)", [
     pasos, crear("p", "practice-guide-name", "Palabras que conviene usar"), terminos, error,
@@ -172,7 +184,7 @@ function crearPauta(pauta) {
     crear("p", "practice-note", "Pauta orientativa de OPÓgina. No es la corrección oficial.")
   ]);
   const bloque = crear("div", "practice-guide");
-  bloque.append(crearDesplegable("Pista para empezar", [crear("p", "", pauta.pista)]), guion);
+  bloque.append(crearDesplegable("Pista para empezar", [crearTexto("p", pauta.pista)]), guion);
   return bloque;
 }
 
