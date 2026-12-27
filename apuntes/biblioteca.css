@@ -13,9 +13,33 @@
 .library-head h2 { margin: 0; font: clamp(25px, 3vw, 32px)/1.2 Georgia, serif; }
 .library-count { color: var(--muted); font-size: 13px; }
 .library-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 0 34px; margin: 0; padding: 0; list-style: none; }
-.library-card { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
-.library-cover img { display: block; width: 100%; height: auto; box-shadow: 0 5px 12px -4px #0007; transition: transform .2s; }
-.library-cover:hover img { transform: translateY(-3px); }
+.library-card { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 24px; padding: 22px 0 36px; border-bottom: 1px solid var(--line); }
+/* Libro visto de frente: tapa con bisagra y canto de las hojas a la derecha y abajo. */
+.library-cover { position: relative; isolation: isolate; align-self: start; transition: transform .2s; }
+.library-cover:hover { transform: translateY(-3px); }
+.library-cover img { display: block; width: 100%; height: auto; border-radius: 2px 4px 4px 2px; box-shadow: 1px 1px 0 #fffdf6, 2px 2px 0 #cfc3aa, 3px 3px 0 #fffdf6, 4px 4px 0 var(--tapa), 5px 5px 0 var(--tapa), 9px 12px 16px -3px #0007; }
+.library-cover::after { content: ""; position: absolute; inset: 0; border-radius: 2px 4px 4px 2px; background: linear-gradient(90deg, #0002 0, #fff5 2px, #fff0 5px, #0003 7px, #fff6 8.5px, #fff0 11px, #0000 70%, #0000001a); pointer-events: none; }
+.library-block { --tapa: #1f4a29; }
+#historia { --tapa: #683b0f; }
+#arte { --tapa: #75233f; }
+#actualidad { --tapa: #174a7d; }
+/* Cinta del marcapáginas: sale por debajo del libro y acaba en dos puntas. */
+.library-ribbon { position: absolute; z-index: -1; left: 24px; bottom: -29px; width: 15px; height: 60px; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 8px), 0 100%); background: linear-gradient(90deg, #a5121f, #dc2f3b 30%, #c91f2c 65%, #97101b); transform: translateY(-40px); transform-origin: 50% 0; visibility: hidden; }
+.con-cinta .library-ribbon { transform: none; visibility: visible; }
+.mueve-cinta .library-ribbon { transition: transform .3s ease-in, visibility 0s .3s; }
+.mueve-cinta.con-cinta .library-ribbon { transition: none; animation: ribbon-drop .8s cubic-bezier(.3, .7, .3, 1); }
+@keyframes ribbon-drop { from { transform: translateY(-40px); } 45% { transform: translateY(5px) rotate(7deg); } 65% { transform: translateY(-2px) rotate(-5deg); } 83% { transform: rotate(2deg); } to { transform: none; } }
+/* Sello de «Estudiado». */
+.library-seal { position: absolute; z-index: 1; right: 7px; bottom: 21%; display: grid; place-items: center; width: 50px; height: 50px; border: 3px double #fff; border-radius: 50%; background: #23803f; color: #fff; box-shadow: 0 0 0 3px #23803f, 0 3px 8px 2px #0006; transform: rotate(-14deg); visibility: hidden; }
+.library-seal svg { width: 30px; height: 30px; stroke-width: 3.4; }
+.con-sello .library-seal { visibility: visible; }
+.mueve-sello.con-sello .library-seal { animation: seal-stamp .45s cubic-bezier(.5, 0, .9, .5); }
+.mueve-sello.con-sello { animation: book-press .3s .27s ease-out; }
+@keyframes seal-stamp { from { opacity: 0; transform: rotate(16deg) scale(3); } 60% { opacity: 1; transform: rotate(-14deg) scale(.86); } 78% { transform: rotate(-14deg) scale(1.08); } to { transform: rotate(-14deg); } }
+@keyframes book-press { 35% { scale: .965; } }
+[data-marca="cinta"] svg { color: #c91f2c; }
+[data-theme="dark"] [data-marca="cinta"]:not([aria-pressed="true"]) svg { color: #ff7a84; }
+.marks button[data-marca="cinta"][aria-pressed="true"] { border-color: #97101b; background: #c0202d; color: #fff; }
 .library-number { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; color: var(--gold); font-size: 12.5px; font-weight: 700; }
 .library-audio { display: inline-flex; align-items: center; gap: 4px; color: var(--green); }
 .library-audio svg { width: 14px; height: 14px; }
@@ -28,6 +52,6 @@
 .library-card .marks svg { width: 15px; height: 15px; }
 @media (max-width: 700px) {
   .library-jump { grid-template-columns: 1fr 1fr; }
-  .library-card { grid-template-columns: 88px minmax(0, 1fr); gap: 15px; }
+  .library-card { grid-template-columns: 104px minmax(0, 1fr); gap: 20px; }
 }
-@media (prefers-reduced-motion: reduce) { .library-cover img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .library-cover, .library-cover span { transition: none !important; animation: none !important; } }
