@@ -79,7 +79,7 @@ Las portadas usan un color por bloque: verde (Geografía), crema tostado (Histor
 
 ### Audiolibros
 
-`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio`, con sus voces (de momento, el tema 1). Cada voz necesita `assets/audio/tema-N-voz.mp3` y `assets/audio/tema-N-voz.json`, con los capítulos y el segundo en que empieza cada bloque.
+`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio`, con sus voces (de momento, los temas 1 y 72). Cada voz necesita `assets/audio/tema-N-voz.mp3` y `assets/audio/tema-N-voz.json`, con los capítulos y el segundo en que empieza cada bloque.
 
 Las voces son sintéticas, creadas con Qwen3-TTS (licencia Apache 2.0); no imitan a ninguna persona. `herramientas/audiolibro.py` prepara el guion: lee siglos, cifras, siglas y porcentajes como se dicen. La narración se comprueba transcribiéndola y comparándola con el texto. Si cambia un tema con audio, hay que volver a narrarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de bloques.
 
