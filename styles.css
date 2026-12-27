@@ -168,7 +168,7 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .hero-copy { position: relative; z-index: 1; }
 .shelf { position: relative; min-width: 0; }
 .shelf p { margin: 0 0 4px; color: #4a3826; font-size: 11.5px; font-weight: 700; letter-spacing: .03em; }
-.shelf-books { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 13px; overflow-x: auto; padding: 14px 26px 5px 12px; scrollbar-width: thin; scrollbar-color: #8a735980 transparent; }
+.shelf-books { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 13px; overflow-x: auto; padding: 14px 26px 5px 20px; scrollbar-width: thin; scrollbar-color: #8a735980 transparent; }
 /* Balda en perspectiva: cara de arriba (::before) y canto (::after). */
 .shelf::before { content: ""; position: absolute; inset: auto 0 13px; height: 17px; clip-path: polygon(13px 0, 100% 0, 100% 100%, 0 100%); background: linear-gradient(#5c391b 0, #8d6036 35%, #c2935f 92%, #dbb180); }
 .shelf::after { content: ""; position: relative; display: block; height: 13px; background: repeating-linear-gradient(91deg, #5a331400 0 23px, #5a33142e 24px 26px, #5a331400 28px 41px, #ffe0b01f 43px 47px), linear-gradient(#c08c57 0 9%, #a06a3a 14%, #875528 78%, #5f391a); box-shadow: 0 13px 13px -5px #4a352085, 0 3px 4px #4a352040; }
@@ -177,7 +177,7 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .shelf:nth-child(2) { --lomo: #d0aa5c; --lomo-oscuro: #94702c; }
 .shelf:nth-child(3) { --lomo: #cc8395; --lomo-oscuro: #914c5e; }
 .shelf:nth-child(4) { --lomo: #6f9fcb; --lomo-oscuro: #3d6993; }
-.shelf-books a { --giro: 6deg; --alto: -21deg; --fondo: 21px; position: relative; flex: none; perspective: 520px; perspective-origin: 50% 20%; transition: transform .2s; }
+.shelf-books a { --giro: 19deg; --alto: -18deg; --fondo: 21px; position: relative; flex: none; perspective: 620px; perspective-origin: 30% 20%; transition: transform .2s; }
 .shelf-books span, .shelf-books a::after { transform: rotateX(var(--alto)) rotateY(var(--giro)); transform-origin: 0 100%; transition: transform .25s; }
 .shelf-books span { position: relative; display: block; width: 72px; aspect-ratio: 240 / 339; transform-style: preserve-3d; }
 /* La portada se dibuja al doble y se reduce: así las letras salen nítidas con el giro. */
