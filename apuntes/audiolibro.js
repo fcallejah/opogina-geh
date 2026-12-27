@@ -11,7 +11,7 @@
   // La voz elegida vale para todos los temas.
   const claveVoz = "opogina-geh:voz";
   let voz, preguntar = false;
-  try { voz = localStorage.getItem(claveVoz); preguntar = !voz && voces.length > 1; } catch (error) { /* Sin almacenamiento, se usa la primera. */ }
+  try { voz = localStorage.getItem(claveVoz); preguntar = !voz; } catch (error) { /* Sin almacenamiento, se usa la primera. */ }
   if (!voces.includes(voz)) voz = voces[0];
   const clave = `opogina-geh:audio:${numero}`;
   const leer = () => { try { return JSON.parse(localStorage.getItem(clave)) || {}; } catch (error) { return {}; } };
@@ -183,15 +183,16 @@
   $(".audio-speed").addEventListener("change", evento => { audio.defaultPlaybackRate = audio.playbackRate = Number(evento.target.value); guardar({ velocidad: Number(evento.target.value) }); });
   $(".audio-voice").addEventListener("change", evento => cambiarVoz(evento.target.value));
 
-  // La primera vez se pregunta la voz. Elegir o cerrar queda guardado y no se vuelve a preguntar.
+  // La primera vez se pregunta la voz; la que aún no está grabada sale desactivada. Elegir o cerrar queda guardado y no se vuelve a preguntar.
   if (preguntar) {
     const ventana = document.createElement("dialog");
     ventana.className = "voice-dialog";
     ventana.setAttribute("aria-labelledby", "voice-title");
+    const opcion = cual => `<button type="button" value="${cual}"${voces.includes(cual) ? "" : " disabled"}>${play}<span>Voz de ${cual}${voces.includes(cual) ? "" : "<small>Aún no disponible</small>"}</span></button>`;
     ventana.innerHTML = `
       <h2 id="voice-title" tabindex="-1" autofocus>¿Quieres escuchar este tema?</h2>
-      <p>Elige una voz y empezará a sonar. Podrás cambiarla cuando quieras en la barra del audio.</p>
-      <div class="voice-options"><button type="button" value="hombre">${play}<span>Voz de hombre</span></button><button type="button" value="mujer">${play}<span>Voz de mujer</span></button></div>
+      <p>${voces.length > 1 ? "Elige una voz y empezará a sonar. Podrás cambiarla cuando quieras en la barra del audio." : "Pulsa la voz disponible y empezará a sonar."}</p>
+      <div class="voice-options">${opcion("hombre")}${opcion("mujer")}</div>
       <button type="button" class="voice-close">Cerrar ventana</button>`;
     document.body.append(ventana);
     ventana.addEventListener("click", async evento => {
