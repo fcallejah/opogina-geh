@@ -32,7 +32,7 @@
 .audio-play svg { width: 25px; }
 .audio-time { margin: 0 6px; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .audio-chapter { flex: 1; min-width: 0; padding: 0 8px; text-overflow: ellipsis; }
-.audio-speed { padding: 0 6px; }
+.audio-speed, .audio-voice { padding: 0 6px; }
 .audio-row .audio-close { border: 0; font-size: 25px; font-weight: 400; }
 .audio-error { max-width: 1150px; margin: 6px auto 0; font-size: 13px; }
 .audio-error:empty { display: none; }
@@ -84,7 +84,8 @@
 @media (max-width: 760px) {
   .audio-row { flex-wrap: wrap; }
   .audio-time { flex: 1; text-align: right; }
-  .audio-chapter { order: 1; flex: 1 1 60%; }
+  .audio-chapter { order: 1; flex: 1 1 100%; }
+  .audio-voice { order: 2; flex: 1; }
   .audio-speed { order: 2; }
   .has-audio { padding-bottom: 150px; }
   .topic-cover, .cover-open { width: 104px; margin: 0 0 14px 18px; }

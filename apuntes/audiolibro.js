@@ -1,12 +1,18 @@
 // Audiolibro del tema: reproductor, capítulos y párrafo que se está leyendo.
-// Los temas con audio están en `conAudio`; cada uno tiene assets/audio/tema-N.mp3 y tema-N.json.
+// Los temas con audio están en `conAudio`, con sus voces; cada una tiene assets/audio/tema-N-voz.mp3 y .json.
 (() => {
-  const conAudio = [];
+  const conAudio = {}; // Por ejemplo: { 1: ["hombre", "mujer"] }
   const numero = Number(location.pathname.match(/tema-(\d+)/)?.[1]);
   const descarga = document.querySelector(".topic-download");
-  if (!conAudio.includes(numero) || !descarga) return;
+  const voces = conAudio[numero];
+  if (!voces || !descarga) return;
 
-  const base = `../assets/audio/tema-${numero}`;
+  // La voz elegida vale para todos los temas.
+  const claveVoz = "opogina-geh:voz";
+  let voz;
+  try { voz = localStorage.getItem(claveVoz); } catch (error) { /* Sin almacenamiento, se usa la primera. */ }
+  if (!voces.includes(voz)) voz = voces[0];
+  const base = () => `../assets/audio/tema-${numero}-${voz}`;
   const clave = `opogina-geh:audio:${numero}`;
   const leer = () => { try { return JSON.parse(localStorage.getItem(clave)) || {}; } catch (error) { return {}; } };
   const guardar = datos => { try { localStorage.setItem(clave, JSON.stringify({ ...leer(), ...datos })); } catch (error) { /* Sin almacenamiento, el audio funciona igual. */ } };
@@ -33,6 +39,7 @@
       <span class="audio-time"></span>
       <select class="audio-chapter" aria-label="Capítulo"></select>
       <select class="audio-speed" aria-label="Velocidad">${[0.8, 1, 1.15, 1.3, 1.5, 1.75, 2].map(v => `<option value="${v}">${String(v).replace(".", ",")}×</option>`).join("")}</select>
+      <select class="audio-voice" aria-label="Voz"${voces.length < 2 ? " hidden" : ""}>${voces.map(v => `<option value="${v}"${v === voz ? " selected" : ""}>${v === "mujer" ? "Voz de mujer" : "Voz de hombre"}</option>`).join("")}</select>
       <button type="button" class="audio-close" aria-label="Cerrar el audiolibro">×</button>
     </div>
     <p class="audio-error" role="status"></p>`;
@@ -52,7 +59,7 @@
   }
 
   function preparar() {
-    cargando ??= fetch(`${base}.json`).then(respuesta => {
+    cargando ??= fetch(`${base()}.json`).then(respuesta => {
       if (!respuesta.ok) throw new Error(respuesta.status);
       return respuesta.json();
     }).then(json => {
@@ -61,7 +68,7 @@
       if (bloques.length !== datos.bloques.length) bloques = []; // El texto ha cambiado: se escucha, pero sin seguir el párrafo.
       $(".audio-progress").max = Math.floor(datos.duracion);
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
-      audio.src = `${base}.mp3`;
+      audio.src = `${base()}.mp3`;
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;
       $(".audio-speed").value = String(guardado.velocidad || 1);
@@ -77,6 +84,30 @@
       throw error;
     });
     return cargando;
+  }
+
+  // Al cambiar de voz sigue por el mismo punto del mismo párrafo.
+  async function cambiarVoz(nueva) {
+    const sonaba = !audio.paused, anterior = datos, ahora = audio.currentTime;
+    audio.pause();
+    voz = nueva;
+    try { localStorage.setItem(claveVoz, voz); } catch (error) { /* La elección dura esta visita. */ }
+    cargando = datos = undefined;
+    activo = -1;
+    $(".audio-error").textContent = "";
+    document.querySelector(".is-reading")?.classList.remove("is-reading");
+    try {
+      await preparar();
+      if (anterior && ahora > 1) {
+        const i = Math.max(0, ultimo(anterior.bloques, ahora));
+        const parte = (ahora - anterior.bloques[i]) / ((anterior.bloques[i + 1] ?? anterior.duracion) - anterior.bloques[i]);
+        const segundo = ahora < anterior.bloques[0] ? 0 : datos.bloques[i] + parte * ((datos.bloques[i + 1] ?? datos.duracion) - datos.bloques[i]);
+        audio.currentTime = segundo;
+        guardar({ segundo });
+      }
+      pintar();
+      if (sonaba) alternar();
+    } catch (error) { $(".audio-error").textContent = "No se ha podido cargar esa voz. Comprueba tu conexión."; }
   }
 
   const ultimo = (lista, segundo) => { let i = -1; while (i + 1 < lista.length && lista[i + 1] <= segundo + .05) i++; return i; };
@@ -146,6 +177,7 @@
   $(".audio-progress").addEventListener("change", evento => { moviendo = false; if (datos) ir(Number(evento.target.value)); });
   $(".audio-chapter").addEventListener("change", evento => ir(Number(evento.target.value)));
   $(".audio-speed").addEventListener("change", evento => { audio.defaultPlaybackRate = audio.playbackRate = Number(evento.target.value); guardar({ velocidad: Number(evento.target.value) }); });
+  $(".audio-voice").addEventListener("change", evento => cambiarVoz(evento.target.value));
   // Si la persona se desplaza por su cuenta, la página deja de seguir la lectura.
   for (const tipo of ["wheel", "touchmove"]) addEventListener(tipo, evento => { if (!barra.contains(evento.target)) seguir = false; }, { passive: true });
   let guardado = 0;
