@@ -1,12 +1,12 @@
 // Audiolibro del tema: reproductor, capítulos y párrafo que se está leyendo.
-// Los temas con audio están en `conAudio`, con sus voces; cada una tiene tema-N-voz.mp3 y .json en el repositorio opogina-audios.
-(() => {
-  const conAudio = { 1: ["hombre", "mujer"], 72: ["hombre"] };
+// El repositorio opogina-audios tiene voces.json, con las voces publicadas de cada tema, y tema-N-voz.mp3 y .json.
+(async () => {
   const almacen = "https://fcallejah.github.io/opogina-audios/";
   const numero = Number(location.pathname.match(/tema-(\d+)/)?.[1]);
   const descarga = document.querySelector(".topic-download");
-  const voces = conAudio[numero];
-  if (!voces || !descarga) return;
+  if (!numero || !descarga) return;
+  const voces = await fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => lista[numero]).catch(() => {});
+  if (!voces) return;
 
   // La voz elegida vale para todos los temas.
   const claveVoz = "opogina-geh:voz";

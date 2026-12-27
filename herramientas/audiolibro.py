@@ -27,7 +27,53 @@ def letras(n,f=False):   # 1393 -> mil trescientos noventa y tres
     d,b=(1000,'mil') if n<10**6 else (10**6,'millones'); a,r=divmod(n,d)
     x=('mil' if d==1000 else 'un millón') if a==1 else re.sub('uno$','ún' if a%100==21 else 'un',letras(a,f))+' '+b
     return x+(' '+letras(r,f) if r else '')
+# Reglas añadidas el 27/12/2026. AMPLIO=False conserva el guion de los temas 1 y 72, grabados antes.
+AMPLIO=True
+LETRA=dict(zip('ABCDEFGHIJKLMNÑOPQRSTUVWXYZ','a be ce de e efe ge hache i jota ka ele eme ene eñe o pe cu erre ese te u uve uve_doble equis i_griega zeta'.replace(' ','|').replace('_',' ').split('|')))
+DELETREA='BBC BCE PCE CNT PNV UGT UCD ADN ARN GPS IPC FMI RDA RFA PP OCDE ODS OMS IDH IPCC VIH CEE UTM NDVI ABC AEG MSI SA INF UCDP CPTPP RCEP PC SS JSU CGT'.split()
+SIGLAS={'EE. UU.':'Estados Unidos','CSIC':'Cesic','PSOE':'Pesoe','URSS':'Urs','TLCAN':'te ele can','GATT':'Gat','CRISPR':'Crisper','I+D':'i más de','COVID-19':'covid 19','covid-19':'covid 19','COP31':'Cop 31','M23':'eme 23','ETRS89':'e te erre ese 89','REGCAN95':'Regcan 95','STC':'sentencia del Tribunal Constitucional','15-M':'quince eme','2007/2/CE':'2007 barra 2','NextGenerationEU':'Next Generation e u','V-Dem':'Uve Dem','UÇK':'u che ka','Grecia, I:':'Grecia, uno:','Roma, I:':'Roma, uno:','Thomas I':'Tomás uno','Homo aff.':'Homo áfinis','Past & Present':'Past and Present'}
+MESES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+def antes(t):
+    t=t.replace('\u202f','\u00a0').replace('’',"'")
+    t=t.translate(str.maketrans('ōūșğø','ousgo')); t=re.sub(r'\barts\.','artículos',t); t=re.sub(r'\bart\.','artículo',t)
+    for a,b in SIGLAS.items(): t=re.sub(rf'(?<!\w){re.escape(a)}(?!\w)'.replace(' ',r'\s').replace('\\\\s',r'\s'),b,t)
+    t=re.sub(r'\b(a|d)\.\s?C\.(?=\s+[A-ZÁÉÍÓÚ¿¡«]|\s*$)',lambda m:('antes' if m[1]=='a' else 'después')+' de Cristo.',t)
+    t=re.sub(r'\b(a|d)\.\s?C\.',lambda m:('antes' if m[1]=='a' else 'después')+' de Cristo',t)
+    t=re.sub(r'\bc\.\s(?=\d)','hacia ',t)
+    t=re.sub(r'\b(\d{1,2})-([IVX]+|\d{1,2})-(\d{4})\b',lambda m:f"{m[1]} de {MESES[int(romano(re.match('(.+)',m[2])) if m[2].isalpha() else m[2])-1]} de {m[3]}",t)
+    t=re.sub(r'\b1:(?=\d)','uno a ',t); t=re.sub(r'\b(\d\d):(\d\d)\b',r'\1 y \2',t)
+    t=re.sub(r'\bUTC\s?([+−-])\s?(\d)',lambda m:'u te ce '+('más ' if m[1]=='+' else 'menos ')+m[2],t).replace('UTC','u te ce')
+    t=re.sub(r'(?<![\w])[−](?=\d)','menos ',t); t=re.sub(r'\s*→\s*',', ',t)
+    t=re.sub(r'(\d)\s?°\s?(?:(\d+)\s?[′\'])?\s?([NSEO]\b)?(?!C)',lambda m:f"{m[1]} grados"+(f' {m[2]} minutos' if m[2] else '')+(' '+dict(N='norte',S='sur',E='este',O='oeste')[m[3]] if m[3] else ''),t)
+    for a,b in {'2/3':'dos tercios','3/5':'tres quintos','1/10':'una décima parte','1/3':'un tercio'}.items(): t=re.sub(rf'(?<![\d/]){a}(?![\d/])',b,t)
+    t=re.sub(r'\b([1-4])\.º',lambda m:ORDINAL[int(m[1])-1],t); t=re.sub(r'\b((?:1|20)\d\d?\d?)[a-e]\b',r'\1',t)
+    t=re.sub(r'(?<=grados)(?=[a-z])',' ',t).replace('al menos 1;','a menos 1;')
+    t=re.sub(r'\b(Amaru|Berenguer|Bonifacio|Eduardo|Federico|Filipo|George|Hisham|Manuel|Martín|Muhammad|Sixto|Abás|Yusuf|Vaticano|al-Hakam|al-Rahm[aá]n|al-Walid) ([IVX]+)\b',lambda m:rey(re.match(r'(.+) (.+)',m[0])),t)
+    t=re.sub(r'\b(la|una) (I{1,3}|IV|V)(?= (?:República|Internacional))',lambda m:m[1]+' '+ORDINAL[int(romano(re.match('(.+)',m[2])))-1][:-1]+'a',t)
+    t=re.sub(r'\b(siglo) I\b',r'\1 primero',t); t=re.sub(r'(?<=[Tt]ítulo )([IVX]+)\b',romano,t)
+    # Siglos y milenios
+    t=t.replace('del V y, sobre todo, del IV milenio','del quinto y, sobre todo, del cuarto milenio')
+    t=re.sub(r'\bsiglos? [IVXL]+(?:(?:,| y| o| al?|[-–]) ?(?:el |los )?[IVXL]+\b)*',lambda m:re.sub(r'\b([IVXL]+)\b',romano,re.sub(r'(?<=[IVXL])[-–](?=[IVXL])',' a ',m[0])),t)
+    t=re.sub(r'\b([IVX]+)(?: y (el )?([IVX]+))? (?=milenio)',lambda m:' y '.join(ORDINAL[int(romano(re.match('(.+)',x)))-1] for x in (m[1],m[3]) if x)+' ',t)
+    t=re.sub(r'(?<=milenios )([IVX]+) y ([IVX]+)\b',lambda m:' y '.join(romano(re.match('(.+)',x)) for x in m.groups()),t)
+    t=re.sub(r'(?<=\b[de]el )([VX])\b|(?<=\bal )([VX])\b|(?<=\bel )([VX])\b',lambda m:romano(re.match('(.+)',m[0])),t)
+    # Iniciales: «E. P. Thompson», e pe; una sola, «John H. Elliott», no se lee
+    t=re.sub(r'\b(?:[A-ZÁÉ]\.[\s-]?){2,}(?=[A-ZÁÉÍÓÚ][\w])',lambda m:' '.join(LETRA.get(x,x) for x in re.findall(r'[A-Z]',m[0].replace('Á','A').replace('É','E'))).capitalize()+' ',t)
+    t=re.sub(r'\b[A-ZÁÉÍÓÚ]\.\s(?=(?:de |von |van )?[A-ZÁÉÍÓÚ]\w)','',t)
+    t=re.sub(rf"\b({'|'.join(DELETREA)})\b",lambda m:' '.join(LETRA[x] for x in m[1]),t)
+    t=re.sub(r'\b(?![IVXLCDM]+\b)[A-ZÑ]{3,}\b',lambda m:m[0].capitalize(),t)
+    return re.sub(r'(?<=[a-záéíóú])/(?=[A-ZÁÉÍÓÚ])',' y ',t)
+def despues(t):
+    t=re.sub(r',?\s%(?!\w)',', en porcentaje',t)
+    t=re.sub(r'\b(\d+)\.(\d+)\b',r'\1 punto \2',t)
+    t=re.sub(r'\b(?:en|hacia) (\d+)[-–](\d+)\b',r'entre \1 y \2',t); t=re.sub(r'\bal (\d+)[-–](\d+)\b',r'al \1 o \2',t)
+    t=re.sub(r'(?<=\bde )(\d+)[-–](\d+)\b',r'\1 a \2',t)
+    t=re.sub(r'(?<![\w-])(\d+)[-–](\d+)\b',r'de \1 a \2',t)
+    return re.sub(r'(?<=, )De (?=\d{3,4} a \d)','de ',t)
 def hablar(t):
+    if not AMPLIO: return dice(t)
+    t=despues(dice(antes(t))); return t[0].upper()+t[1:]
+def dice(t):
     t=re.sub(r'\d{1,3}(?:\u00a0\d{3}(?!\d))+(?= (\w+))',lambda m:letras(int(m[0].replace('\u00a0','')),bool(re.search('[aá]s$|^mujeres$',m[1]))),t)
     t=re.sub(r'(?<=\d)\u00a0(?=\d{3}(?!\d))','',t).replace('\u00a0%',' por ciento').replace('°C','grados')
     t=re.sub(r'\s+',' ',t).strip()
@@ -67,9 +113,9 @@ class Lee(HTMLParser):
             if s.p[1] and s.p[1][-1][0]!='tr': s.p[1][-1][1]+=d.strip('\n')
         else: s.p[1].append(d)
 def tabla(c):
-    cab=[x for t,x in c if t=='th']; tit=next(x for t,x in c if t=='caption'); f=[]; celdas=[x for t,x in c if t=='td']; n=len(cab)
+    cab=[x for t,x in c if t=='th']; tit=next((x for t,x in c if t=='caption'),''); f=[]; celdas=[x for t,x in c if t=='td']; n=len(cab)
     for i in range(0,len(celdas),n): f.append(f'{cab[0]}: {celdas[i]}. '+' '.join(f'{cab[j]}: {celdas[i+j]}'+('' if celdas[i+j][-1] in '?!' else '.') for j in range(1,n)))
-    return [f'Tabla. {tit}.']+f
+    return [f'Tabla. {tit}.' if tit else 'Tabla.']+f
 def frases(t,mx=230):
     s=[]
     for x in re.split(r'(?<=[.?!;:]) (?=[A-ZÁÉÍÓÚÑ¿¡a-zé])',t):
