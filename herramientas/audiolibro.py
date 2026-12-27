@@ -11,6 +11,7 @@ def romano(m):
     for a,b in zip(s,s[1:]+' '): n+=-v[a] if b!=' ' and v[b]>v[a] else v[a]
     return str(n)
 def hablar(t):
+    t=re.sub(r'(?<=\d)\u00a0(?=\d{3}(?!\d))','',t).replace('\u00a0%',' por ciento').replace('°C','grados')
     t=re.sub(r'\s+',' ',t).strip()
     t=re.sub(r' \((\d{4})(?: \[(\d{4})\])?\)',lambda m:f', {m[2] or m[1]},',t)       # Harvey (1969) -> Harvey, 1969,
     t=re.sub(r' \([^()]*\b\d{4}\b[^()]*\)','',t)                                      # (Capel, 1981; Santos, 2000) no se lee
