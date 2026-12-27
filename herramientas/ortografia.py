@@ -16,10 +16,9 @@ def cursiva(t):
     return re.sub(r'_([^_]*)_([^_ ][^_]*)_([^_]*)_(?=[\s.,;:)»]|$)', r'_\1\2\3_', t) if '__' in t else t
 
 def cifras(t):
-    # 1.000 -> 1000; 25.000 -> 25 000, con espacio que no se parte. No toca escalas ni horas.
+    # 1.000 -> 1 000 y 25.000 -> 25 000, con espacio que no se parte (en cuatro cifras es opcional). Los años van juntos. No toca escalas ni horas.
     def f(m):
-        n = m[0].replace('.', '')
-        return n if len(n) < 5 else m[0].replace('.', '\u00a0')
+        return m[0].replace('.', '\u00a0')
     t = re.sub(r'(?<![\d.,/])\d{1,3}(?:\.\d{3})+(?![\d/]|\.\d)', f, t)
     return re.sub(r'(?<=\d) (?=%)', '\u00a0', t)
 

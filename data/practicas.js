@@ -14,7 +14,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Fragmento sobre los 6000 «españoles rojos» de Mauthausen.",
+        texto: "Fragmento sobre los 6 000 «españoles rojos» de Mauthausen.",
         lectura: [
           "Preguntad en Mauthausen, junto al Danubio: allí hay un gran campo de concentración. Hay 6.000 españoles rojos, esos revolucionarios españoles que se levantaron contra el fascista, Franco, y lucharon contra España por una España soviética. Ese era su eslogan. Eran dirigidos por generales de la Rusia soviética, oficiales de la Rusia soviética y lucharon con armas de la Rusia soviética. Y cuando España quedó derrotada y Franco venció, se exiliaron a Francia, y cuando ocupamos Francia el año pasado, el señor Pétain nos dio a esos 6.000 españoles rojos y declaró: “No los necesito, no los quiero”. Ofrecimos estos 6.000 españoles al jefe del estado Franco, el caudillo español. Rehusó y declaró que nunca admitiría a esos españoles rojos que lucharon por una España soviética. Entonces ofrecimos los 6.000 españoles rojos a Stalin y a la Rusia soviética, porque son luchadores por una revolución mundial, y el señor Stalin con su Komintern no los aceptó. Ahora están establecidos en Mauthausen estos 6.000 combatientes rojos, trabajadores –trabajadores de fábrica–; allí están para siempre. Al final no podemos iniciar una colonia española. No podemos asentarlos en ninguna parte. ¿Qué se supone que debemos hacer?"
         ],
@@ -998,7 +998,7 @@ const practicas = [
         ancho: 1100,
         alto: 1160,
         alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78 000 000",
-        solucion: "8 cm × 78 000 000 = 624 000 000 cm, es decir, 6240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        solucion: "8 cm × 78 000 000 = 624 000 000 cm, es decir, 6 240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Mapa de los apartados c y d"
       },
@@ -1308,7 +1308,7 @@ const practicas = [
         ancho: 1100,
         alto: 1160,
         alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78 000 000",
-        solucion: "8 cm × 78 000 000 = 6240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        solucion: "8 cm × 78 000 000 = 6 240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Mapa de los apartados c y d"
       },
