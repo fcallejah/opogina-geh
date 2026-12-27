@@ -12,11 +12,12 @@
     return elemento;
   }
 
+  const pintarLibro = portada && crearLibro(portada, numero);
   if (descarga) {
     const caja = crear("div", "topic-progress");
     const enlace = crear("a", "", "Ver mi avance");
     enlace.href = "../empieza.html#temas";
-    caja.append(crearMarcas({ id: `tema-${numero}`, tema: numero, nombre: `tema ${numero}` }), enlace);
+    caja.append(crearMarcas({ id: `tema-${numero}`, tema: numero, nombre: `tema ${numero}`, alCambiar: () => pintarLibro?.(true) }), enlace);
     descarga.after(caja);
   }
 
@@ -25,8 +26,9 @@
   const abrir = crear("button", "cover-open");
   abrir.type = "button";
   abrir.setAttribute("aria-label", `Ampliar la portada del tema ${numero}`);
-  portada.before(abrir);
-  abrir.append(portada, crear("span", "", "Ampliar"));
+  const libro = portada.parentElement;
+  libro.before(abrir);
+  abrir.append(libro, crear("span", "", "Ampliar"));
 
   const visor = crear("dialog", "cover-viewer");
   visor.setAttribute("aria-label", `Portada del tema ${numero}`);

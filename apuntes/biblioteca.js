@@ -15,7 +15,7 @@
     const repasar = marcas.leer().repasar;
     let vistos = 0;
     for (const { tarjeta, numero, texto } of tarjetas) {
-      const enVista = { todos: true, audio: Boolean(voces[numero]), pendientes: avance[numero] !== "hecho", marcados: avance[numero] === "plan" || repasar.includes(`tema-${numero}`) }[vista];
+      const enVista = { todos: true, audio: Boolean(voces[numero]), pendientes: avance[numero] !== "hecho", repasar: repasar.includes(`tema-${numero}`) }[vista];
       const coincide = palabras.every(palabra => /^\d+$/.test(palabra) && palabra <= 72 ? numero === String(Number(palabra)) : texto.includes(palabra));
       tarjeta.hidden = !(enVista && coincide);
       if (!tarjeta.hidden) vistos++;
@@ -34,53 +34,13 @@
     pintar();
   }
 
-  // La cinta significa «para estudiar» o, si el tema ya está estudiado, «para repasar».
-  const cinta = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 3h10v18l-5-5-5 5z"/></svg>';
-  const estado = numero => {
-    const avance = progreso.leer()[numero];
-    const repasar = marcas.tiene("repasar", `tema-${numero}`);
-    return { hecho: avance === "hecho", cinta: repasar || avance === "plan" };
-  };
-
   function ponerMarcas() {
-    for (const { tarjeta, numero } of tarjetas) {
+    for (const libro of tarjetas) {
+      const { tarjeta, numero } = libro;
+      libro.pintar ||= crearLibro(tarjeta.querySelector(".library-cover img"), Number(numero));
+      libro.pintar();
       tarjeta.querySelector(".marks")?.remove();
-      const portada = tarjeta.querySelector(".library-cover");
-      if (!portada.querySelector(".library-ribbon")) {
-        portada.insertAdjacentHTML("beforeend", `<span class="library-ribbon"></span><span class="library-seal">${iconosMarca.hecho}</span>`);
-      }
-      const grupo = document.createElement("div");
-      grupo.className = "marks";
-      grupo.setAttribute("role", "group");
-      grupo.setAttribute("aria-label", `Mis marcas: tema ${numero}`);
-      grupo.innerHTML = `<button type="button" data-marca="cinta">${cinta}<span></span></button><button type="button" data-marca="hecho">${iconosMarca.hecho}<span>Estudiado</span></button><span class="marks-status" role="status"></span>`;
-      const [botonCinta, botonHecho] = grupo.querySelectorAll("button");
-      const reflejar = () => {
-        const ahora = estado(numero);
-        portada.classList.toggle("con-cinta", ahora.cinta);
-        portada.classList.toggle("con-sello", ahora.hecho);
-        botonCinta.lastChild.textContent = ahora.hecho ? "Para repasar" : "Para estudiar";
-        botonCinta.setAttribute("aria-pressed", String(ahora.cinta));
-        botonHecho.setAttribute("aria-pressed", String(ahora.hecho));
-      };
-      const cambiar = accion => {
-        const antes = estado(numero);
-        grupo.lastChild.textContent = accion(antes) ? "" : "Tu navegador no permite guardar las marcas.";
-        const ahora = estado(numero);
-        // Solo se mueve lo que cambia.
-        if (antes.cinta !== ahora.cinta) portada.classList.add("mueve-cinta");
-        if (antes.hecho !== ahora.hecho) portada.classList.add("mueve-sello");
-        reflejar();
-        pintar();
-      };
-      botonCinta.addEventListener("click", () => cambiar(antes => {
-        const id = `tema-${numero}`;
-        if (antes.hecho) return marcas.poner("repasar", id, !antes.cinta);
-        return progreso.poner(numero, antes.cinta ? null : "plan") && (!antes.cinta || marcas.poner("repasar", id, false));
-      }));
-      botonHecho.addEventListener("click", () => cambiar(antes => progreso.poner(numero, antes.hecho ? "plan" : "hecho")));
-      tarjeta.lastElementChild.append(grupo);
-      reflejar();
+      tarjeta.lastElementChild.append(crearMarcas({ id: `tema-${numero}`, tema: numero, nombre: `tema ${numero}`, alCambiar: () => { libro.pintar(true); pintar(); } }));
     }
   }
 

@@ -48,7 +48,7 @@ const marcas = (() => {
 })();
 
 const iconosMarca = {
-  repasar: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 0 1 13-5.100L20 9.500M20 4.500v5h-5M19.5 12a7.5 7.5 0 0 1-13 5.100L4 14.500M4 19.500v-5h5"/></svg>',
+  repasar: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.5 3h11v18.5L12 16l-5.5 5.5z"/></svg>',
   hecho: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.6 4.600L19.5 7"/></svg>'
 };
 
@@ -82,4 +82,25 @@ function crearMarcas({ id, tema, nombre, alCambiar }) {
   }
   grupo.append(aviso);
   return grupo;
+}
+
+
+// Convierte la portada de un tema en un libro: tapas, hojas, cinta («Para repasar») y sello («Estudiado»).
+function crearLibro(portada, tema) {
+  const libro = document.createElement("span");
+  libro.className = "book";
+  libro.dataset.bloque = tema < 20 ? "geografia" : tema < 55 ? "historia" : tema < 66 ? "arte" : "actualidad";
+  portada.before(libro);
+  libro.innerHTML = `<span class="book-board"></span><span class="book-side"></span><span class="book-foot"></span><span class="book-ribbon"><span></span></span><span class="book-gloss"></span><span class="book-seal">${iconosMarca.hecho}</span>`;
+  libro.querySelector(".book-gloss").before(portada);
+  function pintar(animar) {
+    const estado = { "con-cinta": marcas.tiene("repasar", `tema-${tema}`), "con-sello": progreso.leer()[tema] === "hecho" };
+    for (const [clase, si] of Object.entries(estado)) {
+      if (libro.classList.contains(clase) === si) continue;
+      libro.classList.toggle(clase, si);
+      libro.classList.toggle(clase.replace("con", "mueve"), Boolean(animar)); // Solo se mueve lo que cambia.
+    }
+  }
+  pintar();
+  return pintar;
 }
