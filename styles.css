@@ -227,6 +227,7 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .guide-types { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 9px; }
 .guide-types a { display: flex; align-items: center; min-height: 52px; padding: 10px 14px; border: 1px solid var(--edge); background: var(--surface); color: var(--green); font-size: 13.5px; font-weight: 700; line-height: 1.35; text-decoration: none; }
 .guide-types a:hover { border-color: var(--green); }
+.bank-cards.four { grid-template-columns: repeat(4, 1fr); }
 .bank-card:hover { border-color: var(--gold); }
 .bank-card strong { display: block; margin-bottom: 10px; font: 25px Georgia, serif; }
 .bank-card span { color: var(--muted); font-size: 13px; }
@@ -327,3 +328,18 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .notes-grid .notes-card strong { font-size: 17px; }
 .notes-grid .notes-number { font-size: 22px; }
 .draw-link { margin-bottom: 22px; }
+@media (max-width: 820px) { .bank-cards.four { grid-template-columns: 1fr 1fr; gap: 10px; } .four .bank-card { padding: 20px 18px; } .four .bank-card strong { font-size: 21px; } }
+/* Portada: desplegables del final */
+.more-section { border-top: 1px solid var(--line); }
+.more-section h2 { margin: 0 0 18px; font-size: clamp(27px, 3vw, 36px); }
+.more { border: 1px solid var(--line); background: var(--surface); }
+.more + .more { margin-top: 10px; }
+.more > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 18px 20px; color: var(--green); cursor: pointer; list-style: none; }
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after { content: "Mostrar más"; margin-left: auto; font-size: 12.5px; font-weight: 700; text-decoration: underline; }
+.more[open] > summary::after { content: "Mostrar menos"; }
+.more > summary strong { font: 21px/1.3 Georgia, serif; }
+.more > summary span { color: var(--muted); font-size: 13px; }
+.more-body { padding: 4px 20px 22px; }
+.more-body > p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.more-body .principles { max-width: none; margin: 0 0 18px; padding: 14px 0; border: 0; }

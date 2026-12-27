@@ -2,7 +2,7 @@
 
 Web estática y adaptable con materiales de las oposiciones de Geografía e Historia de Secundaria, publicada en <https://fcallejah.github.io/opogina-geh/>. Tiene tres apartados:
 
-- **Apuntes** (`index.html#apuntes`): los temas del temario de 1993.
+- **Apuntes** (`apuntes/`): biblioteca con los 72 temas del temario de 1993, buscador, marcas y aviso de audiolibro.
 - **Almacén de exámenes** (`almacen.html`): los exámenes, por territorio y año.
 - **Simulacro de examen** (`banco.html`): un sorteo de temas, prácticas o las dos cosas, con bombo, dado o saquito, y debajo el banco con las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
 
