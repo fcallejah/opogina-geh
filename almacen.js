@@ -106,14 +106,16 @@ function actualizar() {
   mapa.querySelectorAll("path[data-community]").forEach(path => {
     const region = territorios.find(item => item[0] === path.dataset.community)[1];
     const disponibles = buscar(path.dataset.community, anoSeleccionado).length;
-    const etiqueta = `${region}: ${disponibles ? contar(disponibles) : "pendiente de documentar"} en ${anoSeleccionado}`;
+    const deOtros = !disponibles && buscar(path.dataset.community).length;
+    const etiqueta = `${region}: ${disponibles ? `${contar(disponibles)} en ${anoSeleccionado}` : deOtros ? `${contar(deOtros)} de otros años` : "pendiente de documentar"}`;
     path.classList.toggle("has-records", disponibles > 0);
+    path.classList.toggle("has-others", deOtros > 0);
     path.setAttribute("aria-pressed", String(path.dataset.community === codigo));
     path.setAttribute("aria-label", etiqueta);
     path.querySelector("title").textContent = etiqueta;
   });
   document.querySelectorAll("[data-city]").forEach(button => {
-    button.classList.toggle("has-records", buscar(button.dataset.city, anoSeleccionado).length > 0);
+    button.classList.toggle("has-records", buscar(button.dataset.city).length > 0);
     button.setAttribute("aria-pressed", String(button.dataset.city === codigo));
   });
   anos.querySelectorAll("button").forEach(button => {
@@ -145,11 +147,17 @@ function actualizar() {
   }
 }
 
-selector.addEventListener("change", actualizar);
+// Si el territorio no tiene nada en el año abierto, pasa al más reciente que sí tenga.
+function elegirTerritorio(codigo) {
+  selector.value = codigo;
+  const conDocumentos = buscar(codigo).map(item => item.ano);
+  if (codigo && conDocumentos.length && !conDocumentos.includes(anoSeleccionado)) anoSeleccionado = Math.max(...conDocumentos);
+  actualizar();
+}
+selector.addEventListener("change", () => elegirTerritorio(selector.value));
 document.querySelectorAll("[data-city]").forEach(button => {
   button.addEventListener("click", () => {
-    selector.value = button.dataset.city;
-    actualizar();
+    elegirTerritorio(button.dataset.city);
   });
 });
 
@@ -187,8 +195,7 @@ async function cargarMapa() {
       path.setAttribute("tabindex", "0");
       path.prepend(document.createElementNS("http://www.w3.org/2000/svg", "title"));
       function elegir() {
-        selector.value = region[0];
-        actualizar();
+        elegirTerritorio(region[0]);
       }
       path.addEventListener("click", elegir);
       path.addEventListener("keydown", event => {

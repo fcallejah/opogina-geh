@@ -3,9 +3,9 @@
 .back-link { display: inline-block; margin-bottom: 42px; color: var(--green); font-size: 12px; font-weight: 700; text-decoration: none; }
 .storage-hero h1 { max-width: none; }
 .storage-content { max-width: 1200px; margin: auto; padding: 32px 24px 80px; }
-.territory-section, .years-section { --recorded: #e7f0e5; --map-empty: #cddbd0; --map-recorded: #7ea588; --map-selected: var(--green); padding-top: 65px; }
+.territory-section, .years-section { --recorded: #e7f0e5; --map-empty: #cddbd0; --map-recorded: #5f9470; --map-others: #a9c7b1; --map-selected: var(--green); padding-top: 65px; }
 @media screen {
-  [data-theme="dark"] :is(.territory-section, .years-section) { --recorded: #284639; --map-empty: #425256; --map-recorded: #7fae8e; --map-selected: var(--accent); }
+  [data-theme="dark"] :is(.territory-section, .years-section) { --recorded: #284639; --map-empty: #425256; --map-recorded: #7fae8e; --map-others: #567765; --map-selected: var(--accent); }
 }
 .storage-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 26px; }
 .storage-heading h2, .contribute h2 { margin: 0; font-size: clamp(30px, 3.5vw, 44px); letter-spacing: -.03em; }
@@ -19,6 +19,7 @@
 .map rect { stroke: var(--map-empty); }
 .map text { fill: var(--muted); }
 .map path[data-community] { fill: var(--map-empty); stroke: var(--surface); stroke-width: 1.5; cursor: pointer; transition: fill .15s; }
+.map path[data-community].has-others { fill: var(--map-others); }
 .map path[data-community].has-records { fill: var(--map-recorded); }
 .map path[data-community]:hover, .map path[data-community]:focus-visible { fill: #9db8a2; outline: none; stroke: var(--ink); stroke-width: 3; }
 .map path[data-community][aria-pressed="true"] { fill: var(--map-selected); }
@@ -29,6 +30,7 @@
 .city-buttons button.has-records:not([aria-pressed="true"]) { border-color: #708e78; background: var(--recorded); }
 .map-legend { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 .map-legend span { display: inline-block; width: 11px; height: 11px; margin-right: 5px; background: var(--map-recorded); vertical-align: -1px; }
+.map-legend .legend-others { margin-left: 14px; background: var(--map-others); }
 .map-credit { margin: 8px 0 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
 .territory-picker label { display: block; margin-bottom: 8px; color: var(--secondary); font-size: 12px; font-weight: 700; }
 .territory-picker select { width: 100%; min-height: 48px; padding: 0 10px; border: 1px solid var(--edge); color: var(--ink); background: var(--surface); font: inherit; font-size: 13px; }

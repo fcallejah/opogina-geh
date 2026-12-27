@@ -324,8 +324,10 @@ const examenes = [
   {
     ccaa: "ES-CM", ano: 2025, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/13YWTVbo8qwyFj_WLCJ5mqP71crgI-FmT/view",
+    reconstruccion: "documentos/2025-Castilla-La-Mancha-reconstruccion-geh.pdf",
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/castilla-la-mancha/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
     id: "mc-2025",
@@ -541,26 +543,34 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2021, titulo: "Práctico, opciones A y B",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1xkPchHQSK6JQpYSuWLiBTl5LI-KcTpPF/view",
+    reconstruccion: "documentos/2021-Andalucia-reconstruccion-geh.pdf",
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/historia-andalucia/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
     ccaa: "ES-CM", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1plZp66dNczHDwFWjxRBvSbhOiXkQb2lG/view",
+    reconstruccion: "documentos/2021-Castilla-La-Mancha-reconstruccion-geh.pdf",
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-de-geografia/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
     ccaa: "ES-VC", ano: 2021, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1c7Wo4EE364aAR1tMFykzwRFZGENCdzFx/view",
+    reconstruccion: "documentos/2021-Comunitat-Valenciana-reconstruccion-geh.pdf",
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones-gh/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
     ccaa: "ES-MC", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1iB1aFuyZ0ihrswc8hCOxalzJqC9xuaPd/view",
+    reconstruccion: "documentos/2021-Murcia-reconstruccion-geh.pdf",
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-gh-murcia/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
     ccaa: "ES-GA", ano: 2021, titulo: "Tema y práctico, opciones A y B",
@@ -739,5 +749,37 @@ const examenes = [
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
     nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne dos comunidades."
+  },
+  {
+    ccaa: "ES-AR", ano: 2025, titulo: "Primera prueba, parte A: práctica",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1GJRpADoQkXOHks08QIhTktp5e6ewokR6/view",
+    reconstruccion: "documentos/2025-Aragon-reconstruccion-geh.pdf",
+    fuente: { tipo: "Fotografías del examen · Manuel Vida, preparador", url: "https://oposicionesgeografiahistoria.es/examen-oposiciones-secundaria-geografia-e-historia-aragon-2025/" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con fotografías del examen y las rúbricas oficiales. La fuente incluye comentarios para la solución."
+  },
+  {
+    ccaa: "ES-CB", ano: 2026, titulo: "Documentos del práctico (comentario)",
+    convocatoria: "Proceso selectivo 2026", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/oposiciones-de-geografia-e-historia-de-cantabria-2026/" },
+    nota: "La página enumera los documentos de las opciones A y B, no el enunciado."
+  },
+  {
+    ccaa: "ES-CE", ano: 2025, titulo: "Mapa del tiempo del práctico (comentario)",
+    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/como-comentar-un-mapa-del-tiempo-en-las-oposiciones-de-geografia-e-historia/" },
+    nota: "Vídeo que resuelve uno de los ejercicios de Ceuta 2025; no reproduce el resto del examen."
+  },
+  {
+    ccaa: "ES-CE", ano: 2021, titulo: "Examen de Geografía e Historia",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/examen-oposiciones-geografia-e-historia-ceuta-2021/" },
+    nota: "El enlace al PDF que da esta página ya no funciona. Seguimos buscando una copia."
+  },
+  {
+    ccaa: "ES-ML", ano: 2021, titulo: "Examen de Geografía e Historia",
+    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/examen-oposiciones-geografia-e-historia-melilla-2021" },
+    nota: "El enlace al PDF que da esta página ya no funciona. Seguimos buscando una copia."
   }
 ];
