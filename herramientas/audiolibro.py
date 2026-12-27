@@ -10,7 +10,18 @@ def romano(m):
     v=dict(I=1,V=5,X=10,L=50,C=100); n=0; s=m.group(1)
     for a,b in zip(s,s[1:]+' '): n+=-v[a] if b!=' ' and v[b]>v[a] else v[a]
     return str(n)
+def letras(n,f=False):   # 1393 -> mil trescientos noventa y tres
+    U='cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete veintiocho veintinueve'.split()
+    if n<30: return U[n]
+    if n<100: return 'treinta cuarenta cincuenta sesenta setenta ochenta noventa'.split()[n//10-3]+(f' y {U[n%10]}' if n%10 else '')
+    if n<1000:
+        c='ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos'.split()[n//100-1]
+        return 'cien' if n==100 else (c.replace('entos','entas') if f else c)+(' '+letras(n%100) if n%100 else '')
+    d,b=(1000,'mil') if n<10**6 else (10**6,'millones'); a,r=divmod(n,d)
+    x=('mil' if d==1000 else 'un millón') if a==1 else re.sub('uno$','ún' if a%100==21 else 'un',letras(a,f))+' '+b
+    return x+(' '+letras(r,f) if r else '')
 def hablar(t):
+    t=re.sub(r'\d{1,3}(?:\u00a0\d{3}(?!\d))+(?= (\w+))',lambda m:letras(int(m[0].replace('\u00a0','')),bool(re.search('[aá]s$|^mujeres$',m[1]))),t)
     t=re.sub(r'(?<=\d)\u00a0(?=\d{3}(?!\d))','',t).replace('\u00a0%',' por ciento').replace('°C','grados')
     t=re.sub(r'\s+',' ',t).strip()
     t=re.sub(r' \((\d{4})(?: \[(\d{4})\])?\)',lambda m:f', {m[2] or m[1]},',t)       # Harvey (1969) -> Harvey, 1969,
@@ -21,7 +32,9 @@ def hablar(t):
     for a,b in sorted(NOMBRES.items(),key=lambda x:-len(x[0])): t=re.sub(rf'(?<!\w){re.escape(a)}(?!\w)',b,t)
     t=t.replace('Júmbolt/Ríter','Júmbolt y Ríter').replace('«','').replace('»','')
     t=re.sub(r' ?[—–] ?',', ',t); t=re.sub(r' ?[()]',', ',t)
-    t=re.sub(r',\s*([,.;:?!])',r'\1',t); t=re.sub(r'([;:.])\s*,',r'\1',t); t=re.sub(r'\s+',' ',t).strip(' ,')
+    for a,b in {'#MeToo':'Mi Tu','8M':'ocho eme','Tratado INF':'Tratado i ene efe','1.º de':'primero de','2.º de':'segundo de','3.º de':'tercero de','4.º de':'cuarto de'}.items(): t=t.replace(a,b)
+    t=re.sub(r'\b(\d+),(\d+)\b',r'\1 coma \2',t); t=re.sub(r'\b(1\d{3})[-–](1\d{3})\b',r'De \1 a \2',t)
+    t=re.sub(r',\s*([,.;:?!])',r'\1',t); t=re.sub(r'([;:.])\s*,',r'\1',t); t=re.sub(r'\s+',' ',t).strip(' ,'); t=re.sub(r', (\d{4}), \1\b',r', \1',t)
     return t if t[-1] in '.?!:;' else t+'.'
 FILTRO='asetrate=19381,aresample=48000:resampler=soxr,atempo=1.2383,highpass=f=50,equalizer=f=115:t=q:w=0.9:g=4,equalizer=f=430:t=q:w=1.1:g=-3,equalizer=f=980:t=q:w=1.3:g=-3.5,equalizer=f=2900:t=q:w=0.9:g=4,equalizer=f=6200:t=q:w=0.9:g=4,treble=f=9000:g=2,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160,loudnorm=I=-16.5:TP=-1.5'
 class Lee(HTMLParser):
