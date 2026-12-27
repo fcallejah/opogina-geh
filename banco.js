@@ -95,6 +95,30 @@ function crearLectura(item, entera) {
   return bloque;
 }
 
+// Los textos de autores actuales no se copian: se resumen y se abre el examen original dentro de la ficha.
+function crearOriginal(item, drive) {
+  const boton = crear("button", "original-button", "Leer el texto original");
+  const hueco = crear("div", "original-view");
+  boton.type = "button";
+  boton.setAttribute("aria-expanded", "false");
+  hueco.hidden = true;
+  boton.addEventListener("click", () => {
+    if (!hueco.childElementCount) {
+      const visor = crear("iframe");
+      visor.src = drive.replace(/\/view.*$/, "/preview");
+      visor.title = `Examen original: ${item.nombre}`;
+      visor.allow = "fullscreen";
+      const aviso = crear("p", "", `Está en la página ${item.pagina} del examen. `);
+      aviso.append(crearEnlace("¿No se ve? Ábrelo en Google Drive", drive));
+      hueco.append(aviso, visor);
+    }
+    hueco.hidden = !hueco.hidden;
+    boton.textContent = hueco.hidden ? "Leer el texto original" : "Cerrar el texto original";
+    boton.setAttribute("aria-expanded", String(!hueco.hidden));
+  });
+  return [boton, hueco];
+}
+
 // La página de compartir/ lleva la miniatura que enseñan WhatsApp y las redes.
 function crearCompartir(ficha) {
   const boton = crear("button", "share-button", "Compartir");
@@ -184,6 +208,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
     for (const item of sinImagen) {
       const linea = crear("li");
       linea.append(crear("strong", "", `${item.nombre} · ${item.tipo}. `), item.texto);
+      if (item.pagina && examen.drive) linea.append(...crearOriginal(item, examen.drive));
       relacion.append(linea);
     }
     tarjeta.append(relacion);

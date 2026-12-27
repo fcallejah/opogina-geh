@@ -1538,6 +1538,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Síntesis historiográfica sobre la presencia portuguesa en Mozambique, la guerra colonial y la independencia de 1975. El texto completo está en el PDF.",
+        pagina: 1,
         solucion: "Fuente secundaria reciente; el examen no indica el autor."
       }
     ]
@@ -1596,9 +1597,21 @@ const practicas = [
     ],
     documentos: [
       {
-        tipo: "Texto",
-        texto: "Estudio arqueológico sobre las novedades de la arquitectura doméstica vettona, acompañado de la planta de una vivienda. El texto completo está en el PDF.",
-        solucion: "Francisco Javier González-Tablas Sastre, 2008, según el propio examen. Trata del proceso de formación de los oppida."
+        nombre: "Texto",
+        tipo: "Estudio arqueológico",
+        texto: "La casa «C» organiza el espacio con conocimientos nuevos en el mundo vettón, en la etapa final de sus castros, cuando se transforman en oppida. Las novedades no parecen locales, sino de aire oriental: la tradición de la zona eran muros de adobe y tapial con las estancias bajo un solo techo, como en El Raso. Apoyada en la muralla sur del primer recinto, supera los 250 m²: sería la mayor vivienda vettona conocida. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Francisco Javier González-Tablas Sastre, 2008, según el propio examen. Trata del proceso de formación de los oppida. El examen no nombra el yacimiento."
+      },
+      {
+        nombre: "Planta de la vivienda",
+        tipo: "Plano",
+        imagen: "assets/practicas/md-2023-e-historia-1.jpg",
+        ancho: 1143,
+        alto: 1036,
+        alt: "Planta de una casa con patio, puerta al norte, ocho estancias numeradas y la muralla al sur",
+        solucion: "Planta de la casa «C»: patio de entrada, ocho estancias alrededor de una sala central con hogar y muro sur junto a la muralla. Los puntos sitúan los hallazgos.",
+        credito: "Imagen tomada del examen."
       }
     ]
   },
@@ -3196,6 +3209,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Texto sobre la presión aliada a Franco en 1942 y 1943: los servicios secretos perciben su cambio de postura, la guerrilla ataca las minas de Casaio (Ourense) y Hoare le exige en Meirás que deje de apoyar al Eje. El fragmento completo está en el examen original.",
+        pagina: 2,
         solucion: "Emilio Grandío Seoane, No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la segunda Guerra Mundial."
       }
     ]
@@ -3753,6 +3767,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Texto sobre la rivalidad por la capitalidad de Canarias: no hubo capital única hasta el siglo XIX, el pleito nace con la provincia creada tras la Constitución de 1812 y se aplaza con la división de 1927. El fragmento completo está en el examen original.",
+        pagina: 2,
         solucion: "Marcos Guimerá Peraza, El pleito insular (1989)."
       }
     ]
@@ -3834,6 +3849,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Texto sobre la economía canaria del siglo XIX: caen el vino, la barrilla y la orchilla, crece la cochinilla y los puertos francos de 1852 animan el comercio. El fragmento completo está en el examen original.",
+        pagina: 6,
         solucion: "Informe consular británico, recogido por Francisco Quintana Navarro, Informes consulares británicos sobre Canarias (1856-1914), 1992."
       }
     ]
@@ -3929,6 +3945,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Texto sobre la arquitectura canaria de los siglos XV y XVI: la levantan maestros llegados de fuera, con pocos medios, y se consolida con el Renacimiento. El fragmento completo está en el examen original.",
+        pagina: 4,
         solucion: "Juan S. López García, Historia del Arte en Canarias, 1982."
       }
     ]
@@ -3956,6 +3973,7 @@ const practicas = [
       {
         tipo: "Texto",
         texto: "Texto sobre los grandes incendios forestales de Canarias: dependen de pocos episodios con sequía, tiempo del sur y relieve difícil, aunque los de 2007 no siguieron ese patrón. El fragmento completo está en el examen original.",
+        pagina: 6,
         solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, Tiempo, clima y grandes incendios forestales en las islas Canarias."
       }
     ]

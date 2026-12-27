@@ -464,15 +464,16 @@ const pautas = {
     error: "Confundir color con círculo. Badajoz tiene bastante población, pero muy repartida: la densidad sale baja."
   },
   "md-2023-e-historia": {
-    pista: "Es un texto de arqueólogo con una planta de casa. Fíjate en la forma de los muros y en cuántas habitaciones hay.",
+    pista: "En la planta, busca el patio y la muralla. ¿Es una casa corriente o la de alguien importante?",
     pasos: [
-      "Clasifica: fuente secundaria, artículo científico, acompañada de un plano. El examen cita a González-Tablas, 2008.",
-      "Localiza: pueblos vettones, Segunda Edad del Hierro, entre Ávila, Salamanca y Cáceres.",
-      "Analiza la casa: planta con varias estancias, hogar y almacenes. Dice cómo vivía y trabajaba una familia.",
-      "Relaciona la vivienda con el poblado: castros que crecen y se amurallan hasta ser oppida. Cierra con la llegada de Roma."
+      "Clasifica: fuente secundaria, estudio arqueológico con una planta de excavación. El examen cita a González-Tablas, 2008.",
+      "Localiza: pueblos vettones, final de la Segunda Edad del Hierro, entre Ávila, Salamanca y Cáceres. El examen no nombra el yacimiento.",
+      "Lee la planta: puerta y patio al norte, ocho estancias, sala central con hogar y muralla al sur. Los puntos marcan cerámica, metales y hueso.",
+      "Explica la novedad: más de 250 m² y espacios separados por funciones, frente a la casa tradicional de adobe bajo un techo único, como en El Raso.",
+      "Relaciona con la oppidización: poblados mayores, diferencias sociales y contactos con el sur y el Mediterráneo. Cierra con la llegada de Roma."
     ],
-    terminos: [["Oppidum", "gran poblado fortificado, con funciones de centro."], ["Castro", "poblado en alto y con defensas."], ["Verraco", "escultura de toro o cerdo propia de los vettones."]],
-    error: "Quedarse en describir muros. El plano sirve para hablar de familia, economía y diferencias sociales."
+    terminos: [["Oppidum", "gran poblado fortificado, con funciones de centro."], ["Tapial", "muro de tierra apisonada dentro de un molde."], ["Verraco", "escultura de toro o cerdo propia de los vettones."]],
+    error: "Quedarse en describir muros. El tamaño y el lugar de la casa hablan de poder y de desigualdad."
   },
   "md-2023-e-geografia": {
     pista: "La línea roja marca la media del año. Mira en qué meses la curva va por encima y piensa qué se está fundiendo.",
