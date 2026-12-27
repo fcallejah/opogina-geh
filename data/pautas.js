@@ -119,7 +119,7 @@ const pautas = {
       "Contextualiza: reparto de África tras la Conferencia de Berlín y una España recién salida de la derrota de 1898.",
       "Trascendencia: fija los límites de Río Muni y del Sáhara español. España obtiene mucho menos de lo que reclamaba."
     ],
-    terminos: [["Reciprocidad", "dar al otro el mismo trato que se recibe."], ["Hinterland", "territorio interior que se reclama desde la costa ocupada."], ["Río Muni", "parte continental de la actual Guinea Ecuatorial."]],
+    terminos: [["Reciprocidad", "dar al otro el mismo trato que se recibe."], ["_Hinterland_", "territorio interior que se reclama desde la costa ocupada."], ["Río Muni", "parte continental de la actual Guinea Ecuatorial."]],
     error: "Olvidar a la población africana. El tratado decide sobre su territorio sin nombrarla: ese silencio también se comenta."
   },
   "ga-2026-a-arte": {
@@ -1078,7 +1078,7 @@ const pautas = {
       "Explica y cierra: escudo antiguo y rígido, cuencas rellenas y fractura del Rift. Une con los minerales del zócalo, el petróleo de las cuencas y los acuíferos del Sáhara."
     ],
     terminos: [["Zócalo o escudo", "rocas muy antiguas y rígidas, base del continente."], ["Cuenca sedimentaria", "zona hundida que se rellena de sedimentos."], ["Rift", "gran fractura por la que un continente empieza a separarse."], ["Traps", "coladas de basalto apiladas, como en Etiopía y Lesoto."]],
-    error: "Comentarlo como mapa de suelos, con cambisoles o terra rossa. El suelo depende de la roca, pero también del clima: es otro mapa.",
+    error: "Comentarlo como mapa de suelos, con cambisoles o _terra rossa_. El suelo depende de la roca, pero también del clima: es otro mapa.",
     nota: "La correspondencia de las seis casillas es una deducción nuestra, por confirmar con el libro de Gourou."
   },
   "ga-2025-b-historia": {
@@ -1364,7 +1364,7 @@ const pautas = {
       "Analiza la de Dalí: copia en yeso con cajones y tiradores de piel. Surrealismo y lectura de Freud.",
       "Compara: ideal de belleza frente a deseo oculto; diosa única frente a objeto reproducido. Es homenaje y burla."
     ],
-    terminos: [["Contrapposto", "peso en una pierna y cuerpo que compensa."], ["Objeto surrealista", "cosa corriente alterada para sorprender."], ["Subconsciente", "lo que la mente guarda sin saberlo, los «cajones»."]],
+    terminos: [["_Contrapposto_", "peso en una pierna y cuerpo que compensa."], ["Objeto surrealista", "cosa corriente alterada para sorprender."], ["Subconsciente", "lo que la mente guarda sin saberlo, los «cajones»."]],
     error: "Dar por segura la postura de los brazos perdidos. Hay varias hipótesis."
   },
   "nc-2021-a-arte": {
@@ -1840,7 +1840,7 @@ const pautas = {
       "Contextualiza: ejército de propietarios en crisis, guerras largas, concentración de la tierra y reformas fallidas de los Gracos.",
       "Saca consecuencias: soldado de oficio, botín y tierras a cambio de lealtad al general, y camino a Sila, Pompeyo y César."
     ],
-    terminos: [["Proletario", "ciudadano sin bienes, censado solo por su prole."], ["Homo novus", "el primero de su familia que llega al consulado."], ["Optimates y populares", "dos formas de hacer política en Roma, no dos partidos."]],
+    terminos: [["Proletario", "ciudadano sin bienes, censado solo por su prole."], ["_Homo novus_", "el primero de su familia que llega al consulado."], ["Optimates y populares", "dos formas de hacer política en Roma, no dos partidos."]],
     error: "Hablar de una «reforma de Mario» repentina y completa. Fue un proceso, y varias de sus piezas son anteriores o posteriores."
   },
   "ar-2025-b1": {
@@ -1951,7 +1951,7 @@ const pautas = {
       "Interpreta: Pilato muestra a Cristo tras los azotes. Busca la compasión del fiel, según el espíritu de la Contrarreforma.",
       "Contextualiza: taller sevillano de Pedro Roldán, encargos en Cádiz y cargo de escultora de cámara en Madrid."
     ],
-    terminos: [["Ecce Homo", "«he aquí el hombre», palabras de Pilato."], ["Policromía", "capa de color sobre la talla."], ["Estofado", "técnica que imita telas ricas con oro y color."]],
+    terminos: [["_Ecce Homo_", "«he aquí el hombre», palabras de Pilato."], ["Policromía", "capa de color sobre la talla."], ["Estofado", "técnica que imita telas ricas con oro y color."]],
     error: "Presentarla solo como «hija de». Firmó obras propias y llegó a escultora de cámara."
   },
   "mc-2021-historia": {
@@ -2062,7 +2062,7 @@ const pautas = {
       "Interpreta: posible servidor mudo, que sostenía lámparas o bandejas en un comedor. Sigue modelos griegos.",
       "Contextualiza: villa de la Bética, aceite, élites locales y gusto por lo griego. Hallazgo casual en 1955."
     ],
-    terminos: [["Efebo", "joven, en el mundo griego."], ["Contrapposto", "postura con el peso sobre una sola pierna."], ["Fundición a la cera perdida", "técnica para hacer bronces huecos."]],
+    terminos: [["Efebo", "joven, en el mundo griego."], ["_Contrapposto_", "postura con el peso sobre una sola pierna."], ["Fundición a la cera perdida", "técnica para hacer bronces huecos."]],
     error: "Llamarla estatua griega. El modelo es griego, pero la pieza es romana y tenía un uso doméstico."
   },
   "an-2021-3b": {
