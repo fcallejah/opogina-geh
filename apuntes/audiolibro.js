@@ -1,12 +1,14 @@
 // Audiolibro del tema: reproductor, capítulos y párrafo que se está leyendo.
-// El repositorio opogina-audios tiene voces.json, con las voces publicadas de cada tema, y tema-N-voz.mp3 y .json.
+// El repositorio opogina-audios tiene voces.json, con las voces publicadas de cada tema, y tema-N-voz.mp3 y .json. Las que figuran en «segundo» están en opogina-audios-2.
 (async () => {
   const almacen = "https://fcallejah.github.io/opogina-audios/";
   const numero = Number(location.pathname.match(/tema-(\d+)/)?.[1]);
   const descarga = document.querySelector(".topic-download");
   if (!numero || !descarga) return;
-  const voces = await fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => lista[numero]).catch(() => {});
+  let segundo;
+  const voces = await fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => { segundo = lista.segundo || []; return lista[numero]; }).catch(() => {});
   if (!voces) return;
+  const archivo = cual => `${segundo.includes(`${numero}-${cual}`) ? almacen.replace(/\/$/, "-2/") : almacen}tema-${numero}-${cual}`;
 
   // La voz elegida vale para todos los temas.
   const claveVoz = "opogina-geh:voz";
@@ -60,7 +62,7 @@
 
   // Los datos de cada voz se piden una sola vez.
   const pedidos = {};
-  const pedir = cual => pedidos[cual] ??= fetch(`${almacen}tema-${numero}-${cual}.json`).then(respuesta => {
+  const pedir = cual => pedidos[cual] ??= fetch(`${archivo(cual)}.json`).then(respuesta => {
     if (!respuesta.ok) throw new Error(respuesta.status);
     return respuesta.json();
   }).catch(error => { delete pedidos[cual]; throw error; });
@@ -72,7 +74,7 @@
       if (bloques.length !== datos.bloques.length) bloques = []; // El texto ha cambiado: se escucha, pero sin seguir el párrafo.
       $(".audio-progress").max = Math.floor(datos.duracion);
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
-      audio.src = `${almacen}tema-${numero}-${voz}.mp3`;
+      audio.src = `${archivo(voz)}.mp3`;
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;
       $(".audio-speed").value = String(guardado.velocidad || 1);
