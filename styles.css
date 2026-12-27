@@ -168,7 +168,7 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .hero-copy { position: relative; z-index: 1; }
 .shelf { position: relative; min-width: 0; }
 .shelf p { margin: 0 0 4px; color: #4a3826; font-size: 11.5px; font-weight: 700; letter-spacing: .03em; }
-.shelf-books { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 13px; overflow-x: auto; padding: 14px 26px 5px 20px; scrollbar-width: thin; scrollbar-color: #8a735980 transparent; }
+.shelf-books { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 13px; overflow-x: auto; padding: 10px 26px 5px 18px; scrollbar-width: thin; scrollbar-color: #8a735980 transparent; }
 /* Balda en perspectiva: cara de arriba (::before) y canto (::after). */
 .shelf::before { content: ""; position: absolute; inset: auto 0 13px; height: 17px; clip-path: polygon(13px 0, 100% 0, 100% 100%, 0 100%); background: linear-gradient(#5c391b 0, #8d6036 35%, #c2935f 92%, #dbb180); }
 .shelf::after { content: ""; position: relative; display: block; height: 13px; background: repeating-linear-gradient(91deg, #5a331400 0 23px, #5a33142e 24px 26px, #5a331400 28px 41px, #ffe0b01f 43px 47px), linear-gradient(#c08c57 0 9%, #a06a3a 14%, #875528 78%, #5f391a); box-shadow: 0 13px 13px -5px #4a352085, 0 3px 4px #4a352040; }
@@ -177,16 +177,15 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .shelf:nth-child(2) { --lomo: #d0aa5c; --lomo-oscuro: #94702c; }
 .shelf:nth-child(3) { --lomo: #cc8395; --lomo-oscuro: #914c5e; }
 .shelf:nth-child(4) { --lomo: #6f9fcb; --lomo-oscuro: #3d6993; }
-.shelf-books a { --giro: 19deg; --alto: -18deg; --fondo: 21px; position: relative; flex: none; perspective: 620px; perspective-origin: 30% 20%; transition: transform .2s; }
-.shelf-books span, .shelf-books a::after { transform: rotateX(var(--alto)) rotateY(var(--giro)); transform-origin: 0 100%; transition: transform .25s; }
+.shelf-books a { --giro: 27deg; position: relative; flex: none; perspective: 620px; perspective-origin: 50% 88%; transition: transform .2s; }
+.shelf-books span, .shelf-books a::after { transform: rotateY(var(--giro)); transform-origin: 0 50%; transition: transform .25s; }
 .shelf-books span { position: relative; display: block; width: 72px; aspect-ratio: 240 / 339; transform-style: preserve-3d; }
 /* La portada se dibuja al doble y se reduce: así las letras salen nítidas con el giro. */
-.shelf-books img { position: absolute; top: 0; left: 0; display: block; width: 200%; height: 200%; transform: scale(.5); transform-origin: 0 0; border-radius: 0 4px 4px 0; box-shadow: 12px 6px 18px -2px #3a271566; }
-.shelf-books a::after { content: ""; position: absolute; inset: 0; border-radius: 0 2px 2px 0; background: linear-gradient(90deg, #fff7 0, #fff0 1.5px, #0003 2.8px, #fff5 3.6px, #fff0 4.4px, #0000 60%, #0000001f), linear-gradient(#fff5, #fff0 2px); pointer-events: none; }
-/* Lomo y canto de arriba, con las hojas entre las dos tapas. */
-.shelf-books span::before { content: ""; position: absolute; inset: 0 100% 0 auto; width: var(--fondo); background: linear-gradient(#0000 9%, #fff6 9% 10.5%, #0000 10.5% 88%, #fff6 88% 89.5%, #0000 89.5%), linear-gradient(90deg, var(--lomo-oscuro), var(--lomo) 75%, var(--lomo-oscuro)); transform: rotateY(-90deg); transform-origin: 100% 50%; }
-.shelf-books span::after { content: ""; position: absolute; inset: auto 0 100%; height: var(--fondo); background: linear-gradient(var(--lomo-oscuro) 2px, #0000 2px calc(100% - 2px), var(--lomo) calc(100% - 2px)), linear-gradient(90deg, var(--lomo) 2.5px, #0004 2.5px, #0000 6px calc(100% - 1px), #a8997c calc(100% - 1px)), repeating-linear-gradient(#fffdf6 0 2px, #cfc3aa 2px 3px); transform: rotateX(90deg); transform-origin: 50% 100%; }
-.shelf-books a:is(:hover, :focus-visible) { --giro: 0deg; --alto: 0deg; transform: translateY(-5px); }
+.shelf-books img { position: absolute; top: 0; left: 0; display: block; width: 200%; height: 200%; transform: scale(.5); transform-origin: 0 0; border-radius: 0 4px 4px 0; box-shadow: 14px 6px 18px -2px #3a271566; }
+.shelf-books a::after { content: ""; position: absolute; inset: 0; border-radius: 0 2px 2px 0; background: linear-gradient(90deg, #fff7 0, #fff0 1.5px, #0003 2.8px, #fff5 3.6px, #fff0 4.4px, #0000 60%, #0000001f); pointer-events: none; }
+/* Lomo, también al doble. El margen transparente evita los dientes de sierra en Safari. */
+.shelf-books span::before { content: ""; position: absolute; top: -2px; right: 100%; box-sizing: border-box; width: 34px; height: calc(200% + 8px); padding: 4px 0 4px 4px; background: linear-gradient(#0000 9%, #fff6 9% 10.5%, #0000 10.5% 88%, #fff6 88% 89.5%, #0000 89.5%) content-box, linear-gradient(90deg, var(--lomo-oscuro), var(--lomo) 75%, var(--lomo-oscuro)) content-box; transform: rotateY(-90deg) scale(.5); transform-origin: 100% 0; }
+.shelf-books a:is(:hover, :focus-visible) { --giro: 0deg; transform: translateY(-5px); }
 :root[data-theme="dark"] .bookcase { background-color: #4b3a2c; }
 [data-theme="dark"] .shelf p { color: #f3e9da; }
 [data-theme="dark"] .shelf::before { background: linear-gradient(#2c1c0f, #5a3c22 35%, #8a6239 92%, #a87c4d); }
