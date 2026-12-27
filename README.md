@@ -79,9 +79,9 @@ Las portadas usan un color por bloque: verde (Geografía), crema tostado (Histor
 
 ### Audiolibros
 
-`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio`, con sus voces (de momento, los temas 1 y 72). Cada voz necesita `assets/audio/tema-N-voz.mp3` y `assets/audio/tema-N-voz.json`, con los capítulos y el segundo en que empieza cada bloque.
+`apuntes/audiolibro.js` añade «Escuchar el tema» a los temas de la lista `conAudio`, con sus voces (de momento, el tema 1 con voz de hombre y de mujer, y el 72 con voz de hombre). Cada voz necesita `assets/audio/tema-N-voz.mp3` y `assets/audio/tema-N-voz.json`, con los capítulos y el segundo en que empieza cada bloque.
 
-Las voces son sintéticas, creadas con Qwen3-TTS (licencia Apache 2.0); no imitan a ninguna persona. `herramientas/audiolibro.py` prepara el guion: lee siglos, cifras, siglas y porcentajes como se dicen. La narración se comprueba transcribiéndola y comparándola con el texto. Si cambia un tema con audio, hay que volver a narrarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de bloques.
+Las voces son sintéticas, creadas con Qwen3-TTS (licencia Apache 2.0); no imitan a ninguna persona. La dicción de la voz de mujer se apoya en la voz «Sharvard» de [Piper](https://github.com/rhasspy/piper), adaptada, bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). `herramientas/audiolibro.py` prepara el guion: lee siglos, cifras, siglas y porcentajes como se dicen. La narración se comprueba transcribiéndola y comparándola con el texto. Si cambia un tema con audio, hay que volver a narrarlo; mientras tanto se puede escuchar, pero no se marca el párrafo si cambia el número de bloques.
 
 `linterna.js` anima el titular del inicio: una linterna deja «opaco» en sombra e ilumina «transparente». Dura cinco segundos, se repite al pulsar la linterna y no se mueve si el sistema pide menos animaciones.
 

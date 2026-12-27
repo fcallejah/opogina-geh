@@ -1,7 +1,7 @@
 // Audiolibro del tema: reproductor, capítulos y párrafo que se está leyendo.
 // Los temas con audio están en `conAudio`, con sus voces; cada una tiene assets/audio/tema-N-voz.mp3 y .json.
 (() => {
-  const conAudio = { 1: ["hombre"], 72: ["hombre"] }; // Por ejemplo: { 1: ["hombre", "mujer"] }
+  const conAudio = { 1: ["hombre", "mujer"], 72: ["hombre"] };
   const numero = Number(location.pathname.match(/tema-(\d+)/)?.[1]);
   const descarga = document.querySelector(".topic-download");
   const voces = conAudio[numero];
