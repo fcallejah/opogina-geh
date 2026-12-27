@@ -1,7 +1,8 @@
 // Audiolibro del tema: reproductor, capítulos y párrafo que se está leyendo.
-// Los temas con audio están en `conAudio`, con sus voces; cada una tiene assets/audio/tema-N-voz.mp3 y .json.
+// Los temas con audio están en `conAudio`, con sus voces; cada una tiene tema-N-voz.mp3 y .json en el repositorio opogina-audios.
 (() => {
   const conAudio = { 1: ["hombre", "mujer"], 72: ["hombre"] };
+  const almacen = "https://fcallejah.github.io/opogina-audios/";
   const numero = Number(location.pathname.match(/tema-(\d+)/)?.[1]);
   const descarga = document.querySelector(".topic-download");
   const voces = conAudio[numero];
@@ -59,7 +60,7 @@
 
   // Los datos de cada voz se piden una sola vez.
   const pedidos = {};
-  const pedir = cual => pedidos[cual] ??= fetch(`../assets/audio/tema-${numero}-${cual}.json`).then(respuesta => {
+  const pedir = cual => pedidos[cual] ??= fetch(`${almacen}tema-${numero}-${cual}.json`).then(respuesta => {
     if (!respuesta.ok) throw new Error(respuesta.status);
     return respuesta.json();
   }).catch(error => { delete pedidos[cual]; throw error; });
@@ -71,7 +72,7 @@
       if (bloques.length !== datos.bloques.length) bloques = []; // El texto ha cambiado: se escucha, pero sin seguir el párrafo.
       $(".audio-progress").max = Math.floor(datos.duracion);
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
-      audio.src = `../assets/audio/tema-${numero}-${voz}.mp3`;
+      audio.src = `${almacen}tema-${numero}-${voz}.mp3`;
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;
       $(".audio-speed").value = String(guardado.velocidad || 1);
