@@ -53,19 +53,10 @@ function crearFicha(item, nivel) {
     const driveLink = document.createElement("a");
     driveLink.href = item.drive;
     driveLink.className = "drive-link";
-    driveLink.textContent = "Ver en Google Drive";
+    driveLink.textContent = item.reconstruccion ? "Ver reconstrucción en Google Drive" : "Ver en Google Drive";
     driveLink.target = "_blank";
     driveLink.rel = "noopener noreferrer";
     links.append(driveLink);
-  }
-  if (item.reconstruccion) {
-    const pdfLink = document.createElement("a");
-    pdfLink.href = item.reconstruccion;
-    pdfLink.className = "drive-link";
-    pdfLink.textContent = "Ver reconstrucción en PDF";
-    pdfLink.target = "_blank";
-    pdfLink.rel = "noopener noreferrer";
-    links.append(pdfLink);
   }
   const sourceLink = document.createElement("a");
   sourceLink.href = item.fuente.url;

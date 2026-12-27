@@ -237,8 +237,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   }
 
   const enlaces = crear("div", "practice-links");
-  if (examen.drive) enlaces.append(crearEnlace("Ver en Google Drive", examen.drive, "drive-link"));
-  if (examen.reconstruccion) enlaces.append(crearEnlace("Ver reconstrucción en PDF", examen.reconstruccion, "drive-link"));
+  if (examen.drive) enlaces.append(crearEnlace(examen.reconstruccion ? "Ver reconstrucción en Google Drive" : "Ver en Google Drive", examen.drive, "drive-link"));
   enlaces.append(crearEnlace("Ver fuente original", examen.fuente.url), ...crearCompartir(ficha));
   const guia = crear("a", "", "Cómo se comenta");
   guia.href = `guias/comentario-${{ "Geografía": "geografia", "Historia": "historia", "Historia del Arte": "arte" }[ficha.disciplina]}.html`;

@@ -38,7 +38,7 @@ const examenes = [
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: práctico, opción A",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1oX9GVbFol32s2DcJSpRjVYB9ISewUsrB/view",
-    reconstruccion: "documentos/2026-Galicia-examen-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Enunciado oficial · Xunta de Galicia", url: "https://www.edu.xunta.gal/oposicions/" },
     nota: "La reconstrucción parte de fotografías del examen y no está cotejada con el original, que se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción A prácticos»."
   },
@@ -47,7 +47,7 @@ const examenes = [
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: práctico, opción B",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1oX9GVbFol32s2DcJSpRjVYB9ISewUsrB/view",
-    reconstruccion: "documentos/2026-Galicia-examen-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Enunciado oficial · Xunta de Galicia", url: "https://www.edu.xunta.gal/oposicions/" },
     nota: "La reconstrucción parte de fotografías del examen y no está cotejada con el original, que se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción B prácticos»."
   },
@@ -333,7 +333,7 @@ const examenes = [
     ccaa: "ES-CM", ano: 2025, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/13YWTVbo8qwyFj_WLCJ5mqP71crgI-FmT/view",
-    reconstruccion: "documentos/2025-Castilla-La-Mancha-reconstruccion-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/castilla-la-mancha/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
@@ -553,7 +553,7 @@ const examenes = [
     ccaa: "ES-AN", ano: 2021, titulo: "Práctico, opciones A y B",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1xkPchHQSK6JQpYSuWLiBTl5LI-KcTpPF/view",
-    reconstruccion: "documentos/2021-Andalucia-reconstruccion-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/historia-andalucia/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
@@ -562,7 +562,7 @@ const examenes = [
     ccaa: "ES-CM", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1plZp66dNczHDwFWjxRBvSbhOiXkQb2lG/view",
-    reconstruccion: "documentos/2021-Castilla-La-Mancha-reconstruccion-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-de-geografia/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
@@ -571,7 +571,7 @@ const examenes = [
     ccaa: "ES-VC", ano: 2021, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1c7Wo4EE364aAR1tMFykzwRFZGENCdzFx/view",
-    reconstruccion: "documentos/2021-Comunitat-Valenciana-reconstruccion-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones-gh/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
@@ -580,7 +580,7 @@ const examenes = [
     ccaa: "ES-MC", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1iB1aFuyZ0ihrswc8hCOxalzJqC9xuaPd/view",
-    reconstruccion: "documentos/2021-Murcia-reconstruccion-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-gh-murcia/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
@@ -637,7 +637,8 @@ const examenes = [
   {
     ccaa: "ES-CM", ano: 2018, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
-    reconstruccion: "documentos/2018-Castilla-La-Mancha-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1zoj8ckoU1VRyuYUBK3yoO0WF-VsfH4Cd/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6476390.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
@@ -658,7 +659,8 @@ const examenes = [
   {
     ccaa: "ES-GA", ano: 2017, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2017", tipo: "Tema y práctico",
-    reconstruccion: "documentos/2017-Galicia-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/12HdRRpoqoJ043thng7xMAn_IvFb4vCGS/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6363612.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
@@ -707,63 +709,72 @@ const examenes = [
   {
     ccaa: "ES-VC", ano: 2008, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2008", tipo: "Práctico",
-    reconstruccion: "documentos/2008-Comunitat-Valenciana-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/11TDCftB1dK37aekMnHMmcl3qdazVfNwV/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-3441369.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-MD", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    reconstruccion: "documentos/2006-Madrid-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1plhKsk5OWIHFa3biQeFNr2hDFTK29e01/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-AS", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    reconstruccion: "documentos/2006-Asturias-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1NLA0x9XPYQA7BJ4aaHLT6M3P_IdZ2FeH/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-MC", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    reconstruccion: "documentos/2006-Murcia-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/11mGQFGBYlQbKaouXwVTyacxDSt_yPGBx/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-CL", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    reconstruccion: "documentos/2006-Castilla-y-Leon-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1J8FE83s0lKSjo_W726zdaZ8Ab_ZdxOhc/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-CM", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    reconstruccion: "documentos/2006-Castilla-La-Mancha-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1aF7v6McsE0qTi2WORSmFNLDhm_CU2EuN/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-GA", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    reconstruccion: "documentos/2006-Galicia-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1OgZqFOdY3PIUChfJWBXHHHC86o4RxgZm/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1818056.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-EX", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    reconstruccion: "documentos/2006-Extremadura-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1MI2L6qb9oQ-J15Sq6Xf5_kSFShY5g6_W/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
   {
     ccaa: "ES-AN", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    reconstruccion: "documentos/2006-Andalucia-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1sWmviZS1LmunqsuvaLpojHBFb-D-GtEu/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1803367.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
@@ -776,7 +787,8 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
-    reconstruccion: "documentos/2004-Andalucia-reconstruccion-geh.pdf",
+    drive: "https://drive.google.com/file/d/1w2q9zKzrgZx56hjhpLpEK0-bG0YSfyrf/view",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
   },
@@ -785,7 +797,7 @@ const examenes = [
     ccaa: "ES-AR", ano: 2025, titulo: "Primera prueba, parte A: práctica",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1GJRpADoQkXOHks08QIhTktp5e6ewokR6/view",
-    reconstruccion: "documentos/2025-Aragon-reconstruccion-geh.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Fotografías del examen · Manuel Vida, preparador", url: "https://oposicionesgeografiahistoria.es/examen-oposiciones-secundaria-geografia-e-historia-aragon-2025/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con fotografías del examen y las rúbricas oficiales. La fuente incluye comentarios para la solución."
   },
