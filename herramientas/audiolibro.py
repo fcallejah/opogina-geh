@@ -6,10 +6,17 @@ from html.parser import HTMLParser
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','')
 NOMBRES={ # grafía aproximada para que la voz española pronuncie los nombres extranjeros
 'Harvey':'Járvi','Yi-Fu Tuan':'Yi Fu Tuán','Tuan':'Tuán','Alexander von Humboldt':'Alexánder fon Júmbolt','Humboldt':'Júmbolt','Ritter':'Ríter','Friedrich Ratzel':'Frídrich Rátsel','Ratzel':'Rátsel','Paul Vidal de la Blache':'Pol Vidal de la Blash','Blache':'Blash','Lucien Febvre':'Lusién Fébr','Élisée Reclus':'Elisé Reclú','Kropotkin':'Cropótkin','Richard Hartshorne':'Ríchard Jártsjorn','Hartshorne':'Jártsjorn','Fred K. Schaefer':'Fred Shéfer','Schaefer':'Shéfer','Walter Christaller':'Válter Crístaler','Christaller':'Crístaler','Kevin Lynch':'Kévin Linch','Doreen Massey':'Dorín Mási','Massey':'Mási','Yves Lacoste':'Iv Lacóst','Neil Smith':'Nil Smiz','Goodchild':'Gúdchaild','J. B. Harley':'Jota Be Járli','al-Idrisi':'al Idrísi','Ibn Battuta':'Ibn Batúta','big data':'big déita','Maria Dolors García-Ramon':'María Dolors García Ramón','García-Ramon':'García Ramón','Milton':'Mílton','touroperadores':'turoperadores','SIG':'sig','ESO':'eso'}
+ORDINAL='primero segundo tercero cuarto quinto sexto séptimo octavo noveno décimo'.split()
+REYES='Alejandro|Alfonso|Amadeo|Benedicto|Carlos|Clemente|Enrique|Felipe|Fernando|Francisco|Guillermo|Gregorio|Inocencio|Jacobo|Jaime|Jorge|José|Juan|Julio|León|Leopoldo|Luis|Napoleón|Nicolás|Pablo|Pedro|Pío|Ramiro|Sancho|Urbano|Víctor Manuel|Abderramán'
+REINAS='Isabel|Catalina|Cristina|Juana|María'
 def romano(m):
     v=dict(I=1,V=5,X=10,L=50,C=100); n=0; s=m.group(1)
     for a,b in zip(s,s[1:]+' '): n+=-v[a] if b!=' ' and v[b]>v[a] else v[a]
     return str(n)
+def rey(m):
+    n=int(romano(re.match('(.+)',m[2])))
+    if n>10: return f'{m[1]} {n}'
+    o=ORDINAL[n-1]; return f"{m[1]} {o[:-1]+'a' if re.fullmatch(REINAS,m[1]) else o}"
 def letras(n,f=False):   # 1393 -> mil trescientos noventa y tres
     U='cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete veintiocho veintinueve'.split()
     if n<30: return U[n]
@@ -27,12 +34,16 @@ def hablar(t):
     t=re.sub(r' \((\d{4})(?: \[(\d{4})\])?\)',lambda m:f', {m[2] or m[1]},',t)       # Harvey (1969) -> Harvey, 1969,
     t=re.sub(r' \([^()]*\b\d{4}\b[^()]*\)','',t)                                      # (Capel, 1981; Santos, 2000) no se lee
     t=re.sub(r'\b(\d+)/(\d{4})\b',r'\1 de \2',t)
+    # Reyes y papas: ordinal hasta el diez (Nicolás II, segundo) y cardinal después (Alfonso XIII, trece).
+    t=re.sub(rf'\b({REYES}|{REINAS}) ([IVX]+)\b',rey,t)
+    t=re.sub(r'\bXX Congreso\b','vigésimo Congreso',t); t=re.sub(r'(?<=\bsiglo )([IVX])\b',romano,t)
     t=re.sub(r'\b([IVXLC]{2,})\b',romano,t)
     t=re.sub(r'^(\d)\.(\d)\. ',r'\1 punto \2. ',t)
     for a,b in sorted(NOMBRES.items(),key=lambda x:-len(x[0])): t=re.sub(rf'(?<!\w){re.escape(a)}(?!\w)',b,t)
     t=t.replace('Júmbolt/Ríter','Júmbolt y Ríter').replace('«','').replace('»','')
     t=re.sub(r' ?[—–] ?',', ',t); t=re.sub(r' ?[()]',', ',t)
     for a,b in {'#MeToo':'Mi Tu','8M':'ocho eme','Tratado INF':'Tratado i ene efe','1.º de':'primero de','2.º de':'segundo de','3.º de':'tercero de','4.º de':'cuarto de'}.items(): t=t.replace(a,b)
+    t=re.sub(r'(?<=\bde )(1\d{3})[-–](1\d{3})\b',r'\1 a \2',t); t=re.sub(r'\b(\d{1,2})[-–](\d{1,2}) de (?=[a-z]+bre|enero|febrero|marzo|abril|mayo|ju[nl]io|agosto)',r'del \1 al \2 de ',t); t=t.replace('?.','?').replace('!.','!')
     t=re.sub(r'\b(\d+),(\d+)\b',r'\1 coma \2',t); t=re.sub(r'\b(1\d{3})[-–](1\d{3})\b',r'De \1 a \2',t)
     t=re.sub(r',\s*([,.;:?!])',r'\1',t); t=re.sub(r'([;:.])\s*,',r'\1',t); t=re.sub(r'\s+',' ',t).strip(' ,'); t=re.sub(r', (\d{4}), \1\b',r', \1',t)
     return t if t[-1] in '.?!:;' else t+'.'
