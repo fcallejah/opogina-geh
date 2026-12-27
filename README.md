@@ -4,7 +4,7 @@ Web estática y adaptable con materiales de las oposiciones de Geografía e Hist
 
 - **Apuntes** (`index.html#apuntes`): los temas del temario de 1993.
 - **Almacén de exámenes** (`almacen.html`): los exámenes, por territorio y año.
-- **Simulacro de examen** (`banco.html`): un dado que sortea temas, prácticas o las dos cosas, y debajo el banco con las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
+- **Simulacro de examen** (`banco.html`): un sorteo de temas, prácticas o las dos cosas, con bombo, dado o saquito, y debajo el banco con las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
 
 No hay frecuencias históricas calculadas.
 
@@ -73,7 +73,7 @@ Las portadas usan un color por bloque: verde (Geografía), crema tostado (Histor
 
 ### Marcas y dado
 
-`progreso.js` guarda en el navegador los temas elegidos y estudiados (`opogina-geh:progreso`) y las marcas (`opogina-geh:marcas`): temas y prácticas para repasar, y prácticas estudiadas. `crearMarcas` dibuja los dos botones en los temas y en el banco, que también filtra por ellas. `animaciones.js` y `simulacro.css` dibujan el bombo, el dado y el saquito; cada persona elige la animación. `simulacro.js` sortea de uno a cinco temas, tres prácticas (una por disciplina) o las dos cosas; `banco.html?sorteo=tema`, `ambos` o `practica` tira el dado al entrar.
+`progreso.js` guarda en el navegador los temas elegidos y estudiados (`opogina-geh:progreso`) y las marcas (`opogina-geh:marcas`): temas y prácticas para repasar, y prácticas estudiadas. `crearMarcas` dibuja los dos botones en los temas y en el banco, que también filtra por ellas. `animaciones.js` y `simulacro.css` dibujan el bombo, el dado y el saquito; cada persona elige la animación y una sola tirada sirve para todo. El dado y el saquito son láminas de fotogramas 3D (`herramientas/3d`). `simulacro.js` sortea de uno a cinco temas, tres prácticas (una por disciplina) o las dos cosas; las prácticas salen una debajo de otra, en fichas cortas con «Ver más»; `banco.html?sorteo=tema`, `ambos` o `practica` sortea al entrar.
 
 ### Audiolibros
 

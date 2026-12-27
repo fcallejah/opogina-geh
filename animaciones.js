@@ -11,39 +11,60 @@ const sinMovimiento = () => matchMedia("(prefers-reduced-motion: reduce)").match
 
 const esperar = ms => new Promise(listo => setTimeout(listo, ms));
 
-function ponerDado(hueco) {
-  // Giro que deja cada cara al frente. La inclinación de la vista va aparte y no cambia, así que siempre cae plano.
-  const caras = { 1: [0, 0], 2: [0, -90], 3: [-90, 0], 4: [90, 0], 5: [0, 90], 6: [0, 180] };
-  const puntos = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] };
-  const crear = clase => { const elemento = document.createElement("span"); elemento.className = clase; return elemento; };
-  const cubo = crear("dice-cube");
-  for (const [cara, lugares] of Object.entries(puntos)) {
-    const lado = crear("dice-face");
-    lado.dataset.cara = cara;
-    for (let i = 1; i <= 9; i++) {
-      const punto = document.createElement("i");
-      if (lugares.includes(i)) punto.className = "on";
-      lado.append(punto);
-    }
-    cubo.append(lado);
+// Dado y saquito son imágenes hechas en 3D (herramientas/3d): una lámina con todos los fotogramas, que se pinta en un lienzo.
+function ponerPelicula(hueco, { ancho, alto, columnas, reposo }) {
+  const lienzo = document.createElement("canvas");
+  Object.assign(lienzo, { width: ancho, height: alto });
+  hueco.append(lienzo);
+  const pincel = lienzo.getContext("2d");
+  const laminas = {};
+  const cargar = direccion => laminas[direccion] ??= new Promise(listo => {
+    const imagen = new Image();
+    imagen.onload = () => listo(imagen);
+    imagen.onerror = () => { delete laminas[direccion]; listo(null); }; // Sin imagen, el sorteo sigue igual.
+    imagen.src = direccion;
+  });
+  const pintar = (imagen, n = 0) => {
+    pincel.clearRect(0, 0, ancho, alto);
+    pincel.drawImage(imagen, n % columnas * ancho, Math.floor(n / columnas) * alto, ancho, alto, 0, 0, ancho, alto);
+  };
+  let usado = false;
+  cargar(reposo).then(imagen => { if (imagen && !usado) pintar(imagen); });
+  // tramos: [lámina, primer fotograma, último]. La última posición se queda a la vista.
+  async function pasar(tramos, porSegundo) {
+    const lista = await Promise.all(tramos.map(async ([direccion, desde, hasta]) => [await Promise.race([cargar(direccion), esperar(6000)]), desde, hasta]));
+    if (lista.some(([imagen]) => !imagen)) return false;
+    usado = true;
+    const cuadros = lista.flatMap(([imagen, desde, hasta]) => Array.from({ length: hasta - desde + 1 }, (_, i) => [imagen, desde + i]));
+    if (sinMovimiento()) { pintar(...cuadros.at(-1)); return true; }
+    await new Promise(listo => {
+      let inicio, puesto = -1;
+      requestAnimationFrame(function cuadro(ahora) {
+        inicio ??= ahora;
+        const n = Math.min(cuadros.length - 1, Math.floor((ahora - inicio) / 1000 * porSegundo));
+        if (n !== puesto) pintar(...cuadros[puesto = n]);
+        if (n < cuadros.length - 1) requestAnimationFrame(cuadro);
+        else listo();
+      });
+    });
+    return true;
   }
-  const salto = crear("dice-jump");
-  const vista = crear("dice-view");
-  vista.append(cubo);
-  salto.append(vista);
-  hueco.append(salto);
+  return { cargar, pasar };
+}
 
-  let vueltas = 0;
+function ponerDado(hueco) {
+  const lamina = cara => `assets/sorteo/dado-${cara}.webp`;
+  const { cargar, pasar } = ponerPelicula(hueco, { ancho: 440, alto: 440, columnas: 6, reposo: "assets/sorteo/dado.webp" });
+  // Prepara la tirada siguiente para que ruede en cuanto se pulse.
+  const caras = [1, 2]; // Láminas que hay en assets/sorteo.
+  const otraCara = () => caras[azar(caras.length)];
+  let cara = otraCara();
+  cargar(lamina(cara));
   return async () => {
-    if (sinMovimiento()) return;
-    const [x, y] = caras[azar(6) + 1];
-    vueltas += 2;
-    cubo.style.transform = `rotateX(${vueltas * 360 + x}deg) rotateY(${(vueltas + 1) * 360 + y}deg)`;
-    salto.classList.remove("is-rolling");
-    void salto.offsetWidth;
-    salto.classList.add("is-rolling");
-    await esperar(1650);
-    salto.classList.remove("is-rolling");
+    await pasar([[lamina(cara), 0, 25]], 18);
+    if (!sinMovimiento()) await esperar(250);
+    cara = otraCara();
+    cargar(lamina(cara));
   };
 }
 
@@ -141,49 +162,31 @@ function ponerBombo(hueco) {
         if (t < 4) requestAnimationFrame(cuadro);
       });
     });
-    salida.innerHTML = `<g class="drum-ball">${bola(numero)}</g>`;
+    salida.innerHTML = `<g class="drum-ball">${numero ? bola(numero) : bola(1).replace(">1<", ">P<")}</g>`; // P: solo prácticas.
     salida.setAttribute("transform", `translate(${CX} 0)`);
     salida.setAttribute("visibility", "visible");
     await esperar(650);
   };
 }
 
-// Saquito de tela: una mano entra, rebusca y saca un papel doblado.
+// Saquito: la mano entra, rebusca y saca un papel, donde aparece el número del primer tema.
 function ponerSaco(hueco) {
-  hueco.innerHTML = `<svg class="bag" viewBox="0 0 176 172">
-    <defs>
-      <linearGradient id="tela" x2="1"><stop offset="0" stop-color="#8c6236"/><stop offset=".3" stop-color="#cda06a"/><stop offset=".55" stop-color="#ddb581"/><stop offset="1" stop-color="#835a30"/></linearGradient>
-      <linearGradient id="piel" x2="1"><stop offset="0" stop-color="#c98f68"/><stop offset=".45" stop-color="#e9b68e"/><stop offset="1" stop-color="#bd8059"/></linearGradient>
-      <linearGradient id="manga" x2="1"><stop offset="0" stop-color="#23466b"/><stop offset=".45" stop-color="#4c7eb0"/><stop offset="1" stop-color="#1c3a5a"/></linearGradient>
-      <pattern id="trama" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h5M0 0v5" stroke="#4d300f" stroke-opacity=".22" stroke-width="1"/></pattern>
-    </defs>
-    <ellipse cx="88" cy="163" rx="66" ry="7" fill="#0007"/>
-    <g class="bag-body">
-      <ellipse cx="88" cy="74" rx="43" ry="12" fill="#2f1c0b"/>
-      <path d="M45 74c0-9 9-16 14-13s8-5 14-3 9-5 15-3 10-1 15 2 9-1 14 3 14 4 14 14c-9-9-26-12-43-12s-34 3-43 12Z" fill="#a97c48"/>
-    </g>
-    <g class="bag-hand"><g transform="translate(88 0)">
-      <path d="M-17-190h34v116h-34Z" fill="url(#manga)"/><rect x="-20" y="-84" width="40" height="13" rx="4" fill="#f4f1e8"/>
-      <path d="M-13-72h26l4 26h-34Z" fill="url(#piel)"/>
-      <path d="M15-50c9 3 13 11 11 20l-4 14c-1 5-9 4-9-1l1-13Z" fill="url(#piel)" stroke="#a56b45" stroke-width=".8"/>
-      <g class="bag-paper"><path d="M-21-13h42l3 40h-48Z" fill="#fffaf0"/><path d="M-22.5 7h45l1.5 20h-48Z" fill="#e9dfc9"/><path d="M-22.5 7h45" stroke="#c9b998"/><text y="23" text-anchor="middle" font-size="14" font-weight="700" fill="#a33b22">?</text></g>
-      <path d="M-20-50q20-7 38 0l1 24q-20 9-39 0Z" fill="url(#piel)"/>
-      <g fill="url(#piel)" stroke="#a56b45" stroke-width=".8"><rect x="-20" y="-32" width="10" height="26" rx="5"/><rect x="-10" y="-32" width="10" height="31" rx="5"/><rect x="0" y="-32" width="10" height="29" rx="5"/><rect x="10" y="-32" width="9" height="23" rx="4.5"/></g>
-      <g fill="#f7d9c3"><rect x="-17.5" y="-12" width="5" height="4.5" rx="2"/><rect x="-7.5" y="-7" width="5" height="4.5" rx="2"/><rect x="2.5" y="-9" width="5" height="4.5" rx="2"/><rect x="12.3" y="-14.5" width="4.5" height="4" rx="2"/></g>
-    </g></g>
-    <g class="bag-body">
-      <path id="saco-frente" d="M45 74c10 10 27 13 43 13s33-3 43-13c0 9-4 14-5 20 16 20 28 45 18 61-9 13-103 13-112 0-10-16 2-41 18-61-1-6-5-11-5-20Z" fill="url(#tela)"/>
-      <path d="M45 74c10 10 27 13 43 13s33-3 43-13c0 9-4 14-5 20 16 20 28 45 18 61-9 13-103 13-112 0-10-16 2-41 18-61-1-6-5-11-5-20Z" fill="url(#trama)"/>
-      <path d="M62 104c-5 18-9 32-8 50M88 106c1 18 0 32 0 52M114 104c5 18 9 32 8 50" fill="none" stroke="#6b451d" stroke-opacity=".4" stroke-width="2.5" stroke-linecap="round"/>
-      <path d="M49 94q39 15 78 0" fill="none" stroke="#f1e2bf" stroke-width="4.5" stroke-linecap="round"/><path d="M112 98c10 3 13 12 9 22M112 98c3 8 0 17-6 22" fill="none" stroke="#f1e2bf" stroke-width="3" stroke-linecap="round"/><circle cx="112" cy="99" r="4.5" fill="#f1e2bf"/>
-    </g>
-  </svg>`;
-  const svg = hueco.firstElementChild;
-  return async () => {
-    if (sinMovimiento()) return;
-    svg.classList.remove("is-picking");
-    void svg.getBoundingClientRect();
-    svg.classList.add("is-picking");
-    await esperar(2500);
+  const [una, otra] = ["assets/sorteo/saco-1.webp", "assets/sorteo/saco-2.webp"];
+  const { cargar, pasar } = ponerPelicula(hueco, { ancho: 480, alto: 540, columnas: 6, reposo: "assets/sorteo/saco.webp" });
+  const papel = document.createElement("span");
+  papel.className = "bag-number";
+  hueco.append(papel);
+  cargar(una);
+  cargar(otra);
+  let conPapel = false;
+  return async numero => {
+    papel.textContent = "";
+    // Si la mano sigue ahí con el papel anterior, primero se lo lleva.
+    const vuelta = conPapel && !sinMovimiento() ? [[otra, 21, 26]] : [];
+    conPapel = await pasar([...vuelta, [una, 1, 29], [otra, 0, 20]], 20);
+    if (!conPapel) return;
+    papel.textContent = numero || "3";
+    papel.classList.toggle("is-many", !numero);
+    if (!sinMovimiento()) await esperar(450);
   };
 }
