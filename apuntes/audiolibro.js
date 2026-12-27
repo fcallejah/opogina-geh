@@ -9,10 +9,9 @@
 
   // La voz elegida vale para todos los temas.
   const claveVoz = "opogina-geh:voz";
-  let voz;
-  try { voz = localStorage.getItem(claveVoz); } catch (error) { /* Sin almacenamiento, se usa la primera. */ }
+  let voz, preguntar = false;
+  try { voz = localStorage.getItem(claveVoz); preguntar = !voz && voces.length > 1; } catch (error) { /* Sin almacenamiento, se usa la primera. */ }
   if (!voces.includes(voz)) voz = voces[0];
-  const base = () => `../assets/audio/tema-${numero}-${voz}`;
   const clave = `opogina-geh:audio:${numero}`;
   const leer = () => { try { return JSON.parse(localStorage.getItem(clave)) || {}; } catch (error) { return {}; } };
   const guardar = datos => { try { localStorage.setItem(clave, JSON.stringify({ ...leer(), ...datos })); } catch (error) { /* Sin almacenamiento, el audio funciona igual. */ } };
@@ -58,17 +57,21 @@
       && !(fuentes && (fuentes.contains(elemento) || fuentes.compareDocumentPosition(elemento) & Node.DOCUMENT_POSITION_FOLLOWING)));
   }
 
+  // Los datos de cada voz se piden una sola vez.
+  const pedidos = {};
+  const pedir = cual => pedidos[cual] ??= fetch(`../assets/audio/tema-${numero}-${cual}.json`).then(respuesta => {
+    if (!respuesta.ok) throw new Error(respuesta.status);
+    return respuesta.json();
+  }).catch(error => { delete pedidos[cual]; throw error; });
+
   function preparar() {
-    cargando ??= fetch(`${base()}.json`).then(respuesta => {
-      if (!respuesta.ok) throw new Error(respuesta.status);
-      return respuesta.json();
-    }).then(json => {
+    cargando ??= pedir(voz).then(json => {
       datos = json;
       bloques = buscarBloques();
       if (bloques.length !== datos.bloques.length) bloques = []; // El texto ha cambiado: se escucha, pero sin seguir el párrafo.
       $(".audio-progress").max = Math.floor(datos.duracion);
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
-      audio.src = `${base()}.mp3`;
+      audio.src = `../assets/audio/tema-${numero}-${voz}.mp3`;
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;
       $(".audio-speed").value = String(guardado.velocidad || 1);
@@ -178,6 +181,37 @@
   $(".audio-chapter").addEventListener("change", evento => ir(Number(evento.target.value)));
   $(".audio-speed").addEventListener("change", evento => { audio.defaultPlaybackRate = audio.playbackRate = Number(evento.target.value); guardar({ velocidad: Number(evento.target.value) }); });
   $(".audio-voice").addEventListener("change", evento => cambiarVoz(evento.target.value));
+
+  // La primera vez se pregunta la voz. Elegir o cerrar queda guardado y no se vuelve a preguntar.
+  if (preguntar) {
+    const ventana = document.createElement("dialog");
+    ventana.className = "voice-dialog";
+    ventana.setAttribute("aria-labelledby", "voice-title");
+    ventana.innerHTML = `
+      <h2 id="voice-title" tabindex="-1" autofocus>¿Quieres escuchar este tema?</h2>
+      <p>Elige una voz y empezará a sonar. Podrás cambiarla cuando quieras en la barra del audio.</p>
+      <div class="voice-options"><button type="button" value="hombre">${play}<span>Voz de hombre</span></button><button type="button" value="mujer">${play}<span>Voz de mujer</span></button></div>
+      <button type="button" class="voice-close">Cerrar ventana</button>`;
+    document.body.append(ventana);
+    ventana.addEventListener("click", async evento => {
+      const boton = evento.target.closest("button");
+      if (!boton && evento.target !== ventana) return;
+      const elegida = boton?.value;
+      ventana.close();
+      if (!elegida) return;
+      $(".audio-voice").value = elegida;
+      try { await preparar(); } catch (error) { /* Lo avisa abrir(). */ }
+      await cambiarVoz(elegida);
+      abrir();
+    });
+    ventana.addEventListener("close", () => {
+      try { if (!localStorage.getItem(claveVoz)) localStorage.setItem(claveVoz, "cerrada"); } catch (error) { /* Se preguntará otra vez. */ }
+      ventana.remove();
+    });
+    for (const cual of voces) pedir(cual).catch(() => {}); // Así el audio arranca con el mismo toque, también en iPad.
+    ventana.showModal();
+  }
+
   // Si la persona se desplaza por su cuenta, la página deja de seguir la lectura.
   for (const tipo of ["wheel", "touchmove"]) addEventListener(tipo, evento => { if (!barra.contains(evento.target)) seguir = false; }, { passive: true });
   let guardado = 0;
