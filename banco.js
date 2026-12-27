@@ -162,6 +162,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
 
   const etiquetas = crear("ul", "practice-tags");
   etiquetas.append(...[ficha.disciplina, `${ficha.lugar} · ${examen.ano}`, ficha.parte, examen.convocatoria].map(texto => crear("li", "", texto)));
+  if (examen.reconstruccion) etiquetas.append(crear("li", "is-rebuilt", "Reconstrucción")); // Se ve también con la ficha cerrada.
   tarjeta.append(etiquetas);
   if (!individual) {
     const enlace = crear("a", "", ficha.titulo);

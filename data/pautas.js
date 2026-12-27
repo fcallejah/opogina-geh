@@ -1819,5 +1819,260 @@ const pautas = {
     ],
     terminos: [["Iconostasis", "separación entre el altar y los fieles."], ["Arco de herradura", "el que supera el medio punto."], ["Repoblación", "ocupación y organización de tierras por los reinos cristianos."]],
     error: "Deducir solo por el arco de herradura que es islámica. Ese arco ya se usaba en época visigoda."
+  },
+  "ar-2025-a1": {
+    pista: "El texto manda: «transformad», «suprimid», «romped». ¿Qué escuela critica y qué escuela propone?",
+    pasos: [
+      "Clasifica: discurso de apertura de curso, fuente primaria, de tono persuasivo. Francisco Giner de los Ríos, Institución Libre de Enseñanza, 1880-1881.",
+      "Ordena las ideas: la actividad es natural, hay que quitar barreras en el aula, trabajar en grupos pequeños e investigar. El maestro guía.",
+      "Contextualiza: Restauración, circular de Orovio de 1875, expulsión de profesores y fundación de la Institución en 1876. Base krausista.",
+      "Traza su huella: Museo Pedagógico, Junta para Ampliación de Estudios, Residencia de Estudiantes y reformas de la Segunda República."
+    ],
+    terminos: [["Krausismo", "corriente filosófica que defendía razón, tolerancia y educación integral."], ["Libertad de cátedra", "derecho del profesor a enseñar sin censura."], ["Coeducación", "enseñanza de chicos y chicas juntos."]],
+    error: "Comentarlo solo como un texto de pedagogía. Es también una respuesta política al control de la enseñanza."
+  },
+  "ar-2025-a2": {
+    pista: "Alguien alista soldados pobres y el autor sospecha de sus motivos. ¿Quién gana con ese cambio?",
+    pasos: [
+      "Clasifica: texto historiográfico antiguo. Salustio, La guerra de Jugurta, capítulo 86, escrito unos sesenta años después.",
+      "Explica: Cayo Mario, cónsul en 107 a. C., admite voluntarios sin propiedades. El autor da dos razones: falta de gente y ambición.",
+      "Contextualiza: ejército de propietarios en crisis, guerras largas, concentración de la tierra y reformas fallidas de los Gracos.",
+      "Saca consecuencias: soldado de oficio, botín y tierras a cambio de lealtad al general, y camino a Sila, Pompeyo y César."
+    ],
+    terminos: [["Proletario", "ciudadano sin bienes, censado solo por su prole."], ["Homo novus", "el primero de su familia que llega al consulado."], ["Optimates y populares", "dos formas de hacer política en Roma, no dos partidos."]],
+    error: "Hablar de una «reforma de Mario» repentina y completa. Fue un proceso, y varias de sus piezas son anteriores o posteriores."
+  },
+  "ar-2025-b1": {
+    pista: "Aquí la leyenda sí está. Agrupa sus colores por edad: paleozoico, mesozoico, terciario y cuaternario.",
+    pasos: [
+      "Clasifica: mapa geomorfológico temático de la provincia de Teruel, con escala gráfica. Mezcla formas, rocas y edades.",
+      "Localiza las unidades: sierras del Sistema Ibérico al oeste y sur, fosa de Calatayud-Teruel por el Jiloca y el Alfambra, Maestrazgo y tierras bajas hacia el Ebro.",
+      "Explica el origen: zócalo paleozoico, calizas mesozoicas plegadas en la orogenia alpina, superficies de erosión y fosas abiertas después.",
+      "Relaciona: karst en Albarracín y Gúdar, glacis y terrazas en los valles, laguna de Gallocanta cerca, y un poblamiento muy disperso y escaso."
+    ],
+    terminos: [["Glacis", "rampa suave al pie de una montaña."], ["Hogback", "cresta de estratos muy inclinados."], ["Fosa tectónica", "bloque hundido entre fallas."]],
+    error: "Leer los colores uno a uno, como una lista. Agrúpalos en tres o cuatro unidades y explica por qué están ahí."
+  },
+  "ar-2025-b2": {
+    pista: "Las dos fotos muestran agua que ha trabajado la roca, pero de forma distinta. En una la rompe y en otra la disuelve.",
+    pasos: [
+      "Imagen 1: paredes rojizas y verticales de las Rocas del Masmut. Son conglomerados: gravas cementadas de antiguos ríos.",
+      "Imagen 2: hoyos circulares en un altiplano cultivado. Son dolinas de Pozondón, en la sierra de Albarracín.",
+      "Explica: la 1, por grietas verticales, desplome y erosión del río; la 2, por disolución de la caliza o hundimiento de una cavidad.",
+      "Añade vegetación y usos: pinar y carrasca en la primera; secano adaptado a los bordes en la segunda. Valora su interés geológico."
+    ],
+    terminos: [["Conglomerado", "roca sedimentaria de cantos redondeados unidos por cemento."], ["Dolina", "depresión cerrada de origen kárstico."], ["Diaclasa", "grieta sin desplazamiento."]],
+    error: "Llamar caliza a las rocas rojizas de la primera foto. Los cantos sí pueden ser calizos, pero la roca es un conglomerado."
+  },
+  "ar-2025-c1": {
+    pista: "Entorna los ojos: ¿ves un paisaje o manchas ordenadas? Las dos respuestas valen.",
+    pasos: [
+      "Identifica: Paul Cézanne, La montaña Sainte-Victoire, una de las últimas versiones, hacia 1902-1906.",
+      "Analiza: pinceladas en planos, azules y ocres que crean el espacio sin perspectiva clásica, y montaña y cielo de la misma materia.",
+      "Interpreta: no busca el instante, sino la estructura. Repitió el motivo muchas veces, desde puntos cercanos a Aix.",
+      "Relaciona: viene del impresionismo y abre camino al cubismo de Picasso y Braque, y a la abstracción."
+    ],
+    terminos: [["Postimpresionismo", "nombre que reúne vías distintas tras el impresionismo."], ["Modulación", "uso del color, y no de la sombra, para dar volumen."], ["Serie", "conjunto de obras sobre un mismo motivo."]],
+    error: "Quedarse en «pinta la naturaleza con cilindros, esferas y conos». Cita la idea, pero demuéstrala en el cuadro."
+  },
+  "ar-2025-c2": {
+    pista: "Es una planta sin fachada. Busca el círculo central y el lado que termina en punta: ¿qué puede sostener cada uno?",
+    pasos: [
+      "Clasifica: planta de una torre. Identifica el Turning Torso, Malmö (Suecia), de Santiago Calatrava, inaugurado en 2005.",
+      "Lee la planta: núcleo circular con ascensores y escaleras, viviendas alrededor y vértice unido a una estructura exterior de acero.",
+      "Relaciona con el alzado: nueve bloques que giran hasta 90 grados. Nace de una escultura suya inspirada en el torso humano.",
+      "Contextualiza: antiguo barrio portuario convertido en zona residencial. Debate icono, coste y arquitectura de autor."
+    ],
+    terminos: [["Núcleo", "eje resistente que reúne ascensores, escaleras e instalaciones."], ["Alzado", "dibujo vertical de un edificio."], ["Edificio icónico", "obra pensada para dar imagen a una ciudad."]],
+    error: "Describir solo la torre famosa. El documento es una planta: explica primero lo que se ve en ella."
+  },
+  "cm-2025-historia": {
+    pista: "Quien habla dice «nosotros» y se compara con los vecinos. ¿A qué ciudad quiere diferenciar de la suya?",
+    pasos: [
+      "Clasifica: discurso fúnebre de Pericles, recreado por Tucídides en el libro II. Atenas, invierno de 431-430 a. C.",
+      "Explica las ideas: gobierno de la mayoría, igualdad ante la ley y mérito por encima del origen o la riqueza.",
+      "Contextualiza: reformas de Solón, Clístenes y Efialtes, pago por los cargos, guerra del Peloponeso y peste del 430.",
+      "Valora: es un ideal con fines políticos. Contrástalo con la exclusión de mujeres, metecos y esclavos."
+    ],
+    terminos: [["Demos", "conjunto de los ciudadanos."], ["Isonomía", "igualdad ante la ley."], ["Misthos", "pago por ejercer cargos o acudir a tribunales."]],
+    error: "Igualar aquella democracia con la actual. Era directa, y solo para los ciudadanos varones.",
+    nota: "El fragmento es equivalente: se sabe que cayó este discurso, pero no qué pasaje."
+  },
+  "cm-2025-geografia": {
+    pista: "Hay un mapa y tres dibujos a la derecha. El examen te pide unirlos: ¿a cuál se parece más Madrid?",
+    pasos: [
+      "Clasifica: mapa temático de alquileres por edificios, 1905, con tres medias por ensanche y tres modelos teóricos de ciudad.",
+      "Lee los datos: Ensanche Este, 84,40 pesetas al mes; Norte, 37,00; Sur, 16,26. El este cuesta cinco veces más que el sur.",
+      "Explica: Plan Castro de 1860, eje burgués Recoletos-Castellana y barrio de Salamanca; industria, ferrocarril y obreros al sur.",
+      "Compara con los modelos: el sectorial, de Hoyt, es el que mejor encaja; añade el concéntrico, de Burgess, y el de núcleos, de Harris y Ullman."
+    ],
+    terminos: [["Ensanche", "ampliación planificada fuera de la ciudad antigua."], ["Segregación residencial", "separación de grupos sociales en el espacio."], ["Renta del suelo", "valor que tiene una parcela según su localización."]],
+    error: "Aplicar los modelos como leyes. Se pensaron para ciudades de Estados Unidos y después de 1905."
+  },
+  "cm-2025-arte": {
+    pista: "Un médico mira el reloj y una monja ofrece una taza. ¿Quién ayuda más a la enferma, según el cuadro?",
+    pasos: [
+      "Identifica: Pablo Picasso, Ciencia y caridad, 1897. Lo pintó con 15 años. Museu Picasso, Barcelona.",
+      "Analiza: composición en diagonal hacia la cama, luz desde un lado, tonos pardos y dibujo académico.",
+      "Interpreta: la ciencia, a la izquierda; la caridad, a la derecha. Es realismo social, un tema de éxito en los concursos.",
+      "Relaciona: formación con su padre, que posó como médico, mención en la Exposición Nacional de 1897 y ruptura posterior con la academia."
+    ],
+    terminos: [["Realismo social", "pintura de fin de siglo sobre pobreza, trabajo o enfermedad."], ["Exposición Nacional", "concurso oficial que consagraba a los artistas."], ["Academicismo", "arte ajustado a las normas de las academias."]],
+    error: "Buscar rasgos cubistas. Aquí importa que domina la tradición antes de abandonarla."
+  },
+  "cm-2021-historia": {
+    pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
+    pasos: [
+      "Clasifica: relato de una crónica castellana del siglo XV. El examen no indica cuál. El hecho es la Farsa de Ávila, 5 de junio de 1465.",
+      "Explica el rito: cada noble retira una insignia, corona, cetro y espada. Cada objeto es un poder del rey.",
+      "Contextualiza: Enrique IV contra una liga de nobles, con Juan Pacheco y Alfonso Carrillo. Proclaman a su hermano Alfonso.",
+      "Saca consecuencias: batalla de Olmedo de 1467, muerte de Alfonso en 1468, pacto de Guisando y guerra de sucesión de Isabel."
+    ],
+    terminos: [["Cadahalso", "tablado alto levantado para un acto público."], ["Valido", "hombre de confianza en quien el rey deja el gobierno."], ["Pacto de Guisando", "acuerdo de 1468 que reconoció a Isabel como heredera."]],
+    error: "Tomar la crónica como neutral. El insulto y los «agravios» forman parte de la campaña contra el rey."
+  },
+  "cm-2021-geografia": {
+    pista: "Mira cuándo hace más calor. ¿En qué hemisferio está esta ciudad?",
+    pasos: [
+      "Lee: máximo térmico en enero y febrero, mínimo en julio, y lluvias concentradas de mayo a agosto. Hemisferio sur.",
+      "Clasifica: clima mediterráneo de verano seco, Csb. Corresponde a Ciudad del Cabo.",
+      "Explica: en verano manda el anticiclón subtropical; en invierno llegan las borrascas del oeste. La corriente fría de Benguela suaviza.",
+      "Compara con España: misma lógica, meses cambiados. Cita las otras zonas: California, Chile central y sur de Australia."
+    ],
+    terminos: [["Csb", "clima templado de verano seco y suave, según Köppen."], ["Fynbos", "matorral mediterráneo de Sudáfrica."], ["Corriente de Benguela", "corriente marina fría de la costa suroeste de África."]],
+    error: "Decir que llueve en verano porque las barras altas están en el centro. Junio y julio son allí invierno."
+  },
+  "cm-2021-arte": {
+    pista: "Lleva manto, corona y cetro, pero nadie lo trata como a un rey. ¿Qué momento es?",
+    pasos: [
+      "Identifica: Ecce Homo de Luisa Roldán, la Roldana, 1684. Madera policromada. Catedral de Cádiz.",
+      "Analiza: figura de pie de 165 cm, cuerpo girado, talla minuciosa, heridas y mirada baja. Hecha para verse de cerca.",
+      "Interpreta: Pilato muestra a Cristo tras los azotes. Busca la compasión del fiel, según el espíritu de la Contrarreforma.",
+      "Contextualiza: taller sevillano de Pedro Roldán, encargos en Cádiz y cargo de escultora de cámara en Madrid."
+    ],
+    terminos: [["Ecce Homo", "«he aquí el hombre», palabras de Pilato."], ["Policromía", "capa de color sobre la talla."], ["Estofado", "técnica que imita telas ricas con oro y color."]],
+    error: "Presentarla solo como «hija de». Firmó obras propias y llegó a escultora de cámara."
+  },
+  "mc-2021-historia": {
+    pista: "Los nombres en rojo son países nuevos. ¿De qué tres imperios salieron casi todos?",
+    pasos: [
+      "Clasifica: mapa político de Europa en 1923, fuente secundaria. Marca estados nuevos, antiguos imperios y zonas en disputa.",
+      "Lee: caen los imperios alemán, austrohúngaro, ruso y otomano. Nacen Polonia, Checoslovaquia, Yugoslavia y las repúblicas bálticas, entre otros.",
+      "Explica: tratados de Versalles, Saint-Germain, Trianon, Neuilly y Sèvres, cambiado por Lausana en 1923. Principio de las nacionalidades.",
+      "Saca consecuencias: minorías dentro de fronteras nuevas, revisionismo alemán, italiano y húngaro, y debilidad de la Sociedad de Naciones."
+    ],
+    terminos: [["Plebiscito", "votación para decidir a qué Estado pertenece un territorio."], ["Mandato", "territorio administrado por una potencia en nombre de la Sociedad de Naciones."], ["Revisionismo", "política que busca cambiar los tratados de paz."]],
+    error: "Reducirlo todo a Versalles. Ese tratado solo afecta a Alemania; hubo otros para los demás vencidos."
+  },
+  "mc-2021-geografia": {
+    pista: "Localiza el tramo más ancho y calcula en qué años nació esa gente.",
+    pasos: [
+      "Clasifica: pirámide de población en porcentajes, por sexo y grupos de cinco años. España, 2019.",
+      "Describe: base estrecha, máximo entre 40 y 49 años y cúspide ancha, con más mujeres. Forma regresiva, de urna o bulbo.",
+      "Explica por generaciones: baby boom de 1960 a 1975, caída de la natalidad desde 1975 e inmigración, sobre todo entre adultos jóvenes.",
+      "Proyecta: jubilación de los más numerosos, dependencia, cuidados y diferencias entre regiones. Propón políticas posibles."
+    ],
+    terminos: [["Índice de dependencia", "relación entre población no activa por edad y población en edad de trabajar."], ["Generación hueca", "cohorte pequeña por un hecho que redujo nacimientos."], ["Esperanza de vida", "años que se espera vivir al nacer."]],
+    error: "Explicar la cúspide solo por la guerra civil. En 2019, casi todas las personas adultas que la vivieron ya habían muerto."
+  },
+  "mc-2021-arte": {
+    pista: "Se llama pozo, pero lo que ves son profetas. ¿Qué falta en lo alto?",
+    pasos: [
+      "Identifica: Pozo de Moisés, de Claus Sluter y su taller, 1395-1405. Cartuja de Champmol, Dijon.",
+      "Describe: pedestal hexagonal con seis profetas de tamaño casi natural y ángeles que lloran. Sostenía un Calvario, hoy perdido salvo fragmentos.",
+      "Analiza: rostros con carácter, paños pesados y cuerpos que ocupan el espacio. Tenía color, obra de Jean Malouel.",
+      "Contextualiza: panteón de los duques de Borgoña y monjes cartujos. Su realismo influye en la escultura y la pintura flamencas."
+    ],
+    terminos: [["Cartuja", "monasterio de la orden de san Bruno, de vida aislada."], ["Policromía", "color aplicado sobre la escultura."], ["Tipología", "lectura del Antiguo Testamento como anuncio del Nuevo."]],
+    error: "Tratarlo como un pozo decorado. Es la base de una cruz monumental sobre un estanque."
+  },
+  "vc-2021-historia": {
+    pista: "La práctica describe a un grupo del siglo XVIII por sus ideas. ¿Con qué nombre se le conoce?",
+    pasos: [
+      "Clasifica: fragmento de un estudio histórico del siglo XX, fuente secundaria. La web de origen lo atribuye a Antonio Mestre, 1975.",
+      "Ordena los rasgos: regalismo, crítica histórica, rigorismo moral, oposición a los jesuitas y defensa de obispos y concilios.",
+      "Explica: es el llamado jansenismo español. Tiene poco que ver con la teología de Jansenio y mucho con la reforma de la Iglesia.",
+      "Contextualiza: Concordato de 1753, Mayans, expulsión de los jesuitas en 1767, Ilustración católica y su eco en Cádiz."
+    ],
+    terminos: [["Regalismo", "defensa de los derechos del rey sobre la Iglesia."], ["Conciliarismo", "idea de que el concilio está por encima del papa."], ["Probabilismo", "doctrina moral que permite seguir una opinión probable aunque otra lo sea más."]],
+    error: "Presentarlos como enemigos de la religión. Eran católicos que querían reformar la Iglesia.",
+    nota: "El texto no se copia por derechos de autor: está enlazado en la fuente original."
+  },
+  "vc-2021-geografia": {
+    pista: "Suma la columna de población antes de comentar. ¿Te sale la población de España?",
+    pasos: [
+      "Clasifica: tabla estadística con ocho tramos por tamaño. La fuente la relaciona con un informe de la FEMP, de 2017.",
+      "Calcula: 4.955 de los 8.125 municipios no pasan de 1.000 habitantes. Son el 61 % y reúnen a menos de 1,5 millones de personas.",
+      "Explica: herencia medieval del norte, éxodo rural, industria, turismo y áreas metropolitanas. El sur tiene menos municipios y más grandes.",
+      "Debate: servicios en pueblos pequeños, mancomunidades, diputaciones, despoblación y fusión de municipios."
+    ],
+    terminos: [["Mancomunidad", "asociación de municipios para prestar servicios."], ["Área metropolitana", "ciudad y municipios que funcionan como una unidad."], ["Rural profundo", "zona con muy baja densidad y pocos servicios."]],
+    error: "Aceptar la última fila. La tabla suma 28,1 millones, muy por debajo de la población real: la cifra de las ciudades mayores no puede ser correcta."
+  },
+  "vc-2021-arte": {
+    pista: "Es un suelo, pero también un calendario. Busca los medallones y piensa cuántos debe haber.",
+    pasos: [
+      "Identifica: mosaico de las Estaciones y los Meses, Hellín (Albacete), siglo III. Museo Arqueológico Nacional.",
+      "Describe: teselas de varios colores, red de octógonos y figuras curvas, meses y estaciones en los medallones, y cenefas geométricas.",
+      "Interpreta: cada mes se une a un dios y a un signo del zodiaco. El tiempo ordenado es imagen de abundancia.",
+      "Contextualiza: villa romana, comedor o sala de recibir, y dueños que muestran riqueza y cultura en el campo."
+    ],
+    terminos: [["Opus tessellatum", "mosaico hecho con piezas cúbicas pequeñas."], ["Emblema", "escena central de un mosaico."], ["Villa", "casa de campo romana con zona agrícola y zona residencial."]],
+    error: "Comentar solo la técnica. El programa de imágenes es lo que hace especial este suelo."
+  },
+  "an-2021-1a": {
+    pista: "El autor no pide más sabios. ¿Qué pide, y para quién?",
+    pasos: [
+      "Clasifica: texto ensayístico e ilustrado. Jovellanos, Memoria sobre educación pública, 1802, escrita preso en Mallorca.",
+      "Explica: la instrucción es útil si se reparte bien. Pide primeras letras para todos los niños, «de cualquier clase y sexo».",
+      "Contextualiza: Ilustración, sociedades económicas, reformas de Carlos III, caída de los ilustrados con Carlos IV y destierro del autor.",
+      "Valora sus límites: educación ligada al trabajo y a cada clase social. Relaciona con Cádiz, el informe Quintana y la ley Moyano."
+    ],
+    terminos: [["Primeras letras", "enseñanza básica de leer, escribir y contar."], ["Sociedades económicas", "grupos ilustrados que promovían mejoras útiles."], ["Ley Moyano", "ley de 1857 que organizó la enseñanza en España."]],
+    error: "Presentarlo como defensor de la igualdad social. Pide escuela para todos, pero no el mismo destino para todos."
+  },
+  "an-2021-2a": {
+    pista: "Las manchas grises no están en toda la provincia. ¿Qué tienen en común esos lugares?",
+    pasos: [
+      "Clasifica: mapa de coropletas por municipios, con los cultivos bajo plástico encima. Huelva, 2019.",
+      "Localiza: máximos en Almonte, Moguer y Lepe, entre otros, y casi vacío en la sierra. Franja litoral y suelos arenosos.",
+      "Explica: inviernos suaves, agua, suelo ligero, exportación de frutos rojos y trabajo temporal, en gran parte inmigrante.",
+      "Debate: acuífero de Doñana, pozos ilegales, residuos plásticos, vivienda de los temporeros y peso económico del sector."
+    ],
+    terminos: [["Coropletas", "mapa que colorea unidades según un valor."], ["Frutos rojos", "fresa, frambuesa, arándano y mora."], ["Acuífero", "roca o sedimento que guarda agua subterránea."]],
+    error: "Leer el color del municipio como si todo él fuera invernadero. La superficie real son las manchas grises."
+  },
+  "an-2021-2b": {
+    pista: "Traza una línea horizontal en la foto. ¿Qué cambia por encima y por debajo?",
+    pasos: [
+      "Clasifica: fotografía urbana. Parece una gran ciudad brasileña, quizá Paraisópolis, en São Paulo. El examen no lo indica.",
+      "Describe el contraste: casas autoconstruidas, densas y sin trama clara, frente a torres altas de clase media o alta.",
+      "Explica: éxodo rural, crecimiento sin vivienda pública suficiente, suelo ocupado, empleo informal y desigualdad.",
+      "Amplía: segregación, barrios cerrados, servicios y riesgo en laderas. Compara respuestas: desalojo, mejora del barrio y títulos de propiedad."
+    ],
+    terminos: [["Favela", "barrio informal de las ciudades de Brasil."], ["Autoconstrucción", "vivienda levantada por sus propios habitantes."], ["Gentrificación", "sustitución de vecinos por otros con más renta."]],
+    error: "Hablar solo de pobreza o delito. Son barrios con comercio, redes vecinales e historia propia."
+  },
+  "an-2021-3a": {
+    pista: "Sus manos sujetaban algo que ya no está. ¿Para qué serviría la figura en una casa romana?",
+    pasos: [
+      "Identifica: Efebo de Antequera, bronce romano del siglo I. Museo de la Ciudad de Antequera.",
+      "Describe: joven desnudo, peso sobre una pierna, cadera girada, cabeza baja con corona vegetal y ojos vacíos, antes incrustados.",
+      "Interpreta: posible servidor mudo, que sostenía lámparas o bandejas en un comedor. Sigue modelos griegos.",
+      "Contextualiza: villa de la Bética, aceite, élites locales y gusto por lo griego. Hallazgo casual en 1955."
+    ],
+    terminos: [["Efebo", "joven, en el mundo griego."], ["Contrapposto", "postura con el peso sobre una sola pierna."], ["Fundición a la cera perdida", "técnica para hacer bronces huecos."]],
+    error: "Llamarla estatua griega. El modelo es griego, pero la pieza es romana y tenía un uso doméstico."
+  },
+  "an-2021-3b": {
+    pista: "El cuerpo llena todo el lienzo. ¿La luz que recibe es natural o parece de metal?",
+    pasos: [
+      "Identifica: Tamara de Lempicka, La túnica rosa, 1927. Art déco.",
+      "Analiza: figura tumbada en diagonal, volúmenes duros y pulidos, pocos colores y encuadre muy cercano.",
+      "Relaciona: cubismo suavizado de André Lhote, manierismo italiano, Ingres, cine y publicidad.",
+      "Contextualiza: París de entreguerras, mujer moderna y mercado del lujo. Compara con la Venus y la odalisca pintadas por hombres."
+    ],
+    terminos: [["Art déco", "estilo de los años veinte y treinta, geométrico y elegante."], ["Entreguerras", "periodo entre 1918 y 1939."], ["Odalisca", "mujer tumbada de ambiente oriental, tema frecuente del siglo XIX."]],
+    error: "Llamarla cubista sin matiz. Toma la geometría, pero la figura es clara y reconocible."
   }
 };

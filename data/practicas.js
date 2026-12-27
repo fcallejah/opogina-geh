@@ -4649,5 +4649,524 @@ const practicas = [
         credito: "Imagen tomada del examen."
       }
     ]
+  },
+  {
+    id: "ar-2025-a1",
+    examen: "ar-2025",
+    parte: "Grupo A · Ejercicio 1",
+    disciplina: "Historia",
+    titulo: "Romped esas masas de alumnos",
+    apartados: [
+      "El enunciado no se lee entero en las fotografías del examen."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso que pide cambiar las aulas y el papel del maestro.",
+        lectura: [
+          "Una autoridad insigne lo ha dicho: «Si veis en la escuela niños quietos, callados, que ni ríen ni alborotan, es que están muertos: enterradlos».",
+          "Pues ese principio severo, ese axioma de vitalidad que hace del trabajo el medio ambiente y natural del hombre, y lo corona de alegría, no lo ha traído al mundo la pedagogía moderna en balde, ni sólo para la escuela primaria, donde, por desgracia, apenas aún existe; penetrad bien su íntimo sentido y extendedlo entonces sin pueril recelo a todos los grados de la educación y la enseñanza.",
+          "Transformad esas antiguas aulas; suprimid el estrado y la cátedra del maestro, barrera de hielo que lo aísla y hace imposible toda intimidad con el discípulo; suprimid el banco, la grada, el anfiteatro, símbolos perdurables de la uniformidad y del tedio.",
+          "Romped esas enormes masas de alumnos, por necesidad constreñidas a oír pasivamente una lección, o a alternar en un interrogatorio de memoria, cuando no a presenciar desde distancias increíbles ejercicios y manipulaciones de que apenas logran darse cuenta.",
+          "Sustituid en torno del profesor todos esos elementos clásicos por un círculo poco numeroso de escolares activos, que piensan, que hablan, que discuten, que se mueven, que están vivos, en suma, y cuya fantasía se ennoblece con la idea de una colaboración en la obra del maestro.",
+          "Vedlos, excitados por su propia espontánea iniciativa, por la conciencia de sí mismos, porque sienten ya que son algo, en el mundo, y que no es pecado tener individualidad y ser hombres.",
+          "Hacedles medir, pesar, descomponer, crear y disipar la materia en el laboratorio; discutir como en Grecia los problemas fundamentales del ser y destino de las cosas; sondear el dolor en la clínica, la nebulosa en el espacio, la producción en el suelo de la tierra, la belleza y la historia en el Museo; que descifren el jeroglífico, que reduzcan a sus tipos los organismos naturales, que interpreten los textos, que inventen, que descubran, que adivinen nuevas formas doquiera…",
+          "Y entonces, la cátedra es un taller, y el maestro, un guía en el trabajo; los discípulos, una familia; el vínculo exterior se convierte en ético e interno; la pequeña sociedad y la grande respiran un mismo ambiente; la vida circula por todas partes, y la enseñanza gana en fecundidad, en solidez, en atractivo, lo que pierde en pompa y en gallardas libreas."
+        ],
+        solucion: "Francisco Giner de los Ríos, discurso inaugural del curso 1880-1881 de la Institución Libre de Enseñanza."
+      }
+    ]
+  },
+  {
+    id: "ar-2025-a2",
+    examen: "ar-2025",
+    parte: "Grupo A · Ejercicio 2",
+    disciplina: "Historia",
+    titulo: "Soldados sin nada que perder",
+    apartados: [
+      "El enunciado no se lee entero en las fotografías del examen."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Relato de un reclutamiento contrario a la costumbre.",
+        lectura: [
+          "“Él, entretanto, procedió al reclutamiento de los soldados, no conforme a la antigua práctica, siguiendo el orden de las clases, sino inscribiendo indistintamente a cuantos se presentaban, en su mayoría, proletarios. Procedió así, según unos, en vista de que las primeras clases no le suministraban el número suficiente, y según otros, por afán de popularidad, pues debía su crédito y elevación a aquella gente, y porque para un hombre que aspira al poder los más pobres son los más a propósito, pues no poseyendo bienes nada tienen tampoco que defender y repuntan [sic] por honesto lo que sea, con tal de que haya ganancia de por medio.”"
+        ],
+        solucion: "Salustio, La guerra de Jugurta, 86: el reclutamiento de Cayo Mario, 107 a. C."
+      }
+    ]
+  },
+  {
+    id: "ar-2025-b1",
+    examen: "ar-2025",
+    parte: "Grupo B · Ejercicio 1",
+    disciplina: "Geografía",
+    titulo: "Teruel, forma a forma",
+    apartados: [
+      "Realizar el comentario geomorfológico, atendiendo a las grandes unidades de relieve de la provincia de Teruel."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ar-2025-b1-1.jpg",
+        ancho: 962,
+        alto: 628,
+        alt: "Mapa geomorfológico de la provincia de Teruel con leyenda de doce elementos",
+        solucion: "Mapa geomorfológico de la provincia de Teruel: relieves del Sistema Ibérico, fosas, glacis, terrazas y zonas kársticas.",
+        credito: "Imagen tomada de una fotografía del examen."
+      }
+    ]
+  },
+  {
+    id: "ar-2025-b2",
+    examen: "ar-2025",
+    parte: "Grupo B · Ejercicio 2",
+    disciplina: "Geografía",
+    titulo: "Paredes rojas y campos hundidos",
+    apartados: [
+      "El enunciado no se lee entero en las fotografías del examen. Las rúbricas piden localizar el paisaje y analizar el relieve, los demás elementos naturales y la acción humana."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ar-2025-b2-1.jpg",
+        ancho: 924,
+        alto: 470,
+        alt: "Paredes rocosas rojizas sobre un monte cubierto de pinar",
+        solucion: "Rocas del Masmut, Peñarroya de Tastavins (Teruel).",
+        credito: "Imagen tomada de una fotografía del examen."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ar-2025-b2-2.jpg",
+        ancho: 823,
+        alto: 621,
+        alt: "Vista aérea de hondonadas circulares entre campos de cultivo",
+        solucion: "Dolinas de Pozondón, sierra de Albarracín (Teruel).",
+        credito: "Imagen tomada de una fotografía del examen."
+      }
+    ]
+  },
+  {
+    id: "ar-2025-c1",
+    examen: "ar-2025",
+    parte: "Grupo C · Ejercicio 1",
+    disciplina: "Historia del Arte",
+    titulo: "Una montaña hecha de pinceladas",
+    apartados: [
+      "El enunciado no se lee entero en las fotografías del examen."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ar-2025-c1-1.jpg",
+        ancho: 1200,
+        alto: 930,
+        alt: "Montaña azul sobre un valle de manchas verdes y ocres",
+        solucion: "Paul Cézanne, La montaña Sainte-Victoire, una de las últimas versiones, hacia 1902-1906.",
+        credito: "Imagen tomada de una fotografía del examen."
+      }
+    ]
+  },
+  {
+    id: "ar-2025-c2",
+    examen: "ar-2025",
+    parte: "Grupo C · Ejercicio 2",
+    disciplina: "Historia del Arte",
+    titulo: "Una planta con un círculo y una punta",
+    apartados: [
+      "El enunciado no se lee entero en las fotografías del examen."
+    ],
+    documentos: [
+      {
+        tipo: "Plano",
+        imagen: "assets/practicas/ar-2025-c2-1.jpg",
+        ancho: 598,
+        alto: 476,
+        alt: "Planta de un edificio con núcleo circular y un vértice en punta",
+        solucion: "Santiago Calatrava, planta del Turning Torso, Malmö (Suecia), 2005.",
+        credito: "Imagen tomada de una fotografía del examen."
+      }
+    ]
+  },
+  {
+    id: "cm-2025-historia",
+    examen: "cm-2025",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Modelo para otros",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Fragmento equivalente, no el del examen",
+        tipo: "Texto",
+        texto: "Elogio del gobierno de una ciudad.",
+        lectura: [
+          "«Tenemos un régimen político que no imita las leyes de los vecinos: más que seguir a otros, somos nosotros un modelo para algunos. Su nombre es democracia, porque no se gobierna para unos pocos, sino para la mayoría. En los pleitos privados, la ley da a todos los mismos derechos; en la estima pública, cada cual es preferido por aquello en que destaca, y no por turno, sino por mérito. Y a nadie, por ser pobre, si puede hacer algún bien a la ciudad, se lo impide la oscuridad de su condición.»"
+        ],
+        solucion: "Discurso fúnebre de Pericles, según Tucídides, Historia de la guerra del Peloponeso, II, 37. Traducción de OPÓgina."
+      }
+    ]
+  },
+  {
+    id: "cm-2025-geografia",
+    examen: "cm-2025",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Lo que costaba vivir en cada calle",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cm-2025-geografia-1.jpg",
+        ancho: 738,
+        alto: 829,
+        alt: "Mapa de alquileres de Madrid en 1905, con tres esquemas de estructura urbana",
+        solucion: "Mapa de alquileres de Madrid (1905) con los modelos sectorial, de núcleos múltiples y concéntrico.",
+        credito: "Imagen tomada de una fotografía del examen."
+      }
+    ]
+  },
+  {
+    id: "cm-2025-arte",
+    examen: "cm-2025",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "El pulso y la taza",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cm-2025-arte-1.jpg",
+        ancho: 1081,
+        alto: 840,
+        alt: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida",
+        solucion: "Pablo Picasso, Ciencia y caridad, 1897. Museu Picasso, Barcelona.",
+        credito: "© Sucesión Pablo Picasso."
+      }
+    ]
+  },
+  {
+    id: "cm-2021-historia",
+    examen: "cm-2021",
+    parte: "Práctico de Historia",
+    disciplina: "Historia",
+    titulo: "Un muñeco con corona",
+    apartados: [
+      "La fuente no recoge el enunciado de este ejercicio."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Crónica que cuenta cómo unos nobles quitan las insignias a una estatua.",
+        lectura: [
+          "[…] se fizo un grande cadahalso, abierto, como de todas partes los que allí eran por ver este acto podiesen ver todo lo que encima se fiziese. E allí se puso una silla real, con todo el aparato acostumbrado de se poner a los reyes, y en la silla una estatua, a la forma del rey don Enrrique, con corona en la cabeça e çetro real en la mano. Y en su presencia se leyeron muchas querellas que antél fueron dadas, de muy grandes eçesos, crímines e delitos antél muchas vezes presentadas, sin las querellas aver avido cumplimiento de justiçia.",
+          "E allí se leyeron todos los agravios por él fechos en el Reino, e las causas de su depusiçión, e la estrema necesidad en que todo el Reino estaba para fazer dicha depusiçión, aunque con gran pesar e mucho contra su voluntad.",
+          "Las quales cosas ansí leídas, el arçobispo de Toledo […] subió en el cadahalso, y quitole la corona de la cabeça, como primado de Castilla; y el marqués de Villena […] le quitó el çetro real de la mano (aviéndole fecho marqués de Villena, que su padre Diego Telles no tenía más de a Belmonte en La Mancha de Aragón); y el conde de Plazencia, don Álvaro de Estúñiga, le quitó la espada, como justicia mayor de Castilla; y el maestre de Alcántara, don Gómez de Solis (al qual el Rey fizo maestre, de un escudero fijodalgo, natural de Cáceres), y el conde de Benavente, don Rodrigo Pimentel, y el conde de Paredes, don Rodrigo Manrique, le quitaron todos los otros ornatos reales, y con los pies le derribaron del cadahalso en tierra, y dixeron: “¡A tierra puto!”",
+          "Y a todo esto gimían y lloraban la gente que lo veían. E luego, incontinente, el príncipe don Alonso subió en el mismo lugar, donde por todos los grandes que ende estavan le fue besada la mano por rey y señor natural destos Reinos; y luego sonaron las trompetas y se fizo muy grande alegría […]."
+        ],
+        solucion: "Farsa de Ávila, 5 de junio de 1465: destronamiento simbólico de Enrique IV, en una crónica castellana del siglo XV."
+      }
+    ]
+  },
+  {
+    id: "cm-2021-geografia",
+    examen: "cm-2021",
+    parte: "Práctico de Geografía",
+    disciplina: "Geografía",
+    titulo: "Llueve cuando es junio",
+    apartados: [
+      "Analice y comente el siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Climograma",
+        imagen: "assets/practicas/cm-2021-geografia-1.jpg",
+        ancho: 331,
+        alto: 436,
+        alt: "Climograma con lluvias máximas de mayo a agosto y temperaturas mínimas en julio",
+        solucion: "Climograma de Ciudad del Cabo (Sudáfrica).",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "cm-2021-arte",
+    examen: "cm-2021",
+    parte: "Práctico de Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Un rey con una caña",
+    apartados: [
+      "Analice y comente la siguiente obra de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cm-2021-arte-1.jpg",
+        ancho: 452,
+        alto: 926,
+        alt: "Escultura de un hombre con corona de espinas, manto rojo y una caña en la mano",
+        solucion: "Luisa Roldán, la Roldana, Ecce Homo, 1684. Catedral de Cádiz.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "mc-2021-historia",
+    examen: "mc-2021",
+    parte: "Parte 2 · Historia",
+    disciplina: "Historia",
+    titulo: "Europa con países nuevos",
+    apartados: [
+      "Analice y comente el siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2021-historia-1.jpg",
+        ancho: 1292,
+        alto: 877,
+        alt: "Mapa de Europa con estados nuevos en rojo y antiguos imperios en colores",
+        solucion: "Mapa político de Europa en 1923, tras la Primera Guerra Mundial.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "mc-2021-geografia",
+    examen: "mc-2021",
+    parte: "Parte 2 · Geografía",
+    disciplina: "Geografía",
+    titulo: "Una pirámide que ya no lo es",
+    apartados: [
+      "Analice y comente el siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/mc-2021-geografia-1.jpg",
+        ancho: 724,
+        alto: 659,
+        alt: "Pirámide de población con la parte más ancha entre 40 y 49 años",
+        solucion: "Pirámide de población de España, 2019.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "mc-2021-arte",
+    examen: "mc-2021",
+    parte: "Parte 2 · Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Profetas alrededor de un pilar",
+    apartados: [
+      "Analice y comente la siguiente obra de arte."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/mc-2021-arte-1.jpg",
+        ancho: 628,
+        alto: 721,
+        alt: "Figura con barba larga, manto y tablas en un pilar con ángeles",
+        solucion: "Claus Sluter, Pozo de Moisés, 1395-1405. Cartuja de Champmol, Dijon: Moisés.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Escultura",
+        imagen: "assets/practicas/mc-2021-arte-2.jpg",
+        ancho: 197,
+        alto: 256,
+        alt: "Vista completa de un pedestal con profetas",
+        solucion: "Vista del conjunto.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      },
+      {
+        nombre: "Imagen 3",
+        tipo: "Escultura",
+        imagen: "assets/practicas/mc-2021-arte-3.jpg",
+        ancho: 703,
+        alto: 573,
+        alt: "Dos figuras con rollos escritos y ángeles encima",
+        solucion: "Otros dos profetas del mismo conjunto.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "vc-2021-historia",
+    examen: "vc-2021",
+    parte: "Práctico de Historia",
+    disciplina: "Historia",
+    titulo: "Católicos que querían reformar la Iglesia",
+    apartados: [
+      "Analice y comente el siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Fragmento de un estudio del siglo XX sobre un grupo de eclesiásticos e intelectuales españoles del siglo XVIII: su regalismo, su crítica histórica, su rigor moral, su oposición a los jesuitas y su defensa de los obispos. No se copia por derechos de autor; puedes leerlo en «Ver fuente original».",
+        solucion: "Antonio Mestre, sobre el jansenismo español en el siglo XVIII (1975), según la web de origen."
+      }
+    ]
+  },
+  {
+    id: "vc-2021-geografia",
+    examen: "vc-2021",
+    parte: "Práctico de Geografía",
+    disciplina: "Geografía",
+    titulo: "Ocho mil municipios en ocho filas",
+    apartados: [
+      "Analice y comente el siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Tabla",
+        imagen: "assets/practicas/vc-2021-geografia-1.jpg",
+        ancho: 923,
+        alto: 579,
+        alt: "Tabla con número de municipios y población por tamaño del municipio",
+        solucion: "Distribución de la población española según el tamaño de los municipios.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "vc-2021-arte",
+    examen: "vc-2021",
+    parte: "Práctico de Arte",
+    disciplina: "Historia del Arte",
+    titulo: "El año entero en el suelo",
+    apartados: [
+      "Analice y comente la siguiente obra de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Mosaico",
+        imagen: "assets/practicas/vc-2021-arte-1.jpg",
+        ancho: 768,
+        alto: 576,
+        alt: "Mosaico romano con medallones figurados y cenefas geométricas",
+        solucion: "Mosaico de las Estaciones y los Meses, Hellín (Albacete), siglo III. Museo Arqueológico Nacional, Madrid.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2021-1a",
+    examen: "an-2021",
+    parte: "Historia · Opción 1A",
+    disciplina: "Historia",
+    titulo: "Escuelas en cada rincón",
+    apartados: [
+      "Analice y comente el siguiente documento (elegir solo 1A o 1B). La opción 1B no se ha encontrado."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Texto que defiende extender la instrucción a todo el pueblo.",
+        lectura: [
+          "(…) mi propósito es persuadir la necesidad de la instrucción pública, y nada debo omitir de cuanto conduzca a él. Obsérvese que la utilidad de la instrucción, considerada políticamente, no proviene de la suma de conocimientos que un pueblo posee, ni tampoco de la calidad de estos conocimientos, cuanto de su buena distribución. Puede una nación tener algunos, o muchos y muy eminentes sabios, mientras que la gran masa de su pueblo yace en la más eminente ignorancia, ya se ve que en tal estado, la instrucción será de poca utilidad, porque siendo ella hasta cierto punto necesaria a todas las clases, los individuos de las que son productivas y más útiles serán ineptos para sus respectivas profesiones, mientras sus sabios compatriotas se levantan a las especulaciones más sublimes. Y así vendrá a suceder que, en medio de una esfera de luz y sabiduría, la agricultura, la industria y la navegación, fuentes de la prosperidad pública, yacerán en las tinieblas de la ignorancia.",
+          "Mallorquines, si deseáis el bien de vuestra patria, abrid a todos sus hijos el derecho de instruirse, multiplicad las escuelas de primeras letras; no haya pueblo, no haya rincón donde los niños, de cualquier clase y sexo que sean, carezcan de este beneficio.",
+          "(…) donde apenas es conocida la propiedad pública, donde la propiedad individual está acumulada en pocas manos y dividida en grandes suertes, y donde el cultivo de estas suertes corre a cargo de sus dueños, ¿a qué podrá aspirar un pueblo sin educación, sino a la servil y precaria condición de jornalero? Ilustradle, pues, en las primeras letras y refundid en ellas toda la educación que conviene a su clase (…). Abridle así la entrada a las profesiones industriosas y ponedle a los senderos de la virtud y de la fortuna (…)."
+        ],
+        solucion: "Gaspar Melchor de Jovellanos, Memoria sobre educación pública, 1802."
+      }
+    ]
+  },
+  {
+    id: "an-2021-2a",
+    examen: "an-2021",
+    parte: "Geografía · Opción 2A",
+    disciplina: "Geografía",
+    titulo: "Un mar de plástico junto al mar",
+    apartados: [
+      "Analice y comente el siguiente documento (elegir solo 2A o 2B)."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2021-2a-1.jpg",
+        ancho: 1000,
+        alto: 686,
+        alt: "Mapa por municipios de la mitad sur de Huelva con manchas grises de cultivos",
+        solucion: "Superficie cultivada bajo plástico por municipios en la provincia de Huelva, 2019. Junta de Andalucía.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2021-2b",
+    examen: "an-2021",
+    parte: "Geografía · Opción 2B",
+    disciplina: "Geografía",
+    titulo: "Ladrillo abajo, torres arriba",
+    apartados: [
+      "Analice y comente el siguiente documento (elegir solo 2A o 2B)."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/an-2021-2b-1.jpg",
+        ancho: 600,
+        alto: 455,
+        alt: "Casas de ladrillo apretadas y, detrás, una línea de rascacielos",
+        solucion: "Contraste urbano en una ciudad de América Latina, según la fuente. Parece Paraisópolis, São Paulo (Brasil); identificación de OPÓgina.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2021-3a",
+    examen: "an-2021",
+    parte: "Arte · Opción 3A",
+    disciplina: "Historia del Arte",
+    titulo: "Un joven de bronce con las manos vacías",
+    apartados: [
+      "Analice y comente la siguiente obra de arte (elegir solo 3A o 3B)."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/an-2021-3a-1.jpg",
+        ancho: 368,
+        alto: 788,
+        alt: "Estatua de bronce de un joven desnudo con los brazos extendidos",
+        solucion: "Efebo de Antequera, siglo I. Museo de la Ciudad de Antequera.",
+        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2021-3b",
+    examen: "an-2021",
+    parte: "Arte · Opción 3B",
+    disciplina: "Historia del Arte",
+    titulo: "Una mujer que ocupa todo el cuadro",
+    apartados: [
+      "Analice y comente la siguiente obra de arte (elegir solo 3A o 3B)."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/an-2021-3b-1.jpg",
+        ancho: 460,
+        alto: 345,
+        alt: "Mujer tumbada con una túnica corta de color rojizo",
+        solucion: "Tamara de Lempicka, La túnica rosa, 1927.",
+        credito: "© Tamara de Lempicka Estate. Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+      }
+    ]
   }
 ];

@@ -329,6 +329,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Junta de Andalucía", url: "https://www.juntadeandalucia.es/educacion/portales/documents/20123/2642358/590-005%20GEOGRAFIA%20E%20HISTORIA.pdf/dc1c059d-85fa-bb08-0c8e-d4937d1abf1b" }
   },
   {
+    id: "cm-2025",
     ccaa: "ES-CM", ano: 2025, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/13YWTVbo8qwyFj_WLCJ5mqP71crgI-FmT/view",
@@ -548,6 +549,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Junta de Extremadura", url: "https://profex.educarex.es/documents/20182/122805/590-005.pdf" }
   },
   {
+    id: "an-2021",
     ccaa: "ES-AN", ano: 2021, titulo: "Práctico, opciones A y B",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1xkPchHQSK6JQpYSuWLiBTl5LI-KcTpPF/view",
@@ -556,6 +558,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
+    id: "cm-2021",
     ccaa: "ES-CM", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1plZp66dNczHDwFWjxRBvSbhOiXkQb2lG/view",
@@ -564,6 +567,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
+    id: "vc-2021",
     ccaa: "ES-VC", ano: 2021, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1c7Wo4EE364aAR1tMFykzwRFZGENCdzFx/view",
@@ -572,6 +576,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
+    id: "mc-2021",
     ccaa: "ES-MC", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1iB1aFuyZ0ihrswc8hCOxalzJqC9xuaPd/view",
@@ -758,6 +763,7 @@ const examenes = [
     nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne dos comunidades."
   },
   {
+    id: "ar-2025",
     ccaa: "ES-AR", ano: 2025, titulo: "Primera prueba, parte A: práctica",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1GJRpADoQkXOHks08QIhTktp5e6ewokR6/view",
