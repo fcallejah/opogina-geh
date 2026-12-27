@@ -2250,8 +2250,8 @@ const practicas = [
         ancho: 1300,
         alto: 378,
         alt: "Un hombre solo sentado en el banco azul del Congreso, vacío",
-        solucion: "Adolfo Suárez en el Congreso durante el intento de golpe de Estado del 23 de febrero de 1981.",
-        credito: "Imagen tomada del examen."
+        solucion: "Adolfo Suárez, presidente del Gobierno, solo en el banco azul del Congreso el 25 de septiembre de 1979. Fotografía de Marisa Flórez, El País. No es del 23-F, con el que suele confundirse.",
+        credito: "© Marisa Flórez / El País. Imagen tomada del examen."
       }
     ]
   },

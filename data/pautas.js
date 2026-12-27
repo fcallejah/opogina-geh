@@ -784,15 +784,15 @@ const pautas = {
     error: "Dar una fecha única como segura. La discusión sobre la cronología es parte de lo que se comenta."
   },
   "ex-2025-b-historia": {
-    pista: "El vacío es lo importante. ¿Dónde están los demás diputados y por qué ese hombre sigue sentado?",
+    pista: "Es fácil pensar en el 23-F. Mira bien: ¿hay alguna señal de asalto o solo un hombre sentado entre asientos vacíos?",
     pasos: [
-      "Clasifica: fotografía de prensa, fuente primaria. Congreso de los Diputados, 23 de febrero de 1981.",
-      "Describe: Suárez solo en el banco azul. El resto se ha echado al suelo; Gutiérrez Mellado y Carrillo tampoco lo hicieron.",
-      "Contexto: Suárez ha dimitido y se vota la investidura de Calvo-Sotelo. Crisis, terrorismo, malestar militar y descrédito de la UCD.",
-      "Alcance: fracaso del golpe, mensaje del rey y refuerzo de la democracia. En el aula, compara la foto con el vídeo y la prensa."
+      "Clasifica: fotografía de prensa, fuente primaria. Marisa Flórez, El País. Congreso de los Diputados, 25 de septiembre de 1979.",
+      "Describe: Suárez en un extremo y el banco azul vacío ocupa casi toda la imagen. El encuadre convierte un instante en una idea: la soledad.",
+      "Sitúa: Suárez gobierna sin mayoría absoluta tras las elecciones de marzo de 1979. Esos días se debate el programa económico, con crisis del petróleo, paro y terrorismo de ETA.",
+      "Alcance: la división de UCD, la moción de censura de mayo de 1980 y su dimisión en enero de 1981 hicieron de la foto un símbolo. En el aula, sirve para trabajar fecha, autor y encuadre."
     ],
-    terminos: [["Banco azul", "asiento del Gobierno en el Congreso."], ["Investidura", "votación para elegir presidente."], ["Ruido de sables", "malestar y amenazas en el Ejército."]],
-    error: "Presentar la foto como el resumen del golpe. Hubo también tanques en Valencia y una trama con varias cabezas."
+    terminos: [["Banco azul", "asientos del Gobierno en el Congreso."], ["UCD", "Unión de Centro Democrático, el partido de Suárez."], ["Moción de censura", "votación con la que el Congreso puede retirar la confianza al Gobierno."]],
+    error: "Fecharla el 23 de febrero de 1981. También es un error leer en ella la dimisión: faltaban dieciséis meses."
   },
   "ex-2023-a-geografia": {
     pista: "Pon un dedo en Madrid. ¿Cuántas líneas importantes no pasan por ahí?",
