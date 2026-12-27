@@ -58,10 +58,11 @@ const examenes = [
     nota: "Se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1."
   },
   {
-    ccaa: "ES-CB", ano: 2026, titulo: "Supuestos prácticos",
+    id: "cb-2026",
+    ccaa: "ES-CB", ano: 2026, titulo: "Primera prueba, parte B: práctica, opciones A y B",
     convocatoria: "Orden EDU/12/2025", tipo: "Práctico",
     fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documentos/SUPUESTOS-PRACTICOS_EDU_12_2025.zip" },
-    nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
+    nota: "El enlace oficial es un ZIP con todas las especialidades: busca Geografía e Historia (005). Sus seis prácticas están en el banco."
   },
   {
     id: "ga-2025-a",
@@ -106,10 +107,11 @@ const examenes = [
     fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/f5110520-6eeb-436d-9b1d-26ea5065115f/" }
   },
   {
-    ccaa: "ES-AS", ano: 2025, titulo: "Prueba 0590005",
-    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
-    fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/23366747/PRUEBA+0590005+GEOGRAFI%CC%81A+E+HISTORIA.pdf/2fe5641e-af5f-75e9-2541-d27ce774d8e8" },
-    nota: "No se ha podido guardar copia: el archivo se abre en la web oficial."
+    id: "as-2025",
+    ccaa: "ES-AS", ano: 2025, titulo: "Parte A: prueba práctica",
+    convocatoria: "Procedimiento selectivo 2024-2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/155HiYkxGI6yDDX6mzjyOnBbCYHfXjl5S/view",
+    fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/23366747/PRUEBA+0590005+GEOGRAFI%CC%81A+E+HISTORIA.pdf/2fe5641e-af5f-75e9-2541-d27ce774d8e8" }
   },
   {
     ccaa: "ES-AR", ano: 2025, titulo: "Rúbricas de Geografía e Historia",
@@ -158,10 +160,12 @@ const examenes = [
     nota: "Histórico de convocatorias: hay que buscar en él el año y la especialidad."
   },
   {
-    ccaa: "ES-MC", ano: 2023, titulo: "Práctico",
-    convocatoria: "Proceso selectivo 2023", tipo: "Práctico",
+    id: "mc-2023",
+    ccaa: "ES-MC", ano: 2023, titulo: "Prueba práctica",
+    convocatoria: "Adquisición de nuevas especialidades", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1Gjeva5PiHGgs8Otv4HKjQGwgcG47nm5J/view",
     fuente: { tipo: "Enunciado oficial · Región de Murcia", url: "https://www.carm.es/web/pagina?IDCONTENIDO=72927&IDTIPO=100" },
-    nota: "La web puede pedir una comprobación antes de abrir el archivo."
+    nota: "Es la prueba para funcionarios que piden otra especialidad, no la de ingreso."
   },
   {
     id: "ga-2022-a",
@@ -228,16 +232,19 @@ const examenes = [
     nota: "En catalán."
   },
   {
-    ccaa: "ES-CB", ano: 2021, titulo: "Supuestos prácticos",
-    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
-    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" },
-    nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
+    id: "cb-2021",
+    ccaa: "ES-CB", ano: 2021, titulo: "Primera prueba, parte B: práctica, opciones A y B",
+    convocatoria: "Orden EFT/6/2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1-qdviC-3YmVanWfShiJteRPMzA2rCiuR/view",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
   },
   {
-    ccaa: "ES-AS", ano: 2021, titulo: "Pruebas de Geografía e Historia",
+    id: "as-2021",
+    ccaa: "ES-AS", ano: 2021, titulo: "Primera prueba: supuesto práctico, prueba A",
     convocatoria: "Convocatoria 2020", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1SvzGThvVCcn2XmIPlugYdID7C4wI4rPa/view",
     fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/430284/2020+0590005+GEOGRAF%C3%8DA+E+HISTORIA.zip/93626142-ed29-5ae6-a033-10ded38026b2" },
-    nota: "ZIP. No se ha podido guardar copia: el archivo se abre en la web oficial."
+    nota: "Desde la página 4, el PDF incluye las orientaciones oficiales para resolverlo."
   },
   {
     id: "cl-2018",
@@ -781,5 +788,41 @@ const examenes = [
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/examen-oposiciones-geografia-e-historia-melilla-2021" },
     nota: "El enlace al PDF que da esta página ya no funciona. Seguimos buscando una copia."
+  },
+  {
+    ccaa: "ES-AS", ano: 2021, titulo: "Criterios de valoración",
+    convocatoria: "Convocatoria 2020", tipo: "Rúbricas",
+    drive: "https://drive.google.com/file/d/19zIkXIQhdjs6IZfI9BiFN25YhdQ8H8yo/view",
+    fuente: { tipo: "Documento oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/430284/2020+0590005+GEOGRAF%C3%8DA+E+HISTORIA.zip/93626142-ed29-5ae6-a033-10ded38026b2" }
+  },
+  {
+    ccaa: "ES-CB", ano: 2021, titulo: "Criterios de corrección y material",
+    convocatoria: "Orden EFT/6/2021", tipo: "Rúbricas",
+    drive: "https://drive.google.com/file/d/1Gc1dtfTDzy46arfBAV1TRGOoDCXx77if/view",
+    fuente: { tipo: "Documento oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
+  },
+  {
+    ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica del tema",
+    convocatoria: "Orden EFT/6/2021", tipo: "Rúbricas",
+    drive: "https://drive.google.com/file/d/1IWFWpmniz21Dy-KLa447vOdVLYsl8LYl/view",
+    fuente: { tipo: "Documento oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
+  },
+  {
+    ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica del práctico",
+    convocatoria: "Orden EFT/6/2021", tipo: "Rúbricas",
+    drive: "https://drive.google.com/file/d/14MM3ubgI2GQOWWm0rqw7fxcvLDn3-35L/view",
+    fuente: { tipo: "Documento oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
+  },
+  {
+    ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica de la programación",
+    convocatoria: "Orden EFT/6/2021", tipo: "Rúbricas",
+    drive: "https://drive.google.com/file/d/1SS5YG69Ffa8_fWJ9spb5FcKCatXBlou7/view",
+    fuente: { tipo: "Documento oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
+  },
+  {
+    ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica de la unidad didáctica",
+    convocatoria: "Orden EFT/6/2021", tipo: "Rúbricas",
+    drive: "https://drive.google.com/file/d/1FO6aBPvWvLeE4a3z9u7-W1HbAfd6YhIk/view",
+    fuente: { tipo: "Documento oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
   }
 ];

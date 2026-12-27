@@ -3959,5 +3959,695 @@ const practicas = [
         solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, Tiempo, clima y grandes incendios forestales en las islas Canarias."
       }
     ]
+  },
+  {
+    id: "as-2025-historia",
+    examen: "as-2025",
+    parte: "Ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Un elogio de los muertos y de la ciudad",
+    apartados: [
+      "Realice el comentario del siguiente texto histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso en honor de los caídos que elogia el gobierno de la ciudad.",
+        lectura: [
+          "“(…) Disfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos. En cuanto al nombre, puesto que la administración se ejerce en favor de la mayoría, y no de unos pocos, a este régimen se lo ha llamado democracia; respecto a las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo (…)",
+          "Pues tenemos una Constitución que no envidia las leyes de los vecinos, sino que más bien es ella modelo para algunas ciudades que imitadora de los otros. Y su nombre, por atribuirse no a unos pocos, sino a los más, es Democracia. A todo el mundo asiste, de acuerdo con nuestras leyes, la igualdad de derechos en las disensiones particulares, mientras que según la reputación que cada cual tiene en algo, no es estimado para las cosas en común más por turno que por su valía, ni a su vez tampoco a causa de su pobreza, al menos si tiene algo bueno que hacer en beneficio de la ciudad, se ve impedido por la oscuridad de su reputación. Gobernamos liberalmente lo relativo a la comunidad (…) Y al tratar los asuntos privados sin molestarnos, tampoco transgredimos los asuntos públicos, más que nada por miedo, y por obediencia a los que en cada ocasión desempeñan cargos públicos y a las leyes, y de entre ellas sobre todo a las que están dadas en pro de los injustamente tratados, y a cuantas por ser leyes no escritas comportan una vergüenza reconocida. (…)",
+          "Y en lo que concierne a la virtud nos distinguimos de la mayoría; pues nos procuramos a los amigos, no recibiendo favores sino haciéndolos (…) Y somos los únicos que sin angustiamos procuramos a alguien beneficios no tanto por el cálculo del momento oportuno como por la confianza en nuestra libertad. (…)",
+          "Porque de los hombres ilustres tumba es la tierra toda, y no sólo la señala una inscripción sepulcral en su ciudad, sino que incluso en los países extraños pervive el recuerdo que, aun no escrito, está grabado en el alma de cada uno más que en algo material. Imitadlos ahora a ellos, y considerando que su libertad es su felicidad y su valor su libertad, no os angustiéis en exceso sobre los peligros de la guerra.",
+          "He pronunciado también yo en este discurso, según la costumbre, cuanto era conveniente, y los ahora enterrados han recibido ya de hecho en parte sus honras; a su vez la ciudad va a criar a expensas públicas a sus hijos hasta la juventud, ofreciendo una útil corona a éstos y a los supervivientes de estos combates. Pues es entre quienes disponen de premios mayores a la virtud donde se dan ciudadanos más nobles.",
+          "Y ahora, después de haber concluido los lamentos fúnebres, cada cual en honor de los suyos, marchaos.”"
+        ],
+        solucion: "Discurso fúnebre de Pericles por los caídos en el primer año de la guerra del Peloponeso (431-430 a. C.), según Tucídides, Historia de la guerra del Peloponeso, II, 37-46."
+      }
+    ]
+  },
+  {
+    id: "as-2025-espacios",
+    examen: "as-2025",
+    parte: "Ejercicio 2 de 4",
+    disciplina: "Geografía",
+    titulo: "Colores sin leyenda y un lago de montaña",
+    apartados: [
+      "Identifique y comente los distintos tipos de espacios naturales protegidos, y relacione uno de ellos con la imagen posterior."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa",
+        tipo: "Mapa",
+        imagen: "assets/practicas/as-2025-espacios-1.jpg",
+        ancho: 1300,
+        alto: 894,
+        alt: "Mapa de España con manchas de ocho colores y la leyenda «Espacios naturales protegidos» sin rotular",
+        solucion: "Espacios naturales protegidos de España por categorías. En rojo se reconocen los parques nacionales (Picos de Europa, Doñana, Sierra Nevada…). Las demás categorías hay que deducirlas: el examen dejó la leyenda en blanco.",
+        credito: "Fuente indicada en el examen: MITECO."
+      },
+      {
+        nombre: "Fotografía",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/as-2025-espacios-2.jpg",
+        ancho: 1225,
+        alto: 688,
+        alt: "Lago entre montañas con una cabaña de techo vegetal en primer término",
+        solucion: "Lago del Valle, en el Parque Natural de Somiedo (Asturias), reserva de la biosfera, con una cabaña de teito. Identificación de OPÓgina.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "as-2025-arte",
+    examen: "as-2025",
+    parte: "Ejercicio 3 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Dos rincones de un jardín italiano",
+    apartados: [
+      "Realice el comentario artístico de las siguientes obras."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/as-2025-arte-1.jpg",
+        ancho: 874,
+        alto: 1005,
+        alt: "Fachada de un jardín con arco tapiado por tablones, balaustrada y cipreses",
+        solucion: "Diego Velázquez, Vista del jardín de la Villa Medici en Roma («La tarde»). Museo del Prado, Madrid.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/as-2025-arte-2.jpg",
+        ancho: 893,
+        alto: 1000,
+        alt: "Arquería abierta de un jardín con una estatua tendida y dos hombres",
+        solucion: "Diego Velázquez, Vista del jardín de la Villa Medici de Roma con la estatua de Ariadna («El mediodía»). Museo del Prado, Madrid.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "as-2025-plano",
+    examen: "as-2025",
+    parte: "Ejercicio 4 de 4",
+    disciplina: "Geografía",
+    titulo: "Chalés en un cabo del Cantábrico",
+    apartados: [
+      "Comente el siguiente plano urbano y la fotografía aérea."
+    ],
+    documentos: [
+      {
+        nombre: "Plano",
+        tipo: "Plano",
+        imagen: "assets/practicas/as-2025-plano-1.jpg",
+        ancho: 1530,
+        alto: 1094,
+        alt: "Plano de un conjunto de chalés sobre un cabo, con leyenda de usos y tipos de casa",
+        solucion: "Ciudad Residencial de Perlora (Carreño, Asturias), conjunto vacacional para trabajadores promovido por la Obra Sindical Educación y Descanso desde los años cincuenta. Plano del estado inicial y de los usos.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Fotografía aérea",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/as-2025-plano-2.jpg",
+        ancho: 1300,
+        alto: 859,
+        alt: "Vista aérea de casas dispersas en un cabo rocoso, con prados y una cantera al fondo",
+        solucion: "Perlora desde el mar: rasa costera, chalés dispersos, aldeas, prados y una cantera al fondo.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "as-2021-historia",
+    examen: "as-2021",
+    parte: "Prueba A · Ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Tres pecados de los campesinos",
+    apartados: [
+      "El examen no añade instrucciones: «Comentario»."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Texto que justifica la muerte de unos campesinos rebeldes.",
+        lectura: [
+          "Estos campesinos se hacen culpables de tres abominables pecados contra Dios y los hombres, pecados por los cuales tienen más que merecida la muerte en cuerpo y alma. Lo primero, es que juraron a su gobierno sumisión y obediencia, en fidelidad y respeto, como lo manda Dios al decir: \"Dad a César lo que es de César” (…)",
+          "Lo segundo, es que instigan a la rebelión, y despiadadamente asaltan y saquean conventos y castillos que no son de ellos, lo que ya de por sí es suficiente para que merezcan doblemente la muerte en cuerpo y alma, como manifiestos salteadores y asesinos; consta además que un hombre convicto del delito de rebelión ya queda, de hecho, fuera de la ley, tanto de Dios como del emperador, de modo que el primero que pueda hace bien en matarlo. Pues frente a uno que promueve una rebelión pública, cualquier hombre es al mismo tiempo juez y verdugo. Es como cuando se declara un incendio: el primero que pueda extinguirlo, es el mejor (…)",
+          "Lo tercero, es que encubren tal pecado atroz y abominable con el evangelio, se llaman hermanos cristianos, se hacen jurar fidelidad y lealtad, y obligan a la gente a participar con ellos en estas abominaciones. Con esto se convierten en los más grandes blasfemadores contra Dios y profanadores de su santo nombre, y honran y sirven así al diablo cobijándose con el evangelio, por lo cual tienen merecida por lo menos décupla muerte en cuerpo y alma (…)",
+          "De nada les vale tampoco a los campesinos alegar que, conforme a Génesis 1 y 2, todas las cosas fueron creadas para el uso libre y común, y que todos fuimos bautizados con el mismo bautismo (…) El bautismo, en efecto, hace libre no el cuerpo y los bienes, sino el alma. El evangelio por su parte tampoco establece comunidad de bienes, excepto entre aquellos que quieran practicarla libre y espontáneamente, como lo hicieron los apóstoles (…)"
+        ],
+        solucion: "Martín Lutero, Contra las hordas ladronas y asesinas de los campesinos, mayo de 1525."
+      }
+    ]
+  },
+  {
+    id: "as-2021-arquitectura",
+    examen: "as-2021",
+    parte: "Prueba A · Ejercicio 2 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Un gran bloque de ladrillo rojo",
+    apartados: [
+      "El examen no añade instrucciones: «Comentario»."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/as-2021-finca-1.jpg",
+        ancho: 1300,
+        alto: 769,
+        alt: "Edificio de viviendas de ladrillo rojo con miradores triangulares y torreones",
+        solucion: "Enrique Viedma Vidal, Finca Roja, Valencia, 1929-1933. Vivienda obrera con influencia del expresionismo de la Escuela de Ámsterdam.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "as-2021-time",
+    examen: "as-2021",
+    parte: "Prueba A · Ejercicio 3 de 4",
+    disciplina: "Historia",
+    titulo: "Un rostro en la portada de Time",
+    apartados: [
+      "El examen no añade instrucciones: «Comentario»."
+    ],
+    documentos: [
+      {
+        tipo: "Portada de revista",
+        imagen: "assets/practicas/as-2021-time-1.jpg",
+        ancho: 705,
+        alto: 849,
+        alt: "Portada antigua de la revista Time con la cabeza de un hombre con gorro y bigote",
+        solucion: "Mohamed ben Abd el-Krim el Jatabi, dirigente de la República del Rif, en la portada de Time del 17 de agosto de 1925.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "as-2021-sepulcro",
+    examen: "as-2021",
+    parte: "Prueba A · Ejercicio 4 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Un arco triunfal para rezar",
+    apartados: [
+      "El examen no añade instrucciones: «Comentario»."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/as-2021-sepulcro-1.jpg",
+        ancho: 837,
+        alto: 1300,
+        alt: "Monumento funerario de alabastro con un clérigo arrodillado y figuras en nichos",
+        solucion: "Pompeo Leoni, sepulcro de Fernando de Valdés Salas, arzobispo de Sevilla e inquisidor general. Contratado en 1576. Colegiata de Santa María la Mayor, Salas (Asturias).",
+        credito: "Imagen tomada del examen, donde aparece girada."
+      }
+    ]
+  },
+  {
+    id: "mc-2023-geografia",
+    examen: "mc-2023",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Tres ríos y tres regímenes",
+    apartados: [
+      "Realice un análisis y comentario de cada uno de los gráficos que se adjuntan. Considere la identificación del régimen fluvial, los factores que intervienen, la vertiente correspondiente y las conclusiones oportunas."
+    ],
+    documentos: [
+      {
+        nombre: "Gráfico 1",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/mc-2023-rios-1.jpg",
+        ancho: 735,
+        alto: 384,
+        alt: "Coeficientes de caudal del río Luchena en Valdeinfierno, con un pico en septiembre",
+        solucion: "Luchena en Valdeinfierno (cuenca del Segura): régimen pluvial mediterráneo, vertiente mediterránea.",
+        credito: "Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
+      },
+      {
+        nombre: "Gráfico 2",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/mc-2023-rios-2.jpg",
+        ancho: 745,
+        alto: 352,
+        alt: "Coeficientes de caudal del río Narcea en Corias, altos en invierno y bajos en verano",
+        solucion: "Narcea en Corias (Asturias): régimen pluvial oceánico, vertiente cantábrica.",
+        credito: "Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
+      },
+      {
+        nombre: "Gráfico 3",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/mc-2023-rios-3.jpg",
+        ancho: 763,
+        alto: 382,
+        alt: "Coeficientes de caudal del río Tormes en Puente Congosto, casi nulos en agosto",
+        solucion: "Tormes en Puente Congosto (cuenca del Duero): régimen pluvial con algo de influencia nival y estiaje muy marcado, vertiente atlántica.",
+        credito: "Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
+      }
+    ]
+  },
+  {
+    id: "mc-2023-historia",
+    examen: "mc-2023",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "De Cádiz a Alcolea",
+    apartados: [
+      "Análisis y comentario del siguiente mapa histórico, en relación al contexto espacio-temporal que representa y a las consecuencias de dicho acontecimiento en el devenir histórico posterior."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2023-mapa-1.jpg",
+        ancho: 1051,
+        alto: 812,
+        alt: "Mapa de España con flechas rojas de los sublevados y azules de los gubernamentales",
+        solucion: "Revolución de septiembre de 1868, «la Gloriosa»: del pronunciamiento de Cádiz a la batalla del puente de Alcolea.",
+        credito: "Fuente indicada en el examen: J. Maroto, Historia de España 2.º Bachillerato, Almadraba, 2009."
+      }
+    ]
+  },
+  {
+    id: "mc-2023-arte",
+    examen: "mc-2023",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "El paisaje también se rompe",
+    apartados: [
+      "Análisis y comentario de la siguiente obra de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/mc-2023-arte-1.jpg",
+        ancho: 513,
+        alto: 738,
+        alt: "Ventana rota cuyos cristales caídos conservan pintado el paisaje",
+        solucion: "René Magritte, La llave de los campos, 1936. Museo Nacional Thyssen-Bornemisza, Madrid.",
+        credito: "© René Magritte, sus herederos. Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2026-a-historia",
+    examen: "cb-2026",
+    parte: "Opción A · Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Lanchas, humo y una playa",
+    apartados: [
+      "A partir de la observación y análisis de la imagen propuesta, responda a las siguientes cuestiones:",
+      "1. Identifique y clasifique la imagen como fuente histórica, señalando el acontecimiento representado, su cronología aproximada, los principales actores históricos implicados, así como la naturaleza, autoría o procedencia y finalidad general de la obra. (1 punto)",
+      "2. Analice el contenido de la imagen. Explique e interprete las principales ideas y mensajes que transmite, el significado de las acciones y elementos representados y aquellos aspectos que permitan comprender su contenido explícito e implícito. (2 puntos)",
+      "3. Contextualice históricamente la imagen. Relacione el episodio representado con los procesos políticos, militares, sociales e internacionales más relevantes de su época, explicando sus antecedentes, desarrollo, significado histórico y consecuencias. (4 puntos)",
+      "4. Valore la imagen como fuente histórica. Analice su utilidad para el conocimiento del periodo, su alcance, posibles limitaciones o sesgos y su función en la construcción de interpretaciones, relatos o representaciones del pasado. (2 puntos)",
+      "5. Se valorará la corrección, claridad expositiva, organización de la respuesta y el empleo adecuado de la terminología histórica. (1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2026-a-historia-1.jpg",
+        ancho: 1300,
+        alto: 778,
+        alt: "Desembarco de tropas en una costa con barcos, humo y soldados",
+        solucion: "José Moreno Carbonero, El desembarco de Alhucemas, 1929. Representa la operación hispano-francesa del 8 de septiembre de 1925.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2026-a-geografia",
+    examen: "cb-2026",
+    parte: "Opción A · Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Los pisos de una montaña",
+    apartados: [
+      "A partir de la observación y análisis del documento geográfico propuesto, responda a las siguientes cuestiones:",
+      "1. Identifique y clasifique el documento, indicando su tipología, las principales variables representadas, el ámbito espacial al que hace referencia y aquellos elementos básicos de interpretación que resulten relevantes para su comprensión. (1,5 puntos)",
+      "2. Analice la información proporcionada por el documento. Explique e interprete los principales elementos, distribuciones, contrastes, conceptos y fenómenos geográficos representados. (2,5 puntos)",
+      "3. Explique las causas que determinan la distribución y variación espacial de los fenómenos observados, relacionándolos con otros factores geográficos relevantes. (3 puntos)",
+      "4. Relacione el fenómeno geográfico representado con otros espacios o paisajes geográficos en los que puedan observarse procesos similares o contrastados, explicando sus principales características y distribución. (2 puntos)",
+      "5. Se valorará la corrección, claridad expositiva, organización de la respuesta y el empleo adecuado de la terminología geográfica. (1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cb-2026-a-geografia-1.jpg",
+        ancho: 719,
+        alto: 646,
+        alt: "Esquema triangular de una montaña dividida en pisos de vegetación, con vertiente norte y sur",
+        solucion: "Cliserie de la cordillera Cantábrica: pisos basal, montano, subalpino y alpino, con contraste entre la vertiente norte y la sur.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2026-a-arte",
+    examen: "cb-2026",
+    parte: "Opción A · Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Dos mesas sobre fondo oscuro",
+    apartados: [
+      "A partir de la observación y análisis de las obras propuestas, responda a las siguientes cuestiones:",
+      "1. Identifique y clasifique cada una de ellas, indicando su tipología, cronología aproximada, autoría cuando resulte posible, estilo artístico, técnica y temática. (1 punto)",
+      "2. Seguidamente, analice las obras desde el punto de vista formal y técnico, describiendo e interpretando sus principales elementos compositivos, espaciales, lumínicos, cromáticos, materiales y expresivos, así como los elementos representados y su función dentro de la composición, relacionándolos con el lenguaje artístico al que pertenecen. (2,5 puntos)",
+      "3. Finalmente, contextualice las obras y autores en su marco histórico, artístico y cultural, en relacionón con el periodo y el movimiento artístico al que pertenecen. Valore de forma razonada su significado, función, simbolismo, aportación al desarrollo del lenguaje artístico, interés patrimonial y relevancia para el conocimiento de la sociedad y la época en la que fueron realizadas. Compare, cuando proceda, las semejanzas y diferencias más significativas entre ambas obras. (5,5 puntos)",
+      "4. Se valorará asimismo la corrección, claridad expositiva, organización de la respuesta y el empleo adecuado de la terminología artística e histórico-artística. (1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2026-a-arte-1.jpg",
+        ancho: 1300,
+        alto: 714,
+        alt: "Cuatro recipientes alineados sobre una repisa y fondo negro",
+        solucion: "Francisco de Zurbarán, Bodegón con cacharros, hacia 1650. Museo del Prado, Madrid.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2026-a-arte-2.jpg",
+        ancho: 1300,
+        alto: 926,
+        alt: "Mesa con jarrón de flores, copa dorada, frutos secos, rosquillas y jarra de metal",
+        solucion: "Clara Peeters, Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre, 1611. Museo del Prado, Madrid.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2026-b-historia",
+    examen: "cb-2026",
+    parte: "Opción B · Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Dos diputadas y un voto",
+    apartados: [
+      "A partir de los documentos propuestos, responda a las siguientes cuestiones:",
+      "1. Identifique y clasifique ambos documentos, indicando su naturaleza, cronología aproximada, autoría o procedencia cuando resulte posible, destinatario, finalidad y temática general. (1 punto)",
+      "2. Analice y compare el contenido de los textos. Explique las ideas principales y secundarias defendidas en cada documento, los argumentos empleados, los conceptos más relevantes y las semejanzas y diferencias existentes entre ambas posiciones. (2 puntos)",
+      "3. Contextualice históricamente los documentos y relacione su contenido con los procesos, acontecimientos, transformaciones, actores históricos y debates más relevantes de la época a la que pertenecen. Explique de forma razonada sus antecedentes, desarrollo y consecuencias. (4 puntos)",
+      "4. Valore el alcance, significado e interés histórico de los documentos. Analice su utilidad como fuente histórica, su intencionalidad, relevancia, posibles limitaciones o sesgos y su contribución al conocimiento del proceso histórico al que hacen referencia. (2 puntos)",
+      "5. Se valorará la corrección, claridad expositiva, organización de la respuesta y el empleo adecuado de la terminología histórica. (1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "Documento 1",
+        tipo: "Texto",
+        texto: "Discurso que pide aplazar el voto femenino.",
+        lectura: [
+          "Señores diputados, pido en este momento a la Cámara atención respetuosa para el problema que aquí se debate, porque estimo que no es problema que debamos pasar a la ligera; se discute en este momento el voto femenino y es significativo que una mujer como yo se levante en la tarde de hoy a decir a la Cámara sencillamente que creo que el voto femenino debe aplazarse. Que creo que no es el momento de otorgarle el voto a la mujer española. Lo dice una mujer que, en el momento crítico de decirlo, renuncia a un ideal...",
+          "...Por creer que con ello sirvo a la República... es por lo que me levanto esta tarde para pedir a la Cámara que despierte la conciencia republicana, que avive la fe liberal y democrática y que aplace el voto de la mujer. Lo pido porque no es que con ello merme en lo más mínimo la capacidad de la mujer; no, señores diputados, no es cuestión de capacidad, es cuestión de oportunidad para la República...",
+          "... Si las mujeres españolas fuesen todas obreras, si las mujeres españolas hubiesen atravesado ya un período universitario y estuvieran liberadas en su conciencia, yo me levantaría hoy frente a toda la Cámara para pedir el voto femenino.",
+          "Pero en estas horas yo me levanto para decir lo contrario y decirlo con toda la valentía de mi espíritu, afrontando el juicio que de mí puedan formar las mujeres que no tengan este fervor y estos sentimientos republicanos que creo tener. Es por esto por lo que claramente me levanto a decir a la Cámara: o la condicionalidad del voto o su aplazamiento...",
+          "Hoy, señores diputados, es peligroso conceder el voto a la mujer..."
+        ],
+        solucion: "Victoria Kent, Cortes Constituyentes, 1 de octubre de 1931."
+      },
+      {
+        nombre: "Documento 2",
+        tipo: "Texto",
+        texto: "Discurso que defiende conceder el voto sin esperar.",
+        lectura: [
+          "Señores diputados, lejos yo de censurar ni atacar las manifestaciones de mi colega, señorita Kent; comprendo, por el contrario, la tortura de su espíritu al haberse visto hoy en el trance de negar la capacidad inicial de la mujer...",
+          "...Al hablar de las mujeres obreras y universitarias ¿se va a ignorar a todas las que no pertenecen a una clase ni a otra? ¿No sufren éstas como las otras las consecuencias de la legislación? ¿No recae sobre ellas toda la consecuencia de la legislación que se elabora aquí para los dos sexos, pero solamente dirigida y matizada por uno? ¿Cómo puede decirse que la mujer no ha luchado y que necesita una época, largos años de República, para demostrar su capacidad?...",
+          "...Yo, señores diputados, me siento ciudadana antes que mujer y considero que sería un error político dejar a la mujer al margen de ese derecho, a la mujer que espera y confía en vosotros.... No cometáis, señores diputados, ese error político de gravísimas consecuencias...",
+          "... La mujer española espera hoy de la República la redención... No cometáis un error histórico que no tendréis nunca bastante tiempo para llorar al dejar al margen de la República a la mujer... que está anhelante, aplicándose a sí misma la frase de Humboldt, de que la única manera de madurarse en el ejercicio de la libertad y de hacerla accesible a todos es caminar dentro de ella."
+        ],
+        solucion: "Clara Campoamor, Cortes Constituyentes, 1 de octubre de 1931."
+      }
+    ]
+  },
+  {
+    id: "cb-2026-b-geografia",
+    examen: "cb-2026",
+    parte: "Opción B · Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Bolos, prados y estratos",
+    apartados: [
+      "A partir de la observación y análisis de las imágenes propuestas, responda a las siguientes cuestiones:",
+      "1. Identifique y clasifique los procesos representados en las imágenes, indicando el tipo de meteorización observado en cada caso y los elementos que permiten reconocerlo. (1,5 puntos)",
+      "2. Analice la información proporcionada por las imágenes. Explique e interprete los principales elementos, transformaciones, procesos y fenómenos geográficos representados. (2,5 puntos)",
+      "3. Explique los mecanismos de actuación y los factores que favorecen el desarrollo de los procesos observados, relacionándolos con las condiciones climáticas, litológicas, biológicas y ambientales que intervienen en su formación. (3 puntos)",
+      "4. Relacione los procesos representados con formas de relieve, paisajes o espacios geográficos en los que puedan observarse ejemplos significativos, explicando sus características, distribución e interés geográfico. (2 puntos)",
+      "5. Se valorará la corrección, claridad expositiva, organización de la respuesta y el empleo adecuado de la terminología geográfica. (1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cb-2026-b-geografia-1.jpg",
+        ancho: 1029,
+        alto: 655,
+        alt: "Grandes rocas redondeadas y amontonadas junto a una lámina de agua",
+        solucion: "Berrocal granítico con bolos. Parece Los Barruecos (Malpartida de Cáceres). Identificación de OPÓgina.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cb-2026-b-geografia-2.jpg",
+        ancho: 1286,
+        alto: 854,
+        alt: "Valle de laderas verdes con prados cercados y cabañas dispersas",
+        solucion: "Valle de los Montes de Pas (Cantabria): laderas con suelo profundo, prados cercados y cabañas pasiegas.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Imagen 3",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cb-2026-b-geografia-3.jpg",
+        ancho: 1200,
+        alto: 797,
+        alt: "Monte rematado por un escarpe de roca clara y ladera con fragmentos sueltos",
+        solucion: "Estratos calizos inclinados con escarpe y derrubios al pie, en los Montes de la Peña, según la identificación de Rafael Montes.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2026-b-arte",
+    examen: "cb-2026",
+    parte: "Opción B · Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una iglesia con torre redonda",
+    apartados: [
+      "A partir de la observación y análisis de la imagen propuesta, responda a las siguientes cuestiones:",
+      "1. Identifique y clasifique la obra representada, indicando su tipología, cronología aproximada, localización, estilo artístico y función. (1 punto)",
+      "2. Seguidamente, analice la obra desde el punto de vista formal y técnico, describiendo e interpretando sus principales elementos constructivos, compositivos, espaciales y decorativos, así como su relación con el lenguaje artístico al que pertenece. (2,5 puntos)",
+      "3. Finalmente, contextualice la obra en su marco histórico, artístico y cultural, valorando de forma razonada su significado, función, evolución histórica, relevancia patrimonial e interés como fuente para el conocimiento de la sociedad y la época en la que fue realizada. (5,5 puntos)",
+      "4. Se valorará asimismo la corrección, claridad expositiva, organización de la respuesta y el empleo adecuado de la terminología artística e histórico-artística. (1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cb-2026-b-arte-1.jpg",
+        ancho: 786,
+        alto: 1045,
+        alt: "Ábside semicircular con arquillos y torre cilíndrica",
+        solucion: "Colegiata de San Martín de Elines (Valderredible, Cantabria), románico, comienzos del siglo XII: ábside y torre.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/cb-2026-b-arte-2.jpg",
+        ancho: 1300,
+        alto: 1019,
+        alt: "Vista lateral de una iglesia de piedra con torre cilíndrica",
+        solucion: "La misma colegiata, vista desde un costado.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2021-a-historia",
+    examen: "cb-2021",
+    parte: "Opción A · Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Una nueva Audiencia para el Principado",
+    apartados: [
+      "Comente el siguiente texto.",
+      "a) Una vez leído, proceda a clasificarlo según criterios como su naturaleza, circunstancias espacio-temporales que lo rodearon, referencias del autor o autores, destinatarios… (Hasta 1 punto)",
+      "b) Proceda al análisis del documento definiendo los términos relevantes, aclarando y precisando las alusiones históricas, datos o hechos relevantes, y resumiendo o explicando brevemente las partes del mismo. (Hasta 2 puntos)",
+      "c) Aborde un comentario donde ofrezca una visión general del proceso y circunstancias en el que al texto se inscribe (antecedentes y consecuencias), y, si es así, desarrolle sus implicaciones en épocas o acontecimientos posteriores. (Hasta 4 puntos)",
+      "d) Concluya finalmente con una crítica del texto que ponga de manifiesto su importancia histórica, entre otros aspectos que considere. Aporte referencias historiográficas o bibliográficas. (Hasta 1 punto)",
+      "Cuide la expresión y la ortografía en la redacción del documento. Evite las digresiones o disertaciones, divagando o desviándose del asunto central. Evite igualmente las paráfrasis, el desorden… (Hasta 1 punto)",
+      "Estructure el documento, argumentando y empleando un lenguaje científico y técnico preciso, y evite la emisión de opiniones o juicios personales. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Disposición real que reorganiza el gobierno de Cataluña.",
+        lectura: [
+          "“Por decreto del 9 de octubre próximo fui servido decir que habiendo con la asistencia divina y justicia de mi causa pacificado enteramente mis armas el Principado de Cataluña tocaba a mi soberanía establecer gobierno a él y dar providencias para que sus moradores vivan con paz, quietud y abundancia; por cuyo bien, habiendo precedido madura deliberación y consulta de ministros de mi mayor confianza he resuelto que en el referido Principado se forme una Audiencia, en la cual presida el Capitán General o Comandante General de mis armas de manera que los despachos, después de empezar con mi dictado, prosigan en su nombre: el cual Capitán General o Comandante ha de tener voto solamente en las cosas del gobierno y esto hallándose presente en la Audiencia; debiendo en motivaciones de oficios y cosas graves el Regente avisarle un día antes de lo que ha de tratar.",
+          "[...] 2.: La Audiencia se ha de juntar en las Casas que antes estaban destinadas para la Diputación y se ha de componer de un Regente y diez ministros para lo civil y cinco para lo criminal, dos Fiscales y un Alguacil Mayor.",
+          "[...] 4.: Las causas en la Real Audiencia se sustanciarán en lengua castellana y para que por la mayor satisfacción de las partes los incidentes de las causas se traten con la mayor deliberación mando que todas las peticiones, presentación de instrumentos y lo demás que se ofreciere se haga en las salas; para la corriente y público se tengan audiencia pública lunes, miércoles y viernes de cada semana en una de ellas por turno de mesas.",
+          "[...] 31.: En la ciudad de Barcelona ha de haber 24 Regidores y en las demás ocho cuya nominación me reservo y en los demás lugares se nombrarán por la Audiencia en el momento que pareciere y se me dará cuenta; y los que nombrare la Audiencia servirán un año.",
+          "[...] 37.: Todos los demás oficios que había antes en el Principado, temporales, perpetuos y todos los comunes no expresados en este mi Real Decreto quedan suprimidos y extintos; y lo que a ellos estaba encomendado, si fuese pertinente a Justicia o Gobierno correrá en adelante a cargo de la Audiencia, y si fuese perteneciente a Rentas y Hacienda ha de quedar a cargo del Intendente o de la persona o personas que yo disputare para esto.",
+          "[...] 39.: Por los inconvenientes que se ha experimentado en los somatenes y juntas de gente armada mando que no haya tales somatenes ni otras juntas de gente armada so pena de ser tratados como sediciosos los que concurrieren o intervinieren.",
+          "[...] 40.: Han de cesar las prohibiciones de extranjería porque mi Real Intención es que en mis reinos las dignidades y honores se confieran recíprocamente a mis vasallos por el mérito y no por el nacimiento en una u otra provincia de ellos. (...)”"
+        ],
+        solucion: "Decreto de Nueva Planta de la Real Audiencia del Principado de Cataluña, Felipe V, 16 de enero de 1716. El examen lo cita por la Novísima Recopilación, libro V, título IX, ley I."
+      }
+    ]
+  },
+  {
+    id: "cb-2021-a-geografia",
+    examen: "cb-2021",
+    parte: "Opción A · Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Un mapa de rocas sin rotular",
+    apartados: [
+      "Comente el mapa de las unidades morfoestructurales de España.",
+      "a) Observado el documento, proceda a clasificarlo según criterios como su tipología, características… (Hasta 1 punto)",
+      "b) Analice la figura y la información que contiene definiendo aquellos conceptos que considere relevantes, identifique las áreas y su distribución… (Hasta 2 puntos)",
+      "c) Coméntelo describiendo el origen y evolución que expliquen la distribución y variación del fenómeno geográfico y relaciónelo con otros procesos y elementos que expliquen la configuración del paisaje actual peninsular e insular. (Hasta 4 puntos)",
+      "d) Concluya su comentario valorando, entre otros aspectos, su interés e importancia. Aporte referencias bibliográficas o de otro tipo. (Hasta 1 punto)",
+      "Cuide la expresión y la ortografía en la redacción del documento. Evite las digresiones o disertaciones, divagando o desviándose del asunto central. Evite igualmente las paráfrasis, el desorden… (Hasta 1 punto)",
+      "Estructure el documento, argumentando y empleando un lenguaje científico y técnico preciso, y evite la emisión de opiniones o juicios personales. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cb-2021-a-geografia-1.jpg",
+        ancho: 800,
+        alto: 555,
+        alt: "Mapa de la península, Baleares y Canarias con ocho colores y la leyenda sin rotular",
+        solucion: "Unidades morfoestructurales de España. En verde claro, el zócalo del Macizo Ibérico; en amarillo, cuencas terciarias; en naranja y verde oscuro, cordilleras alpinas; en morado, terrenos volcánicos. La correspondencia es de OPÓgina: el examen dejó la leyenda en blanco.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2021-a-arte",
+    examen: "cb-2021",
+    parte: "Opción A · Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una pintora mira al espectador",
+    apartados: [
+      "Comente la siguiente imagen.",
+      "a) Proceda a su clasificación e identificación. (Hasta 1 punto)",
+      "b) Analice la obra desde el punto de vista formal. (Hasta 2 puntos)",
+      "c) Analice la obra desde el punto de vista no formal. (Hasta 2 puntos)",
+      "d) Reconstruya el contexto histórico en el que se sitúa la obra objeto de análisis. (Hasta 1,5 puntos)",
+      "e) Realice un comentario de la obra: sus influencias o relaciones con otras obras, la trayectoria e importancia o trascendencia artística del autor y del movimiento artístico. Concluya aportando referencias historiográficas o bibliográficas. (Hasta 1,5 puntos)",
+      "Cuide la expresión y la ortografía en la redacción del documento. Evite las digresiones o disertaciones, divagando o desviándose del asunto central. Evite igualmente las paráfrasis, el desorden… (Hasta 1 punto)",
+      "Estructure el documento, argumentando y empleando un lenguaje científico y técnico preciso, y evite la emisión de opiniones o juicios personales. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2021-a-arte-1.jpg",
+        ancho: 1021,
+        alto: 1187,
+        alt: "Mujer joven vestida de oscuro que pinta en un caballete una Virgen con el Niño",
+        solucion: "Sofonisba Anguissola, Autorretrato ante el caballete, hacia 1556. Museo-castillo de Łańcut (Polonia).",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2021-b-historia",
+    examen: "cb-2021",
+    parte: "Opción B · Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "El problema político de una frase célebre",
+    apartados: [
+      "Comente el siguiente texto.",
+      "a) Una vez leído, proceda a clasificarlo según criterios como su naturaleza, circunstancias espacio-temporales que lo rodearon, referencias del autor o autores, destinatarios… (Hasta 1 punto)",
+      "b) Proceda al análisis del documento definiendo los términos relevantes, aclarando y precisando las alusiones históricas, datos o hechos relevantes, y resumiendo o explicando brevemente las partes del mismo. (Hasta 2 puntos)",
+      "c) Aborde un comentario donde ofrezca una visión general del proceso y circunstancias en el que al texto se inscribe (antecedentes y consecuencias), y, si es así, desarrolle sus implicaciones en épocas o acontecimientos posteriores. (Hasta 4 puntos)",
+      "d) Concluya finalmente con una crítica del texto que ponga de manifiesto su importancia histórica, entre otros aspectos que considere. Aporte referencias historiográficas o bibliográficas. (Hasta 1 punto)",
+      "Cuide la expresión y la ortografía en la redacción del documento. Evite las digresiones o disertaciones, divagando o desviándose del asunto central. Evite igualmente las paráfrasis, el desorden… (Hasta 1 punto)",
+      "Estructure el documento, argumentando y empleando un lenguaje científico y técnico preciso, y evite la emisión de opiniones o juicios personales. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Discurso parlamentario sobre los problemas del nuevo Estado.",
+        lectura: [
+          "La revolución política, es decir, la expulsión de la dinastía y la restauración de las libertades públicas, ha resuelto un problema específico de importancia capital, ¡quién lo duda!, pero no ha hecho más que plantear y enunciar aquellos otros problemas que han de transformar el Estado y la sociedad españoles hasta la raíz.",
+          "Estos problemas, a mi corto entender, son principalmente tres: el problema de las autonomías locales, el problema social en su forma más urgente y aguda, que es la reforma de lo propiedad, y este que llaman problema religioso, y que es en rigor lo implantación del laicismo del Estado con todas sus inevitables y rigurosas consecuencias.",
+          "Ninguno de estos problemas los ha inventado la República (...). Cada una de estas cuestiones, señores diputados, tiene una premisa inexcusable, imborrable en la conciencia pública, y al venir aquí, al tomar hechura y contextura parlamentaria es cuando surge el problema político. Yo no me refiero a las dos primeras, me refiero a eso que llaman problema religioso. La premisa de este problema, hoy político, la formulo yo de esta manera: España ha dejado de ser católica; el problema político consiguiente es organizar el Estado en forma tal que quede adecuado a esta fase nueva e histórica el pueblo español.",
+          "Yo no puedo admitir, señores diputados, que a esto se le llame problema religioso. El auténtico problema religioso no puede exceder de los límites de la conciencia personal, porque es en la conciencia personal donde se formula y se responde a la pregunta sobre el misterio de nuestro destino (...)."
+        ],
+        solucion: "Manuel Azaña, discurso ante las Cortes Constituyentes, 13 de octubre de 1931. El propio examen lo indica."
+      }
+    ]
+  },
+  {
+    id: "cb-2021-b-geografia",
+    examen: "cb-2021",
+    parte: "Opción B · Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Dos ciudades, dos veranos",
+    apartados: [
+      "Comente los climogramas de dos ciudades españolas.",
+      "a) Observado el documento, proceda a clasificarlo según criterios como su tipología, características… (Hasta 1 punto)",
+      "b) Analice las figuras y tablas, y la información que contienen definiendo aquellos conceptos que considere relevantes, identifique a qué áreas corresponden… (Hasta 2 puntos)",
+      "c) Coméntelo comparando ambas situaciones y describiendo las causas que expliquen la distribución y variación del fenómeno geográfico y su justificación, y relaciónelo con otras características de la geografía física peninsular e insular. (Hasta 4 puntos)",
+      "d) Concluya su comentario identificando los tipos de clima y sus características y distribución. Aporte referencias bibliográficas o de otro tipo. (Hasta 1 punto)",
+      "Cuide la expresión y la ortografía en la redacción del documento. Evite las digresiones o disertaciones, divagando o desviándose del asunto central. Evite igualmente las paráfrasis, el desorden… (Hasta 1 punto)",
+      "Estructure el documento, argumentando y empleando un lenguaje científico y técnico preciso, y evite la emisión de opiniones o juicios personales. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "Ciudad 1",
+        tipo: "Climograma",
+        imagen: "assets/practicas/cb-2021-b-geografia-1.jpg",
+        ancho: 717,
+        alto: 927,
+        alt: "Climograma con cuatro meses de verano casi sin lluvia, 490 mm al año",
+        solucion: "Clima mediterráneo de verano seco y caluroso, con influencia atlántica. Los datos (19 m, 18,1 °C, 490 mm) corresponden, probablemente, a Huelva. Identificación de OPÓgina.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Ciudad 2",
+        tipo: "Climograma",
+        imagen: "assets/practicas/cb-2021-b-geografia-2.jpg",
+        ancho: 720,
+        alto: 927,
+        alt: "Climograma con lluvias repartidas y mínimo en julio, 737 mm al año",
+        solucion: "Clima mediterráneo húmedo, con máximos en primavera y otoño. Los datos (76 m, 14,3 °C, 737 mm) corresponden, probablemente, a Girona. Identificación de OPÓgina.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Tablas",
+        tipo: "Datos",
+        texto: "Temperatura en °C y precipitación en mm, de enero a diciembre. Ciudad 1: 11,4/73; 12,7/43; 14,6/36; 16/46; 18,8/30; 22,2/9; 25,4/3; 25,5/4; 23,5/21; 19,4/56; 15,3/74; 12,6/95. Ciudad 2: 6,9/65; 8/44; 10/53; 11,8/67; 15,8/80; 19,6/66; 22,9/30; 22,9/48; 19,8/68; 15,3/83; 10,4/70; 7,8/63."
+      }
+    ]
+  },
+  {
+    id: "cb-2021-b-arte",
+    examen: "cb-2021",
+    parte: "Opción B · Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Planta y corte de una iglesia de herradura",
+    apartados: [
+      "Comente la siguiente imagen.",
+      "a) Proceda a su clasificación e identificación. (Hasta 1 punto)",
+      "b) Describa la imagen. (Hasta 4 puntos)",
+      "c) Reconstruya el contexto histórico en el que se sitúa la obra objeto de análisis. (Hasta 1,5 puntos)",
+      "d) Realice un comentario de la obra: sus influencias o relaciones con otras obras, la trayectoria e importancia o trascendencia artística del autor y/o del movimiento artístico. Concluya aportando referencias historiográficas o bibliográficas. (Hasta 1,5 puntos)",
+      "Cuide la expresión y la ortografía en la redacción del documento. Evite las digresiones o disertaciones, divagando o desviándose del asunto central. Evite igualmente las paráfrasis, el desorden… (Hasta 1 punto)",
+      "Estructure el documento, argumentando y empleando un lenguaje científico y técnico preciso, y evite la emisión de opiniones o juicios personales. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Plano",
+        imagen: "assets/practicas/cb-2021-b-arte-1.jpg",
+        ancho: 300,
+        alto: 370,
+        alt: "Sección y planta de una iglesia de tres naves con ábsides de herradura y pórtico lateral",
+        solucion: "San Miguel de Escalada (León), consagrada en 913. Arquitectura mozárabe o de repoblación.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
   }
 ];

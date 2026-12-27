@@ -1566,5 +1566,258 @@ const pautas = {
     ],
     terminos: [["Mar de nubes", "capa que forma el alisio en la ladera norte."], ["Monteverde", "laurisilva y fayal-brezal."], ["Pino canario", "rebrota tras el fuego."]],
     error: "Decir que todos los incendios grandes responden al tiempo del sur. El propio texto recuerda que los de 2007 no siguieron ese patrón."
+  },
+  "as-2025-historia": {
+    pista: "¿A quién se dirige el orador y en qué acto? Fíjate en el final: se despide de unas familias.",
+    pasos: [
+      "Clasifica: discurso fúnebre oficial, transmitido por un historiador. No es una transcripción: Tucídides reconoce que recrea los discursos.",
+      "Sitúa: Atenas, invierno de 431-430 a. C., tras el primer año de la guerra contra Esparta. Habla Pericles.",
+      "Ordena las ideas: régimen propio, igualdad ante la ley, mérito, respeto a leyes escritas y no escritas, generosidad con los aliados y elogio de los caídos.",
+      "Contrasta el ideal con la realidad: ciudadanos varones frente a mujeres, metecos y esclavos; y liga de Delos convertida en imperio."
+    ],
+    terminos: [["Isonomía", "igualdad de los ciudadanos ante la ley."], ["Epitafio", "discurso público en honor de los muertos en la guerra."], ["Meteco", "extranjero libre que residía en Atenas sin derechos políticos."]],
+    error: "No ver que los dos primeros párrafos son dos traducciones del mismo pasaje. Si los comentas como ideas distintas, repites."
+  },
+  "as-2025-espacios": {
+    pista: "La leyenda está en blanco. Empieza por el color que mejor reconoces: ¿qué lugares famosos van en rojo?",
+    pasos: [
+      "Clasifica: mapa temático de manchas del MITECO, con relieve y ríos de fondo. Di que falta la leyenda y que deduces las categorías.",
+      "Explica la Ley 42/2007: parques, reservas naturales, áreas marinas protegidas, monumentos naturales y paisajes protegidos. Añade parques nacionales, Red Natura 2000 y reservas de la biosfera.",
+      "Interpreta el reparto: montañas, humedales, litoral e islas. Las grandes llanuras agrícolas quedan casi vacías.",
+      "Relaciona la foto con un parque natural de montaña: lago de origen glaciar, brañas, cabañas de teito y ganadería. La protección aquí incluye el uso humano."
+    ],
+    terminos: [["Parque nacional", "espacio de alto valor y poco alterado, declarado por ley de las Cortes."], ["Red Natura 2000", "red europea de zonas para conservar hábitats y aves."], ["Braña", "pasto de altura con cabañas para el ganado."]],
+    error: "Llamar parque nacional al lago de la foto. En Asturias, solo lo es Picos de Europa."
+  },
+  "as-2025-arte": {
+    pista: "Son dos cuadros pequeños sin historia que contar. ¿Qué queda como tema cuando no pasa nada?",
+    pasos: [
+      "Identifica: Velázquez, dos óleos de la Villa Medici, en Roma. Prado. Se suelen conocer como «La tarde» y «El mediodía».",
+      "Plantea la fecha con cautela: se han situado en su primer viaje a Italia, hacia 1630, y también en el segundo, de 1649 a 1651.",
+      "Analiza: pincelada suelta, luz cambiante, verdes y pardos, arquitectura clásica en uso y figuras apenas sugeridas.",
+      "Valora: parecen tomados del natural, algo raro en la época. Por eso se han comparado con el impresionismo, sin que lo sean."
+    ],
+    terminos: [["Serliana", "conjunto de tres vanos, el central en arco."], ["Pintura del natural", "la hecha ante el motivo."], ["Pincelada suelta", "toque visible que no cierra las formas."]],
+    error: "Llamarlos impresionistas. Puedes señalar el parecido, pero hay más de dos siglos de distancia."
+  },
+  "as-2025-plano": {
+    pista: "Mira la leyenda del plano: hay residencia, comedores e iglesia, pero no industrias ni ayuntamiento. ¿Quién vivía aquí y cuándo?",
+    pasos: [
+      "Clasifica los dos documentos: plano de usos con tipos de casa y foto aérea oblicua. Úsalos juntos.",
+      "Describe la forma: baja densidad, calles curvas, chalés dispersos entre zonas verdes y equipamientos comunes en el centro.",
+      "Explica el origen: ciudad de vacaciones para trabajadores, de la Obra Sindical Educación y Descanso, en los años cincuenta.",
+      "Sitúala en el paisaje: rasa costera y acantilados, aldeas, prados y una cantera al fondo. Debate su futuro: patrimonio, turismo y protección de la costa."
+    ],
+    terminos: [["Rasa", "antigua plataforma de abrasión marina, hoy levantada sobre el mar."], ["Ciudad jardín", "urbanización de baja densidad con mucho espacio verde."], ["Turismo social", "vacaciones organizadas para trabajadores."]],
+    error: "Tratarla como una urbanización turística privada. La promovió el sindicato oficial del franquismo."
+  },
+  "as-2021-historia": {
+    pista: "El autor numera tres culpas. Pregúntate cuál le duele más: la rebelión o que usen el evangelio.",
+    pasos: [
+      "Clasifica: panfleto religioso y político, fuente primaria. Martín Lutero, mayo de 1525.",
+      "Sitúa: guerra de los campesinos alemanes (1524-1525) y sus Doce Artículos, que pedían menos cargas y elegir a los párrocos.",
+      "Resume los tres pecados: romper la obediencia, rebelarse y saquear, y cubrirlo con el evangelio. Añade su idea clave: el bautismo libera el alma, no los bienes.",
+      "Saca consecuencias: derrota y represión, ruptura con la línea radical de Müntzer y apoyo de los príncipes a la Reforma."
+    ],
+    terminos: [["Doce Artículos", "programa de demandas de los campesinos, de 1525."], ["Servidumbre", "dependencia personal del campesino respecto a su señor."], ["Anabaptistas", "grupos que rechazaban el bautismo infantil."]],
+    error: "Presentar a Lutero como líder de la revuelta. Primero pidió paz a las dos partes y luego justificó la represión."
+  },
+  "as-2021-arquitectura": {
+    pista: "Parece un castillo, pero son viviendas. ¿Para quién se hicieron tantas en una sola manzana?",
+    pasos: [
+      "Identifica: Finca Roja, Valencia, de Enrique Viedma, 1929-1933. Bloque de viviendas para trabajadores.",
+      "Describe: manzana entera con gran patio interior, ladrillo rojo, miradores en ángulo y torreones en las esquinas.",
+      "Relaciona: expresionismo de la Escuela de Ámsterdam y los Höfe de Viena; en España, la política de casas baratas.",
+      "Valora: une ensanche burgués y vivienda social, con servicios en común. Explica qué aporta frente a la manzana densa y cerrada."
+    ],
+    terminos: [["Ensanche", "ampliación planificada de una ciudad en el siglo XIX o XX."], ["Casas baratas", "vivienda social con apoyo público, desde la ley de 1911."], ["Hof", "gran bloque de viviendas obreras con patio común."]],
+    error: "Llamarla modernista por el ladrillo y las curvas. Es de los años treinta y mira a la arquitectura holandesa."
+  },
+  "as-2021-time": {
+    pista: "Una revista de Estados Unidos dedica su portada a este hombre en 1925. ¿Qué guerra lo hizo noticia?",
+    pasos: [
+      "Clasifica: portada de prensa, fuente primaria visual. Time, 17 de agosto de 1925. El retratado es Abd el-Krim.",
+      "Traza su camino: formado y empleado en Melilla, rompe con España y une a las cabilas del Rif. Vence en Annual en 1921 y crea la República del Rif.",
+      "Sitúa la fecha: tras atacar la zona francesa, España y Francia preparan juntas el desembarco de Alhucemas, tres semanas después.",
+      "Saca consecuencias: crisis de la Restauración y golpe de Primo de Rivera, militares africanistas, rendición en 1926 y símbolo anticolonial."
+    ],
+    terminos: [["Cabila", "tribu o agrupación de linajes del norte de África."], ["Protectorado", "territorio que conserva sus autoridades bajo control de otra potencia."], ["Expediente Picasso", "investigación sobre las responsabilidades de Annual."]],
+    error: "Reducirlo a «rebelde» o a «héroe». Explica cómo lo veían España, Francia, la prensa internacional y los rifeños."
+  },
+  "as-2021-sepulcro": {
+    pista: "La imagen sale girada en el examen. Ponla derecha y busca a la única figura que reza: es el difunto.",
+    pasos: [
+      "Identifica: sepulcro de Fernando de Valdés Salas, de Pompeo Leoni, contratado en 1576. Alabastro. Colegiata de Salas.",
+      "Describe por pisos: basamento, arco de triunfo con el arzobispo arrodillado, virtudes en los nichos y coronamiento.",
+      "Interpreta: arco romano y virtudes proclaman la victoria del creyente sobre la muerte y la herejía. Era inquisidor general.",
+      "Relaciona con el taller de los Leoni y los grupos orantes de El Escorial: gusto italiano al servicio de la Contrarreforma."
+    ],
+    terminos: [["Orante", "estatua funeraria que representa al difunto rezando."], ["Virtudes teologales", "fe, esperanza y caridad."], ["Alabastro", "piedra blanda y translúcida, muy usada en sepulcros."]],
+    error: "Describirlo como un sepulcro yacente. El difunto está arrodillado, un modelo distinto y más moderno."
+  },
+  "mc-2023-geografia": {
+    pista: "La línea roja vale 1 en dos gráficos, pero en el primero está en 2. Comprueba la escala antes de comparar.",
+    pasos: [
+      "Explica el índice: K es el caudal del mes dividido entre el caudal medio anual. Por encima de 1, aguas altas.",
+      "Luchena: 1,05 m³/s, picos en primavera y otoño y máximo en septiembre. Pluvial mediterráneo, vertiente mediterránea.",
+      "Narcea: 15,3 m³/s y 28,81 l/s/km², máximo en invierno y verano suave. Pluvial oceánico, vertiente cantábrica.",
+      "Tormes: máximos en diciembre y en abril, y casi seco en agosto. Pluvial con apoyo de la nieve de Gredos, vertiente atlántica. Cierra con usos y riesgos."
+    ],
+    terminos: [["Módulo", "caudal medio anual de un río, en m³/s."], ["Caudal relativo", "caudal medio dividido entre la superficie de la cuenca."], ["Estiaje", "nivel más bajo del río, sobre todo en verano."]],
+    error: "Leer la línea roja como el módulo en los tres. En el gráfico del Luchena marca el 2, no el 1."
+  },
+  "mc-2023-historia": {
+    pista: "Sigue la flecha roja por mar y la azul que baja de Madrid. ¿Dónde chocan?",
+    pasos: [
+      "Clasifica: mapa histórico de un libro de texto, fuente secundaria. Representa la revolución de septiembre de 1868.",
+      "Narra: Topete, Prim y Serrano se sublevan en Cádiz; Prim recorre la costa y Serrano vence en Alcolea el 28 de septiembre. Isabel II sale hacia Francia.",
+      "Explica las causas: crisis financiera de 1866, mala cosecha, desgaste de los moderados y Pacto de Ostende.",
+      "Ordena las consecuencias: Constitución de 1869, Amadeo I, guerras de Cuba y carlista, Primera República y Restauración de 1874."
+    ],
+    terminos: [["Pronunciamiento", "sublevación militar que busca cambiar el gobierno."], ["Pacto de Ostende", "acuerdo de progresistas y demócratas contra Isabel II, en 1866."], ["Sexenio Democrático", "periodo de 1868 a 1874."]],
+    error: "Confundirlo con la guerra civil de 1936 por las palabras «sublevados» y «gubernamentales»."
+  },
+  "mc-2023-arte": {
+    pista: "Mira los cristales del suelo. ¿Por qué llevan pintado el paisaje?",
+    pasos: [
+      "Identifica: René Magritte, La llave de los campos, 1936. Museo Thyssen, Madrid.",
+      "Describe: ventana de frente, cortinas simétricas, dibujo preciso, color plano y luz tranquila. Lo extraño está en la lógica, no en la técnica.",
+      "Interpreta: el cristal se confundía con el paisaje que dejaba ver. Magritte pregunta si vemos las cosas o su imagen.",
+      "Sitúa: surrealismo belga, figurativo y conceptual. Compáralo con La condición humana y con el automatismo de Miró o Masson."
+    ],
+    terminos: [["Surrealismo", "movimiento que explora lo inconsciente y lo irracional, desde 1924."], ["Automatismo", "creación sin control consciente."], ["Llave de los campos", "expresión francesa para «libertad» o «vía libre»."]],
+    error: "Buscar un símbolo fijo para cada objeto. Magritte rechazaba esas claves."
+  },
+  "cb-2026-a-historia": {
+    pista: "Es un cuadro, no una foto. ¿Quién querría ver así un desembarco, y cuándo?",
+    pasos: [
+      "Clasifica: pintura de historia de José Moreno Carbonero, 1929. Imagen conmemorativa de un hecho del 8 de septiembre de 1925.",
+      "Analiza: barcazas, buques, humo y la bandera, con las tropas en primer plano. Destaca el orden y el esfuerzo; apenas aparece el enemigo.",
+      "Contextualiza: protectorado de 1912, Annual en 1921, dictadura de Primo de Rivera, ataque rifeño a la zona francesa y operación conjunta.",
+      "Valora: útil para saber cómo se quiso recordar. Limitada para conocer las bajas, el uso de armas químicas en la guerra o la visión rifeña."
+    ],
+    terminos: [["Desembarco anfibio", "operación que coordina fuerzas de mar, tierra y aire."], ["Africanistas", "militares que hicieron carrera en Marruecos."], ["Pintura de historia", "género que representa hechos memorables."]],
+    error: "Usarlo como si fuera un testimonio neutral. Se pintó cuatro años después y durante la dictadura vencedora."
+  },
+  "cb-2026-a-geografia": {
+    pista: "Hay una N y una S sobre el dibujo. ¿Los árboles cambian a la misma altura en los dos lados?",
+    pasos: [
+      "Clasifica: cliserie o diagrama de vegetación, con altitud hasta 3.000 m y dos vertientes. Parece la cordillera Cantábrica.",
+      "Describe los pisos: basal con roble al norte y encina al sur, montano con haya, rebollo y robledales, subalpino de landa y alpino de prados.",
+      "Explica: la temperatura baja con la altura, el norte recibe humedad y sombra, y el sur es más seco y soleado.",
+      "Compara: Pirineos, con pino negro en el piso subalpino; Sistema Central, con piorno; y Canarias, por el mar de nubes. Añade la acción humana."
+    ],
+    terminos: [["Cliserie", "sucesión de la vegetación según la altitud."], ["Umbría y solana", "ladera de sombra y ladera soleada."], ["Efecto foehn", "aire que descarga al subir y baja más seco y cálido."]],
+    error: "Olvidar que es un esquema. En una montaña real, los pisos se interrumpen por el relieve, el suelo y el uso humano."
+  },
+  "cb-2026-a-arte": {
+    pista: "En una mesa sobran cosas y en la otra casi no hay. ¿Qué dice esa diferencia?",
+    pasos: [
+      "Identifica: Zurbarán, Bodegón con cacharros, hacia 1650; Clara Peeters, bodegón de flores y copa dorada, 1611. Los dos, en el Prado.",
+      "Zurbarán: cuatro piezas en fila, punto de vista frontal, luz lateral y fondo negro. Silencio, volumen y materia.",
+      "Peeters: objetos caros, texturas y reflejos. En la copa dorada aparece su propio rostro reflejado.",
+      "Compara: austeridad española y lujo de Amberes; el mismo interés por lo real. Añade el lugar de una mujer pintora en el siglo XVII."
+    ],
+    terminos: [["Bodegón", "pintura de alimentos, flores u objetos sin acción."], ["Tenebrismo", "contraste fuerte entre luz y sombra."], ["Autorretrato oculto", "imagen del artista escondida en un objeto."]],
+    error: "Dar por seguro un significado religioso en el Zurbarán. Es una lectura posible, no un hecho."
+  },
+  "cb-2026-b-historia": {
+    pista: "Las dos eran abogadas, diputadas y republicanas. ¿En qué punto exacto se separan?",
+    pasos: [
+      "Clasifica: dos discursos parlamentarios del 1 de octubre de 1931, en el debate de la Constitución. Kent, radical socialista; Campoamor, radical.",
+      "Compara: Kent acepta la capacidad de la mujer, pero teme su voto para la República; Campoamor lo defiende como derecho, sin condiciones.",
+      "Contextualiza: las mujeres podían ser elegidas, pero no votar. Se aprobó por 161 votos contra 121 y quedó en el artículo 36.",
+      "Saca consecuencias: primer voto en elecciones generales en 1933, triunfo de la derecha por varias causas y final de ese derecho libre con la dictadura."
+    ],
+    terminos: [["Sufragio activo", "derecho a votar."], ["Sufragio pasivo", "derecho a ser elegido."], ["Oportunidad política", "argumento que mide el momento y no el derecho."]],
+    error: "Culpar al voto femenino de la derrota de 1933. Influyeron la división de la izquierda, la abstención anarquista y la ley electoral."
+  },
+  "cb-2026-b-geografia": {
+    pista: "El enunciado pide el tipo de meteorización. Fíjate en la forma: bolas, suelo verde o cantos sueltos.",
+    pasos: [
+      "Imagen 1: granito con diaclasas. El agua altera los bordes y deja bolos; la erosión los saca a la luz. Domina la meteorización química.",
+      "Imagen 2: ladera lluviosa y templada, con suelo profundo y raíces. Se suman acción química y biológica, y el río y el uso ganadero dan forma al valle.",
+      "Imagen 3: caliza en capas inclinadas, con escarpe y fragmentos al pie. Hay rotura física por cambios de temperatura y hielo, y también disolución.",
+      "Explica siempre los tres factores: roca, clima y relieve. Cierra con ejemplos: La Pedriza, valles pasiegos y sierras calizas."
+    ],
+    terminos: [["Diaclasa", "grieta de la roca sin desplazamiento."], ["Gelifracción", "rotura de la roca por el agua que se hiela en sus grietas."], ["Derrubios", "fragmentos acumulados al pie de una pared."]],
+    error: "Confundir meteorización con erosión. La primera altera la roca en su sitio; la segunda se lleva el material."
+  },
+  "cb-2026-b-arte": {
+    pista: "Mira la torre: no es cuadrada. ¿Conoces otras iglesias de la época con torres así?",
+    pasos: [
+      "Identifica: colegiata de San Martín de Elines, en Valderredible, románico de comienzos del siglo XII.",
+      "Analiza: una nave, crucero, ábside semicircular con arquerías ciegas y ventanas, torre cilíndrica y sillería.",
+      "Contextualiza: repoblación, comunidades de canónigos, vida rural del alto Ebro y difusión del románico por el Camino.",
+      "Relaciona con San Martín de Frómista por las torres cilíndricas, y con las colegiatas cántabras de Santillana, Cervatos y Castañeda."
+    ],
+    terminos: [["Colegiata", "iglesia con cabildo de canónigos, sin ser catedral."], ["Arquería ciega", "serie de arcos pegados al muro, sin abertura."], ["Canecillo", "pieza que sostiene la cornisa, a menudo esculpida."]],
+    error: "Llamarla mozárabe. Pudo haber un edificio anterior, pero lo que muestran las fotos es románico."
+  },
+  "cb-2021-a-historia": {
+    pista: "Busca qué desaparece y en qué lengua se juzgará desde ahora. ¿Qué guerra acaba de terminar?",
+    pasos: [
+      "Clasifica: texto jurídico, fuente primaria. Decreto de Nueva Planta de Cataluña, Felipe V, 1716. El examen lo toma de la Novísima Recopilación.",
+      "Analiza: Capitán General con la Audiencia, castellano en las causas, regidores nombrados, cargos suprimidos y somatenes prohibidos.",
+      "Contextualiza: guerra de Sucesión, toma de Barcelona en 1714 y decretos anteriores para Valencia, Aragón y Mallorca.",
+      "Valora: fin de las instituciones propias, con el derecho civil catalán conservado en buena parte. Explica el modelo borbónico y su memoria política."
+    ],
+    terminos: [["Audiencia", "tribunal superior, que aquí también gobierna."], ["Corregidor", "delegado del rey en un territorio o ciudad."], ["Somatén", "grupo de vecinos armados que se reunía ante un peligro."]],
+    error: "Decir que el decreto abolió todo el derecho catalán. Suprimió el público; el civil siguió vigente."
+  },
+  "cb-2021-a-geografia": {
+    pista: "Tapa la leyenda y busca lo que ya conoces: Canarias tiene un color propio. ¿Por qué?",
+    pasos: [
+      "Clasifica: mapa temático de unidades del relieve, con la leyenda en blanco. Avisa de que tú pones los nombres.",
+      "Asigna: zócalo paleozoico al oeste, cuencas terciarias en Duero, Tajo, Ebro y Guadalquivir, cordilleras alpinas al norte, este y sur, y volcanes en Canarias.",
+      "Ordena la historia: orogenia hercínica, mares mesozoicos, orogenia alpina y relleno de cuencas en el Neógeno y el Cuaternario.",
+      "Relaciona con el paisaje: penillanuras, sierras de bloques, páramos y campiñas, pliegues y relieve volcánico. Une roca, suelo y usos."
+    ],
+    terminos: [["Zócalo", "base antigua y rígida, de rocas paleozoicas."], ["Cuenca sedimentaria", "zona hundida que se rellena de materiales."], ["Orogenia alpina", "etapa que levantó Pirineos y Béticas en el Terciario."]],
+    error: "Confundir este mapa con el de la España silícea, caliza y arcillosa. Se parecen, pero este explica la estructura y no solo la roca."
+  },
+  "cb-2021-a-arte": {
+    pista: "No es una modelo que posa: está trabajando y nos mira. ¿Qué quiere demostrar?",
+    pasos: [
+      "Identifica: Sofonisba Anguissola, Autorretrato ante el caballete, hacia 1556. Łańcut, Polonia.",
+      "Analiza: media figura, fondo oscuro, luz en el rostro y las manos, vestido sobrio y tacto de los materiales.",
+      "Interpreta: el cuadro dentro del cuadro es una Virgen con el Niño. Recuerda a san Lucas, patrón de los pintores, y da dignidad al oficio.",
+      "Contextualiza: Cremona, familia noble que le dio formación, elogio de Vasari y corte de Felipe II como dama de Isabel de Valois."
+    ],
+    terminos: [["Autorretrato", "imagen que el artista hace de sí mismo."], ["Manierismo", "arte del siglo XVI que sigue al clasicismo renacentista."], ["Dama de corte", "cargo de compañía de una reina, no de pintora oficial."]],
+    error: "Presentarla como una excepción sin contexto. Explica qué le abrió puertas y qué límites tuvo."
+  },
+  "cb-2021-b-historia": {
+    pista: "Todo el mundo recuerda una frase. Léela con la que viene justo antes y la que viene justo después.",
+    pasos: [
+      "Clasifica: discurso parlamentario de Manuel Azaña, 13 de octubre de 1931, en el debate de la cuestión religiosa.",
+      "Ordena: la revolución política está hecha y quedan tres problemas: autonomías, propiedad y laicismo. El religioso es, para él, un problema del Estado.",
+      "Explica la frase: no niega que haya católicos. Dice que la Iglesia ya no dirige la cultura ni el Estado.",
+      "Saca consecuencias: artículo 26, dimisión de Alcalá-Zamora y Maura, Azaña presidente del Gobierno, ley de Congregaciones de 1933 y movilización católica."
+    ],
+    terminos: [["Laicismo", "separación entre el Estado y las confesiones religiosas."], ["Artículo 26", "norma constitucional sobre las confesiones y las órdenes religiosas."], ["Cuestión religiosa", "conflicto sobre el lugar de la Iglesia en la vida pública."]],
+    error: "Citar «España ha dejado de ser católica» suelta, como un insulto o una estadística."
+  },
+  "cb-2021-b-geografia": {
+    pista: "Compara julio en los dos gráficos. ¿En cuál se queda la lluvia muy por debajo de la línea roja?",
+    pasos: [
+      "Lee los datos: ciudad 1, 19 m, 18,1 °C y 490 mm; ciudad 2, 76 m, 14,3 °C y 737 mm. Amplitudes parecidas: 14,1 y 16 °C.",
+      "Aplica la regla: un mes es seco si P es menor que 2T. La ciudad 1 tiene de mayo a septiembre secos; la 2, solo julio.",
+      "Explica: anticiclón de las Azores en verano, borrascas atlánticas en invierno para la 1 y lluvias mediterráneas de primavera y otoño para la 2.",
+      "Propón la localización con prudencia: costa suratlántica (Huelva) y noreste catalán (Girona). Añade vegetación, ríos y usos."
+    ],
+    terminos: [["Amplitud térmica", "diferencia entre el mes más cálido y el más frío."], ["Índice de Gaussen", "criterio que llama seco al mes con P menor que 2T."], ["Gota fría o DANA", "masa de aire frío en altura que puede causar lluvias intensas."]],
+    error: "Llamar oceánico al segundo por ser más lluvioso. Tiene un mes seco y el verano pasa de 22 °C."
+  },
+  "cb-2021-b-arte": {
+    pista: "Mira la planta de las tres capillas de la cabecera. ¿Qué forma tiene la curva por dentro?",
+    pasos: [
+      "Clasifica: sección longitudinal y planta. Identifica San Miguel de Escalada, León, consagrada en 913.",
+      "Describe: tres naves sobre columnas, arcos de herradura, tres ábsides de herradura dentro de un muro recto, arquería que separa el presbiterio y pórtico lateral.",
+      "Contextualiza: monjes llegados de Córdoba y repoblación del valle del Duero bajo los reyes de León.",
+      "Discute el nombre: mozárabe, por el origen de los monjes, o de repoblación. Relaciónala con Santiago de Peñalba y San Cebrián de Mazote."
+    ],
+    terminos: [["Iconostasis", "separación entre el altar y los fieles."], ["Arco de herradura", "el que supera el medio punto."], ["Repoblación", "ocupación y organización de tierras por los reinos cristianos."]],
+    error: "Deducir solo por el arco de herradura que es islámica. Ese arco ya se usaba en época visigoda."
   }
 };

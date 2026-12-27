@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 WEB = "https://fcallejah.github.io/opogina-geh/"
-TONOS = {"Geografía": "#7ea588", "Historia": "#bd985d", "Historia del Arte": "#9a7bad"}
+TONOS = {"Geografía": "#7ea588", "Historia": "#bd985d", "Historia del Arte": "#c97f93"}
 LEER = """const fs=require("fs"),v=require("vm");const c=v.createContext({});
 for(const f of ["territorios","examenes","practicas"])v.runInContext(fs.readFileSync("data/"+f+".js","utf8").replace(/^const /gm,"var "),c);
 console.log(JSON.stringify({t:c.territorios,e:c.examenes,p:c.practicas}))"""
