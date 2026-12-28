@@ -538,7 +538,7 @@ const practicas = [
     disciplina: "Geografía",
     titulo: "Un mapa temático del mundo",
     apartados: [
-      "Análisis y comentario del siguiente documento geográfico."
+      "Análisis y comentario del siguiente documento geográfico. Comentario del documento: hasta 9 puntos; valoración general: hasta 1 punto."
     ],
     documentos: [
       {
@@ -4941,32 +4941,32 @@ const practicas = [
   {
     id: "mc-2021-historia",
     examen: "mc-2021",
-    parte: "Parte 2 · Historia",
+    parte: "Parte A · Ejercicio 1",
     disciplina: "Historia",
     titulo: "Europa con países nuevos",
     apartados: [
-      "Analice y comente el siguiente documento."
+      "Análisis y comentario del siguiente mapa histórico, en relación al contexto espacio-temporal que representa y a la influencia que la situación representada pudo tener sobre el devenir histórico posterior."
     ],
     documentos: [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/mc-2021-historia-1.jpg",
-        ancho: 1292,
+        ancho: 919,
         alto: 877,
         alt: "Mapa de Europa con estados nuevos en rojo y antiguos imperios en colores",
         solucion: "Mapa político de Europa en 1923, tras la Primera Guerra Mundial.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "El mismo mapa, con el recorte del examen: allí no llevaba leyenda."
       }
     ]
   },
   {
     id: "mc-2021-geografia",
     examen: "mc-2021",
-    parte: "Parte 2 · Geografía",
+    parte: "Parte A · Ejercicio 2",
     disciplina: "Geografía",
     titulo: "Una pirámide que ya no lo es",
     apartados: [
-      "Analice y comente el siguiente documento."
+      "Análisis y comentario del gráfico adjunto. Considere las tendencias y posibles repercusiones sociales, demográficas y económicas, a corto y medio plazo, que ponen de manifiesto los datos representados."
     ],
     documentos: [
       {
@@ -4976,49 +4976,28 @@ const practicas = [
         alto: 659,
         alt: "Pirámide de población con la parte más ancha entre 40 y 49 años",
         solucion: "Pirámide de población de España, 2019.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Mismos datos que en el gráfico del examen."
       }
     ]
   },
   {
     id: "mc-2021-arte",
     examen: "mc-2021",
-    parte: "Parte 2 · Arte",
+    parte: "Parte A · Ejercicio 3",
     disciplina: "Historia del Arte",
     titulo: "Profetas alrededor de un pilar",
     apartados: [
-      "Analice y comente la siguiente obra de arte."
+      "Análisis y comentario de la siguiente obra de arte."
     ],
     documentos: [
       {
-        nombre: "Imagen 1",
         tipo: "Escultura",
         imagen: "assets/practicas/mc-2021-arte-1.jpg",
-        ancho: 628,
-        alto: 721,
-        alt: "Figura con barba larga, manto y tablas en un pilar con ángeles",
-        solucion: "Claus Sluter, _Pozo de Moisés_, 1395-1405. Cartuja de Champmol, Dijon: Moisés.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
-      },
-      {
-        nombre: "Imagen 2",
-        tipo: "Escultura",
-        imagen: "assets/practicas/mc-2021-arte-2.jpg",
-        ancho: 197,
-        alto: 256,
-        alt: "Vista completa de un pedestal con profetas",
-        solucion: "Vista del conjunto.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
-      },
-      {
-        nombre: "Imagen 3",
-        tipo: "Escultura",
-        imagen: "assets/practicas/mc-2021-arte-3.jpg",
-        ancho: 703,
-        alto: 573,
-        alt: "Dos figuras con rollos escritos y ángeles encima",
-        solucion: "Otros dos profetas del mismo conjunto.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        ancho: 1433,
+        alto: 706,
+        alt: "Tres vistas de un pilar con figuras de pie, ángeles y letreros en la base",
+        solucion: "Claus Sluter, _Pozo de Moisés_, 1395-1405. Cartuja de Champmol, Dijon. Tres vistas del conjunto.",
+        credito: "Imagen del enunciado oficial."
       }
     ]
   },

@@ -1957,7 +1957,7 @@ const pautas = {
   "mc-2021-historia": {
     pista: "Los nombres en rojo son países nuevos. ¿De qué tres imperios salieron casi todos?",
     pasos: [
-      "Clasifica: mapa político de Europa en 1923, fuente secundaria. Marca estados nuevos, antiguos imperios y zonas en disputa.",
+      "Clasifica: mapa político de Europa en 1923, fuente secundaria. No lleva título ni leyenda: deduce que el rojo marca los estados nuevos y sus fronteras, y el morado, las zonas en disputa.",
       "Lee: caen los imperios alemán, austrohúngaro, ruso y otomano. Nacen Polonia, Checoslovaquia, Yugoslavia y las repúblicas bálticas, entre otros.",
       "Explica: tratados de Versalles, Saint-Germain, Trianon, Neuilly y Sèvres, cambiado por Lausana en 1923. Principio de las nacionalidades.",
       "Saca consecuencias: minorías dentro de fronteras nuevas, revisionismo alemán, italiano y húngaro, y debilidad de la Sociedad de Naciones."

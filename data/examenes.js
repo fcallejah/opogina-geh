@@ -37,19 +37,17 @@ const examenes = [
     id: "ga-2026-a",
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: práctico, opción A",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1oX9GVbFol32s2DcJSpRjVYB9ISewUsrB/view",
-    reconstruccion: true,
-    fuente: { tipo: "Enunciado oficial · Xunta de Galicia", url: "https://www.edu.xunta.gal/oposicions/" },
-    nota: "La reconstrucción parte de fotografías del examen y no está cotejada con el original, que se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción A prácticos»."
+    drive: "https://drive.google.com/file/d/1q1E20Oy_vYNX7ZkjvlixP2AS-zFSX-qu/view",
+    fuente: { tipo: "Copia del enunciado oficial · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/cb140959-9e70-4651-a4cb-9c4de25c190a/" },
+    nota: "Enunciado original en gallego y castellano. También está en la web de la Xunta, con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción A prácticos»."
   },
   {
     id: "ga-2026-b",
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: práctico, opción B",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1oX9GVbFol32s2DcJSpRjVYB9ISewUsrB/view",
-    reconstruccion: true,
-    fuente: { tipo: "Enunciado oficial · Xunta de Galicia", url: "https://www.edu.xunta.gal/oposicions/" },
-    nota: "La reconstrucción parte de fotografías del examen y no está cotejada con el original, que se descarga en la web de la Xunta con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción B prácticos»."
+    drive: "https://drive.google.com/file/d/185z6YiRvihX9TPqmYBEaWbsZ2VfrmShq/view",
+    fuente: { tipo: "Copia del enunciado oficial · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/e5da4df6-b326-4f91-b3ac-ab769bb04eff/" },
+    nota: "Enunciado original en gallego y castellano. También está en la web de la Xunta, con un código de verificación: Consultas públicas › 23/02/2026 S › 590 › 005 › tribunal 1 › «Opción B prácticos»."
   },
   {
     ccaa: "ES-GA", ano: 2026, titulo: "Primera prueba: rúbricas",
@@ -577,12 +575,11 @@ const examenes = [
   },
   {
     id: "mc-2021",
-    ccaa: "ES-MC", ano: 2021, titulo: "Tema y práctico",
-    convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1iB1aFuyZ0ihrswc8hCOxalzJqC9xuaPd/view",
-    reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-gh-murcia/" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
+    ccaa: "ES-MC", ano: 2021, titulo: "Primera prueba, parte A: práctico",
+    convocatoria: "Orden de 25/01/2021", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1c6Dg74LrHeB_9vMd0_K_3LtaYZyILBiP/view",
+    fuente: { tipo: "Enunciado oficial · Región de Murcia", url: "https://www.carm.es/web/pagina?IDCONTENIDO=70415&IDTIPO=100" },
+    nota: "Según un preparador, salieron los temas 27, 28, 48, 54 y 66."
   },
   {
     ccaa: "ES-GA", ano: 2021, titulo: "Tema y práctico, opciones A y B",
