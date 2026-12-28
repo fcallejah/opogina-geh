@@ -339,7 +339,7 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .book[data-bloque="actualidad"] { --tapa: #235f98; --canto: #123d68; }
 .book::before { content: ""; position: absolute; z-index: -1; inset: 8% 3% 1% 8%; box-shadow: 4px 8px 16px 2px #0006; }
 .book > img { position: relative; display: block; width: 100%; height: auto; margin: 0; border-radius: 4cqw 4.2cqw 4.2cqw 4cqw; box-shadow: none; }
-.book-cloth, .book-gloss { position: absolute; inset: 0; pointer-events: none; }
+.book-gloss { position: absolute; inset: 0; pointer-events: none; }
 .book-body { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .book-edge { fill: var(--canto); }
 .book-inside { fill: color-mix(in srgb, var(--tapa) 82%, #000); }
@@ -347,8 +347,6 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 /* Cabezada: la cinta bordada que remata las hojas junto al lomo. */
 .book-band { fill: var(--canto); }
 .book-band-light { fill: #f0c65f; }
-/* Lomo de tela: trama de hilos cruzados con un filete dorado en el borde. */
-.book-cloth { width: 6.7cqw; bottom: 7.53cqw; border-radius: 4cqw 0 0 4cqw; background: linear-gradient(90deg, #0000 calc(100% - .7cqw), #e8c777 0), repeating-linear-gradient(0deg, #ffffff30 0 1px, #0000 1px 2.5px), repeating-linear-gradient(90deg, #00000038 0 1px, #0000 1px 2.5px), var(--tapa); }
 .book-gloss { inset: 0 7.53cqw 7.53cqw 0; border-radius: 4cqw 4.2cqw 4.2cqw 4cqw; box-shadow: inset 1px -1px 1px #0003; background: linear-gradient(90deg, #0003 0, #0000 1.2%, #fff3 2.5%, #fff0 4.5%, #0002 5.8%, #0005 6.8%, #0002 7.6%, #fff6 8.3%, #fff0 9.8%, #0000 72%, #0000001c); }
 /* Cinta del marcapáginas: sale de entre las hojas y acaba en dos puntas. */
 .book-ribbon { position: absolute; left: 16.13cqw; top: calc(100% - 3.87cqw); width: 27.96cqw; height: 34.41cqw; overflow: hidden; pointer-events: none; }
