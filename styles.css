@@ -338,12 +338,12 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .book[data-bloque="arte"] { --tapa: #8f3351; --canto: #611b34; }
 .book[data-bloque="actualidad"] { --tapa: #235f98; --canto: #123d68; }
 .book::before { content: ""; position: absolute; z-index: -1; inset: 8% 3% 1% 8%; box-shadow: 4px 8px 16px 2px #0006; }
-.book > img { position: relative; display: block; width: 100%; height: auto; margin: 0; border-radius: 1px; box-shadow: none; }
+.book > img { position: relative; display: block; width: 100%; height: auto; margin: 0; border-radius: 4cqw 1cqw 1cqw 4cqw; box-shadow: none; }
 .book-board, .book-side, .book-foot, .book-gloss { position: absolute; inset: 0; pointer-events: none; }
-.book-board { background: linear-gradient(90deg, #0000 100cqw, var(--canto) 100cqw), linear-gradient(90deg, var(--canto), var(--tapa) 8.6cqw); clip-path: polygon(0 0, 100cqw 0, 100% 7.53cqw, 100% 100%, 7.53cqw 100%, 0 calc(100% - 7.53cqw)); }
+.book-board { background: linear-gradient(90deg, #0000 100cqw, var(--canto) 100cqw), linear-gradient(90deg, var(--canto), var(--tapa) 8.6cqw); clip-path: polygon(100cqw 0, 100% 7.53cqw, 100% 100%, 10.5cqw calc(100% - 0cqw), 8.61cqw calc(100% - 0.26cqw), 6.9cqw calc(100% - 0.78cqw), 5.38cqw calc(100% - 1.54cqw), 4.03cqw calc(100% - 2.57cqw), 2.86cqw calc(100% - 3.85cqw), 1.88cqw calc(100% - 5.38cqw), 1.07cqw calc(100% - 7.16cqw), 0.45cqw calc(100% - 9.2cqw), 0 calc(100% - 11.5cqw), 0 8cqw, 8cqw 0); }
 .book-side { background: repeating-linear-gradient(90deg, #f6f0e0 0 0.97cqw, #c4b797 0.97cqw 1.4cqw); clip-path: polygon(101.4cqw 0.90cqw, 106.13cqw 5.63cqw, 106.13cqw calc(100% - 1.4cqw), 101.4cqw calc(100% - 6.13cqw)); }
 .book-foot { background: repeating-linear-gradient(0deg, #fffdf6 0 0.97cqw, #cfc3aa 0.97cqw 1.4cqw); clip-path: polygon(7.53cqw calc(100% - 6.13cqw), 101.4cqw calc(100% - 6.13cqw), 106.13cqw calc(100% - 1.4cqw), 12.26cqw calc(100% - 1.4cqw)); }
-.book-gloss { inset: 0 7.53cqw 7.53cqw 0; background: linear-gradient(90deg, #0003 0, #0000 1.2%, #fff3 2.5%, #fff0 4.5%, #0002 5.8%, #0005 6.8%, #0002 7.6%, #fff6 8.3%, #fff0 9.8%, #0000 72%, #0000001c); }
+.book-gloss { inset: 0 7.53cqw 7.53cqw 0; border-radius: 4cqw 1cqw 1cqw 4cqw; box-shadow: inset 1px -1px 1px #0003; background: linear-gradient(90deg, #0003 0, #0000 1.2%, #fff3 2.5%, #fff0 4.5%, #0002 5.8%, #0005 6.8%, #0002 7.6%, #fff6 8.3%, #fff0 9.8%, #0000 72%, #0000001c); }
 /* Cinta del marcapáginas: sale de entre las hojas y acaba en dos puntas. */
 .book-ribbon { position: absolute; left: 16.13cqw; top: calc(100% - 3.87cqw); width: 27.96cqw; height: 34.41cqw; overflow: hidden; pointer-events: none; }
 .book-ribbon span { position: absolute; left: 7.53cqw; top: -5.38cqw; width: 12.9cqw; height: 30.11cqw; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 6.45cqw), 0 100%); background: linear-gradient(#0006 5.38cqw, #0000 9.68cqw), linear-gradient(90deg, #a5121f, #dc2f3b 30%, #c91f2c 65%, #97101b); transform: translateY(-105%); transform-origin: 50% 0; }
