@@ -34,6 +34,8 @@
   let voz = "hombre";
   try { voz = localStorage.getItem("opogina-geh:voz"); } catch (error) { /* Se usa la de hombre. */ }
   if (!["hombre", "mujer"].includes(voz)) voz = "hombre";
+  let normativas;
+  fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => { normativas = lista.normativa; }).catch(() => {});
   const temas = () => Object.keys(catalogo).map(Number).filter(n => catalogo[n].voces[voz]).sort((a, b) => a - b);
   const ficha = n => catalogo[n].voces[voz];
 
@@ -55,6 +57,8 @@
   document.body.append(barra);
   const audio = new Audio();
   audio.preload = "metadata";
+  const ley = normativaAudio(audio, () => pintar());
+  const callado = () => audio.paused && !ley.suena();
   let actual = 0, vozActual = voz, fuente = "", moviendo = false, quiere = false, intentos = 0, espera, turno = 0, proximo;
   const duracion = () => audio.duration || catalogo[actual]?.voces[vozActual]?.duracion || 0;
 
@@ -84,6 +88,8 @@
     actual = n;
     vozActual = voz;
     intentos = 0;
+    ley.preparar(undefined, voz);
+    fetch(url.replace(/mp3$/, "json")).then(respuesta => respuesta.json()).then(({ aula }) => { if (mio === turno) { ley.preparar(aula, vozActual, normativas); if (quiere) ley.cargar(); } }).catch(() => {});
     const { segundo = 0, velocidad = 1 } = { ...punto(n), velocidad: leer("opogina-geh:velocidad", punto(n).velocidad || 1) };
     if (segundo > 5 && segundo < ficha(n).duracion - 15) audio.currentTime = segundo;
     audio.defaultPlaybackRate = audio.playbackRate = velocidad;
@@ -100,13 +106,15 @@
   function sonarYa() {
     quiere = true;
     $(".audio-error").textContent = "";
+    if (ley.activa()) return ley.seguir();
     if (audio.error) return recuperar();
+    ley.cargar();
     audio.play().catch(error => {
       if (error.name === "NotAllowedError") { quiere = false; $(".audio-error").textContent = "Pulsa el botón de reproducir para empezar."; }
     });
   }
-  function parar() { quiere = false; clearTimeout(espera); audio.pause(); }
-  const alternar = () => audio.paused ? sonarYa() : parar();
+  function parar() { quiere = false; clearTimeout(espera); ley.parar(); audio.pause(); }
+  const alternar = () => callado() ? sonarYa() : parar();
 
   // Si se corta la conexión, vuelve a cargar el audio por el mismo segundo, cada vez con más espera.
   function recuperar() {
@@ -155,7 +163,7 @@
       : `<button type="button" class="listen-save" data-hacer="guardar" aria-label="Guardar el tema ${n} en este dispositivo">${bajar}<span>Guardar</span></button>`;
   }
   function pintar() {
-    const lista = temas(), suena = !audio.paused && vozActual === voz;
+    const lista = temas(), suena = !callado() && vozActual === voz;
     for (const boton of document.querySelectorAll("[data-voz]")) boton.setAttribute("aria-pressed", String(boton.dataset.voz === voz));
     const bloques = [...new Set(lista.map(n => catalogo[n].bloque))];
     $("#lista").innerHTML = bloques.map(bloque => `<h2 class="listen-block">${bloque}</h2><ul class="listen-list">${lista.filter(n => catalogo[n].bloque === bloque).map(n => {
@@ -170,15 +178,20 @@
     const todos = $("#guardar-todos");
     todos.disabled = !faltan.length;
     todos.textContent = bajando.size ? "Cancelar las descargas" : faltan.length ? `Guardar ${enCasa.length ? "los que faltan" : "todos"} (${megas(faltan.reduce((suma, n) => suma + ficha(n).peso, 0))})` : "Todos guardados";
-    $("#direccion").textContent = `${almacen}podcast-${voz}.xml`;
-    $(".audio-play").innerHTML = audio.paused ? play : pausa;
-    $(".audio-play").setAttribute("aria-label", audio.paused ? "Reproducir" : "Pausar");
+    const podcast = `${almacen}podcast-${voz}.xml`, sinHttps = podcast.replace("https://", "");
+    $("#direccion").textContent = podcast;
+    $("#voz-podcast").textContent = voz;
+    $('[data-app="antennapod"]').href = `https://antennapod.org/deeplink/subscribe?url=${encodeURIComponent(podcast)}&title=${encodeURIComponent("OPÓgina GEH")}`;
+    $('[data-app="apple"]').href = `podcast://${sinHttps}`;
+    $('[data-app="pocket"]').href = `pktc://subscribe/${sinHttps}`;
+    $(".audio-play").innerHTML = callado() ? play : pausa;
+    $(".audio-play").setAttribute("aria-label", callado() ? "Reproducir" : "Pausar");
     seguir();
     tiempo();
   }
   function seguir() {
     const { tema } = leer("opogina-geh:ultimo", {}), caja = $("#seguir");
-    caja.hidden = !tema || !catalogo[tema]?.voces[voz] || !audio.paused;
+    caja.hidden = !tema || !catalogo[tema]?.voces[voz] || !callado();
     if (!caja.hidden) caja.innerHTML = `<img src="assets/audio/tema-${tema}.jpg" width="92" height="92" alt=""><div><p>Lo último que has escuchado</p><strong>Tema ${tema}. ${catalogo[tema].titulo}</strong><button type="button">${play}<span>${punto(tema).segundo > 5 ? `Seguir en ${reloj(punto(tema).segundo)}` : "Reproducir"}</span></button></div>`;
   }
 
@@ -247,10 +260,16 @@
     pintar();
   });
   $("#copiar").addEventListener("click", async evento => {
-    const boton = evento.currentTarget;
-    try { await navigator.clipboard.writeText($("#direccion").textContent); boton.textContent = "Copiada"; } catch (error) { getSelection().selectAllChildren($("#direccion")); boton.textContent = "Seleccionada"; }
-    setTimeout(() => { boton.textContent = "Copiar"; }, 2000);
+    const boton = evento.currentTarget.firstChild;
+    try { await navigator.clipboard.writeText($("#direccion").textContent); boton.data = "Enlace copiado "; } catch (error) { getSelection().selectAllChildren($("#direccion")); boton.data = "Enlace seleccionado "; }
+    setTimeout(() => { boton.data = "Copiar el enlace "; }, 2000);
   });
+  $("#compartir").hidden = !navigator.share;
+  $("#compartir").addEventListener("click", () => navigator.share({ title: "OPÓgina GEH en pódcast", url: $("#direccion").textContent }).catch(() => {}));
+  const comunidad = $("#comunidad");
+  comunidad.append(...territorios.map(([codigo, nombre]) => new Option(nombre, codigo)));
+  try { comunidad.value = localStorage.getItem("opogina-geh:comunidad") || ""; } catch (error) { /* Solo la estatal. */ }
+  comunidad.addEventListener("change", () => { try { localStorage.setItem("opogina-geh:comunidad", comunidad.value); } catch (error) { /* Sin almacenamiento, no se puede recordar. */ } if (!callado()) ley.cargar(); });
   $(".audio-play").addEventListener("click", alternar);
   $(".audio-back").addEventListener("click", () => ir(audio.currentTime - 15));
   $(".audio-forward").addEventListener("click", () => ir(audio.currentTime + 30));
@@ -269,7 +288,7 @@
     }
   });
   audio.addEventListener("playing", () => { intentos = 0; $(".audio-error").textContent = ""; });
-  for (const tipo of ["play", "pause"]) audio.addEventListener(tipo, () => { if (tipo === "pause") anotar(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = audio.paused ? "paused" : "playing"; pintar(); });
+  for (const tipo of ["play", "pause"]) audio.addEventListener(tipo, () => { if (tipo === "pause") anotar(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = callado() ? "paused" : "playing"; pintar(); });
   for (const tipo of ["loadedmetadata", "ratechange", "seeked", "play"]) audio.addEventListener(tipo, situar);
   audio.addEventListener("error", () => { if (audio.error && actual) recuperar(); });
   audio.addEventListener("ended", () => {
@@ -277,7 +296,7 @@
     apuntar(actual, { segundo: 0 });
     if (n) { const acabado = actual; if (proximo && !proximo.src) proximo = undefined; actual = 0; poner(n, true).catch(() => { actual = acabado; }); } else { quiere = false; pintar(); }
   });
-  addEventListener("online", () => { if (quiere && audio.paused) { intentos = 0; recuperar(); } });
+  addEventListener("online", () => { if (quiere && callado()) { intentos = 0; recuperar(); } });
   addEventListener("pagehide", anotar);
   document.addEventListener("visibilitychange", () => { if (document.hidden) anotar(); });
 

@@ -5,8 +5,8 @@
   const numero = Number(location.pathname.match(/tema-(\d+)/)?.[1]);
   const descarga = document.querySelector(".topic-download");
   if (!numero || !descarga) return;
-  let segundo;
-  const voces = await fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => { segundo = lista.segundo || []; return lista[numero]; }).catch(() => {});
+  let segundo, normativas;
+  const voces = await fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => { segundo = lista.segundo || []; normativas = lista.normativa; return lista[numero]; }).catch(() => {});
   if (!voces) return;
   const archivo = cual => `${segundo.includes(`${numero}-${cual}`) ? almacen.replace(/\/$/, "-2/") : almacen}tema-${numero}-${cual}`;
 
@@ -25,7 +25,7 @@
 
   const inicio = document.createElement("div");
   inicio.className = "audio-start";
-  inicio.innerHTML = `<button type="button">${play}<span>Escuchar el tema</span></button><span class="audio-hint"></span><a class="audio-more" href="../escuchar.html?tema=${numero}">Escucharlo en el coche o sin conexión</a>`;
+  inicio.innerHTML = `<button type="button">${play}<span>Escuchar el tema</span></button><span class="audio-hint"></span><a class="audio-more" href="../escuchar.html?tema=${numero}">Guardarlo para escucharlo sin conexión</a><a class="podcast-add" href="../escuchar.html#podcast">${icono('<path d="M12 3a9 9 0 0 0-5 16.500l1.100-1.700a7 7 0 1 1 7.800 0l1.100 1.700A9 9 0 0 0 12 3Zm0 4a5 5 0 0 0-2.900 9.100l.4-2.300a3 3 0 1 1 5 0l.4 2.300A5 5 0 0 0 12 7Zm0 3.200a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Zm-1.700 5L11 21h2l.7-5.800Z"/>')}<span>Añadir a mis pódcasts</span></a>`;
   descarga.after(inicio);
 
   const barra = document.createElement("section");
@@ -48,6 +48,8 @@
   const $ = selector => barra.querySelector(selector);
   const audio = new Audio();
   audio.preload = "none";
+  const ley = normativaAudio(audio, () => { estado(); pintar(); });
+  const callado = () => audio.paused && !ley.suena();
 
   let datos, bloques = [], activo = -1, seguir = true, moviendo = false, cargando;
 
@@ -84,13 +86,14 @@
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
       if (audio.src.startsWith("blob:")) URL.revokeObjectURL(audio.src);
       audio.src = copia || `${archivo(voz)}.mp3`;
+      ley.preparar(datos.aula, voz, normativas);
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;
       $(".audio-speed").value = String(guardado.velocidad || 1);
       if (guardado.segundo > 5 && guardado.segundo < datos.duracion - 15) audio.currentTime = guardado.segundo;
       if ("mediaSession" in navigator) {
         navigator.mediaSession.metadata = new MediaMetadata({ title: `Tema ${numero}`, artist: "OPÓgina GEH", album: document.querySelector("h1").textContent, artwork: [{ src: new URL(`../assets/portadas/tema-${numero}.jpg`, location.href).href, sizes: "600x848", type: "image/jpeg" }] });
-        const acciones = { play: () => audio.play(), pause: () => audio.pause(), seekbackward: () => saltar(-15), seekforward: () => saltar(30) };
+        const acciones = { play: () => callado() && alternar(), pause: () => callado() || alternar(), seekbackward: () => saltar(-15), seekforward: () => saltar(30) };
         for (const [accion, hacer] of Object.entries(acciones)) try { navigator.mediaSession.setActionHandler(accion, hacer); } catch (error) { /* Acción no admitida. */ }
       }
       pintar();
@@ -103,7 +106,7 @@
 
   // Al cambiar de voz sigue por el mismo punto del mismo párrafo.
   async function cambiarVoz(nueva) {
-    const sonaba = !audio.paused, anterior = datos, ahora = audio.currentTime;
+    const sonaba = !callado(), anterior = datos, ahora = audio.currentTime;
     audio.pause();
     voz = nueva;
     try { localStorage.setItem(claveVoz, voz); } catch (error) { /* La elección dura esta visita. */ }
@@ -147,7 +150,9 @@
   function ir(segundo) { seguir = true; audio.currentTime = Math.min(Math.max(0, segundo), datos.duracion - 1); pintar(); }
 
   function alternar() {
+    if (ley.activa()) return ley.suena() ? ley.parar() : ley.seguir();
     if (!audio.paused) return audio.pause();
+    ley.cargar();
     $(".audio-error").textContent = "";
     seguir = true;
     audio.play().catch(error => {
@@ -163,7 +168,7 @@
   }
 
   function estado() {
-    const suena = !audio.paused;
+    const suena = !callado();
     $(".audio-play").innerHTML = suena ? pausa : play;
     $(".audio-play").setAttribute("aria-label", suena ? "Pausar" : "Reproducir");
     inicio.querySelector("button").innerHTML = suena ? `${pausa}<span>Pausar</span>` : `${play}<span>${audio.currentTime > 5 || leer().segundo > 5 ? "Seguir escuchando" : "Escuchar el tema"}</span>`;
@@ -181,6 +186,7 @@
   $(".audio-back").addEventListener("click", () => datos && saltar(-15));
   $(".audio-forward").addEventListener("click", () => datos && saltar(30));
   $(".audio-close").addEventListener("click", () => {
+    ley.parar();
     audio.pause();
     barra.hidden = true;
     document.body.classList.remove("has-audio");

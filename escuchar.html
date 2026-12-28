@@ -8,13 +8,15 @@
   <meta name="description" content="Los audiolibros de los temas, seguidos, sin conexión y en el coche.">
   <link rel="manifest" href="escuchar.webmanifest">
   <link rel="apple-touch-icon" href="assets/audio/icono-lleno.png">
-  <link rel="stylesheet" href="styles.css?v=42348ea1">
+  <link rel="stylesheet" href="styles.css?v=3edfa3fb">
   <link rel="stylesheet" href="almacen.css?v=0203f32b">
   <link rel="stylesheet" href="recorrido.css?v=7d0e142b">
-  <link rel="stylesheet" href="apuntes/apuntes.css?v=a105c768">
-  <link rel="stylesheet" href="escuchar.css?v=cb9360f1">
+  <link rel="stylesheet" href="apuntes/apuntes.css?v=24754543">
+  <link rel="stylesheet" href="escuchar.css?v=66f1455e">
   <script src="apariencia.js?v=79385dae"></script>
-  <script src="escuchar.js?v=42ba9f08" defer></script>
+  <script src="data/territorios.js?v=b165f691" defer></script>
+  <script src="normativa-audio.js?v=487601a8" defer></script>
+  <script src="escuchar.js?v=1cee6cc8" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -43,27 +45,33 @@
           <button type="button" data-voz="hombre">Voz de hombre</button>
           <button type="button" data-voz="mujer">Voz de mujer</button>
         </div>
+        <a class="listen-all listen-add" href="#podcast">Añadir a mis pódcasts</a>
         <button type="button" class="listen-all" id="guardar-todos">Guardar todos en este dispositivo</button>
         <button type="button" class="listen-all" id="instalar" hidden>Instalar como app</button>
       </div>
+      <label class="listen-law">Normativa del aula: <select id="comunidad"><option value="">Solo la estatal</option></select></label>
+      <section class="listen-podcast" id="podcast" aria-labelledby="t-podcast">
+        <h2 id="t-podcast">Añadir a mis pódcasts</h2>
+        <p>Sigue los temas en tu app de pódcast, gratis y sin registro. Los nuevos te llegarán solos.</p>
+        <div class="listen-apps">
+          <a data-app="antennapod" target="_blank" rel="noopener noreferrer">AntennaPod <small>Android</small></a>
+          <a data-app="apple">Apple Podcasts <small>iPhone y iPad</small></a>
+          <a data-app="pocket">Pocket Casts <small>Android, iPhone y iPad</small></a>
+          <button type="button" id="copiar">Copiar el enlace <small>Para cualquier otra app</small></button>
+          <button type="button" id="compartir" hidden>Compartir <small>Enviarlo a otra app o persona</small></button>
+        </div>
+        <p class="fine">Enlace del pódcast con voz de <span id="voz-podcast"></span>: <code id="direccion"></code></p>
+      </section>
       <p class="fine" id="estado" role="status">Cargando los audios…</p>
       <div id="lista"></div>
       <section class="listen-car" id="coche" aria-labelledby="t-coche">
         <h2 id="t-coche">En el coche, con Android Auto</h2>
         <p>Android Auto solo muestra en su pantalla las apps de audio instaladas, no las páginas de Chrome. Por eso los temas están también como pódcast: así aparecen en el coche con su portada, sus capítulos y el punto donde los dejaste.</p>
         <ol>
-          <li>Instala <a href="https://play.google.com/store/apps/details?id=de.danoeh.antennapod" target="_blank" rel="noopener noreferrer">AntennaPod</a>. Es gratis, sin anuncios y de código abierto.</li>
-          <li>Pulsa la voz que prefieras y elige suscribirte:
-            <span class="listen-feeds">
-              <a href="https://antennapod.org/deeplink/subscribe?url=https%3A%2F%2Ffcallejah.github.io%2Fopogina-audios%2Fpodcast-hombre.xml&amp;title=OP%C3%93gina%20GEH" target="_blank" rel="noopener noreferrer">Abrir con voz de hombre</a>
-              <a href="https://antennapod.org/deeplink/subscribe?url=https%3A%2F%2Ffcallejah.github.io%2Fopogina-audios%2Fpodcast-mujer.xml&amp;title=OP%C3%93gina%20GEH" target="_blank" rel="noopener noreferrer">Abrir con voz de mujer</a>
-            </span>
-          </li>
+          <li>Pulsa <a href="#podcast">Añadir a mis pódcasts</a> y elige tu app. Si no tienes ninguna, <a href="https://play.google.com/store/apps/details?id=de.danoeh.antennapod" target="_blank" rel="noopener noreferrer">AntennaPod</a> es gratis, sin anuncios y de código abierto.</li>
           <li>Descarga los temas con el wifi de casa. Quedan en el móvil y no gastan datos.</li>
-          <li>En el coche, abre AntennaPod en la pantalla de Android Auto.</li>
+          <li>En el coche, abre esa app en la pantalla de Android Auto.</li>
         </ol>
-        <p>¿Usas otra app de pódcast? Añade esta dirección:</p>
-        <div class="listen-copy"><code id="direccion"></code><button type="button" id="copiar">Copiar</button></div>
         <p class="fine">Déjalo todo listo antes de arrancar y no manejes el móvil al volante.</p>
       </section>
       <section class="listen-car" aria-labelledby="t-chrome">

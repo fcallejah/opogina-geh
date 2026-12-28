@@ -2,7 +2,7 @@
 // Siempre pide primero la versión de internet y solo usa la copia si no hay conexión. Los audios guardados los gestiona escuchar.js.
 const CAJA = "opogina-escuchar";
 const base = new URL("./", self.location).pathname;
-const paginas = ["escuchar.html", "escuchar.js", "escuchar.css", "escuchar.webmanifest", "styles.css", "almacen.css", "recorrido.css", "apuntes/apuntes.css", "apariencia.js", "assets/favicon.svg", "assets/logo.svg", "assets/audio/icono-192.png"].map(ruta => base + ruta);
+const paginas = ["escuchar.html", "escuchar.js", "normativa-audio.js", "data/territorios.js", "escuchar.css", "escuchar.webmanifest", "styles.css", "almacen.css", "recorrido.css", "apuntes/apuntes.css", "apariencia.js", "assets/favicon.svg", "assets/logo.svg", "assets/audio/icono-192.png"].map(ruta => base + ruta);
 const esNuestro = ({ origin, pathname }) => origin === self.location.origin
   && (paginas.includes(pathname) || pathname.startsWith(`${base}assets/audio/`) || /^\/opogina-audios(-2)?\/[\w-]+\.json$/.test(pathname));
 

@@ -1,4 +1,4 @@
-// Selector de normativa: completa «Aplicación en el aula» con el currículo de cada comunidad.
+// Selector de normativa: completa «Aplicación en el aula y normativa» con el currículo de cada comunidad.
 (() => {
   const clave = "opogina-geh:comunidad";
   const lugares = {
@@ -64,7 +64,7 @@
     });
     botones.append(boton);
   }
-  caja.append(titulo, crear("p", "law-note", "Tu elección se recuerda en los 72 temas."), botones, detalle);
+  caja.append(titulo, crear("p", "law-note", "Tu elección se recuerda en los 72 temas y cambia también el audiolibro."), botones, detalle);
   seccion.querySelector("h2").after(caja);
 
   function mostrar(codigo) {
@@ -80,7 +80,9 @@
       detalle.append(crear("p", "", "Elige tu comunidad y el texto citará también su currículo."));
       return;
     }
-    const lista = crear("ul");
+    const lista = crear("ul"), ley = crear("li");
+    ley.append(crear("strong", "", "Ley: "), "Ley Orgánica 2/2006, de Educación, modificada por la Ley Orgánica 3/2020 (LOMLOE)");
+    lista.append(ley);
     for (const [etapa, texto, decreto] of etapas) {
       const { boletin, desarrollo, modificada, aviso, ...norma } = datos[etapa];
       const linea = crear("li");
