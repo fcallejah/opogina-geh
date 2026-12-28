@@ -64,6 +64,18 @@
   cerrar.addEventListener("click", () => visor.close());
   visor.addEventListener("click", evento => { if (evento.target === visor || evento.target === marco) visor.close(); });
 
+  // Índice del PDF: añade los subapartados, que en pantalla no se muestran.
+  for (const enlace of document.querySelectorAll('.topic-index a:not([href="#fuentes"])')) {
+    const seccion = document.querySelector(enlace.getAttribute("href"));
+    [...seccion?.querySelectorAll("h3") || []].reduce((anterior, titulo, i) => {
+      titulo.id ||= `${seccion.id}-${i + 1}`;
+      const sub = crear("a", "index-sub", titulo.textContent);
+      sub.href = `#${titulo.id}`;
+      anterior.after(sub);
+      return sub;
+    }, enlace);
+  }
+
   // El PDF usa la portada en alta: se carga antes de abrir la ventana de impresión.
   const pdf = descarga?.querySelector("button[onclick]");
   if (pdf) {

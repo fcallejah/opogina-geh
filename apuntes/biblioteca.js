@@ -6,8 +6,13 @@
     tarjeta, numero: tarjeta.dataset.tema, texto: llano(tarjeta.textContent)
   }));
   const auriculares = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17v-4a8 8 0 0 1 16 0v4M4 14h4v6H4zM16 14h4v6h-4z"/></svg>';
+  // El filtro elegido se mantiene al recargar.
+  const claveVista = "opogina-geh:vista-temas";
+  const elegir = nueva => { vista = nueva; try { localStorage.setItem(claveVista, vista); } catch (error) { /* Dura esta visita. */ } };
   let vista = "todos";
-  let voces = {};
+  try { vista = localStorage.getItem(claveVista) || vista; } catch (error) { /* Se empieza por todos. */ }
+  if (!document.querySelector(`[data-vista="${CSS.escape(vista)}"]`)) vista = "todos";
+  let voces;
 
   function pintar() {
     const palabras = llano($("#buscar").value).split(/\s+/).filter(Boolean);
@@ -15,7 +20,7 @@
     const repasar = marcas.leer().repasar;
     let vistos = 0;
     for (const { tarjeta, numero, texto } of tarjetas) {
-      const enVista = { todos: true, audio: Boolean(voces[numero]), pendientes: avance[numero] !== "hecho", repasar: repasar.includes(`tema-${numero}`) }[vista];
+      const enVista = { todos: true, audio: !voces || Boolean(voces[numero]), pendientes: avance[numero] !== "hecho", repasar: repasar.includes(`tema-${numero}`) }[vista];
       const coincide = palabras.every(palabra => /^\d+$/.test(palabra) && palabra <= 72 ? numero === String(Number(palabra)) : texto.includes(palabra));
       tarjeta.hidden = !(enVista && coincide);
       if (!tarjeta.hidden) vistos++;
@@ -29,7 +34,7 @@
   }
 
   function mostrarTodo() {
-    vista = "todos";
+    elegir("todos");
     $("#buscar").value = "";
     pintar();
   }
@@ -45,7 +50,7 @@
   }
 
   ponerMarcas();
-  for (const boton of document.querySelectorAll("[data-vista]")) boton.addEventListener("click", () => { vista = boton.dataset.vista; pintar(); });
+  for (const boton of document.querySelectorAll("[data-vista]")) boton.addEventListener("click", () => { elegir(boton.dataset.vista); pintar(); });
   // Un bloque oculto por el filtro no se podría alcanzar desde los accesos de arriba.
   for (const enlace of document.querySelectorAll(".library-jump a")) enlace.addEventListener("click", mostrarTodo);
   $("#buscar").addEventListener("input", pintar);
@@ -63,5 +68,5 @@
       tarjeta.querySelector(".library-number").append(aviso);
     }
     pintar();
-  }).catch(() => { $('[data-vista="audio"]').hidden = true; });
+  }).catch(() => { $('[data-vista="audio"]').hidden = true; if (vista === "audio") { vista = "todos"; pintar(); } });
 })();

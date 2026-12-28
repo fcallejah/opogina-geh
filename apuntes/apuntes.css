@@ -108,27 +108,46 @@
   .topic-content { font-size: 15px; }
   .topic-table { display: block; overflow-x: auto; }
 }
+.index-sub { display: none; }
 @media print {
+  /* Safari de iPhone y iPad agranda la letra impresa una cuarta parte: --pt lo compensa para que 14 puntos sean 14. */
+  :root { --pt: 1pt; }
+  @supports (-webkit-touch-callout: none) { :root { --pt: .8pt; } }
   @page { margin: 18mm; }
   body { background: white; color: black; }
-  .audio-start, .audio-bar, .topbar, .back-link, .topic-download, .topic-progress, .cover-open > span:last-child, .cover-viewer, .topic-index, .topic-back, .site-footer { display: none; }
+  .audio-start, .audio-bar, .topbar, .back-link, .topic-download, .topic-progress, .cover-open > span:last-child, .cover-viewer, .topic-back, .site-footer, .topic-notice + .marks, dialog { display: none !important; }
   .topic-hero { background: none; }
   .topic-hero-inner { padding: 0; }
   .topic-hero .back-link { display: none; }
-  .cover-open { float: none; display: block; width: 100%; margin: 0; break-after: page; }
-  .topic-cover, .cover-open .topic-cover { float: none; display: block; width: auto; max-width: 100%; height: 238mm; object-fit: contain; margin: 0 auto; box-shadow: none; break-after: page; }
-  .topic-hero h1 { font-size: 23pt; line-height: 1.2; }
-  .topic-status { margin-top: 12pt; }
+  /* Página 1: la portada. El ancho manda, para que quepa entera aunque el navegador añada fecha y dirección. */
+  .cover-open { float: none; display: block; width: 100%; margin: 0; break-after: page; break-inside: avoid; }
+  .topic-cover, .cover-open .topic-cover { float: none; display: block; width: 88%; max-width: none; height: auto; margin: 0 auto; box-shadow: none; break-inside: avoid; }
+  /* Página 2: título e índice. */
+  .topic-hero h1 { max-width: none; font-size: calc(25 * var(--pt)); line-height: 1.2; }
+  .topic-hero .eyebrow { font-size: calc(11 * var(--pt)); }
+  .topic-status { margin-top: calc(10 * var(--pt)); font-size: calc(12 * var(--pt)); }
   .topic-layout { display: block; padding: 0; }
-  .topic-content { max-width: none; color: black; font-size: 10.5pt; line-height: 1.5; }
-  .topic-content section { margin-top: 20pt; }
-  .topic-content h2, .topic-content h3 { color: black; break-after: avoid; }
-  .topic-content h2 { font-size: 17pt; }
-  .topic-content h3 { font-size: 12pt; }
+  .topic-index { position: static; display: block; padding: 0; border: 0; break-after: page; }
+  .topic-index strong { display: block; margin: calc(20 * var(--pt)) 0 calc(8 * var(--pt)); font-size: 0; }
+  .topic-index strong::before { content: "Índice"; color: black; font: 400 calc(20 * var(--pt))/1.2 Georgia, "Times New Roman", serif; letter-spacing: 0; }
+  .topic-index a { display: block; padding: calc(2.2 * var(--pt)) 0; border-bottom: 1px solid #ccc; color: black; font-size: calc(13 * var(--pt)); font-weight: 700; line-height: 1.22; }
+  .topic-index .index-sub { padding-left: calc(18 * var(--pt)); border: 0; font-size: calc(12 * var(--pt)); font-weight: 400; }
+  .topic-content { max-width: none; color: black; font-size: calc(14 * var(--pt)); line-height: 1.5; }
+  .topic-content :is(p, li, .topic-sources li) { line-height: 1.5; }
+  /* Justificado y con guiones, para que no se abran huecos. La bibliografía va a la izquierda por sus direcciones largas. */
+  .topic-content :is(p, li) { text-align: justify; -webkit-hyphens: auto; hyphens: auto; -webkit-hyphenate-limit-before: 3; -webkit-hyphenate-limit-after: 3; hyphenate-limit-chars: 6 3 3; }
+  .topic-content :is(.topic-sources li, #fuentes li, .law-box *, .topic-table *) { text-align: left; }
+  .topic-content section { margin-top: calc(22 * var(--pt)); }
+  .topic-content h2, .topic-content h3 { color: black; break-after: avoid; break-inside: avoid; }
+  .topic-content h2 { font-size: calc(20 * var(--pt)); line-height: 1.25; }
+  .topic-content h3 { font-size: calc(16 * var(--pt)); line-height: 1.3; }
   .topic-content p, .topic-content li { orphans: 3; widows: 3; }
-  .topic-notice { margin-top: 18pt; border: 1px solid #999; background: white; color: black; }
-  .topic-sources a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+  .topic-table { display: table; font-size: calc(12 * var(--pt)); line-height: 1.4; }
+  .topic-table tr, .topic-figure { break-inside: avoid; }
+  .topic-notice { margin-top: 0; border: 1px solid #999; background: white; color: black; font-size: calc(11 * var(--pt)); }
+  .topic-content .is-reading { background: none; box-shadow: none; }
+  .topic-sources a[href^="http"]::after { content: " (" attr(href) ")"; font-size: calc(9 * var(--pt)); overflow-wrap: anywhere; }
   .law-title, .law-options, .law-note { display: none; }
-  .law-box { padding: 8pt 10pt; background: white; }
+  .law-box { padding: calc(8 * var(--pt)) calc(10 * var(--pt)); background: white; font-size: calc(12 * var(--pt)); }
   .law-inline { background: none; color: inherit; }
 }
