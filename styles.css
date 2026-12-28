@@ -341,7 +341,7 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .book > img { position: relative; display: block; width: 100%; height: auto; margin: 0; border-radius: 1px; box-shadow: none; }
 .book-board, .book-side, .book-foot, .book-gloss { position: absolute; inset: 0; pointer-events: none; }
 .book-board { background: linear-gradient(90deg, #0000 100cqw, var(--canto) 100cqw), linear-gradient(90deg, var(--canto), var(--tapa) 8.6cqw); clip-path: polygon(0 0, 100cqw 0, 100% 7.53cqw, 100% 100%, 7.53cqw 100%, 0 calc(100% - 7.53cqw)); }
-.book-side { background: repeating-linear-gradient(90deg, #f6f0e0 0 0.97cqw, #c4b797 0.97cqw 1.4cqw); clip-path: polygon(101.4cqw 2.47cqw, 106.13cqw 7.2cqw, 106.13cqw calc(100% - 1.4cqw), 101.4cqw calc(100% - 6.13cqw)); }
+.book-side { background: repeating-linear-gradient(90deg, #f6f0e0 0 0.97cqw, #c4b797 0.97cqw 1.4cqw); clip-path: polygon(101.4cqw 0.90cqw, 106.13cqw 5.63cqw, 106.13cqw calc(100% - 1.4cqw), 101.4cqw calc(100% - 6.13cqw)); }
 .book-foot { background: repeating-linear-gradient(0deg, #fffdf6 0 0.97cqw, #cfc3aa 0.97cqw 1.4cqw); clip-path: polygon(7.53cqw calc(100% - 6.13cqw), 101.4cqw calc(100% - 6.13cqw), 106.13cqw calc(100% - 1.4cqw), 12.26cqw calc(100% - 1.4cqw)); }
 .book-gloss { inset: 0 7.53cqw 7.53cqw 0; background: linear-gradient(90deg, #0003 0, #0000 1.2%, #fff3 2.5%, #fff0 4.5%, #0002 5.8%, #0005 6.8%, #0002 7.6%, #fff6 8.3%, #fff0 9.8%, #0000 72%, #0000001c); }
 /* Cinta del marcapáginas: sale de entre las hojas y acaba en dos puntas. */
