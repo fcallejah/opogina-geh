@@ -85,14 +85,32 @@ function crearMarcas({ id, tema, nombre, alCambiar }) {
 }
 
 
+// Cuerpo del libro bajo la portada, en unidades de 1/100 de su ancho. Cada pliego es un rectángulo algo más
+// al fondo que el anterior; se retranquean respecto a las tapas y forman el corte cóncavo («media caña»).
+const cuerpoLibro = (() => {
+  const alto = 141.25, fondo = 7.53, tapa = 1, pliegos = 11;
+  const n = (x) => x.toFixed(2);
+  const plancha = (d, clase) => `<rect class="${clase}" x="${n(d)}" y="${n(d)}" width="100" height="${alto}" rx="4.2"/>`;
+  let hojas = "";
+  for (let i = pliegos; i >= 0; i -= 1) {
+    const t = i / pliegos, d = tapa + t * (fondo - 2 * tapa), hueco = 1.5 + 1.4 * 4 * t * (1 - t);
+    const x = d + 5.4, y = d + 1.5, derecha = 100 + d - hueco, pie = alto + d - 1.5;
+    const luz = 62 + 30 * t - (i % 2 ? 11 : 0);
+    hojas += `<rect x="${n(x)}" y="${n(y)}" width="${n(derecha - x)}" height="${n(pie - y)}" rx=".8" fill="hsl(42 38% ${n(luz)}%)"/>`
+      + `<rect class="${i % 2 ? "book-band" : "book-band-light"}" x="${n(x)}" y="${n(pie - 4)}" width="4.4" height="4"/>`;
+  }
+  return `<svg class="book-body" viewBox="0 0 107.53 148.78" aria-hidden="true">${plancha(fondo, "book-edge")}${plancha(fondo - tapa, "book-inside")}`
+    + `<path class="book-spine" d="M0 120V137.3C0 144.5 4.7 148.78 10.5 148.78H14V120Z"/>${hojas}${plancha(tapa, "book-edge")}</svg>`;
+})();
+
 // Convierte la portada de un tema en un libro: tapas, hojas, cinta («Para repasar») y sello («Estudiado»).
 function crearLibro(portada, tema) {
   const libro = document.createElement("span");
   libro.className = "book";
   libro.dataset.bloque = tema < 20 ? "geografia" : tema < 55 ? "historia" : tema < 66 ? "arte" : "actualidad";
   portada.before(libro);
-  libro.innerHTML = `<span class="book-board"></span><span class="book-side"></span><span class="book-foot"></span><span class="book-ribbon"><span></span></span><span class="book-gloss"></span><span class="book-seal">${iconosMarca.hecho}</span>`;
-  libro.querySelector(".book-gloss").before(portada);
+  libro.innerHTML = `${cuerpoLibro}<span class="book-ribbon"><span></span></span><span class="book-cloth"></span><span class="book-gloss"></span><span class="book-seal">${iconosMarca.hecho}</span>`;
+  libro.querySelector(".book-cloth").before(portada);
   function pintar(animar) {
     const estado = { "con-cinta": marcas.tiene("repasar", `tema-${tema}`), "con-sello": progreso.leer()[tema] === "hecho" };
     for (const [clase, si] of Object.entries(estado)) {
