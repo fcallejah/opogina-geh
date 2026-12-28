@@ -92,7 +92,7 @@
       $(".audio-speed").value = String(guardado.velocidad || 1);
       if (guardado.segundo > 5 && guardado.segundo < datos.duracion - 15) audio.currentTime = guardado.segundo;
       if ("mediaSession" in navigator) {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: `Tema ${numero}`, artist: "OPÓgina GEH", album: document.querySelector("h1").textContent, artwork: [{ src: new URL(`../assets/portadas/tema-${numero}.jpg`, location.href).href, sizes: "600x848", type: "image/jpeg" }] });
+        navigator.mediaSession.metadata = new MediaMetadata({ title: `Tema ${numero}`, artist: "OPÓgina GEH", album: document.querySelector("h1").textContent, artwork: [{ src: new URL(`../assets/audio/tema-${numero}.jpg`, location.href).href, sizes: "640x640", type: "image/jpeg" }] });
         const acciones = { play: () => callado() && alternar(), pause: () => callado() || alternar(), seekbackward: () => saltar(-15), seekforward: () => saltar(30) };
         for (const [accion, hacer] of Object.entries(acciones)) try { navigator.mediaSession.setActionHandler(accion, hacer); } catch (error) { /* Acción no admitida. */ }
       }
