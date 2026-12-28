@@ -181,6 +181,7 @@
     const podcast = `${almacen}podcast-${voz}.xml`, sinHttps = podcast.replace("https://", "");
     $("#direccion").textContent = podcast;
     $("#voz-podcast").textContent = voz;
+    $("#caratula").src = `assets/audio/podcast-mini-${voz}.jpg`;
     $('[data-app="antennapod"]').href = `https://antennapod.org/deeplink/subscribe?url=${encodeURIComponent(podcast)}&title=${encodeURIComponent("OPÓgina GEH")}`;
     $('[data-app="apple"]').href = `podcast://${sinHttps}`;
     $('[data-app="pocket"]').href = `pktc://subscribe/${sinHttps}`;

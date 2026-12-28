@@ -45,3 +45,5 @@
 .listen-podcast code { overflow-wrap: anywhere; user-select: all; }
 .listen-law { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0; font-size: 14px; font-weight: 700; }
 .listen-law select { min-height: 44px; max-width: 100%; padding: 8px; border: 1px solid var(--edge); background: var(--surface); color: var(--ink); font: inherit; font-weight: 400; }
+.listen-podcast img { float: right; width: clamp(84px, 24vw, 150px); height: auto; margin: 0 0 14px 16px; }
+.listen-apps { clear: both; }
