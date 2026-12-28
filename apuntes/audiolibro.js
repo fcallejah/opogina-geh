@@ -25,7 +25,7 @@
 
   const inicio = document.createElement("div");
   inicio.className = "audio-start";
-  inicio.innerHTML = `<button type="button">${play}<span>Escuchar el tema</span></button><span class="audio-hint"></span>`;
+  inicio.innerHTML = `<button type="button">${play}<span>Escuchar el tema</span></button><span class="audio-hint"></span><a class="audio-more" href="../escuchar.html?tema=${numero}">Escucharlo en el coche o sin conexión</a>`;
   descarga.after(inicio);
 
   const barra = document.createElement("section");
@@ -67,14 +67,23 @@
     return respuesta.json();
   }).catch(error => { delete pedidos[cual]; throw error; });
 
+  // Si el tema se guardó en escuchar.html, suena la copia del dispositivo.
+  const guardada = async cual => {
+    try {
+      const copia = await (await caches.open("opogina-audio")).match(`${archivo(cual)}.mp3`);
+      return copia && URL.createObjectURL(await copia.blob());
+    } catch (error) { return undefined; }
+  };
+
   function preparar() {
-    cargando ??= pedir(voz).then(json => {
+    cargando ??= Promise.all([pedir(voz), guardada(voz)]).then(([json, copia]) => {
       datos = json;
       bloques = buscarBloques();
       if (bloques.length !== datos.bloques.length) bloques = []; // El texto ha cambiado: se escucha, pero sin seguir el párrafo.
       $(".audio-progress").max = Math.floor(datos.duracion);
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
-      audio.src = `${archivo(voz)}.mp3`;
+      if (audio.src.startsWith("blob:")) URL.revokeObjectURL(audio.src);
+      audio.src = copia || `${archivo(voz)}.mp3`;
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;
       $(".audio-speed").value = String(guardado.velocidad || 1);

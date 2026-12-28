@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123d34">
+  <title>Escuchar los temas · OPÓgina GEH</title>
+  <meta name="description" content="Los audiolibros de los temas, seguidos, sin conexión y en el coche.">
+  <link rel="manifest" href="escuchar.webmanifest">
+  <link rel="apple-touch-icon" href="assets/audio/icono-lleno.png">
+  <link rel="stylesheet" href="styles.css?v=42348ea1">
+  <link rel="stylesheet" href="almacen.css?v=0203f32b">
+  <link rel="stylesheet" href="recorrido.css?v=7d0e142b">
+  <link rel="stylesheet" href="apuntes/apuntes.css?v=a105c768">
+  <link rel="stylesheet" href="escuchar.css?v=cb9360f1">
+  <script src="apariencia.js?v=79385dae"></script>
+  <script src="escuchar.js?v=42ba9f08" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="empieza.html">Empieza aquí</a>
+      <a href="apuntes/">Apuntes</a>
+      <a href="almacen.html">Almacén de exámenes</a>
+      <a href="banco.html">Simulacro de examen</a>
+      <a href="guias.html">Cómo comentar</a>
+      <a href="programacion.html">Programación</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+  <main>
+    <section class="storage-hero">
+      <div class="storage-hero-inner">
+        <a class="back-link" href="apuntes/">← Volver a apuntes</a>
+        <h1>Escuchar los <em>temas.</em></h1>
+      </div>
+    </section>
+    <div class="storage-content listen">
+      <section class="listen-resume" id="seguir" aria-label="Seguir escuchando" hidden></section>
+      <div class="listen-tools">
+        <div class="switch" role="group" aria-label="Voz">
+          <button type="button" data-voz="hombre">Voz de hombre</button>
+          <button type="button" data-voz="mujer">Voz de mujer</button>
+        </div>
+        <button type="button" class="listen-all" id="guardar-todos">Guardar todos en este dispositivo</button>
+        <button type="button" class="listen-all" id="instalar" hidden>Instalar como app</button>
+      </div>
+      <p class="fine" id="estado" role="status">Cargando los audios…</p>
+      <div id="lista"></div>
+      <section class="listen-car" id="coche" aria-labelledby="t-coche">
+        <h2 id="t-coche">En el coche, con Android Auto</h2>
+        <p>Android Auto solo muestra en su pantalla las apps de audio instaladas, no las páginas de Chrome. Por eso los temas están también como pódcast: así aparecen en el coche con su portada, sus capítulos y el punto donde los dejaste.</p>
+        <ol>
+          <li>Instala <a href="https://play.google.com/store/apps/details?id=de.danoeh.antennapod" target="_blank" rel="noopener noreferrer">AntennaPod</a>. Es gratis, sin anuncios y de código abierto.</li>
+          <li>Pulsa la voz que prefieras y elige suscribirte:
+            <span class="listen-feeds">
+              <a href="https://antennapod.org/deeplink/subscribe?url=https%3A%2F%2Ffcallejah.github.io%2Fopogina-audios%2Fpodcast-hombre.xml&amp;title=OP%C3%93gina%20GEH" target="_blank" rel="noopener noreferrer">Abrir con voz de hombre</a>
+              <a href="https://antennapod.org/deeplink/subscribe?url=https%3A%2F%2Ffcallejah.github.io%2Fopogina-audios%2Fpodcast-mujer.xml&amp;title=OP%C3%93gina%20GEH" target="_blank" rel="noopener noreferrer">Abrir con voz de mujer</a>
+            </span>
+          </li>
+          <li>Descarga los temas con el wifi de casa. Quedan en el móvil y no gastan datos.</li>
+          <li>En el coche, abre AntennaPod en la pantalla de Android Auto.</li>
+        </ol>
+        <p>¿Usas otra app de pódcast? Añade esta dirección:</p>
+        <div class="listen-copy"><code id="direccion"></code><button type="button" id="copiar">Copiar</button></div>
+        <p class="fine">Déjalo todo listo antes de arrancar y no manejes el móvil al volante.</p>
+      </section>
+      <section class="listen-car" aria-labelledby="t-chrome">
+        <h2 id="t-chrome">Si prefieres Chrome</h2>
+        <p>Esta página también suena en el coche por los altavoces, y suele obedecer a los botones del volante, aunque no salga como app en la pantalla. Pasa sola al tema siguiente y recuerda por dónde ibas, aunque Chrome se cierre. Los temas que guardes se oyen sin conexión y no se pierden al vaciar la caché de imágenes y archivos. Sí se borran si eliminas las cookies y los datos de sitios.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit" id="firma">
+      <p><span>Página web creada por <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">Francisco Calleja Hidalgo</a></span> con mucho cariño desde<br>
+        <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 <img src="assets/aceituna.svg" width="18" height="18" alt="🫒"> 🏞️</a>
+      <a class="credit-social" href="https://x.com/fcallejah" target="_blank" rel="noopener noreferrer" aria-label="Perfil de @fcallejah en X (se abre en una pestaña nueva)" title="Perfil de @fcallejah en X (se abre en una pestaña nueva)"><span class="social-icon" aria-hidden="true">𝕏</span> <span>@fcallejah</span></a>
+    </div>
+    <span>ARCHIVO EN CONSTRUCCIÓN</span>
+  </footer>
+</body>
+</html>

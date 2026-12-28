@@ -32,3 +32,5 @@
   .library-card { grid-template-columns: 108px minmax(0, 1fr); gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .library-cover { transition: none; } }
+.library-listen { margin: 0 0 20px; }
+.library-listen a { color: var(--green); font-size: 14px; font-weight: 700; }
