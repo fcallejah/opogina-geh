@@ -616,13 +616,8 @@ const examenes = [
     ccaa: "ES-MD", ano: 2018, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1DBwGjt71oL617_PUpzhwxu25pj-Ibnoq/view",
-    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2020/02/17/edu_rrhh_opo_sec_2020_exam_2018_geografia_e_historia.pdf" }
-  },
-  {
-    ccaa: "ES-MD", ano: 2018, titulo: "Tema y práctico",
-    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
-    fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2018.pdf" },
-    nota: "Transcripción de una academia, no el documento original."
+    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2020/02/17/edu_rrhh_opo_sec_2020_exam_2018_geografia_e_historia.pdf" },
+    nota: "Según la academia Opogeo, salieron los temas 5, 12, 19, 50 y 71."
   },
   {
     id: "pv-2018",
@@ -664,8 +659,10 @@ const examenes = [
   {
     ccaa: "ES-MD", ano: 2016, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1RR15RwWPv4exN6ci9a_JgHIpi4g_1jAL/view",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2016.pdf" },
-    nota: "Transcripción de una academia, no el documento original."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-CB", ano: 2016, titulo: "Tema y práctico",
@@ -676,14 +673,18 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2016, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1ApeLsp0Lk93yUf75G41ossK07vworVI1/view",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes (copia en Internet Archive)", url: "http://web.archive.org/web/20161020132544/http://www.rafaelmontes.net:80/public/uploads/wysiwyg/files/Examenes%20de%20oposiciones/Examen%20oposiciones%20geograf%C3%ADa%20e%20historia%20Andaluc%C3%ADa%202016.pdf" },
-    nota: "Copia archivada de la web de un preparador."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1LYieDz4qra9w4ZWsQ0Fe0K8hVX9I6US8/view",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf" },
-    nota: "Transcripción de una academia, no el documento original."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-VC", ano: 2015, titulo: "Práctico (comentario)",
@@ -692,16 +693,28 @@ const examenes = [
     nota: "La página describe y comenta los ejercicios, con pistas de solución; no reproduce el enunciado."
   },
   {
+    ccaa: "ES-EX", ano: 2015, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1CCoutZ2Xi2e_ca9znO719YNZonLX7qak/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
     ccaa: "ES-CM", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1j3f8LamadPuBszsU1ZyVesizPpO2rpap/view",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Scribd", url: "https://es.scribd.com/doc/270530853/Examen-Oposiciones-Geografia-e-Historia-Castilla-La-Mancha-20151" },
-    nota: "Copia subida por un usuario; Scribd puede pedir registro."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-MD", ano: 2014, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2014", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1tjVdROqJqSL8itY5Rvi1Rey17BwimFOY/view",
+    reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf" },
-    nota: "Transcripción de una academia, no el documento original."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-VC", ano: 2008, titulo: "Práctico (testimonio)",
