@@ -5,7 +5,10 @@
     "ES-AS": "el Principado de Asturias", "ES-IB": "las Illes Balears", "ES-VC": "la Comunitat Valenciana",
     "ES-MD": "la Comunidad de Madrid", "ES-MC": "la Región de Murcia", "ES-NC": "Navarra", "ES-PV": "el País Vasco"
   };
-  const etapas = [["eso", "ESO", "Real Decreto 217/2022"], ["bach", "Bachillerato", "Real Decreto 243/2022"]];
+  const etapas = [
+    ["eso", "ESO", "Real Decreto 217/2022", { norma: "Real Decreto 217/2022, de 29 de marzo, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975" }],
+    ["bach", "Bachillerato", "Real Decreto 243/2022", { norma: "Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521" }]
+  ];
   const seccion = document.querySelector("#aplicacion");
   if (!seccion) return;
 
@@ -76,17 +79,22 @@
       hueco.textContent = `, concretado en ${lugar(codigo)} por ${conArticulo(norma)}${desarrollo ? ` y ${conArticulo(desarrollo.norma)}` : ""}${coma ? "," : ""}`;
     }
     detalle.replaceChildren();
+    const lista = crear("ul"), ley = crear("li");
+    ley.append(crear("strong", "", "Ley: "), enlazar({ norma: "Ley Orgánica 2/2006, de 3 de mayo, de Educación", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899" }), ", modificada por la ", enlazar({ norma: "Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2020-17264" }), ".");
+    lista.append(ley);
     if (!datos) {
-      detalle.append(crear("p", "", "Elige tu comunidad y el texto citará también su currículo."));
+      for (const [, texto, , estatal] of etapas) {
+        const linea = crear("li");
+        linea.append(crear("strong", "", `${texto}: `), enlazar(estatal), ".");
+        lista.append(linea);
+      }
+      detalle.append(crear("p", "law-place", "Normativa estatal"), lista, crear("p", "law-note", "Elige tu comunidad y se añadirá su currículo, aquí y en el texto."));
       return;
     }
-    const lista = crear("ul"), ley = crear("li");
-    ley.append(crear("strong", "", "Ley: "), "Ley Orgánica 2/2006, de Educación, modificada por la Ley Orgánica 3/2020 (LOMLOE)");
-    lista.append(ley);
-    for (const [etapa, texto, decreto] of etapas) {
+    for (const [etapa, texto, , estatal] of etapas) {
       const { boletin, desarrollo, modificada, aviso, ...norma } = datos[etapa];
       const linea = crear("li");
-      linea.append(crear("strong", "", `${texto}: `), `${decreto} y `, enlazar(norma), boletin ? ` (${boletin})` : "");
+      linea.append(crear("strong", "", `${texto}: `), enlazar({ ...estatal, norma: estatal.norma.split(", por el")[0] }), " y ", enlazar(norma), boletin ? ` (${boletin})` : "");
       if (desarrollo) linea.append(", desarrollado por la ", enlazar(desarrollo));
       if (modificada?.length) linea.append(crear("span", "law-changes", `. Modificado por: ${modificada.join("; ")}.`));
       if (aviso) linea.append(crear("span", "law-changes", ` ${aviso}`));
