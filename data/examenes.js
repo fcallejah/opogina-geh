@@ -399,6 +399,38 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724748" }
   },
   {
+    ccaa: "ES-CN", ano: 2024, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2024", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1GG3L0MZJW_twNuLt2NX41gjBzUdXrqd2/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2891" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-EX", ano: 2024, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2024", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1x0BqfzI65JEWSKJx4zmLMI-2GgnH7HaZ/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2923" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-NC", ano: 2024, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2024", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1BF8McSmgAQm1eqbDGVCm5QQ_tYmrhKq9/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3017" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-RI", ano: 2024, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2024", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1mzLM0bGwHArejxeZz3aP2jVwSSrwOJxE/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3027" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
     ccaa: "ES-IB", ano: 2023, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2023 · Illes Balears", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/16Vi0COJLzwTdw9CSbIZ_XoQ-hylppk0P/view",
@@ -446,6 +478,62 @@ const examenes = [
     convocatoria: "Orden de 06/03/2023", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1q1xawZHmeWZw8EN6f4ip85Sf1VywtUVi/view",
     fuente: { tipo: "Enunciado oficial · Junta de Andalucía", url: "https://www.juntadeandalucia.es/educacion/portales/documents/20123/922823/590005%20GEOGRAFI%C2%BFA%20E%20HISTORIA%20P.E.S..pdf/9a7afa96-55fc-19e6-c689-de2c173a2d52" }
+  },
+  {
+    ccaa: "ES-CM", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1CdZnGrW85MSuaHpKAWgsB1haV0jE55vB/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2933" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-CL", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1FtMejk32YSnTtdLfBHm7ni_0vt1kYlLv/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2957" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-AS", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1xHklXhG5TrDdYG_vbrgL2X_weeW1GiQA/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2990" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-CB", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1C_IJZFuBAGqyqZSiiDXkj22lsu5tpYZs/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3003" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-CE", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1mbVQcpmlMsTvw2A4qPWRJYUUZcs4ioc8/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2901" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-ML", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/12q1KI2nqsBAhS-UlCG4ktQ_kOS20Q0vk/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2911" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
+    ccaa: "ES-RI", ano: 2023, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2023", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1qV_4VCicLDlRiIuhaFPSBIYu311UR19T/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3025" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción A",
@@ -705,6 +793,14 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    ccaa: "ES-CN", ano: 2016, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/13mG0SPTI9eiyBd5SAMj44t-hgMXxcAcm/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2885" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
+  },
+  {
     ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1LYieDz4qra9w4ZWsQ0Fe0K8hVX9I6US8/view",
@@ -906,6 +1002,14 @@ const examenes = [
     convocatoria: "Orden EFT/6/2021", tipo: "Rúbricas",
     drive: "https://drive.google.com/file/d/1SS5YG69Ffa8_fWJ9spb5FcKCatXBlou7/view",
     fuente: { tipo: "Documento oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/24114212/OPOSICIONES+2021.zip/cce71c87-0866-1c37-9ee9-fceca35e9011" }
+  },
+  {
+    ccaa: "ES-CT", ano: 2020, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2020", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1s2R4Ntf-q4M3y3M2EaiBMnDirzbe_qfK/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2879" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
   },
   {
     ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica de la unidad didáctica",
