@@ -21,6 +21,39 @@
     descarga.after(caja);
   }
 
+  // Las imágenes comentadas se amplían al tocarlas; otro toque las acerca más.
+  const figuras = [...document.querySelectorAll(".art-figure img")];
+  if (figuras.length) {
+    const lupa = crear("dialog", "figure-viewer");
+    const lienzo = crear("div"), ampliada = crear("img"), pie = crear("p"), salir = crear("button", "", "×");
+    salir.type = "button";
+    salir.setAttribute("aria-label", "Cerrar la imagen");
+    lienzo.append(ampliada);
+    lupa.append(lienzo, pie, salir);
+    document.body.append(lupa);
+    const acercar = si => {
+      lupa.classList.toggle("is-zoomed", si);
+      if (si) lienzo.scrollTo((lienzo.scrollWidth - lienzo.clientWidth) / 2, (lienzo.scrollHeight - lienzo.clientHeight) / 2);
+    };
+    for (const imagen of figuras) {
+      const ver = () => {
+        ampliada.src = imagen.src;
+        ampliada.alt = imagen.alt;
+        pie.textContent = imagen.parentElement.querySelector("strong").textContent;
+        acercar(false);
+        lupa.showModal();
+      };
+      imagen.tabIndex = 0;
+      imagen.setAttribute("role", "button");
+      imagen.setAttribute("aria-label", `Ampliar: ${imagen.alt}`);
+      imagen.addEventListener("click", ver);
+      imagen.addEventListener("keydown", evento => { if (evento.key === "Enter" || evento.key === " ") { evento.preventDefault(); ver(); } });
+    }
+    ampliada.addEventListener("click", () => acercar(!lupa.classList.contains("is-zoomed")));
+    salir.addEventListener("click", () => lupa.close());
+    lienzo.addEventListener("click", evento => { if (evento.target === lienzo) lupa.close(); });
+  }
+
   if (!portada) return;
   const grande = `../assets/portadas/grande/tema-${numero}.webp`;
   const abrir = crear("button", "cover-open");
@@ -86,6 +119,8 @@
         portada.src = grande;
         try { await portada.decode(); } catch (error) { console.warn("Se imprime la portada normal:", error); portada.src = anterior; }
       }
+      // Las imágenes del tema se cargan según se baja por la página: para el PDF hacen falta todas.
+      await Promise.all([...document.querySelectorAll(".topic-figure img")].map(imagen => { imagen.loading = "eager"; return imagen.decode().catch(() => {}); }));
       window.print();
     });
   }
