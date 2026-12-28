@@ -28,7 +28,7 @@
   <script src="apariencia.js?v=2a5f9493"></script>
   <script src="data/territorios.js?v=b165f691" defer></script>
   <script src="normativa-audio.js?v=487601a8" defer></script>
-  <script src="escuchar.js?v=a635baf5" defer></script>
+  <script src="escuchar.js?v=8176f764" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -54,8 +54,8 @@
       <section class="listen-resume" id="seguir" aria-label="Seguir escuchando" hidden></section>
       <div class="listen-tools">
         <div class="switch" role="group" aria-label="Voz">
-          <button type="button" data-voz="hombre">Voz de hombre</button>
-          <button type="button" data-voz="mujer">Voz de mujer</button>
+          <button type="button" data-voz="hombre">Voz masculina</button>
+          <button type="button" data-voz="mujer">Voz femenina</button>
         </div>
         <a class="listen-all listen-add" href="#podcast">Añadir a mis pódcasts</a>
         <button type="button" class="listen-all" id="guardar-todos">Guardar todos en este dispositivo</button>
@@ -73,7 +73,7 @@
           <button type="button" id="copiar">Copiar el enlace <small>Para cualquier otra app</small></button>
           <button type="button" id="compartir" hidden>Compartir <small>Enviarlo a otra app o persona</small></button>
         </div>
-        <p class="fine">Enlace del pódcast con voz de <span id="voz-podcast"></span>: <code id="direccion"></code></p>
+        <p class="fine">Enlace del pódcast con voz <span id="voz-podcast"></span>: <code id="direccion"></code></p>
       </section>
       <p class="fine" id="estado" role="status">Cargando los audios…</p>
       <div id="lista"></div>

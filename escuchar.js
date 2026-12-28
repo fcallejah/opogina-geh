@@ -37,6 +37,7 @@
   let normativas;
   fetch(`${almacen}voces.json`).then(respuesta => respuesta.json()).then(lista => { normativas = lista.normativa; }).catch(() => {});
   const temas = () => Object.keys(catalogo).map(Number).filter(n => catalogo[n].voces[voz]).sort((a, b) => a - b);
+  const genero = () => voz === "mujer" ? "femenina" : "masculina"; // «hombre» y «mujer» son los nombres de los archivos.
   const ficha = n => catalogo[n].voces[voz];
 
   const barra = document.createElement("section");
@@ -174,13 +175,13 @@
         ${botonGuardar(n)}</li>`;
     }).join("")}</ul>`).join("");
     const enCasa = lista.filter(n => guardados.has(ficha(n).url)), faltan = lista.filter(n => !guardados.has(ficha(n).url));
-    $("#estado").textContent = `${lista.length} de los 72 temas ya grabados con voz de ${voz}. ${enCasa.length ? `Guardados aquí: ${enCasa.length} (${megas(enCasa.reduce((suma, n) => suma + ficha(n).peso, 0))}).` : "Los demás se añaden a medida que se graban."}`;
+    $("#estado").textContent = `${lista.length} de los 72 temas ya grabados con voz ${genero()}. ${enCasa.length ? `Guardados aquí: ${enCasa.length} (${megas(enCasa.reduce((suma, n) => suma + ficha(n).peso, 0))}).` : "Los demás se añaden a medida que se graban."}`;
     const todos = $("#guardar-todos");
     todos.disabled = !faltan.length;
     todos.textContent = bajando.size ? "Cancelar las descargas" : faltan.length ? `Guardar ${enCasa.length ? "los que faltan" : "todos"} (${megas(faltan.reduce((suma, n) => suma + ficha(n).peso, 0))})` : "Todos guardados";
     const podcast = `${almacen}podcast-${voz}.xml`, sinHttps = podcast.replace("https://", "");
     $("#direccion").textContent = podcast;
-    $("#voz-podcast").textContent = voz;
+    $("#voz-podcast").textContent = genero();
     $("#caratula").src = `assets/audio/podcast-mini-${voz}.jpg`;
     $('[data-app="antennapod"]').href = `https://antennapod.org/deeplink/subscribe?url=${encodeURIComponent(podcast)}&title=${encodeURIComponent("OPÓgina GEH")}`;
     $('[data-app="apple"]').href = `podcast://${sinHttps}`;

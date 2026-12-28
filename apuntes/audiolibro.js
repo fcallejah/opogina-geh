@@ -41,7 +41,7 @@
       <span class="audio-time"></span>
       <select class="audio-chapter" aria-label="Capítulo"></select>
       <select class="audio-speed" aria-label="Velocidad">${[0.8, 1, 1.15, 1.3, 1.5, 1.75, 2].map(v => `<option value="${v}">${String(v).replace(".", ",")}×</option>`).join("")}</select>
-      <select class="audio-voice" aria-label="Voz"${voces.length < 2 ? " hidden" : ""}>${voces.map(v => `<option value="${v}"${v === voz ? " selected" : ""}>${v === "mujer" ? "Voz de mujer" : "Voz de hombre"}</option>`).join("")}</select>
+      <select class="audio-voice" aria-label="Voz"${voces.length < 2 ? " hidden" : ""}>${voces.map(v => `<option value="${v}"${v === voz ? " selected" : ""}>${v === "mujer" ? "Voz femenina" : "Voz masculina"}</option>`).join("")}</select>
       <button type="button" class="audio-close" aria-label="Cerrar el audiolibro">×</button>
     </div>
     <p class="audio-error" role="status"></p>`;
@@ -205,7 +205,7 @@
     const ventana = document.createElement("dialog");
     ventana.className = "voice-dialog";
     ventana.setAttribute("aria-labelledby", "voice-title");
-    const opcion = cual => `<button type="button" value="${cual}"${voces.includes(cual) ? "" : " disabled"}>${play}<span>Voz de ${cual}${voces.includes(cual) ? "" : "<small>Aún no disponible</small>"}</span></button>`;
+    const opcion = cual => `<button type="button" value="${cual}"${voces.includes(cual) ? "" : " disabled"}>${play}<span>Voz ${cual === "mujer" ? "femenina" : "masculina"}${voces.includes(cual) ? "" : "<small>Aún no disponible</small>"}</span></button>`;
     ventana.innerHTML = `
       <h2 id="voice-title" tabindex="-1" autofocus>¿Quieres escuchar este tema?</h2>
       <p>${voces.length > 1 ? "Elige una voz y empezará a sonar. Podrás cambiarla cuando quieras en la barra del audio." : "Pulsa la voz disponible y empezará a sonar."}</p>
