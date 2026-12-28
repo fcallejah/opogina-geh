@@ -552,7 +552,7 @@ const examenes = [
     id: "an-2021",
     ccaa: "ES-AN", ano: 2021, titulo: "Práctico, opciones A y B",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1xkPchHQSK6JQpYSuWLiBTl5LI-KcTpPF/view",
+    drive: "https://drive.google.com/file/d/1_z6QF_KLHZs6YGrbOUUEtbF10rZR54s3/view",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/historia-andalucia/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
@@ -570,7 +570,7 @@ const examenes = [
     id: "vc-2021",
     ccaa: "ES-VC", ano: 2021, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1c7Wo4EE364aAR1tMFykzwRFZGENCdzFx/view",
+    drive: "https://drive.google.com/file/d/1aZ3h_Rbmqf7E_LnflH35WChRJv7yy4o0/view",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones-gh/" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
@@ -637,10 +637,10 @@ const examenes = [
   {
     ccaa: "ES-CM", ano: 2018, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1zoj8ckoU1VRyuYUBK3yoO0WF-VsfH4Cd/view",
+    drive: "https://drive.google.com/file/d/1nlNGJJen9A1wAlcAQ6vtWpLu8QYyU2hZ/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6476390.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "cn-2018",
@@ -659,10 +659,10 @@ const examenes = [
   {
     ccaa: "ES-GA", ano: 2017, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2017", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/12HdRRpoqoJ043thng7xMAn_IvFb4vCGS/view",
+    drive: "https://drive.google.com/file/d/17UMIDq-xHKNQQbEEvV2aZPlf5wiRMD4t/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-6363612.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-MD", ano: 2016, titulo: "Tema y práctico",
@@ -709,74 +709,74 @@ const examenes = [
   {
     ccaa: "ES-VC", ano: 2008, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2008", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/11TDCftB1dK37aekMnHMmcl3qdazVfNwV/view",
+    drive: "https://drive.google.com/file/d/1C2PKHKd7dOB-_7Zqz3sY3lIl30slAMAv/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-3441369.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-MD", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1plhKsk5OWIHFa3biQeFNr2hDFTK29e01/view",
+    drive: "https://drive.google.com/file/d/1NxnzMOd2-etnPcdmEZUde_TGJj-3vGzz/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-AS", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1NLA0x9XPYQA7BJ4aaHLT6M3P_IdZ2FeH/view",
+    drive: "https://drive.google.com/file/d/170WWl9wplHfh54LNBskhY7RwGx4XlXxc/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-MC", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/11mGQFGBYlQbKaouXwVTyacxDSt_yPGBx/view",
+    drive: "https://drive.google.com/file/d/1-cPhxidg-Mtb0eUewAMPVT-xuHgZZOcK/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-CL", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1J8FE83s0lKSjo_W726zdaZ8Ab_ZdxOhc/view",
+    drive: "https://drive.google.com/file/d/1feGvqRoKk1QyrXrGzY905wAUhK88Ppyf/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-CM", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1aF7v6McsE0qTi2WORSmFNLDhm_CU2EuN/view",
+    drive: "https://drive.google.com/file/d/1SAJ9LhBBrg7ZCAFCWkRCuzbJctLym0CB/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-GA", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1OgZqFOdY3PIUChfJWBXHHHC86o4RxgZm/view",
+    drive: "https://drive.google.com/file/d/14LZj1btuwde9q_9QbBLzGsknpi9OAwjx/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1818056.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-EX", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1MI2L6qb9oQ-J15Sq6Xf5_kSFShY5g6_W/view",
+    drive: "https://drive.google.com/file/d/1oYKTpJb_T4liB5tGN0LMatL1ZnwGeHje/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-AN", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1sWmviZS1LmunqsuvaLpojHBFb-D-GtEu/view",
+    drive: "https://drive.google.com/file/d/15L9K4H-ous9P_zEwxDryOKHZIUYqq8wv/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1803367.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-CM", ano: 2004, titulo: "Práctico (testimonio)",
@@ -787,10 +787,10 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1w2q9zKzrgZx56hjhpLpEK0-bG0YSfyrf/view",
+    drive: "https://drive.google.com/file/d/11IkL_BspYbu--6mVsfTJlIX-ghoiiywx/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Cada imagen dice si es la misma obra que cayó o un documento equivalente, y la última página, qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "ar-2025",
