@@ -27,9 +27,28 @@ for (let ano = 2026; ano >= 1994; ano--) {
   button.setAttribute("aria-pressed", "false");
   button.addEventListener("click", () => {
     anoSeleccionado = ano;
+    guardarSeleccion();
     actualizar();
   });
   anos.append(button);
+}
+
+// La comunidad y el año elegidos se mantienen al recargar y van en la dirección, para poder compartirla.
+const claveSeleccion = "opogina-geh:almacen";
+function guardarSeleccion() {
+  const datos = { ccaa: selector.value, ano: anoSeleccionado };
+  const url = new URL(location.href);
+  for (const [campo, valor] of Object.entries(datos)) valor ? url.searchParams.set(campo, valor) : url.searchParams.delete(campo);
+  history.replaceState(null, "", url);
+  try { localStorage.setItem(claveSeleccion, JSON.stringify(datos)); } catch (error) { /* Queda en la dirección. */ }
+}
+function recuperarSeleccion() {
+  const enlace = new URLSearchParams(location.search);
+  let datos = {};
+  if (enlace.has("ccaa") || enlace.has("ano")) datos = Object.fromEntries(enlace);
+  else try { datos = JSON.parse(localStorage.getItem(claveSeleccion)) || {}; } catch (error) { /* Se empieza de cero. */ }
+  if (territorios.some(([codigo]) => codigo === datos.ccaa)) selector.value = datos.ccaa;
+  if (anos.querySelector(`[data-year="${Number(datos.ano)}"]`)) anoSeleccionado = Number(datos.ano);
 }
 
 function buscar(codigo, ano) {
@@ -50,13 +69,7 @@ function crearFicha(item, nivel) {
   const links = document.createElement("div");
   links.className = "document-links";
   if (item.drive) {
-    const driveLink = document.createElement("a");
-    driveLink.href = item.drive;
-    driveLink.className = "drive-link";
-    driveLink.textContent = item.reconstruccion ? "Ver reconstrucción en Google Drive" : "Ver en Google Drive";
-    driveLink.target = "_blank";
-    driveLink.rel = "noopener noreferrer";
-    links.append(driveLink);
+    links.append(...enlacesExamen(item));
   }
   const sourceLink = document.createElement("a");
   sourceLink.href = item.fuente.url;
@@ -143,6 +156,7 @@ function elegirTerritorio(codigo) {
   selector.value = codigo;
   const conDocumentos = buscar(codigo).map(item => item.ano);
   if (codigo && conDocumentos.length && !conDocumentos.includes(anoSeleccionado)) anoSeleccionado = Math.max(...conDocumentos);
+  guardarSeleccion();
   actualizar();
 }
 selector.addEventListener("change", () => elegirTerritorio(selector.value));
@@ -206,5 +220,6 @@ async function cargarMapa() {
   }
 }
 
+recuperarSeleccion();
 actualizar();
 cargarMapa();

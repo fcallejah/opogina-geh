@@ -56,8 +56,6 @@
 .stored-document h4, .stored-document h5 { margin: 0 0 8px; font-size: 16px; }
 .stored-document a { display: inline-block; margin: 9px 0; color: var(--green); font-size: 13px; font-weight: 700; }
 .document-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
-.stored-document .drive-link { padding: 11px 15px; background: var(--green); color: var(--on-green); text-decoration: none; }
-.stored-document .drive-link:hover { background: var(--green-hover); }
 .contribute { margin-top: 65px; padding: 35px; display: flex; align-items: end; justify-content: space-between; gap: 30px; background: var(--section); }
 .contribute p:last-child { max-width: 520px; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .contribute > span { max-width: 200px; color: var(--muted); font-size: 10px; font-weight: 700; line-height: 1.6; letter-spacing: .08em; }
@@ -67,3 +65,8 @@
   .map[aria-busy="true"], .map svg { max-height: 350px; }.territory-info { margin-top: 20px; }
   .contribute { display: block; padding: 25px; }.contribute > span { display: block; }
 }
+.stored-document :is(.pdf-link, .drive-link) { box-sizing: border-box; margin: 0; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px; border: 1px solid var(--green); color: var(--green); text-decoration: none; }
+.stored-document :is(.pdf-link, .drive-link) svg { width: 19px; flex: none; }
+.stored-document .pdf-link { background: var(--green); color: var(--on-green); }
+.stored-document .pdf-link:hover { background: var(--green-hover); }
+.stored-document .drive-link:hover { background: var(--section); }

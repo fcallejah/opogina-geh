@@ -44,8 +44,6 @@
 .share-status { color: var(--muted); font-size: 12px; font-weight: 400; overflow-wrap: anywhere; }
 .practice-card a { color: var(--green); }
 .practice-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; font-size: 13px; font-weight: 700; }
-.practice-links .drive-link { padding: 11px 15px; background: var(--green); color: var(--on-green); text-decoration: none; }
-.practice-links .drive-link:hover { background: var(--green-hover); }
 .practice-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
 .practice-card > .marks { margin: 12px 0 14px; }
 .practice-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; }
@@ -79,3 +77,8 @@
 }
 .bank-title { margin: 0 0 4px; font: clamp(27px, 3vw, 36px)/1.2 Georgia, serif; }
 .bank-lead { margin: 0 0 18px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.practice-links :is(.pdf-link, .drive-link) { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px; border: 1px solid var(--green); color: var(--green); text-decoration: none; }
+.practice-links :is(.pdf-link, .drive-link) svg { width: 19px; flex: none; }
+.practice-links .pdf-link { background: var(--green); color: var(--on-green); }
+.practice-links .pdf-link:hover { background: var(--green-hover); }
+.practice-links .drive-link:hover { background: var(--section); }

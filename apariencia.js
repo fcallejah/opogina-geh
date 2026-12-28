@@ -8,12 +8,6 @@
   const sistema = window.matchMedia("(prefers-color-scheme: dark)");
   const raiz = document.documentElement;
 
-  // El icono se añade aquí para que lo compartan todas las páginas, también las de los temas.
-  const icono = document.createElement("link");
-  icono.rel = "icon";
-  icono.type = "image/svg+xml";
-  icono.href = new URL("assets/favicon.svg", document.currentScript.src).href;
-  document.head.append(icono);
 
   function leerPreferencias() {
     try {

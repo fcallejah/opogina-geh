@@ -106,7 +106,7 @@ function crearLectura(item, entera) {
 }
 
 // Los textos de autores actuales no se copian: se resumen y se abre el examen original dentro de la ficha.
-function crearOriginal(item, drive) {
+function crearOriginal(item, { drive, pdf }) {
   const boton = crear("button", "original-button", "Leer el texto original");
   const hueco = crear("div", "original-view");
   boton.type = "button";
@@ -119,7 +119,7 @@ function crearOriginal(item, drive) {
       visor.title = `Examen original: ${item.nombre}`;
       visor.allow = "fullscreen";
       const aviso = crear("p", "", `Está en la página ${item.pagina} del examen. `);
-      aviso.append(crearEnlace("¿No se ve? Ábrelo en Google Drive", drive));
+      aviso.append(crearEnlace("¿No se ve? Abre el PDF", pdf ? `${pdf}#page=${item.pagina}` : drive));
       hueco.append(aviso, visor);
     }
     hueco.hidden = !hueco.hidden;
@@ -220,7 +220,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
     for (const item of sinImagen) {
       const linea = crear("li");
       linea.append(crear("strong", "", `${item.nombre} · ${item.tipo}. `), item.texto);
-      if (item.pagina && examen.drive) linea.append(...crearOriginal(item, examen.drive));
+      if (item.pagina && examen.drive) linea.append(...crearOriginal(item, examen));
       relacion.append(linea);
     }
     tarjeta.append(relacion);
@@ -237,7 +237,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   }
 
   const enlaces = crear("div", "practice-links");
-  if (examen.drive) enlaces.append(crearEnlace(examen.reconstruccion ? "Ver reconstrucción en Google Drive" : "Ver en Google Drive", examen.drive, "drive-link"));
+  if (examen.drive) enlaces.append(...enlacesExamen(examen));
   enlaces.append(crearEnlace("Ver fuente original", examen.fuente.url), ...crearCompartir(ficha));
   const guia = crear("a", "", "Cómo se comenta");
   guia.href = `guias/comentario-${{ "Geografía": "geografia", "Historia": "historia", "Historia del Arte": "arte" }[ficha.disciplina]}.html`;
