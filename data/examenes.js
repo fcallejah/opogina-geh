@@ -95,7 +95,8 @@ const examenes = [
     ccaa: "ES-CN", ano: 2025, titulo: "Primera prueba, parte A: práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1_wOF1agENdXdjSIGkVWA7fOEYgPBWt_Y/view",
-    fuente: { tipo: "Enunciado oficial · Gobierno de Canarias", url: "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/personal/docente/oferta/oposiciones/secundaria-y-otros-cuerpos/2025/_doc/20251006_205.pdf" }
+    fuente: { tipo: "Enunciado oficial · Gobierno de Canarias", url: "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/personal/docente/oferta/oposiciones/secundaria-y-otros-cuerpos/2025/_doc/20251006_205.pdf" },
+    nota: "Según Rafael Montes, salieron los temas 8, 23, 51 y 55."
   },
   {
     id: "vc-2025-acceso",
@@ -170,21 +171,24 @@ const examenes = [
     ccaa: "ES-GA", ano: 2022, titulo: "Práctico, opción A",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1udVG-ExK7UkCg37oOU6YnKpV7sFzJhT1/view",
-    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/975abd0b-6765-4cb7-96d2-e2fdaea19634/" }
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/975abd0b-6765-4cb7-96d2-e2fdaea19634/" },
+    nota: "Según Rafael Montes, salieron los temas 19, 42, 61 y 63."
   },
   {
     id: "ga-2022-b",
     ccaa: "ES-GA", ano: 2022, titulo: "Práctico, opción B",
     convocatoria: "Se elige la opción A o la B", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1JbnuNKwJcEdV-eHtudNQj_PPPvNOr_Wd/view",
-    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/d6037252-c631-4e3a-85f9-f11a559c1141/" }
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/d6037252-c631-4e3a-85f9-f11a559c1141/" },
+    nota: "Según Rafael Montes, salieron los temas 19, 42, 61 y 63."
   },
   {
     id: "ga-2021",
     ccaa: "ES-GA", ano: 2021, titulo: "Práctico, opciones A y B",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1_1yhWKAokJSCSS3ZCnWnGbLYdnUf4vle/view",
-    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/33d790f6-7b64-4e48-929c-3d903b8a3f8b/" }
+    fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/33d790f6-7b64-4e48-929c-3d903b8a3f8b/" },
+    nota: "Según Rafael Montes, salieron los temas 3, 16, 34, 52 y 64."
   },
   {
     id: "nc-2021-a",
@@ -242,7 +246,7 @@ const examenes = [
     convocatoria: "Convocatoria 2020", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1SvzGThvVCcn2XmIPlugYdID7C4wI4rPa/view",
     fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/430284/2020+0590005+GEOGRAF%C3%8DA+E+HISTORIA.zip/93626142-ed29-5ae6-a033-10ded38026b2" },
-    nota: "Desde la página 4, el PDF incluye las orientaciones oficiales para resolverlo."
+    nota: "Desde la página 4, el PDF incluye las orientaciones oficiales para resolverlo. Según Rafael Montes, salieron los temas 19, 22, 31, 35 y 48."
   },
   {
     id: "cl-2018",
@@ -256,14 +260,16 @@ const examenes = [
     ccaa: "ES-MD", ano: 2021, titulo: "Práctico: historia, historia del arte y geografía",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/13O1JFtV_ZMQBgdpQZCLq8kil5Zd4UR-a/view",
-    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2021/06/21/edu_rh03_2021_exam_590005_geografia_e_historia.pdf" }
+    fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2021/06/21/edu_rh03_2021_exam_590005_geografia_e_historia.pdf" },
+    nota: "Según Rafael Montes, salieron los temas 5, 12, 42, 69 y 72."
   },
   {
     id: "md-2023-r",
     ccaa: "ES-MD", ano: 2023, titulo: "Práctico: documentos artístico, histórico y geográfico",
     convocatoria: "Proceso selectivo 2023 · Reposición", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1YVxcRWDA4puuYBqyo3-uzLcKdjVJ4auf/view",
-    fuente: { tipo: "Documentos de examen · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2023/06/26/rh03_257_2023_exam_r_590005.pdf" }
+    fuente: { tipo: "Documentos de examen · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2023/06/26/rh03_257_2023_exam_r_590005.pdf" },
+    nota: "Según Rafael Montes, en el proceso de reposición salieron los temas 34, 45, 49 y 72, y en el de estabilización, los temas 4, 15, 17, 24 y 48."
   },
   {
     id: "md-2025",
@@ -285,7 +291,8 @@ const examenes = [
     ccaa: "ES-PV", ano: 2021, titulo: "Práctico (castellano y euskera)",
     convocatoria: "OPE 2020 · año del examen por confirmar", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/14Lgz9zRI900WROxr58tTOsN7ldjR08hD/view",
-    fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_sec_fp_2020_azte/eu_def/adjuntos/BH/Geografia_eta_historia_Geografia_e_historia_cast_eusk.pdf" }
+    fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_sec_fp_2020_azte/eu_def/adjuntos/BH/Geografia_eta_historia_Geografia_e_historia_cast_eusk.pdf" },
+    nota: "Según Rafael Montes, salieron los temas 14, 34, 41, 48 y 56."
   },
   {
     ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción A",
@@ -462,7 +469,8 @@ const examenes = [
     ccaa: "ES-PV", ano: 2023, titulo: "Práctico",
     convocatoria: "OPE 2022", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1QAxTOi384O1hLjeXTVWL-FPPMCDlvbW8/view",
-    fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_2022_co_ord/es_def/adjuntos/secundaria/Geografia_e_Historia.pdf" }
+    fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_2022_co_ord/es_def/adjuntos/secundaria/Geografia_e_Historia.pdf" },
+    nota: "Según Rafael Montes, salieron los temas 3, 12, 49 y 68."
   },
   {
     id: "ex-2023",
@@ -640,7 +648,8 @@ const examenes = [
     ccaa: "ES-EX", ano: 2021, titulo: "Práctico, opciones A, B y C",
     convocatoria: "Accesos 1 y 2", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/17S6n82qkEQOOTVs_LtSB0w9VRJVf8bbU/view",
-    fuente: { tipo: "Enunciado oficial · Junta de Extremadura", url: "https://profex.educarex.es/documents/20182/122805/590-005.pdf" }
+    fuente: { tipo: "Enunciado oficial · Junta de Extremadura", url: "https://profex.educarex.es/documents/20182/122805/590-005.pdf" },
+    nota: "Según Rafael Montes, salieron los temas 10, 33, 48, 59 y 65."
   },
   {
     id: "an-2021",
@@ -681,7 +690,7 @@ const examenes = [
     ccaa: "ES-GA", ano: 2021, titulo: "Tema y práctico, opciones A y B",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones/" },
-    nota: "Página de un preparador; incluye referencias o comentarios para la solución."
+    nota: "Página de un preparador; incluye referencias o comentarios para la solución. Según Rafael Montes, salieron los temas 3, 16, 34, 52 y 64."
   },
   {
     ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
@@ -700,6 +709,14 @@ const examenes = [
     convocatoria: "Convocatoria 2019 · Menorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1DUpXSxxvyB5_pcb_AVO7eT3QfAR5HNkH/view",
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=21" }
+  },
+  {
+    ccaa: "ES-GA", ano: 2019, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2019", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1BNCC1I12DYnQczjy0HOdzJjMUGqQFo2J/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2977" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-CL", ano: 2018, titulo: "Primera prueba: tema",
@@ -753,6 +770,54 @@ const examenes = [
     fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/c4316d95-efdb-4b20-b953-36a1e9926776/" }
   },
   {
+    ccaa: "ES-GA", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1sZEmKlYmQIxTkLwNjN3KYkZjHvAU14pE/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2974" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-EX", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1fEcoApNVUQlMXrz0ozGSYKQ2MXbuAiDo/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2917" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-CE", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1Pf_FKZGBGTlkvR9wGoDpJQX3rdiOTi91/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2897" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-ML", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1yGFo3gIYiWbyuLXQOLwVUYE_o0uZHkXK/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2907" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-CT", ano: 2018, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1onV7AjVIOTlRItTeXzcdVT8-_dBAhMti/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2877" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
+  },
+  {
+    ccaa: "ES-CB", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/18NleRKzgiFrZyeFvtC9f6rh0kpn7nJlO/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2998" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
     ccaa: "ES-GA", ano: 2017, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2017", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1jjHHzEqd41nmvba3KNrDOW3hHR_cIns1/view",
@@ -801,6 +866,38 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
   },
   {
+    ccaa: "ES-CE", ano: 2016, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1i4nycTcneDbJIsWu81uISRnE8-grLK4v/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2895" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-ML", ano: 2016, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1ahOZ9JLxxv5ZVizKJKpZnIFDcC4oESox/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2905" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-AS", ano: 2016, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1wnSdKtGwHwj-cO4CL_hXR8km35--1_cL/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2987" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-PV", ano: 2016, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1UR521X0t-1EqdkwJ3mYRCfcUUYDo9tS1/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3007" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
     ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1LYieDz4qra9w4ZWsQ0Fe0K8hVX9I6US8/view",
@@ -828,6 +925,22 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1j3f8LamadPuBszsU1ZyVesizPpO2rpap/view",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Scribd", url: "https://es.scribd.com/doc/270530853/Examen-Oposiciones-Geografia-e-Historia-Castilla-La-Mancha-20151" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-CL", ano: 2015, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1IH-Ny8EGL0ml74QYu48rP1umMwCLJmXP/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2951" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-RI", ano: 2015, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1L6OaYpih0oGGIGpmz1FcuW9AevKmE6VQ/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3023" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
@@ -962,18 +1075,6 @@ const examenes = [
     nota: "Vídeo que resuelve uno de los ejercicios de Ceuta 2025; no reproduce el resto del examen."
   },
   {
-    ccaa: "ES-CE", ano: 2021, titulo: "Examen de Geografía e Historia",
-    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
-    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/examen-oposiciones-geografia-e-historia-ceuta-2021/" },
-    nota: "El enlace al PDF que da esta página ya no funciona. Seguimos buscando una copia."
-  },
-  {
-    ccaa: "ES-ML", ano: 2021, titulo: "Examen de Geografía e Historia",
-    convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
-    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/examen-oposiciones-geografia-e-historia-melilla-2021" },
-    nota: "El enlace al PDF que da esta página ya no funciona. Seguimos buscando una copia."
-  },
-  {
     ccaa: "ES-AS", ano: 2021, titulo: "Criterios de valoración",
     convocatoria: "Convocatoria 2020", tipo: "Rúbricas",
     drive: "https://drive.google.com/file/d/19zIkXIQhdjs6IZfI9BiFN25YhdQ8H8yo/view",
@@ -1010,6 +1111,22 @@ const examenes = [
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2879" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
+  },
+  {
+    ccaa: "ES-CE", ano: 2021, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1Z4WqAoIgSuHTFBVcI2zoFvKqWvnvFsZR/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2899" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-ML", ano: 2021, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1VTP6OJlctS_KhPjtnlQzz0Da15x5EfkB/view",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2909" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica de la unidad didáctica",
