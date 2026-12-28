@@ -733,7 +733,7 @@ const examenes = [
   {
     ccaa: "ES-MC", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1-cPhxidg-Mtb0eUewAMPVT-xuHgZZOcK/view",
+    drive: "https://drive.google.com/file/d/111HIs_zASgQ1NpA9wtDmDLZkP8ckIFD-/view",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
