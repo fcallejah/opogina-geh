@@ -379,3 +379,8 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .more-body { padding: 4px 20px 22px; }
 .more-body > p { color: var(--muted); font-size: 14px; line-height: 1.7; }
 .more-body .principles { max-width: none; margin: 0 0 18px; padding: 14px 0; border: 0; }
+/* Imagen comentada dentro de un tema */
+.topic-figure { margin: 30px 0; }
+.topic-figure img { display: block; width: 100%; height: auto; }
+.topic-figure figcaption { padding: 12px 0 0 14px; margin-top: 12px; border-left: 3px solid var(--line); color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.topic-figure small { display: block; margin-top: 6px; font-size: 12.5px; }
