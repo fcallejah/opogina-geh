@@ -49,6 +49,7 @@ function recuperarSeleccion() {
   else try { datos = JSON.parse(localStorage.getItem(claveSeleccion)) || {}; } catch (error) { /* Se empieza de cero. */ }
   if (territorios.some(([codigo]) => codigo === datos.ccaa)) selector.value = datos.ccaa;
   if (anos.querySelector(`[data-year="${Number(datos.ano)}"]`)) anoSeleccionado = Number(datos.ano);
+  else if (selector.value && !buscar(selector.value, anoSeleccionado).length) anoSeleccionado = Math.max(anoSeleccionado * !buscar(selector.value).length, ...buscar(selector.value).map(item => item.ano));
 }
 
 function buscar(codigo, ano) {
