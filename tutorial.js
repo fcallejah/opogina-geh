@@ -1,4 +1,4 @@
-// Bienvenida en ventanas. La abre el botón «?» y, la primera vez, la portada o «Empieza aquí» (ver apariencia.js).
+// Bienvenida en ventanas. La abre el botón «?» y, en la primera visita, cualquier página (ver apariencia.js).
 window.abrirTutorial = (() => {
   const raiz = new URL(".", document.currentScript.src);
   const ruta = archivo => new URL(archivo, raiz).href;
@@ -16,17 +16,21 @@ window.abrirTutorial = (() => {
   const bienvenida = ["¿Es tu primera vez?", "Si no conoces las oposiciones de Secundaria, te las explicamos en un minuto.",
     `<div class="tuto-covers">${[5, 25, 59, 23, 67].map(portada).join("")}</div>`];
 
+  // Las tres prácticas de ejemplo: un texto, un climograma y una obra de arte.
+  const practicas = `<div class="tuto-trio"><div class="tuto-sheet"><u></u><i></i><i></i><i></i></div>
+    <svg viewBox="0 0 60 84"><rect width="60" height="84" fill="#fff"/><g fill="#5b9bd0">${[30, 25, 21, 17, 12, 6, 4, 8, 18, 28, 32, 33].map((alto, i) => `<rect x="${7 + i * 4}" y="${70 - alto}" width="3" height="${alto}"/>`).join("")}</g><path d="M8 54 20 46 30 30 36 26 42 32 53 52" fill="none" stroke="#d2452f" stroke-width="2.4"/><path d="M6 70h49" stroke="#17302a" stroke-width="1.5"/></svg>
+    ${portada(59)}</div>`;
+
   const oposicion = [
-    ["¿Qué es la oposición?", "El camino para ser docente con plaza en un centro público.",
-      `<div class="tuto-stairs"><span>Pruebas</span><span>Méritos</span><span>Prácticas</span><span class="goal">Plaza</span></div>`],
-    ["Primera prueba", "Escribes un tema y resuelves una práctica.",
-      `<div class="tuto-pair"><div><div class="tuto-sheet"><u></u><i></i><i></i><i></i><i></i><i></i></div><b>Tema</b></div>
-        <em>+</em><div>${portada(60)}<b>Práctica</b></div></div>`],
+    ["¿Qué es la oposición?", "Aprobar no basta: la plaza es para las mejores notas. Después haces un curso de prácticas.",
+      `<div class="tuto-stairs"><span>Pruebas</span><span>Aprobar</span><span>Méritos</span><em></em><span class="goal">Aprobar con plaza</span></div>`],
+    ["Primera prueba", "Escribes un tema y resuelves varias prácticas, casi siempre tres.",
+      `<div class="tuto-pair tuto-first"><div>${portada(60)}<b>Tema</b></div><em>+</em><div>${practicas}<b>Prácticas</b></div></div>`],
     ["Segunda prueba", "Defiendes tu programación y expones una unidad.",
       `<div class="tuto-pair"><div><div class="tuto-sheet tuto-calendar">${"<i></i>".repeat(12)}</div><b>Programación</b></div>
         <em>+</em><div><div class="tuto-board"><i></i><i></i><i></i></div><b>Unidad</b></div></div>`],
-    ["Al final, se suma todo", "Cuentan las pruebas y los méritos. Cada convocatoria fija los detalles.",
-      `<div class="tuto-sum"><div><b>Pruebas</b><span></span></div><div><b>Méritos</b><span></span></div></div>`]
+    ["Al final, se suma todo", "Las pruebas pesan dos tercios, y los méritos, un tercio. Confírmalo en tu convocatoria.",
+      `<div class="tuto-sum"><p><span>Pruebas<b>67&nbsp;%</b></span><span>Méritos<b>33&nbsp;%</b></span></p><p><em>=</em><span>Nota final</span></p></div>`]
   ];
 
   const web = [
@@ -37,16 +41,18 @@ window.abrirTutorial = (() => {
       </div>`],
     ["Consulta exámenes", "Búscalos por comunidad y por año.",
       `<div class="tuto-exams">
-        <div class="tuto-chips"><span class="on">Galicia</span><span>Madrid</span><span>2025</span></div>
+        <div class="tuto-chips"><span>Galicia</span><span>Madrid</span><span>2025</span></div>
         <div class="tuto-sheets">${"<div><u></u><i></i><i></i><i></i><i></i></div>".repeat(3)}</div>${flecha}
       </div>`],
-    ["Haz un simulacro", "Te tocan temas y tres prácticas, con pistas para resolverlas.",
-      `<div class="tuto-card tuto-practice"><img src="${ruta("assets/portadas/tema-60.webp")}" alt="">
+    ["Haz un simulacro", "El azar te da temas y tres prácticas, con pistas para resolverlas.",
+      `<div class="tuto-card tuto-practice"><div class="tuto-draw">${[60, 44, 8, 31].map(portada).join("")}</div>
+        <svg class="tuto-die" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#fff" stroke="#17302a" stroke-width="2.5"/><g fill="#17302a"><circle cx="14" cy="14" r="4.2"/><circle cx="34" cy="14" r="4.2"/><circle cx="24" cy="24" r="4.2"/><circle cx="14" cy="34" r="4.2"/><circle cx="34" cy="34" r="4.2"/></g></svg>
         <div><span class="hint">Pista</span><i></i><span class="script">Guion</span><ol><li></li><li></li><li></li></ol></div>
       </div>`],
     ["Prepara la programación", "Elige tu comunidad y verás sus normas.",
-      `<div class="tuto-card tuto-plan"><span class="select">Tu comunidad <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg></span>
-        <div><span>Páginas</span><span>Unidades</span><span>Criterios</span><span>Saberes</span></div>${flecha}
+      `<div class="tuto-card tuto-plan"><span class="select"><b>Castilla-La Mancha</b><b>Tu comunidad</b> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg></span>
+        <ul><li>Canarias</li><li>Cantabria</li><li>Castilla-La Mancha</li></ul>
+        <div><span>Número de páginas</span><span>Número de unidades</span><span>Criterios de evaluación</span><span>Saberes básicos</span></div>${flecha}
       </div>`],
     ["Ponlo a tu gusto", "Cambia los colores o el modo oscuro. Con «?» vuelves a ver esta guía.",
       `<div class="tuto-tools"><div class="tuto-colors"><span data-paleta="petroleo"></span><span data-paleta="azul"></span><span data-paleta="morado"></span><span data-paleta="tierra"></span></div>
@@ -107,7 +113,8 @@ window.abrirTutorial = (() => {
   $(".tuto-next").addEventListener("click", () => {
     if (actual < ventanas.length - 1) return mostrar(actual + 1);
     dialogo.close();
-    if (location.pathname !== new URL("empieza.html", raiz).pathname) location.href = ruta("empieza.html");
+    // Solo desde la portada lleva a «Empieza aquí»: quien ha entrado por otra página sigue donde estaba.
+    if ([raiz.pathname, `${raiz.pathname}index.html`].includes(location.pathname)) location.href = ruta("empieza.html");
   });
   dialogo.addEventListener("keydown", evento => {
     if (evento.key === "ArrowRight") mostrar(actual + 1);

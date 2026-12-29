@@ -37,9 +37,8 @@
     guion.onerror = () => { guion.remove(); console.warn("No se ha podido cargar la guía."); };
     document.head.append(guion);
   }
-  // Se abre sola una vez, y solo en la portada o en «Empieza aquí»: quien llega por un enlace directo no la ve.
+  // Se abre sola en la primera visita, sea cual sea la página de entrada.
   function abrirPrimeraVez() {
-    if (location.hash || !document.querySelector(".bookcase, #paso-temas")) return;
     try {
       if (localStorage.getItem(claveTutorial)) return;
       localStorage.setItem(claveTutorial, "visto");
