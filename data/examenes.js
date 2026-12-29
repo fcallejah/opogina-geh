@@ -1103,7 +1103,7 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1j3f8LamadPuBszsU1ZyVesizPpO2rpap/view",
     pdf: "examenes/2015-castilla-la-mancha-tema-y-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · Scribd", url: "https://es.scribd.com/doc/270530853/Examen-Oposiciones-Geografia-e-Historia-Castilla-La-Mancha-20151" },
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2927" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
