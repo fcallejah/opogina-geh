@@ -73,7 +73,7 @@
   const guardada = async cual => {
     try {
       const copia = await (await caches.open("opogina-audio")).match(`${archivo(cual)}.mp3`);
-      return copia && URL.createObjectURL(await copia.blob());
+      return copia && await copia.blob();
     } catch (error) { return undefined; }
   };
 
@@ -85,7 +85,8 @@
       $(".audio-progress").max = Math.floor(datos.duracion);
       $(".audio-chapter").replaceChildren(...datos.capitulos.map(([segundo, titulo]) => new Option(titulo, segundo)));
       if (audio.src.startsWith("blob:")) URL.revokeObjectURL(audio.src);
-      audio.src = copia || `${archivo(voz)}.mp3`;
+      // Una copia de otra versión del audio no cuadra con los tiempos: se escucha la nueva.
+      audio.src = copia && (!datos.peso || copia.size === datos.peso) ? URL.createObjectURL(copia) : `${archivo(voz)}.mp3`;
       ley.preparar(datos.aula, voz, normativas);
       const guardado = leer();
       audio.defaultPlaybackRate = audio.playbackRate = guardado.velocidad || 1;

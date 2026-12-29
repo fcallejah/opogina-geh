@@ -29,6 +29,13 @@
   const abrirCaja = () => "caches" in window ? caches.open("opogina-audio") : Promise.reject(new Error("Sin caché"));
   const guardados = new Set(await abrirCaja().then(caja => caja.keys()).then(claves => claves.map(peticion => peticion.url)).catch(() => []));
   const bajando = new Map();
+  // Copias de una versión anterior del audio: se pueden escuchar, pero sus tiempos ya no valen para intercalar la normativa.
+  const viejas = new Set();
+  abrirCaja().then(async caja => {
+    for (const { voces } of Object.values(catalogo)) for (const { url, peso } of Object.values(voces)) {
+      if (guardados.has(url) && (await (await caja.match(url)).blob()).size !== peso) viejas.add(url);
+    }
+  }).catch(() => {});
 
   // La voz se guarda como texto, igual que en la página del tema.
   let voz = "hombre";
@@ -90,7 +97,7 @@
     vozActual = voz;
     intentos = 0;
     ley.preparar(undefined, voz);
-    fetch(url.replace(/mp3$/, "json")).then(respuesta => respuesta.json()).then(({ aula }) => { if (mio === turno) { ley.preparar(aula, vozActual, normativas); if (quiere) ley.cargar(); } }).catch(() => {});
+    fetch(url.replace(/mp3$/, "json")).then(respuesta => respuesta.json()).then(({ aula }) => { if (mio === turno) { ley.preparar(viejas.has(url) ? undefined : aula, vozActual, normativas); if (quiere) ley.cargar(); } }).catch(() => {});
     const { segundo = 0, velocidad = 1 } = { ...punto(n), velocidad: leer("opogina-geh:velocidad", punto(n).velocidad || 1) };
     if (segundo > 5 && segundo < ficha(n).duracion - 15) audio.currentTime = segundo;
     audio.defaultPlaybackRate = audio.playbackRate = velocidad;

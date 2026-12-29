@@ -1253,7 +1253,7 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1goZCGXXJmSAKFrqzGEMIwg0fSFrqFfcZ/view",
+    drive: "https://drive.google.com/file/d/1c-vei3l3EggBSs3-7rdIyJESrqU2S8zD/view",
     pdf: "examenes/2004-andalucia-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
