@@ -26,16 +26,15 @@
 .tuto-actions button { min-height: 48px; border: 1px solid var(--edge); background: transparent; color: var(--green); font-size: 15px; font-weight: 700; cursor: pointer; }
 .tuto-actions .tuto-next { border-color: var(--green); background: var(--green); color: var(--on-green); }
 
-.tuto-covers { display: flex; justify-content: center; }
-.tuto-covers img { width: 104px; margin: 0 -21px; box-shadow: 0 8px 22px #0009; animation: tuto-up .5s both ease-out; }
-/* Se abre como un abanico: primero la del centro y, desde detrás de ella, las demás. */
-.tuto-covers img:nth-child(3) { z-index: 2; }
-.tuto-covers img:nth-child(2) { --desde: 83px; z-index: 1; rotate: -7deg; translate: 0 5px; }
-.tuto-covers img:nth-child(4) { --desde: -83px; z-index: 1; rotate: 7deg; translate: 0 5px; }
-.tuto-covers img:nth-child(2), .tuto-covers img:nth-child(4) { animation: tuto-fan .6s .45s both ease-out; }
-.tuto-covers img:nth-child(1) { --desde: 124px; rotate: -14deg; translate: 0 20px; }
-.tuto-covers img:nth-child(5) { --desde: -124px; rotate: 14deg; translate: 0 20px; }
-.tuto-covers img:nth-child(1), .tuto-covers img:nth-child(5) { animation: tuto-fan .6s .95s both ease-out; }
+/* Se despliega como una baraja: todas giran desde el mismo punto, muy por debajo de las cartas, y trazan un arco. */
+.tuto-covers { position: relative; width: 104px; height: 147px; margin-top: -14px; }
+.tuto-covers img { --giro: 0deg; position: absolute; inset: 0; z-index: 2; width: 104px; box-shadow: 0 8px 22px #0009; rotate: var(--giro); transform-origin: 50% 235%; animation: tuto-in .45s both ease-out; }
+.tuto-covers img:nth-child(2) { --giro: -12deg; }
+.tuto-covers img:nth-child(4) { --giro: 12deg; }
+.tuto-covers img:nth-child(1) { --giro: -24deg; }
+.tuto-covers img:nth-child(5) { --giro: 24deg; }
+.tuto-covers img:nth-child(2), .tuto-covers img:nth-child(4) { z-index: 1; animation: tuto-fan .8s .4s both cubic-bezier(.3, .1, .2, 1); }
+.tuto-covers img:nth-child(1), .tuto-covers img:nth-child(5) { z-index: 0; animation: tuto-fan 1.15s .4s both cubic-bezier(.3, .1, .2, 1); }
 
 .tuto-stairs { display: flex; align-items: flex-end; gap: 6px; padding-top: 30px; }
 .tuto-stairs span { display: grid; place-items: start center; width: 72px; height: 46px; padding: 13px 4px 0; background: white; font-size: 13px; font-weight: 700; line-height: 1.2; text-align: center; animation: tuto-up .4s both; }
@@ -176,9 +175,9 @@
 @keyframes tuto-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @keyframes tuto-die { 0% { transform: translate(230px, -230px) rotate(-900deg); } 26% { transform: translate(150px, 34px) rotate(-560deg); } 40% { transform: translate(105px, -40px) rotate(-400deg); } 54% { transform: translate(66px, 30px) rotate(-250deg); } 66% { transform: translate(40px, -8px) rotate(-150deg); } 78% { transform: translate(18px, 14px) rotate(-70deg); } 88% { transform: translate(7px, -2px) rotate(-26deg); } 100% { transform: none; } }
 @keyframes tuto-carousel { from { transform: translateX(-832px); } to { transform: none; } }
-@keyframes tuto-fan { from { opacity: 0; transform: translateX(var(--desde)) scale(.92); } 30% { opacity: 1; } }
+@keyframes tuto-fan { from { opacity: 0; rotate: 0deg; } to { opacity: 1; rotate: var(--giro); } }
 @keyframes tuto-ring { from { opacity: 1; scale: .2; } to { opacity: 0; scale: 1.2; } }
-@media (max-width: 420px) { .tuto-stairs, .tuto-first, .tuto-audio { zoom: .9; } }
+@media (max-width: 420px) { .tuto-stairs, .tuto-first, .tuto-audio { zoom: .9; } .tuto-covers { zoom: .84; } }
 @media (max-width: 350px) {
   .tuto-scene { height: 215px; }
   .tuto-scene > div { zoom: .78; }
