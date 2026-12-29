@@ -61,6 +61,22 @@ window.abrirTutorial = (() => {
     espera(700, seguir);
     return () => relojes.forEach(clearTimeout);
   }
+  // Fuerza de cada banda de sonido, de 0 a 9, cada décima de segundo, medida en los propios audiolibros: masculina y femenina.
+  const voces = [
+    "45089976249875344351487970035083354559763234 58066568545458968898746230036089946843476344 56099877439997666666597950036076746669674234 48098778429997866777887930026078846768574233 59087679428976757798586840047098634959385334 57044946114684948863191410024069702656175334 15143955104662948974182520003168800577254111 04246934113771749793071410001267901559132000 05443935043871727992160641002266233609133010 08383668465872941225092602005489040908262010 09197546229764602234094521008348141505261000 07073563706311310217562399003744093404234210 05260794934112430207443288203953084203436410",
+    "29900000123353623531163434375990125643305332 26610000320243659861096384868760398652386533 15200000799996787589999585553250463388866422 28500000689552747954343343959860259542444332 06410000753894598797789483555740395298866421 06310000599661598896857494758850467398556421 04310000468542497686956573649760259278954421 04220000278772489676867884759770278268844421 15230000065374476884757784458770339257736532 05430000028134583483824244549650549367815512 27540000029465695583937235559640747485725533 26671000049279795483936046366410726595716533 65992000008269983581807466456320727464616756"
+  ];
+  // Las barras repiten esa medida: suben y bajan con las sílabas y se quedan quietas en las pausas. Los graves van al centro.
+  function hablar(escena, cual) {
+    const bandas = voces[cual].split(" "), barras = [...escena.querySelectorAll(".tuto-waves i")], centro = (barras.length - 1) / 2;
+    barras.forEach((barra, i) => {
+      barra.getAnimations().forEach(animacion => animacion.cancel());
+      const lejos = Math.abs(i - centro), medida = bandas[Math.min(bandas.length - 1, Math.round(lejos * (bandas.length - 1) / centro))];
+      const alturas = [...medida].map(cifra => `scaleY(${(.07 + cifra / 9 * (.93 - lejos / centro * .3)).toFixed(2)})`);
+      barra.style.transform = alturas[2];
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) barra.animate({ transform: [...alturas, alturas[0]] }, { duration: medida.length * 100, iterations: Infinity });
+    });
+  }
   const repartir = escena => { const hojas = escena.querySelector(".tuto-sheets"); hojas.replaceWith(hojas.cloneNode(true)); };
 
   // El dibujo es decorativo: el título y la frase dicen lo mismo a los lectores de pantalla.
@@ -91,11 +107,15 @@ window.abrirTutorial = (() => {
       </div>`; }],
     ["Escucha los temas", "Hay audiolibros con voz masculina y femenina. Se añaden poco a poco.",
       () => `<div class="tuto-card tuto-audio">${portada(temas(1)[0])}
-        <div><div class="tuto-waves">${"<i></i>".repeat(9)}</div><div class="tuto-voices"><span class="on">Voz masculina</span><span>Voz femenina</span></div></div>
+        <div><div class="tuto-waves">${"<i></i>".repeat(25)}</div><div class="tuto-voices"><span class="on">Voz masculina</span><span>Voz femenina</span></div></div>
       </div>${mano}`,
       escena => {
-        const elegir = cual => () => escena.querySelectorAll(".tuto-voices span").forEach((voz, i) => voz.classList.toggle("on", i === cual));
-        return pulsar(escena, [[".tuto-voices span:last-child", elegir(1)], [".tuto-voices span:first-child", elegir(0)]]);
+        const elegir = cual => () => {
+          escena.querySelectorAll(".tuto-voices span").forEach((voz, i) => voz.classList.toggle("on", i === cual));
+          hablar(escena, cual);
+        };
+        hablar(escena, 0);
+        return pulsar(escena, [[".tuto-voices span:last-child", elegir(1)], [".tuto-voices span:first-child", elegir(0)]], 3600);
       }],
     ["Consulta exámenes", "Búscalos por comunidad y por año.",
       () => { const lugar = uno(Object.keys(examenes)); return `<div class="tuto-exams">

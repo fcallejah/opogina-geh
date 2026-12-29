@@ -111,7 +111,7 @@
 /* Las portadas corren de izquierda a derecha y frenan a la vez que el dado; queda la primera. */
 .tuto-draw div { display: flex; width: max-content; animation: tuto-carousel 2.6s both cubic-bezier(.2, .55, .3, 1); }
 .tuto-draw img { flex: none; width: 104px; height: 147px; object-fit: cover; }
-.tuto-die { position: absolute; top: calc(50% - 26px); left: -40px; z-index: 1; width: 52px; filter: drop-shadow(0 4px 6px #0007); rotate: -12deg; animation: tuto-die 2.6s both; }
+.tuto-die { position: absolute; top: calc(50% - 26px); left: -40px; z-index: 1; width: 52px; filter: drop-shadow(0 4px 6px #0007); rotate: -12deg; animation: tuto-die 1.9s .7s both, tuto-turn 1.9s .7s both; }
 .tuto-practice > div:last-child { flex: 1; animation: tuto-in .4s 2.7s both; }
 .tuto-practice span { display: block; width: fit-content; margin-bottom: 9px; padding: 5px 11px; font-size: 14px; font-weight: 700; }
 .tuto-practice .hint { background: var(--accent); }
@@ -125,9 +125,7 @@
 .tuto-audio img { width: 92px; height: 130px; object-fit: cover; }
 .tuto-audio > div { display: grid; flex: 1; align-content: space-between; }
 .tuto-waves { display: flex; align-items: center; justify-content: space-between; height: 42px; }
-.tuto-waves i { width: 6px; height: 100%; background: var(--base); animation: tuto-wave .9s infinite alternate ease-in-out; }
-.tuto-waves i:nth-child(3n + 2) { animation-delay: -.35s; }
-.tuto-waves i:nth-child(3n) { animation-delay: -.7s; animation-duration: .7s; }
+.tuto-waves i { width: 4px; height: 100%; border-radius: 2px; background: var(--base); }
 .tuto-voices { display: grid; gap: 7px; }
 .tuto-voices span { padding: 8px 6px; background: #e6ece8; font-size: 14px; font-weight: 700; text-align: center; transition: background .2s; }
 .tuto-voices .on { background: var(--accent); }
@@ -170,10 +168,21 @@
 @keyframes tuto-up { from { opacity: 0; transform: translateY(24px); } }
 @keyframes tuto-pop { from { opacity: 0; transform: scale(.3); } 70% { transform: scale(1.18); } }
 @keyframes tuto-grow { from { transform: scaleX(0); transform-origin: left; } to { transform-origin: left; } }
-@keyframes tuto-wave { from { transform: scaleY(.2); } to { transform: scaleY(1); } }
 @keyframes tuto-shine { 50% { box-shadow: 0 0 26px var(--accent); } }
 @keyframes tuto-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-@keyframes tuto-die { 0% { transform: translate(230px, -230px) rotate(-900deg); } 26% { transform: translate(150px, 34px) rotate(-560deg); } 40% { transform: translate(105px, -40px) rotate(-400deg); } 54% { transform: translate(66px, 30px) rotate(-250deg); } 66% { transform: translate(40px, -8px) rotate(-150deg); } 78% { transform: translate(18px, 14px) rotate(-70deg); } 88% { transform: translate(7px, -2px) rotate(-26deg); } 100% { transform: none; } }
+/* Caída libre con rebotes: acelera al bajar, frena al subir y cada bote llega más bajo. No se mueve hacia los lados. */
+@keyframes tuto-die {
+  0% { translate: 0 -190px; animation-timing-function: cubic-bezier(.33, 0, .67, .33); }
+  27% { translate: 0; animation-timing-function: cubic-bezier(.33, .67, .67, 1); }
+  43% { translate: 0 -66px; animation-timing-function: cubic-bezier(.33, 0, .67, .33); }
+  59% { translate: 0; animation-timing-function: cubic-bezier(.33, .67, .67, 1); }
+  68% { translate: 0 -21px; animation-timing-function: cubic-bezier(.33, 0, .67, .33); }
+  77% { translate: 0; animation-timing-function: cubic-bezier(.33, .67, .67, 1); }
+  82% { translate: 0 -6px; animation-timing-function: cubic-bezier(.33, 0, .67, .33); }
+  87%, 100% { translate: 0; }
+}
+/* El giro solo cambia de velocidad al golpear el suelo. */
+@keyframes tuto-turn { 0% { rotate: -460deg; } 27% { rotate: -210deg; } 59% { rotate: -62deg; } 77% { rotate: -20deg; } 87%, 100% { rotate: -12deg; } }
 @keyframes tuto-carousel { from { transform: translateX(-832px); } to { transform: none; } }
 @keyframes tuto-fan { from { opacity: 0; rotate: 0deg; } to { opacity: 1; rotate: var(--giro); } }
 @keyframes tuto-ring { from { opacity: 1; scale: .2; } to { opacity: 0; scale: 1.2; } }
