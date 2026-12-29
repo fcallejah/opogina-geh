@@ -1,12 +1,11 @@
 const selector = document.querySelector("#territory");
-const nombre = document.querySelector("#territory-name");
-const resumen = document.querySelector("#territory-summary");
-const enlaceDocumentos = document.querySelector("#territory-link");
+const enlacePracticas = document.querySelector("#practice-link a");
 const mapa = document.querySelector("#map");
 const anoMapa = document.querySelector("#map-year");
 const anos = document.querySelector("#years");
 const titulo = document.querySelector("#selection-title");
 const descripcion = document.querySelector("#selection-description");
+const bajar = document.querySelector("#jump"); // Solo en el móvil, donde los resultados quedan lejos del mapa.
 const documentos = document.querySelector("#documents");
 let anoSeleccionado = 0; // 0: ningún año elegido.
 
@@ -72,7 +71,7 @@ function crearFicha(item, nivel) {
   const heading = document.createElement(nivel);
   heading.textContent = item.titulo;
   const details = document.createElement("p");
-  details.textContent = [convocatoriaSinAno(item), item.tribunal, item.tipo, item.fuente.tipo].filter(Boolean).join(" · ");
+  details.textContent = [convocatoriaSinAno(item), item.tribunal, item.titulo.startsWith(item.tipo) ? "" : item.tipo, item.fuente.tipo].filter(Boolean).join(" · ");
   const links = document.createElement("div");
   links.className = "document-links";
   if (item.drive) {
@@ -104,34 +103,27 @@ function crearGrupo(texto, propios) {
   tarjeta.className = "document-set";
   tarjeta.open = true;
   const cabecera = document.createElement("summary");
-  const rotulo = document.createElement("h4");
+  const rotulo = document.createElement("h3");
   rotulo.textContent = texto;
   const cuantos = document.createElement("span");
   cuantos.textContent = contar(propios.length);
   cabecera.append(rotulo, cuantos);
-  tarjeta.append(cabecera, ...propios.map(item => crearFicha(item, "h5")));
+  tarjeta.append(cabecera, ...propios.map(item => crearFicha(item, "h4")));
   return tarjeta;
 }
 
 function actualizar() {
   const codigo = selector.value;
   const territorio = territorios.find(item => item[0] === codigo);
-  const ambito = territorio ? territorio[1] : "Todos los territorios";
+  const ambito = territorio ? territorio[1] : "Todas las comunidades";
   const encontrados = buscar(codigo, anoSeleccionado);
   const sinElegir = !codigo && !anoSeleccionado;
 
-  nombre.textContent = ambito;
-  anoMapa.textContent = anoSeleccionado || "algún año";
+  anoMapa.textContent = anoSeleccionado ? ` en ${anoSeleccionado}` : "";
   document.querySelector(".map-others").hidden = !anoSeleccionado;
-  enlaceDocumentos.hidden = !encontrados.length || sinElegir;
-  if (!anoSeleccionado && encontrados.length) {
-    resumen.textContent = sinElegir ? "Elige una comunidad o un año para ver sus documentos." : `${contar(encontrados.length)} entre todos los años.`;
-  } else if (encontrados.length) {
-    resumen.textContent = `${contar(encontrados.length)} en ${anoSeleccionado}.`;
-  } else {
-    const otrosAnos = [...new Set(buscar(codigo).map(item => item.ano))].sort((a, b) => b - a);
-    resumen.textContent = `Pendiente de documentar${anoSeleccionado ? ` en ${anoSeleccionado}` : ""}.${otrosAnos.length ? ` Hay documentos en: ${otrosAnos.join(", ")}.` : ""}`;
-  }
+  // Cada comunidad enlaza con su ficha; sin elegir, con la página entera.
+  enlacePracticas.href = `practicas-por-comunidad.html${codigo ? `#${codigo.slice(3).toLowerCase()}` : ""}`;
+  enlacePracticas.textContent = `Cómo pregunta ${territorio ? territorio[1] : "cada comunidad"} →`;
 
   mapa.querySelectorAll("path[data-community]").forEach(path => {
     const region = territorios.find(item => item[0] === path.dataset.community)[1];
@@ -156,17 +148,22 @@ function actualizar() {
     button.setAttribute("aria-label", `${ano}: ${disponibles ? contar(disponibles) : "pendiente de documentar"}`);
   });
 
-  titulo.textContent = sinElegir ? "Elige una comunidad o un año." : `${ambito} · ${anoSeleccionado || "todos los años"}`;
+  // Con una comunidad y un año, la tarjeta ya lo dice todo: no se repite encima.
+  titulo.textContent = sinElegir ? "Elige una comunidad o un año" : territorio && anoSeleccionado ? `${ambito} ${anoSeleccionado}` : territorio ? ambito : `${anoSeleccionado}`;
+  titulo.classList.toggle("only-readers", Boolean(territorio && anoSeleccionado && encontrados.length));
   documentos.replaceChildren();
-  if (sinElegir) {
-    descripcion.textContent = `Hay ${contar(encontrados.length)} en el archivo. Aquí aparecerán los que elijas.`;
-    return;
-  }
+  bajar.hidden = true;
   if (!encontrados.length) {
-    descripcion.textContent = "Pendiente de documentar. Todavía no hemos incorporado fuentes para este año; esto no indica si hubo convocatoria.";
+    const otrosAnos = [...new Set(buscar(codigo).map(item => item.ano))].sort((a, b) => b - a);
+    descripcion.textContent = `Todavía no lo tenemos.${codigo && otrosAnos.length ? ` Sí hay de: ${otrosAnos.join(", ")}.` : ""}`;
+    descripcion.hidden = false;
     return;
   }
-  descripcion.textContent = `${encontrados.length} ${encontrados.length === 1 ? "documento registrado" : "documentos registrados"}. Consulta la fuente y el contexto de cada prueba.`;
+  descripcion.textContent = sinElegir ? `Hay ${contar(encontrados.length)} en el archivo.` : contar(encontrados.length);
+  descripcion.hidden = Boolean(territorio && anoSeleccionado);
+  bajar.hidden = sinElegir;
+  bajar.textContent = `Ver ${contar(encontrados.length)} ↓`;
+  if (sinElegir) return;
   if (territorio && !anoSeleccionado) {
     for (const ano of [...new Set(encontrados.map(item => item.ano))].sort((a, b) => b - a)) {
       const propios = encontrados.filter(item => item.ano === ano);
