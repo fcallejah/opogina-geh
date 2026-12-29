@@ -1012,7 +1012,7 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1ApeLsp0Lk93yUf75G41ossK07vworVI1/view",
     pdf: "examenes/2016-andalucia-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · Rafael Montes (copia en Internet Archive)", url: "http://web.archive.org/web/20161020132544/http://www.rafaelmontes.net:80/public/uploads/wysiwyg/files/Examenes%20de%20oposiciones/Examen%20oposiciones%20geograf%C3%ADa%20e%20historia%20Andaluc%C3%ADa%202016.pdf" },
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2351" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
@@ -1093,7 +1093,7 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1CCoutZ2Xi2e_ca9znO719YNZonLX7qak/view",
     pdf: "examenes/2015-extremadura-tema-y-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/" },
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2915" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
