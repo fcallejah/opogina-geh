@@ -292,10 +292,10 @@ function mostrar() {
 }
 
 function mostrarPractica(ficha) {
-  const volver = document.querySelector(".back-link");
+  const volver = crear("a", "back-link", "← Volver al simulacro y al banco");
   volver.href = "banco.html";
-  volver.textContent = "← Volver al simulacro y al banco";
   const titulo = document.querySelector("h1");
+  titulo.before(volver);
   titulo.className = "practice-title";
   titulo.textContent = ficha ? ficha.titulo : "Práctica no encontrada";
   document.title = `${titulo.textContent}${ficha ? ` · ${ficha.lugar} ${ficha.examen.ano}` : ""} · OPÓgina GEH`;
