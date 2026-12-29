@@ -18,12 +18,12 @@
   <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css?v=070edefb">
-  <link rel="stylesheet" href="almacen.css?v=7507851f">
+  <link rel="stylesheet" href="almacen.css?v=0dd22fac">
   <script src="apariencia.js?v=6c74e139"></script>
   <script src="data/territorios.js?v=b165f691" defer></script>
   <script src="data/examenes.js?v=c6a96035" defer></script>
   <script src="examen-enlaces.js?v=c31c7f85" defer></script>
-  <script src="almacen.js?v=e9dc9281" defer></script>
+  <script src="almacen.js?v=8d48291f" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -52,10 +52,6 @@
             <select id="territory"><option value="">Todas</option></select>
           </div>
           <div id="map" class="map" aria-label="Mapa de comunidades autónomas" aria-busy="true"><p>Cargando mapa…</p></div>
-          <div class="city-buttons" role="group" aria-label="Ciudades autónomas">
-            <button type="button" data-city="ES-CE" aria-pressed="false">Ceuta</button>
-            <button type="button" data-city="ES-ML" aria-pressed="false">Melilla</button>
-          </div>
           <p class="map-legend"><span aria-hidden="true"></span> Con documentos<b id="map-year"></b> <em class="map-others" hidden><span class="legend-others" aria-hidden="true"></span> Solo de otros años</em></p>
           <a class="jump" id="jump" href="#selection" hidden></a>
         </div>
@@ -72,7 +68,6 @@
         <p class="guide-more" id="practice-link"><a href="practicas-por-comunidad.html">Cómo pregunta cada comunidad →</a></p>
         <div id="documents"></div>
       </section>
-      <p class="map-credit">Mapa: <a href="https://www.amcharts.com/svg-maps/spain/">amCharts</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Adaptado para elegir comunidad; Canarias va en un recuadro desplazado.</p>
       <aside class="contribute">
         <div><h2>¿Tienes algún examen?</h2><p>Un enlace de Drive, el territorio, el año y cualquier dato sobre su procedencia nos ayudan a localizar y comprobar el documento.</p></div>
       </aside>

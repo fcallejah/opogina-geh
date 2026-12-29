@@ -15,26 +15,22 @@
 .map-card, .years-card { box-sizing: border-box; min-width: 0; background: var(--surface); border: 1px solid var(--line); padding: 24px; }
 .map { min-height: 250px; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
 /* Reservar el espacio del viewBox de cargarMapa() antes de que llegue el SVG. */
-.map[aria-busy="true"] { aspect-ratio: 620 / 580; }
-.map[aria-busy="true"], .map svg { width: 100%; max-height: 420px; }
-.map rect { stroke: var(--map-empty); }
-.map text { fill: var(--muted); }
+.map[aria-busy="true"] { aspect-ratio: 620 / 601; }
+.map[aria-busy="true"], .map svg { width: 100%; max-height: 480px; }
+.map rect { fill: transparent; stroke: var(--edge); cursor: pointer; }
+.map rect:hover { stroke: var(--ink); }
+.map rect.is-selected { stroke: var(--map-selected); stroke-width: 3; }
+.map text { fill: var(--muted); font-weight: 700; pointer-events: none; }
 .map path[data-community] { fill: var(--map-empty); stroke: var(--surface); stroke-width: 1.5; cursor: pointer; transition: fill .15s; }
 .map path[data-community].has-others { fill: var(--map-others); }
 .map path[data-community].has-records { fill: var(--map-recorded); }
 .map path[data-community]:hover, .map path[data-community]:focus-visible { fill: #9db8a2; outline: none; stroke: var(--ink); stroke-width: 3; }
 .map path[data-community][aria-pressed="true"] { fill: var(--map-selected); }
-.city-buttons { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.city-buttons span { margin-right: 4px; color: var(--muted); font-size: 11px; font-weight: 700; }
-.city-buttons button { padding: 8px 14px; border: 1px solid var(--edge); background: var(--surface); color: var(--green); font-size: 12px; font-weight: 700; cursor: pointer; }
-.city-buttons button[aria-pressed="true"] { border-color: var(--green); background: var(--green); color: var(--on-green); }
-.city-buttons button.has-records:not([aria-pressed="true"]) { border-color: #708e78; background: var(--recorded); }
 .map-legend { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 .map-legend b { font-weight: inherit; }
 .map-legend em { font-style: normal; }
 .map-legend span { display: inline-block; width: 11px; height: 11px; margin-right: 5px; background: var(--map-recorded); vertical-align: -1px; }
 .map-legend .legend-others { margin-left: 14px; background: var(--map-others); }
-.map-credit { margin: 16px 0 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
 .finder .fine { margin: 6px 0 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .year-legend { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 .year-legend span + span { margin-left: 14px; }
@@ -70,7 +66,8 @@
   .jump:not([hidden]) { display: block; margin-top: 14px; padding: 12px; background: var(--green); color: var(--on-green); font-size: 14px; font-weight: 700; text-align: center; text-decoration: none; }
   .finder { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .map-card, .years-card, .selection-panel { padding: 18px; }
-  .map[aria-busy="true"], .map svg { max-height: 330px; }
+  .map[aria-busy="true"], .map svg { max-height: 350px; }
+  .map text { font-size: 20px; }
   .contribute { display: block; padding: 25px; }
 }
 .stored-document :is(.pdf-link, .drive-link) { box-sizing: border-box; margin: 0; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px; border: 1px solid var(--green); color: var(--green); text-decoration: none; }

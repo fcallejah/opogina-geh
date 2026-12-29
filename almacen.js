@@ -133,12 +133,9 @@ function actualizar() {
     path.classList.toggle("has-records", disponibles > 0);
     path.classList.toggle("has-others", deOtros > 0);
     path.setAttribute("aria-pressed", String(path.dataset.community === codigo));
+    mapa.querySelector(`[data-box="${path.dataset.community}"]`)?.classList.toggle("is-selected", path.dataset.community === codigo);
     path.setAttribute("aria-label", etiqueta);
     path.querySelector("title").textContent = etiqueta;
-  });
-  document.querySelectorAll("[data-city]").forEach(button => {
-    button.classList.toggle("has-records", buscar(button.dataset.city).length > 0);
-    button.setAttribute("aria-pressed", String(button.dataset.city === codigo));
   });
   anos.querySelectorAll("button").forEach(button => {
     const ano = Number(button.dataset.year);
@@ -190,15 +187,10 @@ function elegirTerritorio(codigo) {
   actualizar();
 }
 selector.addEventListener("change", () => elegirTerritorio(selector.value));
-document.querySelectorAll("[data-city]").forEach(button => {
-  button.addEventListener("click", () => {
-    elegirTerritorio(button.dataset.city);
-  });
-});
 
 async function cargarMapa() {
   try {
-    const response = await fetch("assets/spainLow.svg");
+    const response = await fetch("assets/mapa-espana.svg");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const text = await response.text();
     const parsed = new DOMParser().parseFromString(text, "image/svg+xml");
@@ -207,21 +199,6 @@ async function cargarMapa() {
     }
     const svg = document.importNode(parsed.documentElement, true);
     svg.setAttribute("aria-label", "Selecciona una comunidad autónoma");
-    svg.setAttribute("viewBox", "350 40 620 580");
-    const canarias = svg.querySelector("#ES-CN");
-    canarias.setAttribute("transform", "translate(390 -310)");
-    const recuadro = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-    recuadro.setAttribute("x", "380");
-    recuadro.setAttribute("y", "500");
-    recuadro.setAttribute("width", "220");
-    recuadro.setAttribute("height", "110");
-    recuadro.setAttribute("fill", "none");
-    recuadro.setAttribute("stroke", "#cddbd0");
-    recuadro.setAttribute("stroke-width", "2");
-    recuadro.setAttribute("aria-hidden", "true");
-    svg.insertBefore(recuadro, canarias);
-    const credit = svg.querySelector("#amcharts-credit");
-    if (credit) credit.setAttribute("transform", "translate(0 -320)");
     svg.querySelectorAll("path[id]").forEach(path => {
       const region = territorios.find(item => item[0] === path.id);
       if (!region) return;
@@ -239,6 +216,8 @@ async function cargarMapa() {
           elegir();
         }
       });
+      // Los recuadros de Canarias, Ceuta y Melilla se pueden pulsar enteros.
+      svg.querySelector(`[data-box="${region[0]}"]`)?.addEventListener("click", elegir);
     });
     mapa.replaceChildren(svg);
     actualizar();

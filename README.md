@@ -47,7 +47,7 @@ Cada práctica tiene su propio enlace: `banco.html?practica=` seguido de su `id`
 
 Solo se alojan imágenes de dominio público o con una licencia que lo permita, con su crédito. Las demás se describen con `texto` y se consultan en el examen o en la fuente enlazada.
 
-El mapa es una adaptación interactiva de [Spain SVG Map](https://www.amcharts.com/svg-maps/spain/) de amCharts, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se ha desplazado Canarias a un recuadro para mejorar la visualización. El archivo original y su crédito se conservan en `assets/spainLow.svg`.
+El mapa del almacén (`assets/mapa-espana.svg`) es propio. Los contornos salen de [Natural Earth](https://www.naturalearthdata.com/), de dominio público; Canarias, Ceuta y Melilla van en recuadros. Los perfiles de Ceuta y Melilla están simplificados a mano.
 
 La sección de temario destaca la orden de 1993 y conserva las referencias de 1974 y 2011–2012 en un apartado histórico desplegable. El alcance del proyecto se limita a Geografía e Historia; la relación entre temarios y el uso efectivo del temario de 2011 en alguna prueba están pendientes de comprobación.
 
