@@ -408,7 +408,7 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1vDrV0fz51xZInz6x4Nj6JkkwEUapTXOy/view",
     pdf: "examenes/2025-castilla-la-mancha-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/pdf/examen-oposiciones-geografia-e-historia-castilla-la-mancha-2025-2/" },
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=14021" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la copia de un preparador, con comentarios para la solución."
   },
   {
