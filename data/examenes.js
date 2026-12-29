@@ -302,7 +302,7 @@ const examenes = [
     pdf: "examenes/2018-andalucia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2353" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cl-2018",
@@ -575,7 +575,8 @@ const examenes = [
     convocatoria: "Orden de 06/03/2023", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1q1xawZHmeWZw8EN6f4ip85Sf1VywtUVi/view",
     pdf: "examenes/2023-andalucia-primera-prueba-parte-a-practico-opciones-a-y-b.pdf",
-    fuente: { tipo: "Enunciado oficial · Junta de Andalucía", url: "https://www.juntadeandalucia.es/educacion/portales/documents/20123/922823/590005%20GEOGRAFI%C2%BFA%20E%20HISTORIA%20P.E.S..pdf/9a7afa96-55fc-19e6-c689-de2c173a2d52" }
+    fuente: { tipo: "Enunciado oficial · Junta de Andalucía", url: "https://www.juntadeandalucia.es/educacion/portales/documents/20123/922823/590005%20GEOGRAFI%C2%BFA%20E%20HISTORIA%20P.E.S..pdf/9a7afa96-55fc-19e6-c689-de2c173a2d52" },
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos."
   },
   {
     ccaa: "ES-CM", ano: 2023, titulo: "Tema (estabilización)",
@@ -773,7 +774,7 @@ const examenes = [
     pdf: "examenes/2021-andalucia-practico-opciones-a-y-b.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/historia-andalucia/" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
   },
   {
     id: "cm-2021",
@@ -1013,7 +1014,7 @@ const examenes = [
     pdf: "examenes/2016-andalucia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2351" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-CN", ano: 2016, titulo: "Práctico",
@@ -1130,7 +1131,7 @@ const examenes = [
     pdf: "examenes/2014-andalucia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2361" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-MD", ano: 2014, titulo: "Práctico",
