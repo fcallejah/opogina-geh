@@ -1412,11 +1412,11 @@ const practicas = [
         nombre: "Arte B",
         tipo: "Arquitectura",
         imagen: "assets/practicas/cl-2018-arte-2.jpg",
-        ancho: 829,
-        alto: 592,
+        ancho: 1440,
+        alto: 1028,
         alt: "Maqueta de un edificio racionalista con una escalera exterior",
-        solucion: "Josep Lluís Sert y Luis Lacasa, Pabellón de la República Española en la Exposición Internacional de París, 1937.",
-        credito: "Imagen tomada del examen."
+        solucion: "Josep Lluís Sert y Luis Lacasa, Pabellón de la República Española en la Exposición Internacional de París, 1937. Maqueta de Jorge Brunet, 1978. Museo Reina Sofía.",
+        credito: "Maqueta del examen, en una fotografía mayor. © Museo Nacional Centro de Arte Reina Sofía, AS06432. Se incluye como cita, para su comentario."
       },
       {
         tipo: "Miniatura",

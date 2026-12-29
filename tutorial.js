@@ -10,9 +10,9 @@ window.abrirTutorial = (() => {
 
   const portada = numero => `<img src="${ruta(`assets/portadas/tema-${numero}.webp`)}" alt="">`;
   const visto = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="m5 12.5 4.6 4.6L19.5 7"/></svg>';
-  const flecha = '<svg class="tuto-hand" viewBox="0 0 24 24"><path d="M5 2.5 19.5 14l-6.6.9 3.8 6.3-2.9 1.7-3.7-6.4L5 21Z" fill="#fff" stroke="#13201c" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+  // La punta de la flecha queda fija al pulsar; el aro marca el clic.
+  const mano = '<svg class="tuto-mano" viewBox="0 0 24 24"><circle cx="5" cy="2.5" r="10"/><path d="M5 2.5 19.5 14l-6.6.9 3.8 6.3-2.9 1.7-3.7-6.4L5 21Z" fill="#fff" stroke="#13201c" stroke-width="1.5" stroke-linejoin="round"/></svg>';
 
-  const mano = flecha.replace('class="tuto-hand"', 'class="tuto-hand tuto-mano"');
 
   // Portadas, obras y ejemplos salen al azar cada vez que se dibuja una ventana.
   const uno = lista => lista[Math.floor(Math.random() * lista.length)];
@@ -50,13 +50,13 @@ window.abrirTutorial = (() => {
     let paso = 0;
     const espera = (tiempo, hacer) => relojes.push(setTimeout(hacer, tiempo));
     const seguir = () => {
-      const [selector, hacer] = pasos[paso++ % pasos.length];
+      const [selector, hacer, descanso = pausa] = pasos[paso++ % pasos.length];
       const caja = escena.getBoundingClientRect(), destino = escena.querySelector(selector).getBoundingClientRect();
       const zoom = caja.width / escena.offsetWidth || 1;
-      cursor.style.transform = `translate(${(destino.left - caja.left + destino.width * .62) / zoom}px, ${(destino.top - caja.top + destino.height * .55) / zoom}px)`;
+      cursor.style.transform = `translate(${(destino.left - caja.left + destino.width * .62) / zoom - 7}px, ${(destino.top - caja.top + destino.height * .6) / zoom - 3}px)`;
       espera(1700, () => cursor.classList.add("is-down"));
       espera(1950, () => { cursor.classList.remove("is-down"); hacer(escena); });
-      espera(1950 + pausa, seguir);
+      espera(1950 + descanso, seguir);
     };
     espera(700, seguir);
     return () => relojes.forEach(clearTimeout);
@@ -77,8 +77,8 @@ window.abrirTutorial = (() => {
     ["Primera prueba", "Escribes un tema y resuelves varias prácticas, casi siempre tres.",
       () => `<div class="tuto-pair tuto-first"><div>${portada(temas(1)[0])}<b>Tema</b></div><em>+</em><div>${practicas()}<b>Prácticas</b></div></div>`],
     ["Segunda prueba", "Defiendes tu programación y expones una unidad didáctica o situación de aprendizaje.",
-      () => `<div class="tuto-pair"><div><div class="tuto-sheet tuto-calendar">${"<i></i>".repeat(12)}</div><b>Programación</b></div>
-        <em>+</em><div class="tuto-wide"><div class="tuto-board"><i></i><i></i><i></i></div><b>Unidad didáctica</b></div></div>`],
+      () => `<div class="tuto-pair"><div><ol class="tuto-sheet tuto-index"><b>Índice</b>${["Contexto", "Competencias", "Saberes", "Evaluación", "Unidades"].map(x => `<li>${x}</li>`).join("")}</ol><b>Programación</b></div>
+        <em>+</em><div class="tuto-wide"><div class="tuto-board"><small>Unidad ${uno([3, 5, 7, 9])}</small><strong>${uno(["Carteles revolucionarios", "Cartas de guerra", "Liberales contra absolutistas", "Una ciudad en el plano", "Vivir en una dehesa", "Un museo en el aula", "Voces del exilio"])}</strong></div><b>Unidad didáctica</b></div></div>`],
     ["Al final, se suma todo", "Las pruebas pesan dos tercios, y los méritos, un tercio. Confírmalo en tu convocatoria.",
       () => `<div class="tuto-sum"><p><span>Pruebas<b>67&nbsp;%</b></span><span>Méritos<b>33&nbsp;%</b></span></p><p><em>=</em><span>Nota final</span></p></div>`]
   ];
@@ -115,14 +115,27 @@ window.abrirTutorial = (() => {
         ]);
       }],
     ["Haz un simulacro", "El azar te da temas y tres prácticas, con pistas para resolverlas.",
-      () => `<div class="tuto-card tuto-practice"><div class="tuto-draw">${temas(4).map(portada).join("")}</div>${dado()}
+      () => `<div class="tuto-card tuto-practice"><div class="tuto-draw"><div>${temas(9).map(portada).join("")}</div></div>${dado()}
         <div><span class="hint">Pista</span><i></i><span class="script">Guion</span><ol><li></li><li></li><li></li></ol></div>
       </div>`],
     ["Prepara la programación", "Elige tu comunidad y verás sus normas.",
-      () => `<div class="tuto-card tuto-plan"><span class="select"><b>Castilla-La Mancha</b><b>Tu comunidad</b> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg></span>
-        <ul><li>Canarias</li><li>Cantabria</li><li>Castilla-La Mancha</li></ul>
-        <div><span>N.º de páginas</span><span>N.º de unidades</span><span>Criterios de evaluación</span><span>Saberes básicos</span></div>${flecha}
-      </div>`],
+      () => `<div class="tuto-card tuto-plan"><span class="select"><b>Tu comunidad</b> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg></span>
+        <ul></ul><div><span>N.º de páginas</span><span>N.º de unidades</span><span>Criterios de evaluación</span><span>Saberes básicos</span></div>
+      </div>${mano}`,
+      escena => {
+        const ficha = escena.querySelector(".tuto-plan"), nombre = ficha.querySelector(".select b"), lista = ficha.querySelector("ul");
+        const comunidades = ["Andalucía", "Aragón", "Asturias", "Canarias", "Cantabria", "Castilla y León", "Castilla-La Mancha", "Cataluña", "Extremadura", "Galicia", "Madrid", "Murcia", "Navarra", "País Vasco"];
+        let elegida = "Castilla-La Mancha";
+        const llenar = () => {
+          const i = comunidades.indexOf(elegida), desde = Math.min(Math.max(0, i - uno([0, 1, 2])), comunidades.length - 3);
+          lista.innerHTML = comunidades.slice(desde, desde + 3).map(x => `<li${x === elegida ? ' class="es"' : ""}>${x}</li>`).join("");
+        };
+        llenar();
+        return pulsar(escena, [
+          [".select", () => { llenar(); ficha.classList.remove("is-done"); ficha.classList.add("is-open"); }, 500],
+          [".es", () => { nombre.textContent = elegida; ficha.classList.remove("is-open"); ficha.classList.add("is-done"); elegida = otro(comunidades, elegida); }, 3000]
+        ]);
+      }],
     ["Ponlo a tu gusto", "Cambia los colores o el modo oscuro. Con «?» vuelves a ver esta guía.",
       () => `<div class="tuto-tools"><div class="tuto-web" data-paleta="petroleo"><header><b></b><i></i><i></i></header><h4>Tema ${uno([5, 23, 44, 60])}</h4><p></p><p></p><p></p><span>Estudiar</span></div>
         <div class="tuto-side"><div class="tuto-colors"><span data-paleta="petroleo"></span><span data-paleta="azul"></span><span data-paleta="morado"></span><span data-paleta="tierra"></span></div>

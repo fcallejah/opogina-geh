@@ -70,6 +70,9 @@
 .topic-content li { margin-bottom: 10px; }
 .topic-content a { color: var(--green); overflow-wrap: anywhere; text-underline-offset: 3px; }
 .topic-notice { padding: 16px 20px; border-left: 3px solid #bd985d; background: var(--notice-bg); color: var(--notice-ink); font-size: 13px; line-height: 1.7; }
+.topic-tip { margin: 0 0 18px; border-left: 5px solid #e07b1f; background: #fff1e2; color: #6b3a0c; font-size: 15px; }
+.topic-tip a { color: inherit; font-weight: 700; }
+:root[data-theme="dark"] .topic-tip { background: #3a2817; color: #ffd9b0; }
 .topic-sources { padding-left: 22px; font-size: 14px; }
 .topic-back { display: inline-block; margin-top: 24px; font-size: 13px; font-weight: 700; }
 .topic-table { width: 100%; margin: 22px 0; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
