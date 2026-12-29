@@ -1217,7 +1217,7 @@ const examenes = [
   {
     ccaa: "ES-GA", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1vLcS9rLTnsRwWORZq_xLdzOeFJVR6yzA/view",
+    drive: "https://drive.google.com/file/d/1tijjmDpor8XhEC3iFupP9fitoKF6OxWN/view",
     pdf: "examenes/2006-galicia-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1818056.htm" },
