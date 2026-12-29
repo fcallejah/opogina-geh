@@ -405,7 +405,7 @@ const examenes = [
     id: "cm-2025",
     ccaa: "ES-CM", ano: 2025, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/13YWTVbo8qwyFj_WLCJ5mqP71crgI-FmT/view",
+    drive: "https://drive.google.com/file/d/1vDrV0fz51xZInz6x4Nj6JkkwEUapTXOy/view",
     pdf: "examenes/2025-castilla-la-mancha-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/castilla-la-mancha/" },

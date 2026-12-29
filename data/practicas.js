@@ -2587,11 +2587,11 @@ const practicas = [
       {
         tipo: "Pintura",
         imagen: "assets/practicas/ex-2021-c-arte-1.jpg",
-        ancho: 1081,
-        alto: 840,
+        ancho: 800,
+        alto: 623,
         alt: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida",
         solucion: "Pablo Picasso, _Ciencia y caridad_, 1897. Museu Picasso, Barcelona.",
-        credito: "© Sucesión Pablo Picasso. Imagen tomada del examen."
+        credito: "© Sucesión Pablo Picasso. La misma obra del examen, en una imagen más nítida."
       }
     ]
   },
@@ -4865,8 +4865,8 @@ const practicas = [
       {
         tipo: "Pintura",
         imagen: "assets/practicas/cm-2025-arte-1.jpg",
-        ancho: 1081,
-        alto: 840,
+        ancho: 800,
+        alto: 623,
         alt: "Un médico toma el pulso a una enferma mientras una monja con un niño le ofrece una bebida",
         solucion: "Pablo Picasso, _Ciencia y caridad_, 1897. Museu Picasso, Barcelona.",
         credito: "© Sucesión Pablo Picasso."
