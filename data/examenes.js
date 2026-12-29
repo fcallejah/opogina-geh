@@ -170,6 +170,15 @@ const examenes = [
     nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
   },
   {
+    ccaa: "ES-MC", ano: 2023, titulo: "Tema (estabilización)",
+    convocatoria: "Proceso de estabilización 2023", tipo: "Tema",
+    drive: "https://drive.google.com/file/d/1ed9uJ-_iPXFZiGHxpdIce6NvU80IT3Ar/view",
+    pdf: "examenes/2023-murcia-tema-estabilizacion.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2393" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+  },
+  {
     ccaa: "ES-RI", ano: 2023, titulo: "Pruebas del proceso selectivo",
     convocatoria: "Proceso selectivo 2023", tipo: "Práctico",
     fuente: { tipo: "Página oficial · Gobierno de La Rioja", url: "https://www.larioja.org/edu-recursos-humanos/es/convocatorias-oposiciones/historico-convocatorias" },
@@ -276,6 +285,24 @@ const examenes = [
     pdf: "examenes/2021-asturias-supuesto-practico-prueba-a.pdf",
     fuente: { tipo: "Enunciado oficial · Principado de Asturias", url: "https://www.educastur.es/documents/34868/430284/2020+0590005+GEOGRAF%C3%8DA+E+HISTORIA.zip/93626142-ed29-5ae6-a033-10ded38026b2" },
     nota: "Desde la página 4, el PDF incluye las orientaciones oficiales para resolverlo. Según Rafael Montes, salieron los temas 19, 22, 31, 35 y 48."
+  },
+  {
+    ccaa: "ES-MC", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/15OEV0gbxuguK_r1Bdlh4ljHB8haymauj/view",
+    pdf: "examenes/2018-murcia-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2391" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-AN", ano: 2018, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1wk5Kn9P6UQfBAxE2xIEtBFVX9vgQO8E9/view",
+    pdf: "examenes/2018-andalucia-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2353" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cl-2018",
@@ -784,6 +811,15 @@ const examenes = [
     nota: "Página de un preparador; incluye referencias o comentarios para la solución. Según Rafael Montes, salieron los temas 3, 16, 34, 52 y 64."
   },
   {
+    ccaa: "ES-VC", ano: 2019, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2019", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1Rar0R0hjFlxMFLVGok5JNGP6tm9FKPmJ/view",
+    pdf: "examenes/2019-comunitat-valenciana-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2406" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
     ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
     convocatoria: "Convocatoria 2019 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/18JtNHBq3zGCA_vSkdMmVBueW8Il1Dj6E/view",
@@ -935,6 +971,15 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    ccaa: "ES-VC", ano: 2016, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2016", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1RUqgPsZvXhG6qQDEGlO5jPF-ipz5QA4H/view",
+    pdf: "examenes/2016-comunitat-valenciana-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2404" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
     ccaa: "ES-MD", ano: 2016, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1RR15RwWPv4exN6ci9a_JgHIpi4g_1jAL/view",
@@ -1016,6 +1061,24 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    ccaa: "ES-VC", ano: 2015, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1r9y4pSeoVTWh7sWXiKQ78poaYjp3WCOI/view",
+    pdf: "examenes/2015-comunitat-valenciana-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2402" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-MC", ano: 2015, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1NE5Tplv_3Ikgzv-dhxYZ3yng9gpmAxuc/view",
+    pdf: "examenes/2015-murcia-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2389" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
     ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1LYieDz4qra9w4ZWsQ0Fe0K8hVX9I6US8/view",
@@ -1023,12 +1086,6 @@ const examenes = [
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
-  },
-  {
-    ccaa: "ES-VC", ano: 2015, titulo: "Práctico (comentario)",
-    convocatoria: "Proceso selectivo 2015", tipo: "Práctico",
-    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/blog/comentario-examen-valencia-2015/" },
-    nota: "La página describe y comenta los ejercicios, con pistas de solución; no reproduce el enunciado."
   },
   {
     ccaa: "ES-EX", ano: 2015, titulo: "Tema y práctico",
@@ -1064,6 +1121,15 @@ const examenes = [
     pdf: "examenes/2015-la-rioja-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3023" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    ccaa: "ES-AN", ano: 2014, titulo: "Práctico",
+    convocatoria: "Proceso selectivo 2014", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1Bvf4b-AmNGwGrp31u31rUsJespWY4dya/view",
+    pdf: "examenes/2014-andalucia-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2361" },
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
