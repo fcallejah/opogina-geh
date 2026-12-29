@@ -4880,7 +4880,7 @@ const practicas = [
     disciplina: "Historia",
     titulo: "Un muñeco con corona",
     apartados: [
-      "La fuente no recoge el enunciado de este ejercicio."
+      "Análisis y comentario de un documento histórico (texto, mapa, imagen, gráfico, estadística, etc.)."
     ],
     documentos: [
       {
@@ -4903,7 +4903,7 @@ const practicas = [
     disciplina: "Geografía",
     titulo: "Llueve cuando es junio",
     apartados: [
-      "Analice y comente el siguiente documento."
+      "Análisis y comentario de un documento geográfico (texto, representación cartográfica, mapa, plano, imagen, gráfico, estadístico, etc.). Sin calculadora."
     ],
     documentos: [
       {
@@ -4913,7 +4913,7 @@ const practicas = [
         alto: 436,
         alt: "Climograma con lluvias máximas de mayo a agosto y temperaturas mínimas en julio",
         solucion: "Climograma de Ciudad del Cabo (Sudáfrica).",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -4924,7 +4924,7 @@ const practicas = [
     disciplina: "Historia del Arte",
     titulo: "Un rey con una caña",
     apartados: [
-      "Analice y comente la siguiente obra de arte."
+      "Análisis y comentario de una representación artística."
     ],
     documentos: [
       {
@@ -4934,7 +4934,7 @@ const practicas = [
         alto: 926,
         alt: "Escultura de un hombre con corona de espinas, manto rojo y una caña en la mano",
         solucion: "Luisa Roldán, la Roldana, _Ecce Homo_, 1684. Catedral de Cádiz.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -5008,13 +5008,13 @@ const practicas = [
     disciplina: "Historia",
     titulo: "Católicos que querían reformar la Iglesia",
     apartados: [
-      "Analice y comente el siguiente documento."
+      "Haga una interpretación y comentario de texto histórico. Interesa su situación en el entorno de una época y una sociedad determinadas."
     ],
     documentos: [
       {
         tipo: "Texto",
         texto: "Fragmento de un estudio del siglo XX sobre un grupo de eclesiásticos e intelectuales españoles del siglo XVIII: su regalismo, su crítica histórica, su rigor moral, su oposición a los jesuitas y su defensa de los obispos. No se copia por derechos de autor; puedes leerlo en «Ver fuente original».",
-        solucion: "Antonio Mestre, sobre el jansenismo español en el siglo XVIII (1975), según la web de origen."
+        solucion: "Antonio Mestre, «El jansenismo español en el siglo XVIII. Estado actual de investigación», 1975."
       }
     ]
   },
@@ -5025,7 +5025,7 @@ const practicas = [
     disciplina: "Geografía",
     titulo: "Ocho mil municipios en ocho filas",
     apartados: [
-      "Analice y comente el siguiente documento."
+      "Interprete y haga un comentario del siguiente documento de carácter geográfico que contiene datos relativos a España en el año 2016."
     ],
     documentos: [
       {
@@ -5035,7 +5035,7 @@ const practicas = [
         alto: 579,
         alt: "Tabla con número de municipios y población por tamaño del municipio",
         solucion: "Distribución de la población española según el tamaño de los municipios.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -5056,7 +5056,7 @@ const practicas = [
         alto: 576,
         alt: "Mosaico romano con medallones figurados y cenefas geométricas",
         solucion: "Mosaico de las Estaciones y los Meses, Hellín (Albacete), siglo III. Museo Arqueológico Nacional, Madrid.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -5067,7 +5067,7 @@ const practicas = [
     disciplina: "Historia",
     titulo: "Escuelas en cada rincón",
     apartados: [
-      "Analice y comente el siguiente documento (elegir solo 1A o 1B). La opción 1B no se ha encontrado."
+      "Analice y comente el siguiente documento histórico (elegir solo 1A o 1B). Calificación: 4 puntos."
     ],
     documentos: [
       {
@@ -5083,13 +5083,34 @@ const practicas = [
     ]
   },
   {
+    id: "an-2021-1b",
+    examen: "an-2021",
+    parte: "Historia · Opción 1B",
+    disciplina: "Historia",
+    titulo: "Un círculo rosa entre dos mares",
+    apartados: [
+      "Analice y comente el siguiente documento histórico (elegir solo 1A o 1B). Calificación: 4 puntos."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2021-1b-1.jpg",
+        ancho: 1200,
+        alto: 960,
+        alt: "Mapa de Europa con ciudades, ferias y rutas marítimas y terrestres",
+        solucion: "El comercio europeo en la Baja Edad Media: ferias de Champaña, ciudades de la Hansa y grandes rutas por mar y por tierra.",
+        credito: "Mapa de OPÓgina, con las mismas ciudades, rutas y leyenda que el del examen."
+      }
+    ]
+  },
+  {
     id: "an-2021-2a",
     examen: "an-2021",
     parte: "Geografía · Opción 2A",
     disciplina: "Geografía",
     titulo: "Un mar de plástico junto al mar",
     apartados: [
-      "Analice y comente el siguiente documento (elegir solo 2A o 2B)."
+      "Analice y comente el siguiente documento geográfico (elegir solo 2A o 2B). Calificación: 3 puntos."
     ],
     documentos: [
       {
@@ -5099,7 +5120,7 @@ const practicas = [
         alto: 686,
         alt: "Mapa por municipios de la mitad sur de Huelva con manchas grises de cultivos",
         solucion: "Superficie cultivada bajo plástico por municipios en la provincia de Huelva, 2019. Junta de Andalucía.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -5110,7 +5131,7 @@ const practicas = [
     disciplina: "Geografía",
     titulo: "Ladrillo abajo, torres arriba",
     apartados: [
-      "Analice y comente el siguiente documento (elegir solo 2A o 2B)."
+      "Analice y comente el siguiente documento geográfico (elegir solo 2A o 2B). Calificación: 3 puntos."
     ],
     documentos: [
       {
@@ -5120,7 +5141,7 @@ const practicas = [
         alto: 455,
         alt: "Casas de ladrillo apretadas y, detrás, una línea de rascacielos",
         solucion: "Contraste urbano en una ciudad de América Latina, según la fuente. Parece Paraisópolis, São Paulo (Brasil); identificación de OPÓgina.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -5141,7 +5162,7 @@ const practicas = [
         alto: 788,
         alt: "Estatua de bronce de un joven desnudo con los brazos extendidos",
         solucion: "Efebo de Antequera, siglo I. Museo de la Ciudad de Antequera.",
-        credito: "Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   },
@@ -5162,7 +5183,7 @@ const practicas = [
         alto: 345,
         alt: "Mujer tumbada con una túnica corta de color rojizo",
         solucion: "Tamara de Lempicka, _La túnica rosa_, 1927.",
-        credito: "© Tamara de Lempicka Estate. Imagen de la transcripción de un preparador; puede no ser la misma del examen."
+        credito: "© Tamara de Lempicka Estate. Imagen de la copia de un preparador; coincide con la de otra copia."
       }
     ]
   }

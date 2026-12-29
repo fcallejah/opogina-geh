@@ -2032,6 +2032,18 @@ const pautas = {
     terminos: [["Primeras letras", "enseñanza básica de leer, escribir y contar."], ["Sociedades económicas", "grupos ilustrados que promovían mejoras útiles."], ["Ley Moyano", "ley de 1857 que organizó la enseñanza en España."]],
     error: "Presentarlo como defensor de la igualdad social. Pide escuela para todos, pero no el mismo destino para todos."
   },
+  "an-2021-1b": {
+    pista: "Sigue las líneas azules y las rojas. ¿Dónde se encuentran el norte y el sur?",
+    pasos: [
+      "Clasifica: mapa histórico temático de Europa y el Mediterráneo, siglos XIII a XV. Lee la leyenda: ferias, ciudades de la Hansa y rutas por mar y por tierra.",
+      "Describe dos grandes áreas. En el norte, la Hansa une Londres, Brujas, Lübeck y Nóvgorod: lana, paños, madera, cereal, pieles. En el sur, Venecia, Barcelona y otros puertos conectan con Alejandría, Acre y Constantinopla: especias y seda.",
+      "Explica el punto de unión: las ferias de Champaña, con su apogeo en el siglo XIII. Decaen después, cuando la ruta marítima por Gibraltar enlaza Italia con Brujas.",
+      "Relaciona con los reinos hispánicos: lana de Burgos y ferias de Medina del Campo, ya en el siglo XV; expansión de la Corona de Aragón.",
+      "Señala las consecuencias: letras de cambio, banca, crecimiento urbano y burguesía. Las mismas rutas extendieron la peste desde 1347."
+    ],
+    terminos: [["Hansa", "liga de ciudades mercantiles del mar del Norte y el Báltico."], ["Ferias de Champaña", "ciclo de grandes mercados que unía a mercaderes de Flandes e Italia."], ["Letra de cambio", "documento para pagar en otra ciudad y otra moneda sin llevar metal."]],
+    error: "Tratarlo como una foto fija. El mapa junta realidades de momentos distintos: Champaña brilla en el siglo XIII y Medina del Campo en el XV."
+  },
   "an-2021-2a": {
     pista: "Las manchas grises no están en toda la provincia. ¿Qué tienen en común esos lugares?",
     pasos: [

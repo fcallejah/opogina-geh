@@ -773,8 +773,8 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1E11rXvce1nCB0fdw2lWVJFJXeYFkgYm2/view",
     pdf: "examenes/2021-andalucia-practico-opciones-a-y-b.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/historia-andalucia/" },
-    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=2355" },
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
   },
   {
     id: "cm-2021",
@@ -783,8 +783,8 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1plZp66dNczHDwFWjxRBvSbhOiXkQb2lG/view",
     pdf: "examenes/2021-castilla-la-mancha-tema-y-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-de-geografia/" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=2931" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
   },
   {
     id: "vc-2021",
@@ -793,8 +793,8 @@ const examenes = [
     drive: "https://drive.google.com/file/d/1c4913KOZ8CKf4fkiLBBWHW9MjjEPI9eb/view",
     pdf: "examenes/2021-comunitat-valenciana-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones-gh/" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=2408" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
   },
   {
     id: "mc-2021",
