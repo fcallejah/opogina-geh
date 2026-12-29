@@ -1263,7 +1263,7 @@ const examenes = [
     id: "ar-2025",
     ccaa: "ES-AR", ano: 2025, titulo: "Primera prueba, parte A: práctica",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1GJRpADoQkXOHks08QIhTktp5e6ewokR6/view",
+    drive: "https://drive.google.com/file/d/11FrrkX-Croj8ELb03dYo-vNEgcaiLBja/view",
     pdf: "examenes/2025-aragon-primera-prueba-parte-a-practica.pdf",
     reconstruccion: true,
     fuente: { tipo: "Fotografías del examen · Manuel Vida, preparador", url: "https://oposicionesgeografiahistoria.es/examen-oposiciones-secundaria-geografia-e-historia-aragon-2025/" },
