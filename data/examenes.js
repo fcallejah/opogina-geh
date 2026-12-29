@@ -790,7 +790,7 @@ const examenes = [
     id: "vc-2021",
     ccaa: "ES-VC", ano: 2021, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1aZ3h_Rbmqf7E_LnflH35WChRJv7yy4o0/view",
+    drive: "https://drive.google.com/file/d/1c4913KOZ8CKf4fkiLBBWHW9MjjEPI9eb/view",
     pdf: "examenes/2021-comunitat-valenciana-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/examen-oposiciones-gh/" },
@@ -877,7 +877,7 @@ const examenes = [
   {
     ccaa: "ES-CM", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1YIb6rkcP6irg12Z1cEnZax318XJQT6kH/view",
+    drive: "https://drive.google.com/file/d/15hchfk4ZoH7SovWJEUvQVDTpUpgSNtVE/view",
     pdf: "examenes/2018-castilla-la-mancha-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2929" },
@@ -886,7 +886,7 @@ const examenes = [
   {
     ccaa: "ES-AR", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1g39Fn-hMt8bx650Qiigeh_dI-oDepTVP/view",
+    drive: "https://drive.google.com/file/d/1BwFWQe-UrKC1N3FM6FKDq0DRqAFV3RHD/view",
     pdf: "examenes/2018-aragon-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2963" },
@@ -992,7 +992,7 @@ const examenes = [
   {
     ccaa: "ES-CB", ano: 2016, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1j2hYNijTA6iwiu1nEG3S3kU4NVO0Oq5i/view",
+    drive: "https://drive.google.com/file/d/1zEo3IaBXH4ExIb05vPApm_MntA_wMmTH/view",
     pdf: "examenes/2016-cantabria-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, en El Faradio", url: "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf" },
@@ -1082,7 +1082,7 @@ const examenes = [
   {
     ccaa: "ES-MD", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1LYieDz4qra9w4ZWsQ0Fe0K8hVX9I6US8/view",
+    drive: "https://drive.google.com/file/d/193r1X34onNVUOAfSl0y-0xujLRWnQfpP/view",
     pdf: "examenes/2015-madrid-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf" },
@@ -1136,7 +1136,7 @@ const examenes = [
   {
     ccaa: "ES-MD", ano: 2014, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2014", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1tjVdROqJqSL8itY5Rvi1Rey17BwimFOY/view",
+    drive: "https://drive.google.com/file/d/1xGJbMI3digimebf-ocy3FdD9WD6XqGNj/view",
     pdf: "examenes/2014-madrid-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf" },
@@ -1154,7 +1154,7 @@ const examenes = [
   {
     ccaa: "ES-AR", ano: 2014, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2014", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1d-gGLgiQurfW8g_VolzjjOlZqyvRpnio/view",
+    drive: "https://drive.google.com/file/d/1lJuaZv0eY62LL9elVjPSkhIGTd1Vz04h/view",
     pdf: "examenes/2014-aragon-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2961" },
@@ -1163,7 +1163,7 @@ const examenes = [
   {
     ccaa: "ES-VC", ano: 2008, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2008", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1l8RtqdAKIuwvwGGmLP582oWlk3FCauhE/view",
+    drive: "https://drive.google.com/file/d/1rWXrWcPsNp4V0_vXN0uJzJeIwshkTt1B/view",
     pdf: "examenes/2008-comunitat-valenciana-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-3441369.htm" },
@@ -1172,7 +1172,7 @@ const examenes = [
   {
     ccaa: "ES-MD", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1_BipwcsGEotVN5o16uCkJR52MSwoFwqA/view",
+    drive: "https://drive.google.com/file/d/1XMW_bch41BpwL6cuIaWqSuurvE8Fve-V/view",
     pdf: "examenes/2006-madrid-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
@@ -1181,7 +1181,7 @@ const examenes = [
   {
     ccaa: "ES-AS", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1qLEofU3VopG-GXqFXTaQQRz38VPOY7zH/view",
+    drive: "https://drive.google.com/file/d/1w-GEuJ1B_beW89lD0gNKSSe-u69MM39j/view",
     pdf: "examenes/2006-asturias-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
@@ -1190,7 +1190,7 @@ const examenes = [
   {
     ccaa: "ES-MC", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1o67ALBPRMUSi3qJWJSYmKS0yjDzEF7Bj/view",
+    drive: "https://drive.google.com/file/d/1TVqHAzZVlFsinUftxFtd3AhaKpPO5M2J/view",
     pdf: "examenes/2006-murcia-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
@@ -1199,7 +1199,7 @@ const examenes = [
   {
     ccaa: "ES-CL", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1TwVLWu1Axm1xWfuT1QmNpR-hNXW3Se28/view",
+    drive: "https://drive.google.com/file/d/1bIcmN6XKUpnChyPQhE_LyIs2OtcfPqiI/view",
     pdf: "examenes/2006-castilla-y-leon-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
@@ -1208,7 +1208,7 @@ const examenes = [
   {
     ccaa: "ES-CM", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1SAJ9LhBBrg7ZCAFCWkRCuzbJctLym0CB/view",
+    drive: "https://drive.google.com/file/d/10NRtZ4LEOinWzacFO33Dnb09fGT8SnN0/view",
     pdf: "examenes/2006-castilla-la-mancha-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
@@ -1217,7 +1217,7 @@ const examenes = [
   {
     ccaa: "ES-GA", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1Ap1cdsYb_oa6cIBRr3J69NCZxabPguSr/view",
+    drive: "https://drive.google.com/file/d/1Sh1zvs7s_OSP4AkQ8Rj67CMIuxexEcrB/view",
     pdf: "examenes/2006-galicia-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1818056.htm" },
@@ -1226,7 +1226,7 @@ const examenes = [
   {
     ccaa: "ES-EX", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1bCAsB2PMjgQTMc-FfO3WAdZHBCHEIzW4/view",
+    drive: "https://drive.google.com/file/d/1Uszy0G-azZgw1dupqy5_eoWYyqLpu_tZ/view",
     pdf: "examenes/2006-extremadura-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
@@ -1235,7 +1235,7 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1jPkFHrkjNTHYNP3mo2j0aOJsjDWm_gb4/view",
+    drive: "https://drive.google.com/file/d/1l7UvOE3dsLh1qXX0ABqi819h1PaWxWbf/view",
     pdf: "examenes/2006-andalucia-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1803367.htm" },
@@ -1244,16 +1244,16 @@ const examenes = [
   {
     ccaa: "ES-CM", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1F8gIXEh4o56PDTj7Q4Y1o1qndbCDdYpF/view",
+    drive: "https://drive.google.com/file/d/1ARsn5JpDY3s-Fyak5dXquSv9NYMH4sF7/view",
     pdf: "examenes/2004-castilla-la-mancha-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Es de las menos seguras: se sabe qué ejercicios hubo, pero no los documentos exactos. Naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Es de las menos seguras: se sabe qué ejercicios hubo, pero no los documentos exactos. El texto de Historia es una aproximación para practicar. Naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1c-vei3l3EggBSs3-7rdIyJESrqU2S8zD/view",
+    drive: "https://drive.google.com/file/d/1AqRhzrat_aXhIgOFDnwe4hBT7FgyReRE/view",
     pdf: "examenes/2004-andalucia-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
