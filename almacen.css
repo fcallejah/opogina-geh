@@ -51,8 +51,17 @@
 .selection-panel { scroll-margin-top: 20px; margin-top: 20px; padding: 24px; background: var(--surface); border: 1px solid var(--line); }
 .selection-panel h3 { margin: 10px 0; font: 25px Georgia, serif; }
 .selection-panel p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
-.stored-document { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-.document-group { margin: 26px 0 0; padding: 9px 14px; background: var(--recorded); font-size: 14px; }
+.document-set { margin-top: 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.document-set summary { display: flex; align-items: center; gap: 12px; min-height: 48px; box-sizing: border-box; padding: 10px 18px; background: var(--recorded); cursor: pointer; list-style: none; }
+.document-set summary::-webkit-details-marker { display: none; }
+.document-set summary h4 { margin: 0; font-size: 17px; }
+.document-set summary span { margin-left: auto; font-size: 13px; }
+.document-set summary::after { content: ""; flex: none; width: 8px; height: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.document-set[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.document-set summary:focus-visible { outline: 3px solid var(--green); outline-offset: -3px; }
+.stored-document { padding: 18px; }
+.stored-document + .stored-document { border-top: 1px solid var(--line); }
+.stored-document > :last-child { margin-bottom: 0; }
 .stored-document h4, .stored-document h5 { margin: 0 0 8px; font-size: 16px; }
 .stored-document a { display: inline-block; margin: 9px 0; color: var(--green); font-size: 13px; font-weight: 700; }
 .document-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
@@ -72,3 +81,7 @@
 .stored-document .drive-link:hover { background: var(--section); }
 .guide-more { margin: 1.2rem 0; color: var(--prose); line-height: 1.55; }
 .guide-more a { color: var(--gold); }
+.document-set summary span { white-space: nowrap; }
+.stored-document > p { margin: 0 0 12px; }
+.stored-document .document-links { margin-bottom: 12px; }
+.stored-document > :last-child { margin-bottom: 0; }

@@ -93,6 +93,21 @@ function crearFicha(item, nivel) {
   return article;
 }
 
+// Una tarjeta por comunidad o por año: la cabecera se pliega y todo lo suyo queda dentro.
+function crearGrupo(texto, propios) {
+  const tarjeta = document.createElement("details");
+  tarjeta.className = "document-set";
+  tarjeta.open = true;
+  const cabecera = document.createElement("summary");
+  const rotulo = document.createElement("h4");
+  rotulo.textContent = texto;
+  const cuantos = document.createElement("span");
+  cuantos.textContent = contar(propios.length);
+  cabecera.append(rotulo, cuantos);
+  tarjeta.append(cabecera, ...propios.map(item => crearFicha(item, "h5")));
+  return tarjeta;
+}
+
 function actualizar() {
   const codigo = selector.value;
   const territorio = territorios.find(item => item[0] === codigo);
@@ -150,24 +165,18 @@ function actualizar() {
   if (territorio && !anoSeleccionado) {
     for (const ano of [...new Set(encontrados.map(item => item.ano))].sort((a, b) => b - a)) {
       const propios = encontrados.filter(item => item.ano === ano);
-      const grupo = document.createElement("h4");
-      grupo.className = "document-group";
-      grupo.textContent = `${ano} · ${contar(propios.length)}`;
-      documentos.append(grupo, ...propios.map(item => crearFicha(item, "h5")));
+      documentos.append(crearGrupo(ano, propios));
     }
     return;
   }
   if (territorio) {
-    documentos.append(...encontrados.map(item => crearFicha(item, "h4")));
+    documentos.append(crearGrupo(`${ambito} · ${anoSeleccionado}`, encontrados));
     return;
   }
   for (const [id, comunidad] of territorios) {
     const propios = encontrados.filter(item => item.ccaa === id);
     if (!propios.length) continue;
-    const grupo = document.createElement("h4");
-    grupo.className = "document-group";
-    grupo.textContent = `${comunidad} · ${contar(propios.length)}`;
-    documentos.append(grupo, ...propios.map(item => crearFicha(item, "h5")));
+    documentos.append(crearGrupo(comunidad, propios));
   }
 }
 
