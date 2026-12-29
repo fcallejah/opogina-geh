@@ -101,7 +101,7 @@ class Lee(HTMLParser):
         if t=='article': s.art=True
         if t=='section':
             s.sec=a.get('id'); s.fin=s.fin or s.sec=='fuentes'
-        if not s.art or s.fin: return
+        if not s.art or s.fin or s.sec=='datos': return   # el cuadro de datos no se lee
         if t in('h2','h3','p','li') and s.p is None and 'topic-notice' not in (a.get('class') or ''): s.p=(t,[])
         if t=='table': s.p=('table',[]); s.celda=None
         if s.p and s.p[0]=='table' and t in('caption','th','td','tr'): s.p[1].append([t,''])

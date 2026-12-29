@@ -75,6 +75,7 @@
 .topic-table { width: 100%; margin: 22px 0; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
 .topic-table caption { padding-bottom: 8px; color: var(--ink); font-weight: 700; text-align: left; }
 .topic-table th, .topic-table td { padding: 9px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.data-table td:first-child { width: 30%; color: var(--ink); font-weight: 600; }
 .topic-table thead th { background: var(--soft); color: var(--ink); }
 /* Guías de comentario */
 .topic-content .guide-practice, .topic-content .guide-error { padding: 13px 17px; font-size: 14px; line-height: 1.7; }
