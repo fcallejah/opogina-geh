@@ -403,13 +403,13 @@ const examenes = [
   },
   {
     id: "cm-2025",
-    ccaa: "ES-CM", ano: 2025, titulo: "Práctico",
-    convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
+    ccaa: "ES-CM", ano: 2025, titulo: "Tema y práctico, turno libre y turno de discapacidad",
+    convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1vDrV0fz51xZInz6x4Nj6JkkwEUapTXOy/view",
     pdf: "examenes/2025-castilla-la-mancha-practico.pdf",
     reconstruccion: true,
-    fuente: { tipo: "Recopilación no oficial · David Molina, preparador", url: "https://preparadoroposicionesgeografiahistoria.es/soluciones-examen-oposiciones-geografia-e-historia-2025/castilla-la-mancha/" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la página de un preparador, con comentarios para la solución."
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/pdf/examen-oposiciones-geografia-e-historia-castilla-la-mancha-2025-2/" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la copia de un preparador, con comentarios para la solución."
   },
   {
     id: "mc-2025",

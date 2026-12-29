@@ -53,10 +53,13 @@ window.abrirTutorial = (() => {
       const [selector, hacer, descanso = pausa] = pasos[paso++ % pasos.length];
       const caja = escena.getBoundingClientRect(), destino = escena.querySelector(selector).getBoundingClientRect();
       const zoom = caja.width / escena.offsetWidth || 1;
-      cursor.style.transform = `translate(${(destino.left - caja.left + destino.width * .62) / zoom - 7}px, ${(destino.top - caja.top + destino.height * .6) / zoom - 3}px)`;
-      espera(1700, () => cursor.classList.add("is-down"));
-      espera(1950, () => { cursor.classList.remove("is-down"); hacer(escena); });
-      espera(1950 + descanso, seguir);
+      const x = (destino.left - caja.left + destino.width * .62) / zoom - 7, y = (destino.top - caja.top + destino.height * .6) / zoom - 3;
+      cursor.style.transform = `translate(${x}px, ${y}px)`;
+      // Pulsa nada más llegar, se queda quieto un instante y se aparta hacia el centro del dibujo.
+      espera(1000, () => cursor.classList.add("is-down"));
+      espera(1150, () => { cursor.classList.remove("is-down"); hacer(escena); });
+      espera(1600, () => { cursor.style.transform = `translate(${x + (x > escena.offsetWidth / 2 ? -46 : 46)}px, ${Math.min(y + 40, escena.offsetHeight - 34)}px)`; });
+      espera(1150 + descanso, seguir);
     };
     espera(700, seguir);
     return () => relojes.forEach(clearTimeout);
@@ -203,6 +206,7 @@ window.abrirTutorial = (() => {
   let ventanas = [];
   let actual = -1; // -1 es la pregunta inicial.
   let parar;
+  let turnos = 0;
   const quieto = matchMedia("(prefers-reduced-motion: reduce)");
 
   function mostrar(numero) {
@@ -210,7 +214,13 @@ window.abrirTutorial = (() => {
     actual = numero;
     const [titulo, texto, dibujo, mover] = ventanas[numero] || bienvenida;
     parar?.();
-    $(".tuto-scene").innerHTML = dibujo();
+    const escena = $(".tuto-scene");
+    escena.innerHTML = dibujo();
+    // Las animaciones esperan a las portadas: si no, la primera aparecía de golpe, ya acabado su fundido.
+    const turno = ++turnos;
+    escena.classList.add("is-loading");
+    Promise.race([Promise.allSettled([...escena.querySelectorAll("img")].map(imagen => imagen.decode())), new Promise(listo => setTimeout(listo, 1500))])
+      .then(() => { if (turno === turnos) escena.classList.remove("is-loading"); });
     parar = mover && !quieto.matches ? mover($(".tuto-scene")) : undefined;
     $("#tuto-title").textContent = titulo;
     $("#tuto-text").textContent = texto;

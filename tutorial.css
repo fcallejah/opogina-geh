@@ -7,6 +7,9 @@
 .tuto[open] { animation: tuto-in .25s ease-out; }
 .tuto-scene { position: relative; display: grid; place-items: center; height: 240px; overflow: hidden; background: var(--base) linear-gradient(115deg, var(--base), var(--end)); color: #17302a; }
 .tuto-scene > div { animation: tuto-in .4s ease-out; }
+.tuto-scene.is-loading * { animation-play-state: paused !important; }
+/* En la baraja, el fundido es de cada carta. */
+.tuto-scene > .tuto-covers { animation: none; }
 .tuto-close { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; padding: 0; border: 0; background: #0005; color: white; font-size: 25px; line-height: 1; cursor: pointer; }
 .tuto-close:hover { background: #0009; }
 .tuto-body { padding: 24px 24px 22px; text-align: center; }
@@ -28,13 +31,13 @@
 
 /* Se despliega como una baraja: todas giran desde el mismo punto, muy por debajo de las cartas, y trazan un arco. */
 .tuto-covers { position: relative; width: 104px; height: 147px; margin-top: -14px; }
-.tuto-covers img { --giro: 0deg; position: absolute; inset: 0; z-index: 2; width: 104px; box-shadow: 0 8px 22px #0009; rotate: var(--giro); transform-origin: 50% 235%; animation: tuto-in .45s both ease-out; }
+.tuto-covers img { --giro: 0deg; position: absolute; inset: 0; z-index: 2; width: 104px; box-shadow: 0 8px 22px #0009; rotate: var(--giro); transform-origin: 50% 235%; animation: tuto-in .7s .1s both ease-out; }
 .tuto-covers img:nth-child(2) { --giro: -12deg; }
 .tuto-covers img:nth-child(4) { --giro: 12deg; }
 .tuto-covers img:nth-child(1) { --giro: -24deg; }
 .tuto-covers img:nth-child(5) { --giro: 24deg; }
-.tuto-covers img:nth-child(2), .tuto-covers img:nth-child(4) { z-index: 1; animation: tuto-fan .8s .4s both cubic-bezier(.3, .1, .2, 1); }
-.tuto-covers img:nth-child(1), .tuto-covers img:nth-child(5) { z-index: 0; animation: tuto-fan 1.15s .4s both cubic-bezier(.3, .1, .2, 1); }
+.tuto-covers img:nth-child(2), .tuto-covers img:nth-child(4) { z-index: 1; animation: tuto-fan .8s .75s both cubic-bezier(.3, .1, .2, 1); }
+.tuto-covers img:nth-child(1), .tuto-covers img:nth-child(5) { z-index: 0; animation: tuto-fan 1.15s .75s both cubic-bezier(.3, .1, .2, 1); }
 
 .tuto-stairs { display: flex; align-items: flex-end; gap: 6px; padding-top: 30px; }
 .tuto-stairs span { display: grid; place-items: start center; width: 72px; height: 46px; padding: 13px 4px 0; background: white; font-size: 13px; font-weight: 700; line-height: 1.2; text-align: center; animation: tuto-up .4s both; }
@@ -100,7 +103,7 @@
 .tuto-sheets u { display: block; height: 24px; margin-bottom: 11px; background: var(--highlight); }
 .tuto-sheets i { height: 5px; margin-bottom: 8px; }
 /* La punta está en (5, 2.5): el clic encoge la flecha hacia ella y no la desplaza. */
-.tuto-mano { position: absolute; top: 0; left: 0; z-index: 2; width: 32px; overflow: visible; filter: drop-shadow(0 2px 3px #0007); transform: translate(60cqw, 230px); transition: transform 1.4s cubic-bezier(.45, 0, .3, 1); }
+.tuto-mano { position: absolute; top: 0; left: 0; z-index: 2; width: 32px; overflow: visible; filter: drop-shadow(0 2px 3px #0007); transform: translate(60cqw, 230px); transition: transform 1s cubic-bezier(.45, .05, .6, .95); }
 .tuto-mano path { transform-origin: 5px 2.5px; transition: scale .15s; }
 .tuto-mano circle { fill: none; stroke: #ffd270; stroke-width: 3; opacity: 0; scale: .2; transform-origin: 5px 2.5px; }
 .tuto-mano.is-down path { scale: .82; }
