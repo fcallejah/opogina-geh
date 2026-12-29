@@ -1235,17 +1235,20 @@ const examenes = [
   {
     ccaa: "ES-AN", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/15L9K4H-ous9P_zEwxDryOKHZIUYqq8wv/view",
+    drive: "https://drive.google.com/file/d/1jPkFHrkjNTHYNP3mo2j0aOJsjDWm_gb4/view",
     pdf: "examenes/2006-andalucia-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1803367.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Incluye una tabla con los temas que recordaron los opositores en cada tribunal; la parte práctica fue común. Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-CM", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1F8gIXEh4o56PDTj7Q4Y1o1qndbCDdYpF/view",
+    pdf: "examenes/2004-castilla-la-mancha-practico-testimonio.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
-    nota: "Recuerdos de opositores en un foro, no el enunciado; los mensajes comentan las respuestas. El hilo reúne dos comunidades."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Es de las menos seguras: se sabe qué ejercicios hubo, pero no los documentos exactos. Naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
