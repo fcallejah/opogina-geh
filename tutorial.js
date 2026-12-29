@@ -125,16 +125,28 @@ window.abrirTutorial = (() => {
       escena => {
         const ficha = escena.querySelector(".tuto-plan"), nombre = ficha.querySelector(".select b"), lista = ficha.querySelector("ul");
         const comunidades = ["Andalucía", "Aragón", "Asturias", "Canarias", "Cantabria", "Castilla y León", "Castilla-La Mancha", "Cataluña", "Extremadura", "Galicia", "Madrid", "Murcia", "Navarra", "País Vasco"];
-        let elegida = "Castilla-La Mancha";
-        const llenar = () => {
-          const i = comunidades.indexOf(elegida), desde = Math.min(Math.max(0, i - uno([0, 1, 2])), comunidades.length - 3);
-          lista.innerHTML = comunidades.slice(desde, desde + 3).map(x => `<li${x === elegida ? ' class="es"' : ""}>${x}</li>`).join("");
+        let puesta = uno(comunidades), nueva;
+        const abrir = () => {
+          const i = comunidades.indexOf(puesta), desde = Math.min(Math.max(0, i - uno([0, 1, 2])), comunidades.length - 3);
+          const tres = comunidades.slice(desde, desde + 3);
+          nueva = otro(tres, puesta);
+          lista.innerHTML = tres.map(x => `<li class="${x === puesta ? "es" : x === nueva ? "va" : ""}">${x}</li>`).join("");
+          ficha.classList.add("is-open");
+          ficha.classList.remove("is-done");
         };
-        llenar();
-        return pulsar(escena, [
-          [".select", () => { llenar(); ficha.classList.remove("is-done"); ficha.classList.add("is-open"); }, 500],
-          [".es", () => { nombre.textContent = elegida; ficha.classList.remove("is-open"); ficha.classList.add("is-done"); elegida = otro(comunidades, elegida); }, 3000]
+        let cierre;
+        nombre.textContent = puesta;
+        ficha.classList.add("is-done");
+        const parar = pulsar(escena, [
+          [".select", abrir, 700],
+          [".va", () => {
+            lista.querySelector(".es").classList.remove("es");
+            lista.querySelector(".va").classList.add("es");
+            puesta = nueva;
+            cierre = setTimeout(() => { nombre.textContent = puesta; ficha.classList.remove("is-open"); ficha.classList.add("is-done"); }, 650);
+          }, 3200]
         ]);
+        return () => { parar(); clearTimeout(cierre); };
       }],
     ["Ponlo a tu gusto", "Cambia los colores o el modo oscuro. Con «?» vuelves a ver esta guía.",
       () => `<div class="tuto-tools"><div class="tuto-web" data-paleta="petroleo"><header><b></b><i></i><i></i></header><h4>Tema ${uno([5, 23, 44, 60])}</h4><p></p><p></p><p></p><span>Estudiar</span></div>

@@ -137,7 +137,7 @@
 .tuto-plan .select svg { width: 19px; }
 .tuto-plan ul { position: absolute; z-index: 1; top: 60px; right: 15px; left: 15px; visibility: hidden; margin: 0; padding: 4px 0; background: white; box-shadow: 0 8px 20px #0005; list-style: none; opacity: 0; transition: opacity .25s, visibility .25s; }
 .tuto-plan.is-open ul { visibility: visible; opacity: 1; }
-.tuto-plan li { padding: 8px 13px; font-size: 15px; }
+.tuto-plan li { padding: 8px 13px; font-size: 15px; transition: background .2s; }
 .tuto-plan .es { background: var(--accent); }
 .tuto-plan > div { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 11px; }
 .tuto-plan > div span { display: grid; place-items: center; min-height: 52px; padding: 6px 2px; background: #e6ece8; font-size: 14px; font-weight: 700; line-height: 1.2; text-align: center; opacity: .28; transition: opacity .35s, background .35s; }
