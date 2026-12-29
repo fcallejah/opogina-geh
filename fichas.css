@@ -1,0 +1,16 @@
+.fichas-intro { max-width: 46rem; font-size: 1.1rem; line-height: 1.6; color: var(--prose); }
+.ficha { margin-top: 2.2rem; padding: 1.4rem 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; scroll-margin-top: 5.5rem; color: var(--prose); line-height: 1.6; }
+.ficha h2 { margin: 0 0 .4rem; color: var(--ink); }
+.ficha h3 { margin: 0 0 .5rem; font-size: 1rem; color: var(--ink); }
+.ficha p { max-width: 48rem; margin: .7rem 0; }
+.ficha .nota { font-size: .93rem; color: var(--muted); }
+.ficha a { color: var(--gold); }
+.ficha .consejo { padding: .8rem 1rem; background: var(--soft); border-radius: 10px; }
+.ficha-tipos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin: 1.1rem 0; }
+.recuento { list-style: none; margin: 0; padding: 0; }
+.recuento li { display: grid; grid-template-columns: minmax(0, 1fr) 4.5rem 1.6rem; align-items: center; gap: .6rem; padding: .3rem 0; border-bottom: 1px solid var(--line); font-size: .95rem; line-height: 1.35; }
+.recuento i { display: block; height: .5rem; background: var(--section); border-radius: 4px; overflow: hidden; }
+.recuento b { display: block; height: 100%; background: var(--green); }
+.recuento strong { text-align: right; color: var(--ink); }
+@media (max-width: 800px) { .ficha { padding: 1.1rem 1rem; } .ficha-tipos { grid-template-columns: 1fr; gap: 1rem; } }
+@media print { .ficha { break-inside: avoid; border-color: #bbb; } }

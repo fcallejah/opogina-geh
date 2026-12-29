@@ -70,3 +70,5 @@
 .stored-document .pdf-link { background: var(--green); color: var(--on-green); }
 .stored-document .pdf-link:hover { background: var(--green-hover); }
 .stored-document .drive-link:hover { background: var(--section); }
+.guide-more { margin: 1.2rem 0; color: var(--prose); line-height: 1.55; }
+.guide-more a { color: var(--gold); }
