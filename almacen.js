@@ -61,13 +61,18 @@ function contar(total) {
   return `${total} ${total === 1 ? "documento" : "documentos"}`;
 }
 
+// El año ya está en la cabecera de la tarjeta: solo se repite si la convocatoria es de otro año.
+function convocatoriaSinAno(item) {
+  return item.convocatoria?.replace(new RegExp(`^(Proceso selectivo|Proceso de estabilización|Convocatoria) ${item.ano}(?= ·|$)`), (_, tipo) => tipo === "Convocatoria" ? "" : tipo).replace(/^ · /, "");
+}
+
 function crearFicha(item, nivel) {
   const article = document.createElement("article");
   article.className = "stored-document";
   const heading = document.createElement(nivel);
   heading.textContent = item.titulo;
   const details = document.createElement("p");
-  details.textContent = [item.convocatoria, item.tribunal, item.tipo, item.fuente.tipo].filter(Boolean).join(" · ");
+  details.textContent = [convocatoriaSinAno(item), item.tribunal, item.tipo, item.fuente.tipo].filter(Boolean).join(" · ");
   const links = document.createElement("div");
   links.className = "document-links";
   if (item.drive) {
@@ -165,18 +170,18 @@ function actualizar() {
   if (territorio && !anoSeleccionado) {
     for (const ano of [...new Set(encontrados.map(item => item.ano))].sort((a, b) => b - a)) {
       const propios = encontrados.filter(item => item.ano === ano);
-      documentos.append(crearGrupo(ano, propios));
+      documentos.append(crearGrupo(`${ambito} ${ano}`, propios));
     }
     return;
   }
   if (territorio) {
-    documentos.append(crearGrupo(`${ambito} · ${anoSeleccionado}`, encontrados));
+    documentos.append(crearGrupo(`${ambito} ${anoSeleccionado}`, encontrados));
     return;
   }
   for (const [id, comunidad] of territorios) {
     const propios = encontrados.filter(item => item.ccaa === id);
     if (!propios.length) continue;
-    documentos.append(crearGrupo(comunidad, propios));
+    documentos.append(crearGrupo(`${comunidad} ${anoSeleccionado}`, propios));
   }
 }
 
