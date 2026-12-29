@@ -17,7 +17,25 @@ window.abrirTutorial = (() => {
   // Portadas, obras y ejemplos salen al azar cada vez que se dibuja una ventana.
   const uno = lista => lista[Math.floor(Math.random() * lista.length)];
   const otro = (lista, este) => uno(lista.filter(x => x !== este));
-  const temas = cuantos => Array.from({ length: 72 }, (_, i) => i + 1).sort(() => Math.random() - .5).slice(0, cuantos);
+  // Con varias portadas salen todos los bloques: Geografía, Historia, Arte y, desde cuatro, el mundo actual.
+  const bloques = [[1, 19], [20, 54], [55, 65], [66, 72]];
+  const mezclar = lista => lista.map(x => [Math.random(), x]).sort(([a], [b]) => a - b).map(([, x]) => x);
+  const temas = cuantos => {
+    const todos = mezclar(Array.from({ length: 72 }, (_, i) => i + 1));
+    const fijos = cuantos < 3 ? [] : bloques.slice(0, cuantos).map(([desde, hasta]) => todos.find(n => n >= desde && n <= hasta));
+    return mezclar([...fijos, ...todos.filter(n => !fijos.includes(n)).slice(0, cuantos - fijos.length)]);
+  };
+  const documento = nombre => `<img src="${ruta(`assets/practicas/${nombre}.jpg`)}" alt="">`;
+  const fragmentos = [
+    "La Nación española es la reunión de todos los españoles de ambos hemisferios. La Nación española es libre e independiente, y no es ni puede ser patrimonio de ninguna familia ni persona.",
+    "Los hombres nacen y permanecen libres e iguales en derechos. Las distinciones sociales solo pueden fundarse en la utilidad común.",
+    "España es una República democrática de trabajadores de toda clase, que se organiza en régimen de Libertad y de Justicia. Los poderes de todos sus órganos emanan del pueblo.",
+    "Españoles: la ciudad de Cádiz, puesta en armas con toda su provincia, niega su obediencia al Gobierno que reside en Madrid, segura de que es leal intérprete de los ciudadanos.",
+    "En el nombre de Dios Todopoderoso, Padre, Hijo y Espíritu Santo, autor y supremo legislador de la sociedad. Las Cortes generales y extraordinarias de la Nación española decretan."
+  ];
+  const climograma = '<svg viewBox="0 0 60 84"><rect width="60" height="84" fill="#fff"/><g fill="#5b9bd0">' + [30, 25, 21, 17, 12, 6, 4, 8, 18, 28, 32, 33].map((alto, i) => `<rect x="${7 + i * 4}" y="${70 - alto}" width="3" height="${alto}"/>`).join("") + '</g><path d="M8 54 20 46 30 30 36 26 42 32 53 52" fill="none" stroke="#d2452f" stroke-width="2.4"/><path d="M6 70h49" stroke="#17302a" stroke-width="1.5"/></svg>';
+  const piramide = '<svg viewBox="0 0 60 84"><rect width="60" height="84" fill="#fff"/>' + [5, 10, 14, 17, 20, 23, 24, 21, 18, 15, 13, 12].map((ancho, i) => `<rect x="${29 - ancho}" y="${9 + i * 5.5}" width="${ancho}" height="4.5" fill="#2f7a9b"/><rect x="31" y="${9 + i * 5.5}" width="${ancho + (i < 4 ? 2 : -1)}" height="4.5" fill="#e08a3c"/>`).join("") + '</svg>';
+  const mapa = () => uno([climograma, climograma, piramide, ...["cl-2024-t12-geografia-1", "cl-2026-t5-geografia-1", "an-2025-geografia-1", "cl-2026-fm-geografia-1", "cb-2026-b-geografia-1", "an-2023-a-geografia-1"].map(documento)]);
   const obra = () => `<img src="${ruta(`assets/practicas/${uno(["cl-2026-t12-arte-1", "cl-2026-t5-arte-3", "as-2025-arte-1", "cb-2021-a-arte-1", "cl-2021-covid-arte-5", "cb-2026-a-arte-2", "nc-2021-b-arte-1"])}.jpg`)}" alt="">`;
   const examenes = { Galicia: [2014, 2018, 2022, 2025, 2026], Madrid: [2006, 2014, 2018, 2023, 2025], Navarra: [2018, 2021, 2025], Andalucía: [2004, 2006, 2014, 2018, 2023], Murcia: [2006, 2015, 2018, 2025], Canarias: [2016, 2018, 2021, 2025], Aragón: [2014, 2018, 2025], Extremadura: [2006, 2015, 2021, 2023], Valencia: [2008, 2015, 2019, 2025] };
   const puntos = [[24, 24], [14, 34, 34, 14], [14, 34, 24, 24, 34, 14], [14, 14, 34, 14, 14, 34, 34, 34], [14, 14, 34, 14, 24, 24, 14, 34, 34, 34], [14, 13, 34, 13, 14, 24, 34, 24, 14, 35, 34, 35]];
@@ -27,7 +45,7 @@ window.abrirTutorial = (() => {
   };
 
   // Mueve la flecha hasta un elemento del dibujo, lo pulsa y hace el cambio. Devuelve la función que lo detiene.
-  function pulsar(escena, pasos, pausa = 1500) {
+  function pulsar(escena, pasos, pausa = 2400) {
     const cursor = escena.querySelector(".tuto-mano"), relojes = [];
     let paso = 0;
     const espera = (tiempo, hacer) => relojes.push(setTimeout(hacer, tiempo));
@@ -36,11 +54,11 @@ window.abrirTutorial = (() => {
       const caja = escena.getBoundingClientRect(), destino = escena.querySelector(selector).getBoundingClientRect();
       const zoom = caja.width / escena.offsetWidth || 1;
       cursor.style.transform = `translate(${(destino.left - caja.left + destino.width * .62) / zoom}px, ${(destino.top - caja.top + destino.height * .55) / zoom}px)`;
-      espera(700, () => cursor.classList.add("is-down"));
-      espera(850, () => { cursor.classList.remove("is-down"); hacer(escena); });
-      espera(850 + pausa, seguir);
+      espera(1700, () => cursor.classList.add("is-down"));
+      espera(1950, () => { cursor.classList.remove("is-down"); hacer(escena); });
+      espera(1950 + pausa, seguir);
     };
-    espera(500, seguir);
+    espera(700, seguir);
     return () => relojes.forEach(clearTimeout);
   }
   const repartir = escena => { const hojas = escena.querySelector(".tuto-sheets"); hojas.replaceWith(hojas.cloneNode(true)); };
@@ -50,10 +68,8 @@ window.abrirTutorial = (() => {
   const bienvenida = ["¿Es tu primera vez?", "Si no conoces las oposiciones de Secundaria, te las explicamos en un minuto.",
     () => `<div class="tuto-covers">${temas(5).map(portada).join("")}</div>`];
 
-  // Las tres prácticas de ejemplo: un texto, un climograma y una obra de arte.
-  const practicas = () => `<div class="tuto-trio"><div class="tuto-sheet"><u></u><i></i><i></i><i></i></div>
-    ${obra()}
-    <svg viewBox="0 0 60 84"><rect width="60" height="84" fill="#fff"/><g fill="#5b9bd0">${[30, 25, 21, 17, 12, 6, 4, 8, 18, 28, 32, 33].map((alto, i) => `<rect x="${7 + i * 4}" y="${70 - alto}" width="3" height="${alto}"/>`).join("")}</g><path d="M8 54 20 46 30 30 36 26 42 32 53 52" fill="none" stroke="#d2452f" stroke-width="2.4"/><path d="M6 70h49" stroke="#17302a" stroke-width="1.5"/></svg></div>`;
+  // Las tres prácticas de ejemplo: un texto histórico, una obra de arte y un documento de geografía.
+  const practicas = () => `<div class="tuto-trio"><p class="tuto-texto">${uno(fragmentos)}</p>${obra()}${mapa()}</div>`;
 
   const oposicion = [
     ["¿Qué es la oposición?", "Aprobar no basta: la plaza es para las mejores notas.",
@@ -108,15 +124,19 @@ window.abrirTutorial = (() => {
         <div><span>N.º de páginas</span><span>N.º de unidades</span><span>Criterios de evaluación</span><span>Saberes básicos</span></div>${flecha}
       </div>`],
     ["Ponlo a tu gusto", "Cambia los colores o el modo oscuro. Con «?» vuelves a ver esta guía.",
-      () => `<div class="tuto-tools"><div class="tuto-colors"><span data-paleta="petroleo"></span><span data-paleta="azul"></span><span data-paleta="morado"></span><span data-paleta="tierra"></span></div>
-        <div class="tuto-buttons"><span><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5a9.5 9.5 0 1 0 0 19c1.9 0 2.7-1.8 1.9-3.2-1.1-2 .1-3.8 2.2-3.8h1.5c2.6 0 4-1.8 4-4.1 0-4.4-4.6-7.9-9.6-7.9Z" stroke="currentColor" stroke-width="1.7"/><circle cx="6.5" cy="12" r="1.6" fill="#77a32c"/><circle cx="10" cy="7.4" r="1.6" fill="#ee863c"/><circle cx="16" cy="8.5" r="1.6" fill="#9868d9"/></svg></span><span class="help">?</span><span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></span></div>
+      () => `<div class="tuto-tools"><div class="tuto-web" data-paleta="petroleo"><header><b></b><i></i><i></i></header><h4>Tema ${uno([5, 23, 44, 60])}</h4><p></p><p></p><p></p><span>Estudiar</span></div>
+        <div class="tuto-side"><div class="tuto-colors"><span data-paleta="petroleo"></span><span data-paleta="azul"></span><span data-paleta="morado"></span><span data-paleta="tierra"></span></div>
+        <div class="tuto-buttons"><span class="help">?</span><span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></span></div></div>
       </div>${mano}`,
-      // El cambio de modo se ve solo en esta ventana; la página no se toca.
+      // Los cambios se ven solo en esta ventana; la página no se toca.
       escena => {
         const [r, g, b] = getComputedStyle(dialogo).backgroundColor.match(/\d+/g).map(Number);
-        const contrario = r + g + b < 380 ? "tuto-claro" : "tuto-oscuro";
-        const parar = pulsar(escena, [[".moon", () => dialogo.classList.toggle(contrario)]], 2300);
-        return () => { parar(); dialogo.classList.remove(contrario); };
+        const oscuro = r + g + b < 380, pagina = escena.querySelector(".tuto-web");
+        pagina.classList.toggle("is-dark", oscuro);
+        const modo = () => { dialogo.classList.toggle(oscuro ? "tuto-claro" : "tuto-oscuro"); pagina.classList.toggle("is-dark"); };
+        const color = nombre => [`.tuto-colors [data-paleta="${nombre}"]`, () => { pagina.dataset.paleta = nombre; }];
+        const detener = pulsar(escena, [[".moon", modo], color("morado"), color("azul"), [".moon", modo], color("tierra"), color("petroleo")], 1900);
+        return () => { detener(); dialogo.classList.remove("tuto-claro", "tuto-oscuro"); };
       }]
   ];
 
