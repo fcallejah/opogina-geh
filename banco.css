@@ -82,3 +82,12 @@
 .practice-links .pdf-link { background: var(--green); color: var(--on-green); }
 .practice-links .pdf-link:hover { background: var(--green-hover); }
 .practice-links .drive-link:hover { background: var(--section); }
+
+.is-closed .practice-images a { cursor: pointer; }
+.practice-card:not(.is-closed) .practice-images a { cursor: zoom-in; }
+.image-viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0d1513f5; }
+.image-viewer[open] { display: flex; flex-direction: column; }
+.image-viewer button { align-self: flex-end; min-height: 44px; margin: 10px; padding: 0 18px; border: 1px solid #ffffff80; background: none; color: #fff; font: 600 14px/1 inherit; font-family: inherit; cursor: pointer; }
+.image-viewer > div { flex: 1; min-height: 0; display: flex; overflow: auto; padding: 0 12px 12px; }
+.image-viewer img { width: 100%; height: 100%; margin: auto; object-fit: contain; cursor: zoom-in; }
+.image-viewer.is-zoomed img { flex: none; width: 200%; height: auto; margin: 0; cursor: zoom-out; }

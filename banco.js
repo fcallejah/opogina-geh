@@ -66,6 +66,28 @@ function rellenar(selector, valores) {
   }
 }
 
+let visor;
+function verGrande(item) {
+  if (!visor) {
+    visor = crear("dialog", "image-viewer");
+    const cerrar = crear("button", "", "Cerrar");
+    cerrar.type = "button";
+    const imagen = crear("img");
+    imagen.addEventListener("click", () => visor.classList.toggle("is-zoomed"));
+    const marco = crear("div");
+    marco.append(imagen);
+    visor.append(cerrar, marco);
+    cerrar.addEventListener("click", () => visor.close());
+    visor.addEventListener("click", evento => { if (evento.target === visor || evento.target === marco) visor.close(); });
+    document.body.append(visor);
+  }
+  const imagen = visor.querySelector("img");
+  Object.assign(imagen, { src: item.imagen, alt: item.alt, width: item.ancho, height: item.alto });
+  visor.classList.remove("is-zoomed");
+  visor.setAttribute("aria-label", item.alt);
+  visor.showModal();
+}
+
 function crearGaleria(documentos) {
   const galeria = crear("div", "practice-images");
   for (const item of documentos) {
@@ -77,6 +99,14 @@ function crearGaleria(documentos) {
     imagen.loading = "lazy";
     const ampliar = crearEnlace("", item.imagen);
     ampliar.append(imagen);
+    ampliar.addEventListener("click", evento => {
+      if (evento.ctrlKey || evento.metaKey || evento.shiftKey) return;
+      evento.preventDefault();
+      const tarjeta = ampliar.closest(".practice-card");
+      // En el listado la imagen hace lo mismo que «Ver más»; con la ficha abierta, se amplía sin salir de la página.
+      if (tarjeta?.classList.contains("is-closed")) tarjeta.querySelector(".practice-toggle").click();
+      else verGrande(item);
+    });
     const figura = crear("figure");
     figura.append(ampliar, crear("figcaption", "", `${item.nombre} · ${item.tipo} ${item.pie ? `· ${item.pie}` : "(sin descripción)"}`));
     galeria.append(figura);
