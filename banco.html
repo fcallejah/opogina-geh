@@ -17,9 +17,9 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=88ef5d37">
+  <link rel="stylesheet" href="styles.css?v=8b8287b1">
   <link rel="stylesheet" href="almacen.css?v=bca5fe22">
-  <link rel="stylesheet" href="banco.css?v=f8ebf711">
+  <link rel="stylesheet" href="banco.css?v=fc70f832">
   <link rel="stylesheet" href="simulacro.css?v=67ceaee0">
   <script src="apariencia.js?v=622a677f"></script>
   <script src="data/territorios.js?v=b165f691" defer></script>
@@ -28,7 +28,7 @@
   <script src="data/pautas.js?v=be6eb44a" defer></script>
   <script src="progreso.js?v=0e0e7090" defer></script>
   <script src="examen-enlaces.js?v=c31c7f85" defer></script>
-  <script src="banco.js?v=18a9e587" defer></script>
+  <script src="banco.js?v=8c25edc4" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -53,6 +53,7 @@
     <div class="storage-content">
       <div id="bank-controls">
         <p class="bank-lead">Las prácticas que han caído, para buscarlas y estudiarlas a tu ritmo.</p>
+        <ul class="bank-totals" id="totales" hidden></ul>
         <div class="discipline-buttons" role="group" aria-label="Disciplina">
           <button type="button" data-disciplina="" aria-pressed="true">Todas</button>
           <button type="button" data-disciplina="Geografía" aria-pressed="false">Geografía</button>
@@ -60,9 +61,12 @@
           <button type="button" data-disciplina="Historia del Arte" aria-pressed="false">Historia del Arte</button>
         </div>
         <form class="catalog-filters" id="filters">
-          <label class="search-field">Buscar
-            <input id="query" type="search" placeholder="Autor, obra, tema, comunidad…">
-          </label>
+          <div class="search-row">
+            <label class="search-field">Buscar
+              <input id="query" type="search" placeholder="Autor, obra, tema, comunidad…">
+            </label>
+            <button type="reset" aria-label="Limpiar la búsqueda y los filtros" title="Limpiar la búsqueda y los filtros"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg></button>
+          </div>
           <label>Tipo de documento
             <select id="type"><option value="">Todos</option></select>
           </label>
@@ -75,7 +79,6 @@
           <label>Mis marcas
             <select id="mark"><option value="">Todas</option><option value="repasar">Para repasar</option><option value="hechas">Estudiadas</option><option value="nuevas">Sin estudiar</option></select>
           </label>
-          <button type="reset"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg> Limpiar filtros</button>
         </form>
         <div class="results-heading"><span id="results-count" role="status" aria-live="polite"></span></div>
       </div>

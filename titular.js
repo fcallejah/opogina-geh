@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1. El bloque parpadea y deja leer «opaco».
     const tapa = v => ({ "--tapa": v });
     mover(opaco, [[0, tapa(1)], [420, tapa(1)], [470, tapa(.35)], [560, tapa(1)], [760, tapa(1)], [810, tapa(.2)], [900, tapa(1)], [1000, tapa(1)], [1350, tapa(0)], [TOTAL, tapa(0)]]);
-    // 2. Tras una pausa, la palabra y las baldas se vuelven de cristal a la vez: solo queda el contorno.
+    // 2. Tras una pausa, la palabra y las baldas se vuelven de cristal a la vez; de la palabra queda el contorno.
     const destello = (apagado, encendido) => [[2350, apagado], [2500, encendido], [3600, { ...encendido, easing: "ease-in-out" }]];
     const color = getComputedStyle(claro).color;
     const lleno = { color, "--filo": "transparent" }, cristal = { color: "transparent", "--filo": color };

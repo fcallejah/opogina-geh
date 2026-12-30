@@ -364,6 +364,21 @@ function elegirDisciplina(valor) {
   mostrar();
 }
 
+// Lo reunido hasta hoy; las rúbricas no son exámenes. Se cuenta solo al añadir documentos.
+const totales = document.querySelector("#totales");
+if (totales) {
+  const reunidos = examenes.filter(item => item.tipo !== "Rúbricas");
+  const anos = reunidos.map(item => item.ano);
+  const enlace = crear("a", "", "exámenes recopilados");
+  enlace.href = "almacen.html";
+  for (const [cifra, nombre] of [[fichas.length, "prácticas recopiladas"], [reunidos.length, enlace], [`${Math.min(...anos)}-${Math.max(...anos)}`, "años de convocatoria"]]) {
+    const dato = crear("li");
+    dato.append(crear("strong", "", String(cifra)), " ", nombre);
+    totales.append(dato);
+  }
+  totales.hidden = false;
+}
+
 rellenar(selectorTipo, fichas.flatMap(ficha => ficha.documentos.map(item => item.tipo)));
 rellenar(selectorTerritorio, fichas.map(ficha => ficha.lugar));
 for (const ano of [...new Set(fichas.map(ficha => ficha.examen.ano))].sort((a, b) => b - a)) selectorAno.append(new Option(ano, ano));
