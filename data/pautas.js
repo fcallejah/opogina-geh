@@ -1185,8 +1185,10 @@ const pautas = {
     pasos: [
       "Clasifica: discurso de Urbano II en Clermont, 1095, contado años después por Roberto el Monje.",
       "Analiza: Jerusalén en el centro del mundo y cautiva; elogio de los francos; perdón de los pecados y gloria.",
-      "Contexto: petición de ayuda de Bizancio, avance de los turcos selyúcidas, reforma gregoriana y violencia feudal.",
-      "Alcance: toma de Jerusalén en 1099, estados latinos y matanzas de judíos y musulmanes."
+      "Contexto: petición de ayuda de Alejo I en Piacenza, avance de los turcos selyúcidas, reforma gregoriana y violencia feudal, que la Iglesia intentaba frenar con la Tregua de Dios.",
+      "Compara versiones: además de Roberto, cuentan el discurso Fulquerio de Chartres, Baudri de Dol y Guiberto de Nogent. No coinciden, y ninguno escribió al dictado.",
+      "Alcance: toma de Jerusalén en 1099, cuatro Estados latinos, matanzas de judíos y musulmanes, y saqueo de Constantinopla en 1204, contra los mismos cristianos a los que se decía ayudar.",
+      "Cierra con el debate: Runciman destacó la mezcla de fe y ambición y su final destructivo; Riley-Smith, la penitencia y lo caro que salía ir."
     ],
     terminos: [["Indulgencia", "perdón de la pena por los pecados."], ["Paz de Dios", "normas de la Iglesia para limitar la guerra entre cristianos."], ["Selyúcidas", "dinastía turca que dominaba Oriente Próximo."]],
     error: "Citarlo como palabras exactas del papa. Hay varias versiones, todas escritas después del éxito de la cruzada."
