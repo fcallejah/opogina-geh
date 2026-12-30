@@ -458,3 +458,6 @@ input[type="search"] { padding-left: 42px !important; background-image: url("dat
 @media (max-width: 1000px) { .catalog-filters .search-row { grid-column: 1 / -1; } }
 @media print { select { background-image: none !important; } }
 @media (min-width: 1001px) and (max-width: 1200px) { .topbar nav { gap: 0; } .topbar nav a, .topbar nav a[aria-current], .topbar nav a[href$="empieza.html"] { padding-inline: 9px; } }
+
+/* Botones de cerrar: un aspa dibujada delante del texto. */
+.with-x::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 9px; vertical-align: -1px; background: linear-gradient(45deg, transparent 44%, currentColor 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, currentColor 44% 56%, transparent 56%); }

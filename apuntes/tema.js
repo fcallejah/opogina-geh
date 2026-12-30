@@ -25,7 +25,7 @@
   const figuras = [...document.querySelectorAll(".art-figure img")];
   if (figuras.length) {
     const lupa = crear("dialog", "figure-viewer");
-    const lienzo = crear("div"), ampliada = crear("img"), pie = crear("p"), salir = crear("button", "", "Cerrar");
+    const lienzo = crear("div"), ampliada = crear("img"), pie = crear("p"), salir = crear("button", "with-x", "Cerrar");
     salir.type = "button";
     lienzo.append(ampliada);
     lupa.append(lienzo, pie, salir);
@@ -74,7 +74,7 @@
   const descargar = crear("a", "", "Descargar");
   descargar.href = grande;
   descargar.download = `OPOgina-tema-${numero}.webp`;
-  const cerrar = crear("button", "", "Cerrar");
+  const cerrar = crear("button", "with-x", "Cerrar");
   zoom.type = cerrar.type = "button";
   barra.append(zoom, descargar, cerrar);
   const marco = crear("div", "cover-frame");

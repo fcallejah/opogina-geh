@@ -211,7 +211,7 @@
       <h2 id="voice-title" tabindex="-1" autofocus>¿Quieres escuchar este tema?</h2>
       <p>${voces.length > 1 ? "Elige una voz y empezará a sonar. Podrás cambiarla cuando quieras en la barra del audio." : "Pulsa la voz disponible y empezará a sonar."}</p>
       <div class="voice-options">${opcion("hombre")}${opcion("mujer")}</div>
-      <button type="button" class="voice-close">Cerrar ventana</button>`;
+      <button type="button" class="voice-close with-x">Cerrar ventana</button>`;
     document.body.append(ventana);
     ventana.addEventListener("click", async evento => {
       const boton = evento.target.closest("button");

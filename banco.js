@@ -70,7 +70,7 @@ let visor;
 function verGrande(item) {
   if (!visor) {
     visor = crear("dialog", "image-viewer");
-    const cerrar = crear("button", "", "Cerrar");
+    const cerrar = crear("button", "with-x", "Cerrar");
     cerrar.type = "button";
     const imagen = crear("img");
     const marco = crear("div");
@@ -159,6 +159,7 @@ function crearOriginal(item, { drive, pdf }) {
     }
     hueco.hidden = !hueco.hidden;
     boton.textContent = hueco.hidden ? "Leer el texto original" : "Cerrar el texto original";
+    boton.classList.toggle("with-x", !hueco.hidden);
     boton.setAttribute("aria-expanded", String(!hueco.hidden));
   });
   return [boton, hueco];

@@ -5100,9 +5100,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Mapa de la Unión Europea en 2006 sobre la jerarquía urbana y el crecimiento económico. El color de cada región muestra cuánto creció, y unos círculos de distinto tamaño y color clasifican las ciudades por su rango, de las metrópolis europeas a las áreas urbanas regionales. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/ml-2021-a-geografia-1.jpg",
+        ancho: 1600,
+        alto: 1763,
+        alt: "Mapa de la Unión Europea con el crecimiento de cada país y las ciudades por categorías",
         solucion: "Jerarquía urbana y crecimiento económico en la Unión Europea, 2006.",
-        enlaces: [["Ver el mapa en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2909"]]
+        credito: "Mapa equivalente, hecho por OPÓgina con los países que tenía la Unión en 2007. El del examen, de ESPON (2006), daba el crecimiento por regiones. Datos: Banco Mundial; ciudades, Natural Earth, con categorías aproximadas."
       }
     ]
   },
@@ -5223,9 +5226,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Mapa temático de África. El color de cada país indica cuántos chinos viven en él, en cuatro clases: más de 50 000 en Sudáfrica y Nigeria; de 10 001 a 50 000 en Argelia, Sudán, Angola o Madagascar, entre otros; de 2 000 a 10 000; y menos de 2 000. Unos símbolos marcan las actividades: construcción, petróleo, minería, refinerías, bosques, textil, telecomunicaciones, comercio y agricultura. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/ga-2019-a-geografia-1.jpg",
+        ancho: 1600,
+        alto: 2013,
+        alt: "Mapa temático de África con cuántos chinos viven en cada país y símbolos de sus actividades",
         solucion: "La presencia china en África.",
-        enlaces: [["Ver el mapa en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2977"]]
+        credito: "Mapa del examen redibujado por OPÓgina, con las mismas clases y símbolos. Contornos: Natural Earth."
       }
     ]
   },
@@ -5294,7 +5300,12 @@ const practicas = [
       {
         nombre: "Documento 2",
         tipo: "Mapa",
-        texto: "Mapa topográfico del mismo tramo del río, del Instituto Geográfico Nacional.",
+        imagen: "assets/practicas/ga-2019-b-geografia-2.jpg",
+        ancho: 1600,
+        alto: 1240,
+        alt: "Mapa topográfico con las curvas muy juntas a los dos lados de un río que hace un recodo cerrado",
+        solucion: "Relieve del cañón del Sil: fondo a unos 200 metros y mesetas por encima de los 800.",
+        credito: "Mapa equivalente, hecho por OPÓgina. En el examen cayó la hoja del Instituto Geográfico Nacional. Alturas: Terrain Tiles, datos abiertos.",
         enlaces: [["Verlo en Iberpix, el visor del IGN: buscar «cañón do Sil»", "https://www.ign.es/iberpix/visor/"]]
       }
     ]
@@ -5564,11 +5575,11 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ex-2018-1b-geografia-1.jpg",
-        ancho: 1100,
-        alto: 851,
+        ancho: 1600,
+        alto: 1410,
         alt: "Mapa de España con líneas ferroviarias que salen sobre todo de Madrid",
         solucion: "La red ferroviaria de alta velocidad en España.",
-        credito: "Mapa equivalente, no el del examen: servicios de alta velocidad y larga distancia. Alejandro Navarro López Manchego, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "Esquema de OPÓgina a partir del mapa del examen: líneas en servicio hacia 2018, con trazado simplificado."
       }
     ]
   },
@@ -5700,11 +5711,23 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Mapas 1 y 2",
+        nombre: "Mapa 1",
         tipo: "Mapa",
-        texto: "Dos mapas de España, los dos sin leyenda. En el primero, dos círculos con centro verde marcan Madrid y Barcelona, y otro blanco, Bilbao; unas bandas siguen el valle del Ebro, la costa mediterránea, la cantábrica y el litoral atlántico andaluz; dos flechas salen de Madrid hacia el noreste y el sur, y hay puntos, rombos y triángulos repartidos. El segundo lleva el título «Paisajes agrarios de España»: un gris cubre la franja cantábrica y Galicia; otro más oscuro, las montañas; unas rayas, el interior; y otras, el litoral mediterráneo y el valle del Guadalquivir. (Descripción de OPÓgina.)",
-        solucion: "Espacios industriales y paisajes agrarios de España.",
-        enlaces: [["Ver los mapas en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2391"]]
+        imagen: "assets/practicas/mc-2018-geografia-1.jpg",
+        ancho: 1600,
+        alto: 1330,
+        alt: "Mapa de España sin leyenda, con círculos, bandas, flechas, puntos, rombos y triángulos",
+        solucion: "Espacios industriales de España.",
+        credito: "Mapa del examen redibujado por OPÓgina. También venía sin leyenda."
+      }, {
+        nombre: "Mapa 2",
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2018-geografia-2.jpg",
+        ancho: 1600,
+        alto: 1330,
+        alt: "Mapa de España sin leyenda, con dos grises y dos rayados",
+        solucion: "Paisajes agrarios de España: oceánico, de montaña, mediterráneo de interior y mediterráneo litoral.",
+        credito: "Mapa del examen redibujado por OPÓgina, con límites simplificados. También venía sin leyenda."
       }
     ]
   },
@@ -6949,9 +6972,12 @@ const practicas = [
       {
         nombre: "Mapa histórico",
         tipo: "Mapa",
-        texto: "El mapa muestra el Imperio romano dividido en diócesis y en cuatro grandes zonas, con sus capitales, tras las reformas de Diocleciano. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/an-2016-1b-historia-1.jpg",
+        ancho: 1600,
+        alto: 1354,
+        alt: "Mapa del Imperio romano dividido en cuatro zonas de color y en diócesis",
         solucion: "El Imperio romano tras la reforma administrativa de Diocleciano (284-305).",
-        enlaces: [["Ver el mapa en la copia del preparador", "https://rafaelmontes.net/?descargar_pdf=2351"]]
+        credito: "Mapa equivalente, hecho por OPÓgina, con límites aproximados y las residencias de los tetrarcas añadidas. Contornos: Natural Earth."
       }
     ]
   },
@@ -7949,9 +7975,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Es un mapa de la Comunitat Valenciana con el relieve en gris y los principales núcleos marcados con puntos de tres colores y dos tamaños. En rojo, el sistema metropolitano: Castellón, Valencia y su entorno, Alicante y Elche. En verde, las ciudades medias, sobre todo en el litoral, el sur de Valencia, las comarcas de Alcoy y Elda, y la Vega Baja. En azul, el sistema rural, en el interior y el norte. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/vc-2015-1-geografia-1.jpg",
+        ancho: 1600,
+        alto: 2085,
+        alt: "Mapa de la Comunitat Valenciana con ciudades en rojo, verde y azul",
         solucion: "El sistema de ciudades de la Comunitat Valenciana.",
-        enlaces: [["Ver el mapa en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2402"]]
+        credito: "Mapa del examen redibujado por OPÓgina. El original no llevaba nombres; la posición de los núcleos menores es aproximada."
       }
     ]
   },
@@ -8147,11 +8176,14 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Bloque diagrama",
+        nombre: "Corte geológico",
         tipo: "Gráfico",
-        texto: "Es un bloque diagrama geológico, de una sierra a un valle. De izquierda a derecha: un zócalo de granito y gneis, levantado y fallado; una cobertera de cretácico plegada encima; y una cuenca rellena de materiales detríticos del Mioceno, evaporitas, arcillas y margas, coronada por la caliza del páramo. Un río ha excavado el relleno y ha depositado aluviones. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/ri-2015-1b-geografia-1.jpg",
+        ancho: 1600,
+        alto: 1133,
+        alt: "Corte de una sierra a un valle, con números en cada tipo de roca",
         solucion: "Sierra de zócalo y cobertera, y cuenca sedimentaria de la Meseta. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
-        enlaces: [["Ver el documento en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=3023"]]
+        credito: "Corte del examen redibujado por OPÓgina, con el relieve simplificado."
       }
     ]
   },
