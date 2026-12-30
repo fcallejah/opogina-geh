@@ -955,6 +955,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ct-2018",
     ccaa: "ES-CT", ano: 2018, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1onV7AjVIOTlRItTeXzcdVT8-_dBAhMti/view",
@@ -974,6 +975,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ga-2017",
     ccaa: "ES-GA", ano: 2017, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2017", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1jjHHzEqd41nmvba3KNrDOW3hHR_cIns1/view",
@@ -1010,6 +1012,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ga-2016",
     ccaa: "ES-GA", ano: 2016, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1Hcr5QA403VRx8VEzgBrWUGN_j5GeZZu_/view",
@@ -1019,6 +1022,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "an-2016",
     ccaa: "ES-AN", ano: 2016, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1ApeLsp0Lk93yUf75G41ossK07vworVI1/view",
@@ -1055,6 +1059,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "as-2016",
     ccaa: "ES-AS", ano: 2016, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2016", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1wnSdKtGwHwj-cO4CL_hXR8km35--1_cL/view",

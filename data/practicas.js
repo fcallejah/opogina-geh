@@ -6563,6 +6563,513 @@ const practicas = [
     ]
   },
   {
+    id: "ct-2018-1a-historia",
+    examen: "ct-2018",
+    parte: "Opción 1, parte A, cuestión 1",
+    disciplina: "Historia",
+    titulo: "Mundos gobernados por mujeres",
+    apartados: [
+      "Haga un comentario del fragmento. Analice la elaboración de utopías y distopías de mujeres y su influencia real sobre la vida de las mujeres, desde la Edad Media hasta la actualidad.",
+      "Comente cómo la historia de las mujeres, la teoría de los géneros o el pensamiento feminista las han convertido en sujetos históricos. Puede añadir los hitos del movimiento feminista."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El artículo parte de «El cuento de la criada», de Margaret Atwood, para repasar las utopías y distopías escritas por mujeres: Christine de Pizan (1405), Margaret Cavendish (1666) y Mary E. Bradley Lane (1880). Frente a la tradición masculina de Moro, Campanella y Bacon, propone una genealogía propia: las ginotopías, mundos gobernados por mujeres que critican la sociedad de su tiempo. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Teresa López-Pellisa, «Dones, entre l’ideal i l’indesitjable», _El País_, edición de Cataluña, 14 de marzo de 2018.",
+        enlaces: [["Leer el texto en la copia del preparador, páginas 3 y 4", "https://rafaelmontes.net/?descargar_pdf=2877"]]
+      }
+    ]
+  },
+  {
+    id: "ct-2018-1b-arte",
+    examen: "ct-2018",
+    parte: "Opción 1, parte A, cuestión 2",
+    disciplina: "Historia del Arte",
+    titulo: "Una ciudad levantada con libros",
+    apartados: [
+      "Haga un comentario iconográfico e iconológico de la miniatura de «Le Livre de la Cité des Dames»."
+    ],
+    documentos: [
+      {
+        nombre: "Miniatura",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ct-2018-1b-arte-1.jpg",
+        ancho: 1100,
+        alto: 723,
+        alt: "A la izquierda, tres damas coronadas hablan con una mujer ante un escritorio; a la derecha, dos mujeres levantan un muro",
+        solucion: "Christine de Pizan, _La ciudad de las damas_, 1405: Cristina recibe a la Razón, la Rectitud y la Justicia, y levanta con ellas la ciudad.",
+        credito: "La misma escena, de otro manuscrito de la obra: Maestro de la Cité des Dames, dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ct-2018-2a-geografia",
+    examen: "ct-2018",
+    parte: "Opción 2, parte A, cuestión 1",
+    disciplina: "Geografía",
+    titulo: "Una guerra que empieza por el acero",
+    apartados: [
+      "Haga un comentario del fragmento del artículo y de la infografía. Analice la situación del comercio mundial, Bretton Woods, la creación de la OMC en 1995, la globalización y sus consecuencias, el impacto de China y la India, los principales bloques geoeconómicos y problemas como la pobreza, la sostenibilidad y el papel de conferencias como la de Doha."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El artículo cuenta cómo Donald Trump subió en 2018 los aranceles al acero (25 %) y al aluminio (10 %), y sitúa la medida en una ola proteccionista que viene de la crisis financiera y del fracaso de la ronda de Doha. Recoge la respuesta de la Unión Europea y de China, y explica que el acero pesa poco en la economía mundial, pero mucho como símbolo. La infografía trata de la producción mundial de acero y del peso de China. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Thiago Ferrer Morini, «Tambores de acero para una guerra comercial», _El País_, Negocios, 17 de marzo de 2018.",
+        enlaces: [["Leer el texto en la copia del preparador, páginas 8 a 10", "https://rafaelmontes.net/?descargar_pdf=2877"]]
+      }
+    ]
+  },
+  {
+    id: "ct-2018-2b-arte",
+    examen: "ct-2018",
+    parte: "Opción 2, parte A, cuestión 2",
+    disciplina: "Historia del Arte",
+    titulo: "Un cuadro sin centro",
+    apartados: [
+      "Haga un comentario iconográfico e iconológico de la obra «No. 5, 1948», de Jackson Pollock."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ct-2018-2b-arte-1.jpg",
+        ancho: 1000,
+        alto: 588,
+        alt: "Superficie cubierta por completo de hilos y manchas de pintura marrón, gris, blanca y amarilla",
+        solucion: "Jackson Pollock, _No. 5, 1948_. Colección particular.",
+        credito: "© Pollock-Krasner Foundation / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "ga-2017-a1-historia",
+    examen: "ga-2017",
+    parte: "Ejercicio práctico, a.1",
+    disciplina: "Historia",
+    titulo: "Cuatro mil mujeres contra una máquina",
+    apartados: [
+      "Análisis y comentario del siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«O luns 7 do actual houbo un pronunciamento de mulleres na fábrica da Palloza desta cidade (A Coruña).",
+          "Parece que no canto dos cigarros que antes se facían nesta fábrica, están agora ensaiando a construción doutros de diferente feitura e (…) crearon un taller de pitos cunha máquina para picar o tabaco. Como ambas operacións son novas, non se prestan nin acomodan a elas as cigarreiras, porque non saben facelos, tardando tanto en elaboralos que a penas sacan a terceira parte do xornal que adoitaban (…). Alporizáronse aquelas catro mil mulleres, arremetendo contra os xefes e empregados do establecemento, destruíndo todo o tabaco (…), racharon e fixeron anacos as máquinas novas (…), tirándoas ao mar, o mesmo que os mobles, papeis, libros de caixa e efectos que atoparon nas habitacións do director»."
+        ],
+        solucion: "Motín de las cigarreras de A Coruña, 7 de diciembre de 1857. _El País. Diario de Pontevedra_, 13 de diciembre de 1857."
+      }
+    ]
+  },
+  {
+    id: "ga-2017-b1-geografia",
+    examen: "ga-2017",
+    parte: "Ejercicio práctico, b.1",
+    disciplina: "Geografía",
+    titulo: "Cuando España volvió a hacer las maletas",
+    apartados: [
+      "Análisis y comentario de la gráfica."
+    ],
+    documentos: [
+      {
+        nombre: "Barras agrupadas",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2017-b1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 682,
+        alt: "Barras de inmigración, emigración y saldo migratorio por años, con saldos negativos entre 2010 y 2015",
+        solucion: "Flujo migratorio de España, 2008-2016.",
+        credito: "Gráfico rehecho por OPÓgina con los valores leídos en la copia, redondeados (INE)."
+      }
+    ]
+  },
+  {
+    id: "ga-2017-b2-geografia",
+    examen: "ga-2017",
+    parte: "Ejercicio práctico, b.2",
+    disciplina: "Geografía",
+    titulo: "El mapa de los bosques que habría",
+    apartados: [
+      "Análisis y comentario de la imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2017-b2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 997,
+        alt: "Mapa de la península ibérica con manchas de color según las especies de árboles",
+        solucion: "Vegetación potencial de España.",
+        credito: "Mapa equivalente, no el del examen: redibujado a partir de Peninsula Iberica bosques1, de Carlosblh, CC BY-SA 3.0, Wikimedia Commons; misma licencia. Contornos de Natural Earth."
+      }
+    ]
+  },
+  {
+    id: "ga-2017-c1-arte",
+    examen: "ga-2017",
+    parte: "Ejercicio práctico, c, primera lámina",
+    disciplina: "Historia del Arte",
+    titulo: "Una batalla en un palmo de bronce",
+    apartados: [
+      "Comente la siguiente lámina de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2017-c1-arte-1.jpg",
+        ancho: 1100,
+        alto: 1078,
+        alt: "Relieve dorado con una multitud de guerreros, un gigante caído en primer término y una ciudad al fondo",
+        solucion: "Lorenzo Ghiberti, _David y Goliat_, puerta del Paraíso, Baptisterio de Florencia, 1425-1452.",
+        credito: "Sailko, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ga-2017-c2-arte",
+    examen: "ga-2017",
+    parte: "Ejercicio práctico, c, segunda lámina",
+    disciplina: "Historia del Arte",
+    titulo: "Tres colores enchufados",
+    apartados: [
+      "Comente la siguiente lámina de arte."
+    ],
+    documentos: [
+      {
+        nombre: "Instalación",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2017-c2-arte-1.jpg",
+        ancho: 322,
+        alto: 500,
+        alt: "Tubos fluorescentes en un rincón que tiñen las paredes de azul, blanco y rojo",
+        solucion: "Dan Flavin, obra sin título dedicada al segundo centenario de la Revolución francesa, 1989.",
+        credito: "© Dan Flavin / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "ga-2016-a1-historia",
+    examen: "ga-2016",
+    parte: "Ejercicio práctico, a.1",
+    disciplina: "Historia",
+    titulo: "El rey contesta y no promete",
+    apartados: [
+      "Análisis y comentario del siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«1. Primeiramente, a los primeros capítulos que hablaban de obedecer y cumplir lo que debéis y estáis obligados a nuestro real servicio y a vuestra fidelidad en no consentir ni permitir que en ese reino haya alborotos ni escándalos (…) todo ello me ha parecido a mí muy bien y hecho como de vosotros de vuestra grande y antigua fidelidad. Yo siempre lo confié y así os ruego y encargo mucho como yo de vosotros lo espero. (…)",
+          "2. Cuanto a lo que suplicáis que ese reino tenga voz y voto en las Cortes y que no haya de estar por lo que fuere otorgado por la ciudad de Zamora (…), como ahora no se han de hacer Cortes y mi ida a esos reinos será breve, yo os ruego que en esto por ahora no sufráis para que en esto no se haga mudanza, que yendo yo allá, veré y proveeré lo que toca al bien de ese reino como es razón y él lo merece. (…)",
+          "4. A lo que suplicáis que la especiería que se trajese de aquí en adelante de las islas descubiertas se descargue en la ciudad de La Coruña, y que allí haya Casa de Contratación como la hay en Sevilla de la Contratación de las Indias, hasta ahora no he determinado lo que será más conveniente hacerse en esto por ser nueva (…).",
+          "9. Cuanto a lo que suplicáis que hay mucha falta de armas en ese reino, mando que se lleven de Flandes cuatro o cinco mil coseletes y picas para repartirlos en ese reino. (…)",
+          "10. A lo que suplicáis de la licencia para traer pan a ese reino, porque habría necesidad de ello, (…) por la presente os mando enviar una cédula mía para que puedan traer de Andalucía a ese reino dos mil “cahízes” de pan»."
+        ],
+        solucion: "Carlos I, respuesta a las peticiones de la Asamblea de Melide, 1521."
+      }
+    ]
+  },
+  {
+    id: "ga-2016-a2-historia",
+    examen: "ga-2016",
+    parte: "Ejercicio práctico, a.2",
+    disciplina: "Historia",
+    titulo: "Trece días alrededor de una isla",
+    apartados: [
+      "Análisis y comentario del siguiente mapa."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa histórico",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2016-a2-historia-1.jpg",
+        ancho: 1100,
+        alto: 848,
+        alt: "Mapa de Cuba y Florida con bases, misiles, barcos y un arco de bloqueo naval",
+        solucion: "La crisis de los misiles de Cuba, octubre de 1962.",
+        credito: "Mapa equivalente, con la misma leyenda: dibujado por OPÓgina con datos de Natural Earth; la posición de los barcos es esquemática."
+      }
+    ]
+  },
+  {
+    id: "ga-2016-b1-geografia",
+    examen: "ga-2016",
+    parte: "Ejercicio práctico, b.1",
+    disciplina: "Geografía",
+    titulo: "De un millón a casi cien",
+    apartados: [
+      "Análisis y comentario de la gráfica."
+    ],
+    documentos: [
+      {
+        nombre: "Gráfico de líneas",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2016-b1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 792,
+        alt: "Dos líneas ascendentes, de visitantes y de ingresos por turismo, de 1955 a 2012",
+        solucion: "Turismo en España, 1955-2012.",
+        credito: "Gráfico rehecho por OPÓgina con los datos del examen. Fuente: INE."
+      }
+    ]
+  },
+  {
+    id: "ga-2016-b2-geografia",
+    examen: "ga-2016",
+    parte: "Ejercicio práctico, b.2",
+    disciplina: "Geografía",
+    titulo: "Un zócalo roto en bloques",
+    apartados: [
+      "Análisis y comentario de la imagen, identificando las principales formas de relieve."
+    ],
+    documentos: [
+      {
+        nombre: "Corte topográfico y geológico",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2016-b2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 460,
+        alt: "Perfil del relieve gallego de noroeste a sureste, con bloques levantados y hundidos separados por fallas",
+        solucion: "Corte del macizo galaico, de noroeste a sureste.",
+        credito: "Corte redibujado por OPÓgina a partir de la copia, con los mismos rótulos."
+      }
+    ]
+  },
+  {
+    id: "ga-2016-c-arte",
+    examen: "ga-2016",
+    parte: "Ejercicio práctico, c",
+    disciplina: "Historia del Arte",
+    titulo: "Dos fachadas separadas por 450 años",
+    apartados: [
+      "Compare, identifique y comente estas dos láminas de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2016-c-arte-1.jpg",
+        ancho: 461,
+        alto: 447,
+        alt: "Fachada de iglesia de mármol blanco y verde, con frontón y grandes volutas a los lados",
+        solucion: "Leon Battista Alberti, fachada de Santa Maria Novella, Florencia, terminada en 1470.",
+        credito: "Yair Haklai, CC BY-SA 4.0, Wikimedia Commons, recortada."
+      },
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2016-c-arte-2.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Casa blanca de volúmenes cúbicos, con grandes ventanales y cubierta plana, entre pinos",
+        solucion: "Walter Gropius, casa del director de la Bauhaus, Dessau, 1925-1926. En la imagen, otra de las casas de los maestros.",
+        credito: "Edificio equivalente, de la misma colonia: casa de Muche y Schlemmer. M_H.DE, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2016-1a-historia",
+    examen: "an-2016",
+    parte: "Primer ejercicio, 1A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "«El Gobierno es beligerante»",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«La República se hará respetar, y si no se hace respetar se hará temer… el enemigo persiste, el enemigo sigue con sus ataques, con sus violencias, incomodando, molestando, agriando la República. La táctica de la simple defensa no basta. Es más eficaz para aquellos que representan el impulso que vosotros representáis, hombres del Frente Popular, la táctica del ataque a fondo. Digo que se ha terminado de tener contemplaciones con los enemigos abiertos ni siquiera con los enemigos enmascarados de la República (¡Muy bien!); yo os digo que allí donde el enemigo se presente, si es enemigo declarado y a faz descubierta, iremos a aplastarle y en aquellos sitios en donde el enemigo está como embozado, metido en los últimos rincones del organismo propio de la República, torpedeando constantemente su labor, haciendo que ésta fracase, poniendo bastones en la rueda del carro triunfal de la República, ¡ah!, iremos también a aplastarle, a desenmascararle y a ponerle en su sitio. […]",
+          "Me refiero al problema del fascismo, que todos sabemos lo que propone. En cuanto a esto, el Gobierno no admite ni siquiera duda de cuál es su posición. Yo decía, Sres. Diputados, hace unas semanas, ocupando el puesto de Ministro de Gobernación, que no estaba en aquel cargo dispuesto a tolerar una guerra civil en España. Lo reitero ahora; pero digo que cuando se trata de fascismo, cuando se trata de implantar en España un sistema que va contra la República democrática y contra todas aquellas conquistas que hemos realizado en compañía del proletariado, ¡ah!, yo no sé permanecer al margen de esas luchas y os manifiesto, señores del Frente Popular, que contra el fascismo el Gobierno es beligerante. (¡Muy bien!)»"
+        ],
+        solucion: "Santiago Casares Quiroga, declaración ministerial ante las Cortes, 19 de mayo de 1936."
+      }
+    ]
+  },
+  {
+    id: "an-2016-1b-historia",
+    examen: "an-2016",
+    parte: "Primer ejercicio, 1B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un imperio cortado en porciones",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa histórico",
+        tipo: "Mapa",
+        texto: "El mapa muestra el Imperio romano dividido en diócesis y en cuatro grandes zonas, con sus capitales, tras las reformas de Diocleciano. No consta su autoría: se describe y se enlaza.",
+        solucion: "El Imperio romano tras la reforma administrativa de Diocleciano (284-305).",
+        enlaces: [["Ver el mapa en la copia del preparador", "https://rafaelmontes.net/?descargar_pdf=2351"]]
+      }
+    ]
+  },
+  {
+    id: "an-2016-2a-geografia",
+    examen: "an-2016",
+    parte: "Segundo ejercicio, 2A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Rojo en los trópicos, rosa en el interior",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2016-2a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 502,
+        alt: "Mapa del mundo con los desiertos cálidos en rojo y los fríos en rosa",
+        solucion: "Climas desérticos cálido (BWh) y frío (BWk) de la clasificación de Köppen.",
+        credito: "Mapa equivalente, con las mismas clases: Maulucioni, a partir de Beck y otros (2018), CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2016-2b-geografia",
+    examen: "an-2016",
+    parte: "Segundo ejercicio, 2B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Pocas fincas y mucha tierra",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        nombre: "Barras agrupadas",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/an-2016-2b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 1027,
+        alt: "Dos gráficos de barras por tamaño de las explotaciones: superficie ocupada y número",
+        solucion: "Tamaño y número de las explotaciones agrarias en España, 1962-2013.",
+        credito: "Gráfico rehecho por OPÓgina con los datos del examen. Fuente: INE."
+      }
+    ]
+  },
+  {
+    id: "an-2016-3a-arte",
+    examen: "an-2016",
+    parte: "Tercer ejercicio, 3A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un panteón que mira a la plaza",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/an-2016-3a-arte-1.jpg",
+        ancho: 938,
+        alto: 1250,
+        alt: "Fachada renacentista de piedra con portada en arco de triunfo y dos torres cilíndricas a los lados",
+        solucion: "Andrés de Vandelvira, Sacra Capilla del Salvador, Úbeda (Jaén), consagrada en 1559.",
+        credito: "Pemolo, CC BY-SA 3.0 ES, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2016-3b-arte",
+    examen: "an-2016",
+    parte: "Tercer ejercicio, 3B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un entierro bajo un telón de oro",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/an-2016-3b-arte-1.jpg",
+        ancho: 461,
+        alto: 631,
+        alt: "Grupo de figuras policromadas que depositan el cuerpo de Cristo en un sepulcro, con un paisaje al fondo",
+        solucion: "Pedro Roldán, _Entierro de Cristo_, retablo mayor del Hospital de la Caridad, Sevilla, 1670-1673.",
+        credito: "Anual, CC BY 3.0, Wikimedia Commons, recortada."
+      }
+    ]
+  },
+  {
+    id: "as-2016-1-historia",
+    examen: "as-2016",
+    parte: "Ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Una promesa con letra pequeña",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "24 de octubre de 1915. […]",
+          "Los dos distritos de Mersina y Alejandreta y las partes de Siria situadas al oeste de los distritos de Damasco, Homs, Hama y Alepo no puede decirse que sean puramente árabes, y deben quedar excluidos de los límites pedidos.",
+          "Con esta modificación, y sin perjuicio de nuestros tratados vigentes con jefes árabes, aceptamos esos límites.",
+          "En cuanto a las regiones comprendidas en esas fronteras en las que Gran Bretaña es libre de actuar sin detrimento de los intereses de su aliada, Francia, estoy autorizado, en nombre del Gobierno de Gran Bretaña, a dar las siguientes garantías […]:",
+          "Con sujeción a las modificaciones anteriores, Gran Bretaña está dispuesta a reconocer y apoyar la independencia de los árabes en todas las regiones comprendidas en los límites pedidos por el jerife de La Meca. […]"
+        ],
+        solucion: "Carta de Henry McMahon a Husayn, jerife de La Meca, 24 de octubre de 1915.",
+        credito: "Fragmento en traducción propia del inglés. El examen llevaba la carta más completa, en otra traducción."
+      }
+    ]
+  },
+  {
+    id: "as-2016-2-geografia",
+    examen: "as-2016",
+    parte: "Ejercicio 2 de 4",
+    disciplina: "Geografía",
+    titulo: "¿Quién se bebe el agua?",
+    apartados: [
+      "Analice y comente el siguiente ejercicio de geografía."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Es un mapa temático de la demanda total de agua en España en 2001. El color de cada cuenca indica qué parte del total nacional consume; la del Ebro es la que más. Unos círculos proporcionales reparten la demanda por usos: regadío, urbano, industrial y refrigeración. El círculo del total nacional muestra que el regadío es, con mucho, el uso principal. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "Demanda de agua en España, 2001.",
+        enlaces: [["Ver el mapa en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2987"]]
+      }
+    ]
+  },
+  {
+    id: "as-2016-3-arte",
+    examen: "as-2016",
+    parte: "Ejercicio 3 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "El primer pecado, junto a un arco",
+    apartados: [
+      "Comente la imagen artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        texto: "Es una pintura mural románica en el frente de un arco. A la izquierda, un personaje con nimbo y manto da vida a un hombre desnudo; a la derecha, un hombre y una mujer desnudos, junto a un árbol con una serpiente enroscada, se tapan con las manos. La fotografía es de autoría ajena: se describe y se enlaza.",
+        solucion: "Pinturas de la ermita de la Vera Cruz de Maderuelo (Segovia), siglo XII: creación de Adán y pecado original. Museo del Prado, Madrid.",
+        enlaces: [["Ver la imagen en la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=2987"]]
+      }
+    ]
+  },
+  {
+    id: "as-2016-4-historia",
+    examen: "as-2016",
+    parte: "Ejercicio 4 de 4",
+    disciplina: "Historia",
+    titulo: "Un gobierno sentado en un salón",
+    apartados: [
+      "Comente la fotografía."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        texto: "Es una fotografía en blanco y negro. Unos diez hombres posan en un salón, casi todos sentados en semicírculo y dos de pie. Visten chaquetas, cazadoras y abrigos oscuros; detrás hay un cortinaje y un reloj de pared. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "Consejo Soberano de Asturias y León, 1937.",
+        enlaces: [["Ver la fotografía en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2987"]]
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

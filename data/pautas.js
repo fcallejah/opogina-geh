@@ -2821,6 +2821,294 @@ const pautas = {
     terminos: [["Contraposto", "reparto del peso en una pierna, que inclina caderas y hombros."], ["Cera perdida", "técnica en la que el metal ocupa el lugar de la cera."], ["Estilo severo", "el de transición entre lo arcaico y lo clásico."]],
     error: "Atribuirlos con seguridad a un escultor."
   },
+  "ct-2018-1a-historia": {
+    pista: "¿Para qué inventar un mundo que no existe? Piensa en qué critica cada autora del suyo.",
+    pasos: [
+      "Clasifica: artículo de divulgación en la prensa, publicado días después de la huelga feminista del 8 de marzo de 2018.",
+      "Resume la tesis: existe una tradición de utopías escritas por mujeres, olvidada por el canon.",
+      "Ordena los hitos: _querelle des femmes_ y Christine de Pizan; Olympe de Gouges y Mary Wollstonecraft; Seneca Falls (1848) y sufragismo; Beauvoir (1949), segunda ola y feminismos actuales.",
+      "Explica la historiografía: de la historia social a la historia de las mujeres y al género como categoría de análisis, según Joan W. Scott (1986).",
+      "Valora la influencia real: una utopía no cambia la ley, pero permite pensar lo que parecía natural como algo que puede cambiar."
+    ],
+    terminos: [["Ginotopía", "utopía de una sociedad de mujeres."], ["Distopía", "sociedad imaginada peor que la real."], ["Género", "significado social que se da a la diferencia entre los sexos."]],
+    error: "Llamar feminista a Christine de Pizan sin matizar. El término es del siglo XIX."
+  },
+  "ct-2018-1b-arte": {
+    pista: "Son dos escenas en una. Busca a la misma mujer de azul en las dos.",
+    pasos: [
+      "Identifica: miniatura parisina de principios del siglo XV, gótico internacional. El examen llevaba el manuscrito Harley 4431, el de la Reina.",
+      "Describe: a la izquierda, Cristina en su estudio con tres damas coronadas; a la derecha, pone sillares con ayuda de una de ellas.",
+      "Reconoce los atributos: espejo de la Razón, regla de la Rectitud y medida de la Justicia.",
+      "Interpreta: escribir es construir. Los muros son los ejemplos de mujeres ilustres con los que responde a los autores misóginos.",
+      "Contextualiza: Cristina vive de su escritura, dirige el taller y ofrece el libro a la reina Isabel de Baviera."
+    ],
+    terminos: [["Iconología", "interpretación del significado profundo de una imagen."], ["Atributo", "objeto que permite reconocer a un personaje."], ["Gótico internacional", "estilo cortesano y elegante en torno a 1400."]],
+    error: "Describir la escena y no explicar la metáfora del edificio."
+  },
+  "ct-2018-2a-geografia": {
+    pista: "Si el acero pesa tan poco en la economía, ¿por qué se empieza por él?",
+    pasos: [
+      "Clasifica: artículo económico con infografía. Separa los datos de la opinión.",
+      "Explica el sistema: Bretton Woods (1944), GATT (1947) y OMC (1995). Reglas comunes para bajar aranceles.",
+      "Describe el cambio: deslocalización, China en la OMC desde 2001 y como primera productora de acero, y pérdida de empleo industrial en las regiones antiguas.",
+      "Relaciona con los bloques: Unión Europea, el acuerdo de América del Norte, Mercosur y Asia oriental. Doha se atascó por la agricultura.",
+      "Impacto y medidas: represalias, precios más altos y emisiones del acero. Reglas multilaterales, reconversión y acero menos contaminante. Actualiza con lo ocurrido desde 2018."
+    ],
+    terminos: [["Arancel", "impuesto a los productos que se importan."], ["Dumping", "venta por debajo del coste para ganar mercado."], ["Ronda de Doha", "negociación comercial abierta en 2001 y nunca cerrada del todo."]],
+    error: "Tomar partido por el libre comercio o el proteccionismo sin decir quién gana y quién pierde."
+  },
+  "ct-2018-2b-arte": {
+    pista: "Te piden iconografía y no hay figuras. Esa es la dificultad: ¿qué dice entonces?",
+    pasos: [
+      "Identifica: expresionismo abstracto estadounidense, pintura de acción, 1948.",
+      "Analiza la técnica: soporte en el suelo y pintura fluida que gotea y se lanza. El color se cruza en capas, sin fondo ni figura.",
+      "Observa la composición: _all-over_, sin centro ni jerarquía. El ojo sigue el gesto.",
+      "Interpreta: el tema es el acto de pintar. Suma el automatismo surrealista, Jung y la pintura de arena de los navajos.",
+      "Contextualiza: Nueva York sustituye a París tras la guerra; Greenberg y Rosenberg lo defienden, y su difusión oficial en la Guerra Fría es objeto de debate."
+    ],
+    terminos: [["Dripping", "técnica de dejar gotear la pintura."], ["All-over", "superficie cubierta por igual, sin un centro."], ["Pintura de acción", "la que muestra el gesto del pintor."]],
+    error: "Decir que no significa nada o que lo haría cualquiera."
+  },
+  "ga-2017-a1-historia": {
+    pista: "No rompen las máquinas por ser nuevas. Busca en el texto qué pasa con el jornal.",
+    pasos: [
+      "Clasifica: noticia de prensa, casi contemporánea, en versión gallega. Es una mirada desde fuera y poco amable.",
+      "Resume: el nuevo tipo de cigarro reduce el jornal a un tercio, y las trabajadoras destruyen tabaco, máquinas y papeles.",
+      "Contextualiza: fábricas estatales de tabaco, trabajo manual femenino muy numeroso, bienio progresista recién terminado y crisis de subsistencias de 1857.",
+      "Relaciona: ludismo inglés (1811-1816), Alcoy (1821) y la fábrica Bonaplata de Barcelona (1835).",
+      "Valora: conciencia obrera temprana de mujeres con oficio y red de apoyo. Emilia Pardo Bazán las retrató en _La Tribuna_ (1883)."
+    ],
+    terminos: [["Ludismo", "protesta que destruye máquinas para defender el empleo o el salario."], ["Destajo", "pago por pieza hecha."], ["Estanco", "monopolio del Estado sobre un producto, como el tabaco."]],
+    error: "Presentarlas como enemigas del progreso. Defienden su jornal."
+  },
+  "ga-2017-b1-geografia": {
+    pista: "La barra verde es la resta de las otras dos. ¿En qué año toca fondo?",
+    pasos: [
+      "Clasifica: barras agrupadas con dos flujos y un saldo. Avisa de que 2016 solo recoge el primer semestre.",
+      "Describe: saldo de unos 310 000 en 2008, casi cero en 2009, negativo desde 2010, mínimo de unos −250 000 en 2013 y vuelta a positivo en 2016.",
+      "Explica: fin del ciclo inmobiliario, paro por encima del 25 % en 2013 y recuperación posterior.",
+      "Matiza quién se va: sobre todo extranjeros que retornan, también jóvenes españoles cualificados.",
+      "Impacto: menos población joven y menos nacimientos. Medidas: retorno del talento, integración y empleo. Actualiza: desde entonces el saldo ha vuelto a ser muy alto."
+    ],
+    terminos: [["Saldo migratorio", "inmigrantes menos emigrantes."], ["Fuga de cerebros", "salida de personas con alta formación."], ["Flujo", "movimientos en un periodo; el total de residentes es otra cosa."]],
+    error: "Hablar solo de jóvenes españoles que emigran."
+  },
+  "ga-2017-b2-geografia": {
+    pista: "Potencial no quiere decir actual. ¿Qué habría si nadie hubiera tocado nada?",
+    pasos: [
+      "Clasifica: mapa corocromático de vegetación potencial. No muestra lo que hay hoy.",
+      "Distingue regiones: eurosiberiana al norte, con roble y haya; mediterránea en el resto, con encina, alcornoque, quejigo y sabina. Pirineos con abeto y pino negro.",
+      "Explica: lluvia y temperatura, suelo ácido o calizo y altitud. El alcornoque busca suelos silíceos y humedad; la sabina aguanta el frío seco.",
+      "Señala los extremos: centro del valle del Ebro, estepario, y litoral cálido con algarrobo y palmito. Falta Canarias, la región macaronésica.",
+      "Compara con lo real: roturación, pastoreo, incendios, eucalipto y pino. Medidas: repoblar con especies propias, prevenir incendios y conservar la dehesa."
+    ],
+    terminos: [["Vegetación climácica", "la que corresponde al clima y al suelo sin intervención humana."], ["Planta esclerófila", "la de hoja dura que resiste la sequía."], ["Dehesa", "monte aclarado para combinar árboles, pasto y cultivo."]],
+    error: "Leerlo como si esos bosques existieran hoy."
+  },
+  "ga-2017-c1-arte": {
+    pista: "Las figuras de abajo casi salen del panel. ¿Y las del fondo?",
+    pasos: [
+      "Identifica: panel de la tercera puerta del Baptisterio, obra de Ghiberti para el gremio de Calimala.",
+      "Analiza: bronce dorado; figuras casi exentas delante y relieve muy bajo al fondo, para dar profundidad.",
+      "Lee el relato: David corta la cabeza de Goliat, los israelitas persiguen a los filisteos y David vuelve a Jerusalén. Tres momentos en un espacio.",
+      "Contextualiza: concurso de 1401, taller donde se forma Donatello y teoría de la perspectiva de Alberti.",
+      "Compara con la segunda puerta, de marcos góticos. Miguel Ángel, según la tradición, dio a esta su nombre."
+    ],
+    terminos: [["Schiacciato", "relieve muy plano que sugiere profundidad."], ["Relato continuo", "varios momentos en una misma escena."], ["Dorado al fuego", "técnica que fija el oro con mercurio."]],
+    error: "Situarlo en la puerta del concurso de 1401. Es la siguiente."
+  },
+  "ga-2017-c2-arte": {
+    pista: "Azul, blanco y rojo, en 1989. ¿Qué se celebraba?",
+    pasos: [
+      "Identifica: minimalismo estadounidense, instalación con fluorescentes comerciales.",
+      "Analiza: módulos industriales repetidos en vertical. La luz desborda el objeto y pinta la pared, el suelo y a quien mira.",
+      "Interpreta: la bandera francesa en el segundo centenario de la Revolución, sin una sola figura.",
+      "Contextualiza: años sesenta, reacción contra el gesto del expresionismo abstracto. Compañeros: Judd y Andre.",
+      "Relaciona: _ready-made_ de Duchamp, Tatlin, a quien Flavin dedicó una serie, y las vidrieras góticas."
+    ],
+    terminos: [["Minimalismo", "arte de formas simples y repetidas, sin huella personal."], ["Instalación", "obra que ocupa y transforma un espacio."], ["Ready-made", "objeto corriente presentado como arte."]],
+    error: "Preguntarse si es arte y no analizar la luz."
+  },
+  "ga-2016-a1-historia": {
+    pista: "Cuenta cuántas peticiones concede y cuántas deja para más adelante.",
+    pasos: [
+      "Clasifica: cédula real, fuente primaria de tipo jurídico y político, dirigida a las autoridades del reino de Galicia.",
+      "Resume: agradece la fidelidad, aplaza el voto en Cortes y la Casa de la Especiería, y concede armas y trigo.",
+      "Contextualiza: guerra de las Comunidades. En diciembre de 1520, la nobleza y el clero gallegos se reúnen en Melide para mantener el orden y pedir favores.",
+      "Explica el voto: Zamora hablaba por Galicia en las Cortes. No lo recuperó hasta 1623, a cambio de dinero.",
+      "Relaciona: la Casa de la Especiería de A Coruña se creó en 1522 y se acabó tras vender Carlos I sus derechos sobre las Molucas, en 1529."
+    ],
+    terminos: [["Cédula real", "orden escrita del rey."], ["Voz y voto en Cortes", "derecho de una ciudad a enviar procuradores."], ["Especiería", "islas de las especias, las Molucas."]],
+    error: "Decir que Galicia se unió a los comuneros. Su nobleza se mantuvo fiel al rey."
+  },
+  "ga-2016-a2-historia": {
+    pista: "Mide la distancia de La Habana a Florida y entenderás el miedo.",
+    pasos: [
+      "Clasifica: mapa histórico-militar. Lee la leyenda: bases de cada potencia, bloqueo y flota.",
+      "Contextualiza: revolución de 1959, embargo, bahía de Cochinos (1961), y misiles estadounidenses en Turquía e Italia.",
+      "Cuenta los hechos: fotos de un avión U-2, bloqueo que Kennedy llama «cuarentena» y acuerdo del 28 de octubre.",
+      "Explica el acuerdo: retirada soviética, promesa de no invadir Cuba y retirada discreta de los misiles de Turquía.",
+      "Cierra: teléfono rojo y tratado de prohibición parcial de pruebas (1963). Empieza la distensión y crece el recelo chino."
+    ],
+    terminos: [["Disuasión nuclear", "evitar un ataque por miedo a la respuesta."], ["Teléfono rojo", "línea directa entre Washington y Moscú."], ["Coexistencia pacífica", "rivalidad sin guerra directa."]],
+    error: "Olvidar los misiles de Turquía. Sin ellos, la decisión soviética no se entiende."
+  },
+  "ga-2016-b1-geografia": {
+    pista: "Una línea se frena en 1973 y la otra se dispara después. No miden lo mismo.",
+    pasos: [
+      "Clasifica: gráfico de dos líneas con unidades distintas en un solo eje: millones de personas y miles de millones de euros. Los años no están igual de separados.",
+      "Describe: 1 millón en 1955, 34,5 en 1973, bajada, 54 en 1989 y 99,8 en 2011. Los ingresos crecen sobre todo desde 1985.",
+      "Explica: Plan de Estabilidad, vuelos chárter, vacaciones pagadas y sol y playa barato; crisis del petróleo, de 1990 y de 2008.",
+      "Aclara: visitante incluye al excursionista que no duerme, y los ingresos están en dinero corriente.",
+      "Impacto: divisas y empleo, pero estacionalidad, costa urbanizada y agua. Medidas: calidad, interior y cultura, límites en zonas saturadas y vivienda protegida del alquiler turístico. Actualiza con los datos recientes."
+    ],
+    terminos: [["Turista", "visitante que pasa al menos una noche."], ["Estacionalidad", "concentración en unos meses."], ["Capacidad de carga", "número de visitantes que un lugar soporta sin degradarse."]],
+    error: "Dar los visitantes por turistas. Los turistas eran bastantes menos."
+  },
+  "ga-2016-b2-geografia": {
+    pista: "La línea de puntos dibuja lo que hubo. ¿Qué lo rompió?",
+    pasos: [
+      "Clasifica: corte de unos 280 km. La escala vertical está muy exagerada.",
+      "Recorre las unidades: bloque litoral, fosa de Tui, dorsal gallega, superficie de Chantada, fosas de Monforte, sierra Segundera y Meseta.",
+      "Explica el origen: zócalo hercínico arrasado, que la orogenia alpina fractura en bloques. Los hundidos se rellenan de sedimentos.",
+      "Nombra los tipos: _horst_ en las sierras, fosa en las depresiones, relieve de granito con berrocales y huellas glaciares en la Segundera.",
+      "Relaciona: las fosas concentran agricultura, viñedo, ciudades y caminos. Impacto: canteras, embalses e incendios. Medidas: restaurar, ordenar el monte y proteger los valles."
+    ],
+    terminos: [["Horst", "bloque levantado entre fallas."], ["Fosa tectónica", "bloque hundido entre fallas."], ["Zócalo", "base de rocas antiguas y rígidas."]],
+    error: "Creer que las pendientes son reales. La escala vertical está exagerada."
+  },
+  "ga-2016-c-arte": {
+    pista: "Las dos son geometría. Una la adorna; la otra la deja sola.",
+    pasos: [
+      "Identifica las dos: Quattrocento florentino y Movimiento Moderno.",
+      "Analiza Alberti: respeta la parte baja gótica, encaja todo en un cuadrado y une nave central y laterales con volutas.",
+      "Analiza Gropius: cubos que se cruzan, cubierta plana, ventanas en franja y piezas pensadas para fabricarse en serie. Vivienda y taller.",
+      "Compara: proporción y módulo en ambas; piel de mármol y mensaje religioso y familiar frente a función y ausencia de adorno.",
+      "Sitúa las ideas: _De re aedificatoria_ y mecenazgo de Rucellai; la Bauhaus, de Weimar a Dessau, cerrada en 1933."
+    ],
+    terminos: [["Módulo", "medida que se repite y ordena un edificio."], ["Voluta", "adorno en espiral; aquí, pieza que une dos alturas."], ["Funcionalismo", "la forma nace del uso."]],
+    error: "Hacer dos comentarios seguidos. Se pide comparar."
+  },
+  "an-2016-1a-historia": {
+    pista: "Faltan dos meses para la guerra. ¿Contra quién se dirige y qué quiere evitar?",
+    pasos: [
+      "Clasifica: discurso parlamentario, fuente primaria. Es la presentación de un Gobierno y busca aplausos de su mayoría.",
+      "Resume: ataque a los enemigos declarados y a los infiltrados en el Estado, y rechazo de la neutralidad frente al fascismo.",
+      "Contextualiza: Frente Popular desde febrero de 1936, Azaña presidente de la República, violencia en la calle y conspiración militar dirigida por Mola.",
+      "Analiza el tono: lenguaje de combate en un clima de polarización. La derecha lo citó como prueba de parcialidad; sus defensores, como aviso a quien preparaba un golpe.",
+      "Cierra: Casares desoyó señales de la sublevación y dimitió el 18 de julio. Contrasta con los discursos de Gil-Robles y Calvo Sotelo."
+    ],
+    terminos: [["Frente Popular", "coalición electoral de izquierdas de 1936."], ["Polarización", "división de la sociedad en dos campos enfrentados."], ["Declaración ministerial", "discurso con el que un Gobierno presenta su programa."]],
+    error: "Usarlo para repartir culpas de la guerra. Explica el contexto y las dos lecturas."
+  },
+  "an-2016-1b-historia": {
+    pista: "Ninguna de las cuatro capitales es Roma. ¿Por qué?",
+    pasos: [
+      "Clasifica: mapa histórico político y administrativo, obra moderna.",
+      "Describe: cuatro zonas, doce diócesis y cerca de cien provincias. Capitales cerca de la frontera: Nicomedia, Sirmio, Milán y Tréveris.",
+      "Contextualiza: crisis del siglo III, con golpes militares, invasiones, inflación y peste.",
+      "Explica las reformas: tetrarquía, separación de mando civil y militar, impuesto por personas y tierras, y edicto de precios de 301.",
+      "Valora: el sistema de sucesión falla en 306, pero la división administrativa dura. Las diócesis dejan huella en la Iglesia. Hispania forma una diócesis."
+    ],
+    terminos: [["Tetrarquía", "gobierno de dos augustos y dos césares."], ["Diócesis", "conjunto de provincias dirigido por un vicario."], ["Dominado", "etapa en la que el emperador se presenta como señor."]],
+    error: "Confundirlo con la división definitiva del Imperio, que es de 395."
+  },
+  "an-2016-2a-geografia": {
+    pista: "Sigue los dos trópicos con el dedo. Casi todo el rojo está ahí.",
+    pasos: [
+      "Clasifica: mapa corocromático mundial de climas. Las letras BW, h y k son de Köppen.",
+      "Localiza: Sáhara, Arabia, Thar, Kalahari, Australia, Sonora; fríos en Asia central, Gobi, Patagonia y la Gran Cuenca.",
+      "Explica cuatro causas: altas presiones subtropicales, corrientes frías como la de Humboldt y Benguela, continentalidad y abrigo de montañas.",
+      "Describe: lluvia escasa e irregular, gran amplitud diaria, ríos que no llegan al mar, y plantas y animales adaptados.",
+      "Relaciona: oasis, nomadismo, petróleo, minería y energía solar. Impacto: desertificación y acuíferos fósiles agotados. Medidas: uso ahorrador del agua y restaurar los bordes."
+    ],
+    terminos: [["Anticiclón subtropical", "zona de aire que desciende y seca."], ["Endorreísmo", "ríos que no desembocan en el mar."], ["Desertificación", "degradación de tierras secas por el clima y el uso humano."]],
+    error: "Llamar desertificación a los desiertos naturales."
+  },
+  "an-2016-2b-geografia": {
+    pista: "Cruza los dos gráficos: ¿cuántas son las grandes y cuánta tierra tienen?",
+    pasos: [
+      "Clasifica: dos gráficos de barras agrupadas, en porcentaje. Arriba, la superficie; abajo, el número.",
+      "Describe: en 2013, las explotaciones de 100 hectáreas o más son el 5,5 % y ocupan el 55,5 %; las de menos de 10 son el 66 % y ocupan el 8,7 %.",
+      "Compara fechas: bajan las pequeñas, suben medianas y grandes en número, y el reparto de la tierra cambia poco.",
+      "Explica: Reconquista, desamortizaciones, reforma agraria fallida, éxodo rural, mecanización y PAC. Minifundio al norte, latifundio al sur.",
+      "Impacto: envejecimiento y abandono de fincas pequeñas. Medidas: concentración parcelaria, cooperativas, relevo generacional y ayudas mejor repartidas."
+    ],
+    terminos: [["SAU", "superficie agrícola utilizada."], ["Explotación", "unidad de gestión; no es lo mismo que la propiedad."], ["Concentración parcelaria", "unión de parcelas dispersas de un mismo dueño."]],
+    error: "Igualar explotación grande y rica. Cien hectáreas de secano no valen lo que diez de invernadero."
+  },
+  "an-2016-3a-arte": {
+    pista: "Hay escudos a los lados de la puerta. ¿Quién quería que lo recordaran?",
+    pasos: [
+      "Identifica: iglesia funeraria de Francisco de los Cobos, secretario de Carlos V. Trazas de Diego de Siloé y obra de Vandelvira.",
+      "Analiza la fachada: arco de triunfo, columnas pareadas, relieve de la Transfiguración y contrafuertes en cilindro.",
+      "Explica la planta: nave única unida a una rotonda con cúpula, según el modelo de la catedral de Granada y del Santo Sepulcro.",
+      "Interpreta: triunfo sobre la muerte y fama del linaje, con figuras paganas al servicio de un mensaje cristiano.",
+      "Contextualiza: Renacimiento andaluz, Úbeda y Baeza, patrimonio mundial desde 2003. Relaciona con la catedral de Jaén."
+    ],
+    terminos: [["Rotonda", "espacio circular cubierto con cúpula."], ["Programa iconográfico", "conjunto ordenado de imágenes con un mensaje."], ["Esviaje", "construcción en ángulo oblicuo, como la puerta de la sacristía."]],
+    error: "Tratarla como una parroquia. Es, ante todo, una tumba."
+  },
+  "an-2016-3b-arte": {
+    pista: "La hermandad que lo encargó enterraba a los pobres y a los ajusticiados.",
+    pasos: [
+      "Identifica: grupo de Pedro Roldán, retablo de Bernardo Simón de Pineda y policromía de Valdés Leal.",
+      "Analiza: figuras de bulto delante y relieve al fondo, como un escenario. Madera policromada, diagonales y rostros distintos.",
+      "Interpreta: enterrar a los muertos es una obra de misericordia, y es la que da sentido al conjunto.",
+      "Relaciona el programa: jeroglíficos de Valdés Leal sobre la muerte y cuadros de Murillo sobre la caridad, ideados con Miguel Mañara.",
+      "Contextualiza: Sevilla después de la peste de 1649. Recuerda a su hija Luisa Roldán, la Roldana, escultora de cámara."
+    ],
+    terminos: [["Retablo", "estructura decorada detrás del altar."], ["Estofado", "oro cubierto de color y rayado para imitar telas."], ["Postrimerías", "muerte, juicio, infierno y gloria."]],
+    error: "Comentar el grupo suelto. Forma parte de un programa completo."
+  },
+  "as-2016-1-historia": {
+    pista: "Subraya cada «con sujeción a» y «sin perjuicio de». Ahí está el problema.",
+    pasos: [
+      "Clasifica: carta diplomática, fuente primaria. Escribe el alto comisario británico en Egipto.",
+      "Resume: apoyo a la independencia árabe, con excepciones ambiguas en la costa siria y donde Francia tenga intereses.",
+      "Contextualiza: Primera Guerra Mundial, Imperio otomano aliado de Alemania y fracaso en Galípoli. Londres busca una rebelión, que empieza en junio de 1916.",
+      "Contrasta con otras promesas: acuerdo Sykes-Picot (1916) y declaración Balfour (1917). No encajan entre sí.",
+      "Cierra: mandatos de la Sociedad de Naciones, Faisal en Irak y Abdalá en Transjordania. El texto no nombra Palestina, y se discute todavía."
+    ],
+    terminos: [["Jerife", "descendiente de Mahoma; título del guardián de La Meca."], ["Mandato", "territorio que la Sociedad de Naciones confió a una potencia."], ["Sykes-Picot", "acuerdo secreto franco-británico para repartirse la zona."]],
+    error: "Explicar todo el conflicto actual por esta carta."
+  },
+  "as-2016-2-geografia": {
+    pista: "El color y los círculos dicen cosas distintas. Léelos por separado.",
+    pasos: [
+      "Clasifica: mapa mixto, de coropletas por cuencas y con sectores proporcionales.",
+      "Describe: el Ebro consume la mayor parte, el regadío domina casi en todas y el uso urbano pesa más donde hay grandes ciudades.",
+      "Explica: verano seco, cultivos de regadío y población en la costa. La refrigeración se liga a las centrales y devuelve casi toda el agua.",
+      "Compara demanda y recursos: déficit en el Segura y el Júcar, y excedente en el norte.",
+      "Impacto: caudales bajos, acuíferos salinizados y nitratos. Medidas: modernizar riegos, reutilizar, desalar, precios y Directiva Marco del Agua. Advierte que el dato es de 2001."
+    ],
+    terminos: [["Coropletas", "mapa que colorea cada zona según un valor relativo."], ["Uso consuntivo", "el que no devuelve el agua al medio."], ["Huella hídrica", "agua necesaria para producir un bien."]],
+    error: "Culpar a las ciudades. El regadío es el gran consumidor."
+  },
+  "as-2016-3-arte": {
+    pista: "¿Por qué tapan su cuerpo si acaban de ser creados?",
+    pasos: [
+      "Identifica: pintura mural románica castellana del siglo XII, trasladada a lienzo en 1947 y expuesta en el Prado.",
+      "Analiza: contorno negro grueso, colores planos en bandas, cuerpos esquemáticos y ausencia de fondo.",
+      "Lee el relato: creación de Adán y pecado original, seguidos, sin separación.",
+      "Interpreta el conjunto: caída del hombre y redención, con Cristo en majestad en la bóveda. Enseña y ordena el espacio.",
+      "Relaciona: talleres de Tahull y San Baudelio de Berlanga. Comenta el arranque: se hizo antes de que un pantano inundara la zona."
+    ],
+    terminos: [["Strappo", "técnica para arrancar la capa de pintura del muro."], ["Mandorla", "aureola en forma de almendra."], ["Horror vacui", "tendencia a no dejar espacios vacíos."]],
+    error: "Llamar torpe al dibujo. Al pintor no le interesaba copiar la naturaleza."
+  },
+  "as-2016-4-historia": {
+    pista: "No hay uniformes ni banderas. ¿Qué dice la ropa de quienes mandan?",
+    pasos: [
+      "Clasifica: retrato de grupo oficial, preparado para mostrar unidad.",
+      "Identifica: órgano de gobierno presidido por el socialista Belarmino Tomás, con distintas fuerzas del Frente Popular y anarquistas.",
+      "Contextualiza: Guerra Civil en el norte, aislado del resto de la zona republicana. Bilbao cae en junio de 1937 y Santander, en agosto.",
+      "Explica «soberano»: el 24 de agosto de 1937 asume todos los poderes, sin permiso del Gobierno de Valencia, para resistir. Gijón cae el 21 de octubre.",
+      "Critica la fuente: la pose esconde desacuerdos y no hay ninguna mujer. Relaciónala con octubre de 1934 y con el Consejo de Aragón."
+    ],
+    terminos: [["Frente del Norte", "zona republicana aislada del Cantábrico."], ["Consejo de Aragón", "gobierno de mayoría anarquista entre 1936 y 1937."], ["Retaguardia", "territorio lejos del combate que lo sostiene."]],
+    error: "Hablar de independencia de Asturias. Fue una medida de guerra."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [
