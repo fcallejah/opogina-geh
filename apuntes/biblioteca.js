@@ -53,6 +53,7 @@
   ponerMarcas();
   for (const boton of document.querySelectorAll("[data-vista]")) boton.addEventListener("click", () => { elegir(boton.dataset.vista); pintar(); });
   $("#buscar").addEventListener("input", pintar);
+  $("#limpiar").addEventListener("click", mostrarTodo);
   $(".library-tools").hidden = false;
   pintar();
   addEventListener("pageshow", evento => { if (evento.persisted) { ponerMarcas(); pintar(); } });

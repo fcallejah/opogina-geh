@@ -187,6 +187,7 @@ function elegirTerritorio(codigo) {
   actualizar();
 }
 selector.addEventListener("change", () => elegirTerritorio(selector.value));
+document.querySelector("#limpiar").addEventListener("click", () => { anoSeleccionado = 0; elegirTerritorio(""); });
 
 async function cargarMapa() {
   try {
