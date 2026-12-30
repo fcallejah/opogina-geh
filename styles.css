@@ -138,7 +138,7 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) { [data-marca] svg { animation: none !important; } }
 @media print { .marks { display: none; } }
 
-/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y las baldas que parpadean con ella. */
+/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y las baldas, que se vuelven transparentes con ella. */
 @property --tapa { syntax: "<number>"; inherits: true; initial-value: 0; }
 @property --filo { syntax: "<color>"; inherits: true; initial-value: transparent; }
 .word-opaque { position: relative; display: inline-block; margin-inline: .04em; padding: 0 .13em; background: #14211e; color: #f6f1e4; line-height: .98; }
@@ -177,6 +177,11 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 [data-theme="dark"] .shelf::before { background: linear-gradient(#2c1c0f, #5a3c22 35%, #8a6239 92%, #a87c4d); }
 [data-theme="dark"] .shelf::after { background: linear-gradient(#8d6237 0 9%, #744c28 14%, #603d1e 78%, #3c2410); box-shadow: 0 13px 14px -5px #000b; }
 [data-theme="dark"] .shelf-books img { box-shadow: 14px 6px 20px -2px #000a; }
+/* --cristal pasa de 0 a 1 en titular.js: libros y madera se transparentan y queda su contorno. */
+@property --cristal { syntax: "<number>"; inherits: true; initial-value: 0; }
+.shelf::before, .shelf::after, .shelf-books a::after, .shelf-books img, .shelf-books span::before { opacity: calc(1 - .9 * var(--cristal)); }
+.shelf-books span { outline: 1.5px solid rgb(from var(--lomo-pie) r g b / var(--cristal)); }
+[data-theme="dark"] .shelf-books span { outline-color: rgb(from var(--lomo) r g b / var(--cristal)); }
 @media (prefers-reduced-motion: reduce) { .shelf-books :is(a, span), .shelf-books a::after { transition: none; } }
 .credits-scroll { overflow-x: auto; }
 .principles { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1200px; margin: auto; padding: 32px 24px; }

@@ -1,4 +1,4 @@
-// Titular de la portada: «opaco» es un bloque que se abre; después, «transparente» y las cuatro baldas parpadean una vez, a la vez: la palabra se vuelve de cristal y los apuntes se encienden.
+// Titular de la portada: «opaco» es un bloque que se abre; después, «transparente» y las cuatro baldas se vuelven de cristal a la vez durante un instante.
 document.addEventListener("DOMContentLoaded", () => {
   const portada = document.querySelector(".hero");
   const opaco = portada?.querySelector(".word-opaque");
@@ -17,13 +17,13 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1. El bloque parpadea y deja leer «opaco».
     const tapa = v => ({ "--tapa": v });
     mover(opaco, [[0, tapa(1)], [420, tapa(1)], [470, tapa(.35)], [560, tapa(1)], [760, tapa(1)], [810, tapa(.2)], [900, tapa(1)], [1000, tapa(1)], [1350, tapa(0)], [TOTAL, tapa(0)]]);
-    // 2. Tras una pausa, en la que las baldas quedan en penumbra, un solo parpadeo a la vez en la palabra y en las baldas.
+    // 2. Tras una pausa, la palabra y las baldas se vuelven de cristal a la vez: solo queda el contorno.
     const destello = (apagado, encendido) => [[2350, apagado], [2500, encendido], [3600, { ...encendido, easing: "ease-in-out" }]];
     const color = getComputedStyle(claro).color;
     const lleno = { color, "--filo": "transparent" }, cristal = { color: "transparent", "--filo": color };
     mover(claro, [[0, lleno], ...destello(lleno, cristal), [4300, lleno], [TOTAL, lleno]]);
-    const brillo = v => ({ filter: `brightness(${v})` });
-    for (const balda of baldas) mover(balda, [[0, brillo(1)], [1700, brillo(1)], ...destello(brillo(.45), brillo(1.12)), [4300, brillo(1)], [TOTAL, brillo(1)]]);
+    const vidrio = v => ({ "--cristal": v });
+    for (const balda of baldas) mover(balda, [[0, vidrio(0)], ...destello(vidrio(0), vidrio(1)), [4300, vidrio(0)], [TOTAL, vidrio(0)]]);
   }
 
   claro.parentElement.addEventListener("click", animar);
