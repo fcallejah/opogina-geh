@@ -9,6 +9,18 @@ ks=sorted(K); C=[Pc(ks,[K[k][i] for k in ks]) for i in range(4)]
 # anular y meñique, recogidos hacia el corazón para que no asomen por detrás del papel
 PINZA['ring']=(4,)+PINZA['ring'][1:]; PINZA['pinky']=(8,)+PINZA['pinky'][1:]
 CU=Vector((0,-.02,2.35))
+HOJA.location.y=pT.y+.088; HOJA.location.z=pT.z+.018   # detrás de la yema y por debajo de donde el dedo cruza el plano: no la perfora
+# 2) los papeles se doblan contra la tela en vez de atravesarla
+BASE=[np.array([v.co for v in o.data.vertices]) for o,_,_ in PAP]
+def ceñir():
+    T=np.array([v.co for v in saco.data.vertices]); T=T[(T[:,2]>zc-.5)&(T[:,2]<zc+.6)]; ta=np.arctan2(T[:,1],T[:,0]); tr=np.hypot(T[:,0],T[:,1])
+    for (o,_,_),b0 in zip(PAP,BASE):
+        M=Matrix.LocRotScale(o.location,o.rotation_euler,None); A=np.array(M); w=b0@A[:3,:3].T+A[:3,3]
+        a=np.arctan2(w[:,1],w[:,0]); r_=np.hypot(w[:,0],w[:,1])
+        da=np.abs((a[:,None]-ta+math.pi)%(2*math.pi)-math.pi); ok=(da<.13)&(np.abs(w[:,2][:,None]-T[:,2])<.10)
+        lim=np.where(ok,tr,9).min(1)-.055; mal=r_>lim; k=np.where(mal,lim/np.maximum(r_,1e-6),1)
+        n=w.copy(); n[:,:2]*=k[:,None]; n[:,2]+=(r_*(1-k))*.35
+        I=np.array(M.inverted()); o.data.vertices.foreach_set('co',(n@I[:3,:3].T+I[:3,3]).ravel()); o.data.update()
 def cuadro(f,extra=0):
     x,y,z,g=(float(c(min(f,50))) for c in C)
     pose=mezcla(ABIERTA,PINZA,suave((f-27)/6)); ded=.0
@@ -31,6 +43,7 @@ def cuadro(f,extra=0):
             c=P+(CU-P)*max(0,min(1,(l.z-z)/max(.1,CU.z-z))); d=Vector((l.x-c.x,l.y-c.y)); 
             if d.length<.40: d=d.normalized()*.40 if d.length>.01 else Vector((.4,0)); n=Vector((c.x+d.x,c.y+d.y)); n=n*min(1,.46/n.length); o.location.x=l.x+(n.x-l.x)*dentro; o.location.y=l.y+(n.y-l.y)*dentro
             o.location.z=l.z+dentro*.03*math.sin(f*1.3+i*2); o.rotation_euler=(ro.x+dentro*.25*math.sin(f*.9+i),ro.y+dentro*.25*math.cos(f*1.1+i*1.7),ro.z)
+    ceñir()
 if __name__=='__main__':
     lista=[int(a) for a in sys.argv[sys.argv.index('--')+1:]] if '--' in sys.argv else list(range(57))
     for f in lista:

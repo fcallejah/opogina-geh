@@ -2,7 +2,7 @@
 import sys
 from PIL import Image
 import numpy as np
-D='../../assets/sorteo/'
+D='/home/claude/opogina-geh/assets/sorteo/'
 import os; os.makedirs(D,exist_ok=True)
 def leer(r):
     a=np.asarray(Image.open(r).convert('RGBA')).astype(float); h,w=a.shape[:2]; y,x=np.mgrid[:h,:w]; m=46
@@ -17,7 +17,7 @@ if 'saco' in sys.argv:
     F=[f'f/{i:02d}.png' for i in range(57)]
     lamina(F[:1],'saco.webp',1,86); lamina(F[:30],'saco-1.webp',6,78); lamina(F[30:],'saco-2.webp',6,78)
 if 'dado' in sys.argv:
-    for n in range(1,7): lamina([f'd/{n}-{f:02d}.png' for f in range(1,81)],f'dado-{n}.webp',8,78)
+    for n in range(1,7): lamina([f'd/{n}-{f:02d}.png' for f in range(2,81,3)],f'dado-{n}.webp',6,78)   # una de cada tres: aire de stop motion
     lamina(['d/5-80.png'],'dado.webp',1,88)
 if 'bombo' in sys.argv:
     lamina([f'b/{i:03d}.png' for i in range(66)],'bombo-giro.webp',8,60); lamina(['b/000.png'],'bombo.webp',1,88)

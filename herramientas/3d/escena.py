@@ -160,13 +160,13 @@ def punta(pose,f):
 # pinza: busca los ángulos en que se tocan las yemas del pulgar y del índice/corazón
 def pinza():
     rng=random.Random(3); mejor=None
-    x=[0,0,0,10,15, 38,28,12]; sig=[14,14,14,10,12,10,10,6]; lim=[(-80,80),(-80,80),(-80,80),(-15,50),(-5,60),(15,60),(10,50),(5,30)]
+    x=[0,0,0,10,15, 38,28,12]; sig=[14,14,14,10,12,10,10,6]; lim=[(-80,80),(-80,80),(-80,80),(-20,60),(-10,75),(5,60),(5,50),(5,30)]
     def coste(x):
         P=dict(ABIERTA); P['thumb']=tuple(x[:5]); P['index']=(0,*x[5:]); P['middle']=(1,x[5]+3,x[6]+3,x[7]+1)
         T=fk(P); a=T['thumb-tip']@CAB['thumb-tip']; i=T['index-finger-tip']@CAB['index-finger-tip']; m_=T['middle-finger-tip']@CAB['middle-finger-tip']
-        c=(i+m_)/2; obj=c+Vector((-.0175,0,.003))   # el pulgar queda delante (lado de la palma)
+        c=(i+m_)/2; obj=c+Vector((-.0215,0,.012))   # el pulgar queda delante (lado de la palma)
         dirT=(T['thumb-phalanx-distal'].to_3x3()@(CAB['thumb-tip']-CAB['thumb-phalanx-distal'])).normalized()
-        return ((a-obj).length*1000)+4*max(0,.2+dirT.z)*10+.012*sum(abs(v) for v in x[:3])+.03*sum(abs(v) for v in x[3:5]),P
+        return ((a-obj).length*1000)+4*max(0,.72+dirT.z)*10+.012*sum(abs(v) for v in x[:3])+.03*sum(abs(v) for v in x[3:5]),P
     c,P=coste(x); mejor=(c,x,P); s=1
     for k in range(9000):
         y=[min(h,max(l,a+rng.gauss(0,q*s))) for a,q,(l,h) in zip(mejor[1],sig,lim)]; c,P=coste(y)
@@ -225,7 +225,7 @@ HOJA=hoja()
 R90=Matrix.Rotation(math.pi/2,4,'Z')@Matrix.Scale(ESC,4)
 # separa los dedos lo justo para que la hoja quepa entre ellos y el pulgar
 for f in('index','middle','ring','pinky'):
-    while (R90@punta(PINZA,f)).y < (R90@punta(PINZA,'thumb')).y+.125: q=PINZA[f]; PINZA[f]=(q[0],q[1]-1,q[2]-.5,q[3]-.4)
+    while (R90@punta(PINZA,f)).y < (R90@punta(PINZA,'thumb')).y+.17: q=PINZA[f]; PINZA[f]=(q[0],q[1]-1,q[2]-.5,q[3]-.4)
 pI=R90@punta(PINZA,'index'); pM=R90@punta(PINZA,'middle'); pT=R90@punta(PINZA,'thumb'); pi=(pI+pM)/2; agarre=(pi+pT)/2; agarre.y=pT.y+.06; agarre.z=pT.z
 print('yemas',pI[:],pM[:],pT[:]); HOJA.location=agarre+Vector((0,0,.13))
 # uña del pulgar

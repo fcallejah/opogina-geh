@@ -70,12 +70,12 @@ function ponerPelicula(hueco, { ancho, alto, columnas, reposo }) {
 
 function ponerDado(hueco) {
   const lamina = cara => `assets/sorteo/dado-${cara}.webp`;
-  const { cargar, pasar } = ponerPelicula(hueco, { ancho: 440, alto: 440, columnas: 8, reposo: "assets/sorteo/dado.webp" });
+  const { cargar, pasar } = ponerPelicula(hueco, { ancho: 440, alto: 440, columnas: 6, reposo: "assets/sorteo/dado.webp" });
   // Prepara la tirada siguiente para que ruede en cuanto se pulse.
   let cara = azar(6) + 1;
   cargar(lamina(cara));
   return async () => {
-    await pasar([[lamina(cara), 0, 79]], 60);
+    await pasar([[lamina(cara), 0, 26]], 18);
     if (!sinMovimiento()) await esperar(250);
     cara = azar(6) + 1;
     cargar(lamina(cara));
