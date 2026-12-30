@@ -11812,8 +11812,8 @@ const practicas = [
         imagen: "assets/practicas/cb-2024-b-geografia-1.jpg",
         ancho: 903,
         alto: 1250,
-        alt: "Dos mapas del tiempo de Europa occidental: arriba, altura de una superficie de presión en metros; abajo, isobaras en superficie con un anticiclón sobre las islas británicas",
-        solucion: "Mapas de altura (500 hPa, por sus cotas de 5 280 a 5 700 m) y de superficie de una misma situación: DANA o gota fría sobre la península ibérica, con anticiclón en las islas británicas. Fuente citada en la imagen: Martín Vide, _Interpretación de los mapas del tiempo_, 1984.",
+        alt: "Dos mapas del tiempo de Europa occidental: arriba, altura de una superficie de presión en metros; abajo, isobaras en superficie con un anticiclón sobre las islas Británicas",
+        solucion: "Mapas de altura (500 hPa, por sus cotas de 5 280 a 5 700 m) y de superficie de una misma situación: DANA o gota fría sobre la península ibérica, con anticiclón en las islas Británicas. Fuente citada en la imagen: Martín Vide, _Interpretación de los mapas del tiempo_, 1984.",
         credito: "Imagen tomada del examen."
       }
     ]

@@ -23,9 +23,4 @@ if 'bombo' in sys.argv:
     lamina([f'b/{i:03d}.png' for i in range(66)],'bombo-giro.webp',8,60); lamina(['b/000.png'],'bombo.webp',1,88)
     for c in('geografia','historia','arte','actual'): lamina([f'b/{c}-{s:02d}.png' for s in range(1,20)],f'bombo-{c}.webp',8,80)
 if 'bolas' in sys.argv:
-    for c in('geografia','historia','arte','actual'):
-        im=[]
-        for i in range(18):
-            a=np.asarray(Image.open(f'bo/{c}-{i:02d}.png').convert('RGBA')).astype(float); h,w=a.shape[:2]; y,x=np.mgrid[:h,:w]
-            f=np.clip(np.minimum(x,w-1-x)/50,0,1)*np.clip((h-1-y)/40,0,1); f=f*f*(3-2*f); a[...,3]*=np.where(a[...,:3].max(-1)>24,1,f); a[a[...,3]<1.5]=0; im.append(Image.fromarray(a.round().astype('uint8')))
-        L=Image.new('RGBA',(w*18,h)); [L.paste(x,(i*w,0)) for i,x in enumerate(im)]; s=f'bola-{c}.webp'; L.save(D+s,quality=80,alpha_quality=80,method=6); print(s,L.size,os.path.getsize(D+s)//1024,'KB')
+    for c in('geografia','historia','arte','actual'): lamina([f'bo2/{c}-{i:02d}.png' for i in range(22)],f'bola-{c}.webp',22,82)

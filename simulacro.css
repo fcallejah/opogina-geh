@@ -44,13 +44,13 @@
 .draw-topic { display: flex; align-items: center; gap: 13px; height: 100%; padding: 11px 13px; background: #ffffff17; color: #fff; text-decoration: none; }
 .draw-topic:hover { background: #ffffff2b; }
 .draw-topic:hover strong { text-decoration: underline; text-underline-offset: 3px; }
-/* Bola en 3D (herramientas/3d/bolas.py): 18 fotogramas en fila, uno por color; el número se escribe al pararse. */
+/* Bola en 3D (herramientas/3d/bolas.py): 22 fotogramas en fila, uno por color. Entra botando de derecha a izquierda sin salirse de su casilla; el número se escribe al pararse. */
 .ball { --lamina: url("assets/sorteo/bola-geografia.webp"); position: relative; flex: none; display: grid; place-items: center; width: 62px; height: 62px; }
 .ball[data-bloque="Historia"] { --lamina: url("assets/sorteo/bola-historia.webp"); }
 .ball[data-bloque="Historia del Arte"] { --lamina: url("assets/sorteo/bola-arte.webp"); }
 .ball[data-bloque="Mundo actual"] { --lamina: url("assets/sorteo/bola-actual.webp"); }
-.ball::before { content: ""; position: absolute; left: -17px; bottom: -16px; width: 96px; height: 190px; background: var(--lamina) 100% 0 / 1800% 100% no-repeat; pointer-events: none; animation: ball-drop 1s calc(var(--orden) * .22s) steps(18, jump-none) both; }
-.ball b { position: relative; color: #15231f; font: 700 22px Georgia, serif; font-variant-numeric: lining-nums; animation: bag-number .12s calc(.9s + var(--orden) * .22s) both; }
+.ball::before { content: ""; position: absolute; left: -17px; bottom: -16px; width: 130px; height: 120px; background: var(--lamina) 100% 0 / 2200% 100% no-repeat; pointer-events: none; animation: ball-drop 1.2s steps(22, jump-none) both, ball-roll 1.2s step-end both; animation-delay: calc(var(--orden) * .22s); }
+.ball b { position: relative; color: #15231f; font: 700 22px Georgia, serif; font-variant-numeric: lining-nums; animation: bag-number .12s calc(1.14s + var(--orden) * .22s) both; }
 /* Con el saquito, los temas salen escritos en papeles. */
 [data-animacion="saco"] .draw-topic { position: relative; background: linear-gradient(#0000 49.4%, #0000001c 49.6%, #0000 53%), #fffaf0; color: #1d2b27; box-shadow: 0 6px 13px -3px #0008; rotate: calc((var(--orden) - 2) * .5deg); animation: paper-in .6s calc(var(--orden) * .16s) both ease-out; }
 [data-animacion="saco"] .draw-topic:hover { background-color: #fff; rotate: 0deg; }
@@ -59,7 +59,7 @@
 [data-animacion="saco"] .ball b { animation: none; color: #a33b22; font-size: 35px; }
 [data-animacion="saco"] .draw-mark:not([data-marca]) { background: #e4ded0; }
 @keyframes paper-in { from { opacity: 0; transform: translate(-60px, -30px) scaleY(.1) rotate(-14deg); } }
-.draw-name { min-width: 0; animation: draw-in .4s calc(.45s + var(--orden) * .22s) both; }
+.draw-name { min-width: 0; animation: draw-in .4s calc(.8s + var(--orden) * .22s) both; }
 .draw-name small { display: block; font-size: 11.5px; opacity: .85; }
 .draw-name strong { display: block; font-size: 15px; line-height: 1.3; }
 .draw-mark { display: inline-flex; align-items: center; gap: 4px; margin: 5px 6px 0 0; padding: 2px 7px; background: #ffffff26; font-size: 11.5px; font-weight: 700; }
@@ -67,6 +67,7 @@
 .draw-mark[data-marca="hecho"] { background: #2e7d4f; }
 .draw-mark[data-marca="repasar"] { background: #f6b45c; color: #2d1a06; }
 .dice-box .draw-mark svg { color: inherit; }
+@keyframes ball-roll { 0.00% { translate: 170px; opacity: 0; } 4.55% { translate: 158px; opacity: .6; } 9.09% { translate: 146px; } 13.64% { translate: 134px; } 18.18% { translate: 123px; } 22.73% { translate: 112px; } 27.27% { translate: 101px; } 31.82% { translate: 91px; } 36.36% { translate: 81px; } 40.91% { translate: 71px; } 45.45% { translate: 62px; } 50.00% { translate: 53px; } 54.55% { translate: 45px; } 59.09% { translate: 37px; } 63.64% { translate: 29px; } 68.18% { translate: 23px; } 72.73% { translate: 16px; } 77.27% { translate: 11px; } 81.82% { translate: 6px; } 86.36% { translate: 2px; } 90.91% { translate: 0px; } 95.45% { translate: 0px; } }
 @keyframes ball-drop { from { background-position: 0 0; } to { background-position: 100% 0; } }
 @keyframes draw-in { from { opacity: 0; transform: translateX(-10px); } }
 @media (prefers-reduced-motion: reduce) { .ball::before, .ball b, .draw-name, .draw-device, .dice-box .draw-topic { animation: none; } }
