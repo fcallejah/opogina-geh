@@ -359,6 +359,7 @@ const examenes = [
     nota: "Según Rafael Montes, salieron los temas 14, 34, 41, 48 y 56."
   },
   {
+    id: "ib-2026-m-a",
     ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2026 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1eQVHasSmwubsTNL1bXYbv7m4gH_PXfHV/view",
@@ -366,6 +367,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=181" }
   },
   {
+    id: "ib-2026-m-b",
     ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2026 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/17SOyN-NSf8XJitq368JyVDjtxNaUHqLS/view",
@@ -373,6 +375,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=071_0590005B.PDF&convoc=181" }
   },
   {
+    id: "ib-2026-e-a",
     ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2026 · Eivissa i Formentera", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1panhr3O8OFQ0RcZfyD3wZ_x_d_klEl5B/view",
@@ -380,6 +383,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=181" }
   },
   {
+    id: "ib-2026-e-b",
     ccaa: "ES-IB", ano: 2026, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2026 · Eivissa i Formentera", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/16ez9BdDDW8O7mJTgzNKTevyRjm1WCeYw/view",
@@ -422,6 +426,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Región de Murcia", url: "https://www.carm.es/web/pagina?IDCONTENIDO=74645&IDTIPO=100" }
   },
   {
+    id: "ib-2024-e-a",
     ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2024 · Eivissa i Formentera", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1H_QMbycl75okwwBEM5DD9BQMk3eVZ14S/view",
@@ -429,6 +434,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073-074_0590005A.PDF&convoc=141" }
   },
   {
+    id: "ib-2024-e-b",
     ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2024 · Eivissa i Formentera", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1QZ_1vJ7bsUOaTG8ILj4zK9sWngeGG8gZ/view",
@@ -436,6 +442,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073-074_0590005B.PDF&convoc=141" }
   },
   {
+    id: "ib-2024-n-a",
     ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2024 · Menorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/169lRK67-zzCDzJLouivgVgOUFSFv_8BH/view",
@@ -443,6 +450,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=141" }
   },
   {
+    id: "ib-2024-n-b",
     ccaa: "ES-IB", ano: 2024, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2024 · Menorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/167oAMsxR3JauiRF1B2gXJx8Mqp0sPfaz/view",

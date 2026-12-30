@@ -3999,6 +3999,294 @@ const pautas = {
     terminos: [["Ecce Homo", "Cristo presentado al pueblo por Pilato."], ["Estofado", "oro cubierto de color y rayado para imitar telas."], ["Serpentinata", "figura que gira sobre sí misma."]],
     error: "Reprocharle errores de anatomía. Son buscados."
   },
+  "ib-2026-m-a-historia": {
+    pista: "La fecha lo dice casi todo: tres semanas antes, los embajadores se habían ido de Madrid.",
+    pasos: [
+      "Clasifica: artículo de opinión en el periódico de Falange, propaganda. Con esa firma, Franco escribió contra la masonería y el comunismo.",
+      "Resume: la ONU no puede juzgar a España y sus miembros no son demócratas.",
+      "Contextualiza: condena de Potsdam (1945), resolución 39 de diciembre de 1946, retirada de embajadores, frontera francesa cerrada y manifestación en la plaza de Oriente.",
+      "Analiza la estrategia: cambiar de tema, señalar al bloque soviético y presentarse como víctima. Encaja con la Guerra Fría que empieza.",
+      "Cierra: Ley de Sucesión de 1947, ayuda argentina, pactos con Estados Unidos y concordato en 1953, y entrada en la ONU en 1955."
+    ],
+    terminos: [["Autarquía", "política de producirlo todo sin depender del exterior."], ["Aislamiento", "situación internacional del régimen entre 1945 y 1950."], ["Democracia orgánica", "nombre con el que el régimen se definía."]],
+    error: "Contestar a la opinión del autor. Se pide explicarla."
+  },
+  "ib-2026-m-a-geografia": {
+    pista: "La mancha verde más grande sigue una cordillera. La naranja está casi toda en el mar.",
+    pasos: [
+      "Clasifica: mapa temático corocromático de figuras de protección.",
+      "Localiza: Serra de Tramuntana, paraje natural; Cabrera, parque nacional marítimo-terrestre; s’Albufera, Llevant y Mondragó en Mallorca; s’Albufera des Grau en Menorca, y ses Salines entre Ibiza y Formentera.",
+      "Explica lo físico: relieve calizo, humedales litorales, endemismos por insularidad y praderas de posidonia.",
+      "Explica lo humano: turismo desde los años sesenta, movimiento ecologista por sa Dragonera y Ley de Espacios Naturales de 1991.",
+      "Impacto y medidas: visitantes, coches, fondeo y agua. Cupos, vigilancia marina, ecotasa y acuerdos con los dueños. Recuerda que el mapa no muestra todo el suelo protegido."
+    ],
+    terminos: [["Parque nacional", "máxima figura de protección estatal."], ["Endemismo", "especie que solo vive en un lugar."], ["Posidonia", "planta marina que forma praderas y protege las playas."]],
+    error: "Creer que lo que no está pintado carece de protección."
+  },
+  "ib-2026-m-a-arte": {
+    pista: "No se expuso nada dentro. Entonces, ¿para qué servía?",
+    pasos: [
+      "Identifica: Mies, con Lilly Reich. El original se desmontó en 1930; este es una reconstrucción.",
+      "Analiza: podio, ocho pilares cromados en cruz, muros sueltos de mármol, travertino y ónice, vidrio, agua y techo que vuela.",
+      "Explica el espacio: fluye, sin habitaciones cerradas. El muro separa y no sostiene.",
+      "Interpreta: imagen de la nueva Alemania de Weimar, abierta y moderna, que recibe a los reyes. La silla Barcelona se hizo para ellos.",
+      "Relaciona: neoplasticismo, Wright, casa Tugendhat y Farnsworth. Plantea el debate: ¿vale igual una reconstrucción?"
+    ],
+    terminos: [["Planta libre", "la que no depende de muros de carga."], ["Pilar cruciforme", "el de sección en cruz."], ["Neoplasticismo", "movimiento holandés de planos y colores puros."]],
+    error: "Atribuírselo a Mies solo o fechar el edificio actual en 1929."
+  },
+  "ib-2026-m-b-historia": {
+    pista: "¿Cómo puede un marxista celebrar una revolución contra el libro de Marx?",
+    pasos: [
+      "Clasifica: artículo de prensa socialista de Turín, escrito semanas después de octubre. El autor tiene 26 años.",
+      "Resume: Rusia no ha esperado a tener capitalismo. La voluntad organizada puede adelantar la historia.",
+      "Contextualiza: Italia en guerra, derrota de Caporetto, censura y motines en Turín en agosto. Noticias incompletas desde Rusia.",
+      "Explica el debate: mencheviques y socialistas ortodoxos defendían etapas obligatorias; Lenin, no. Gramsci critica un Marx leído como ley natural.",
+      "Sigue el hilo: _L’Ordine Nuovo_, Partido Comunista de Italia (1921), cárcel y hegemonía en los _Cuadernos_. Señala lo que no podía prever: la dictadura."
+    ],
+    terminos: [["Materialismo histórico", "explicación de la historia por las relaciones de producción."], ["Maximalista", "partidario del programa completo; aquí, los bolcheviques."], ["Hegemonía", "dirección cultural y moral de una clase sobre la sociedad."]],
+    error: "Decir que Gramsci rompe con Marx. Discute una lectura de Marx."
+  },
+  "ib-2026-m-b-geografia": {
+    pista: "Cuidado con el verde: aquí no significa que vaya bien.",
+    pasos: [
+      "Clasifica: mapa de coropletas por municipios, con seis intervalos. El verde es pérdida y el rojo, ganancia.",
+      "Describe: crecen Madrid y su corona, el litoral mediterráneo y las islas; pierden el noroeste, Castilla y León, Extremadura, Teruel y el interior andaluz.",
+      "Explica: empleo, inmigración extranjera, vivienda más barata en las coronas y saldo natural negativo en el campo.",
+      "Matiza: un pueblo de cincuenta vecinos cambia mucho de color con cinco personas. Hay islas rojas en el interior: capitales y pueblos cercanos.",
+      "Impacto y medidas: escuelas y consultorios cerrados frente a vivienda y transporte saturados. Servicios comarcales, fibra, vivienda en el campo y planes metropolitanos."
+    ],
+    terminos: [["Coropletas", "mapa que colorea cada zona según un valor relativo."], ["Periurbanización", "crecimiento de los municipios que rodean la ciudad."], ["Saldo vegetativo", "nacimientos menos defunciones."]],
+    error: "Hablar de «España vacía» sin ver las ciudades medias y las coronas."
+  },
+  "ib-2026-m-b-arte": {
+    pista: "Te mira a ti y no a las cuerdas. ¿Quién mira a quién?",
+    pasos: [
+      "Identifica: Artemisia Gentileschi, etapa de Florencia, protegida por los Médici.",
+      "Analiza: media figura muy cercana, luz lateral, fondo oscuro, azul intenso y manos precisas.",
+      "Interpreta: se retrata con disfraz de gitana o música, quizá como en una fiesta de la corte. Una artista que enseña su oficio y su cara.",
+      "Contextualiza: caravaggismo, juicio de 1612 contra Agostino Tassi y entrada en la Academia del Dibujo en 1616, la primera mujer.",
+      "Relaciona: _Judit decapitando a Holofernes_ y _Alegoría de la Pintura_. No reduzcas su obra a la violación que sufrió."
+    ],
+    terminos: [["Caravaggismo", "influencia del naturalismo y la luz de Caravaggio."], ["Autorretrato alegórico", "aquel en que el artista se muestra como otro personaje."], ["Naturalismo", "representación fiel de la realidad."]],
+    error: "Explicar todo el cuadro por su biografía."
+  },
+  "ib-2026-e-a-historia": {
+    pista: "La última línea parece un trámite. Es la llave de todo.",
+    pasos: [
+      "Clasifica: ley, fuente primaria, aprobada por las Cortes franquistas y por referéndum.",
+      "Resume: soberanía popular, dos cámaras elegidas y vía para una reforma constitucional. No nombra a los partidos.",
+      "Explica la maniobra: es la octava Ley Fundamental y permite cambiar las otras siete desde dentro. Torcuato Fernández-Miranda la diseña; Suárez la defiende.",
+      "Contextualiza: muerte de Franco, dimisión de Arias, huelgas y oposición unida, que pidió abstención. Sí del 94 % de los votantes, con participación del 77 %.",
+      "Cierra: legalización del PCE, elecciones del 15 de junio de 1977 y Constitución de 1978. Discute si hubo reforma, ruptura o ruptura pactada."
+    ],
+    terminos: [["Ley Fundamental", "cada una de las que regían el Estado franquista."], ["Procuradores", "miembros de las Cortes franquistas."], ["Ruptura pactada", "cambio de régimen acordado con la oposición."]],
+    error: "Confundirla con la Constitución o pensar que convocaba Cortes constituyentes de forma expresa."
+  },
+  "ib-2026-e-a-geografia": {
+    pista: "«En tránsito» significa que no duermen en la isla. ¿Cuánto dejan?",
+    pasos: [
+      "Clasifica: gráfico de línea con su tabla, valores absolutos anuales.",
+      "Describe: de 69 066 en 2006 a 395 235 en 2019; cero en 2020; máximo de 579 485 en 2024 y ligera bajada en 2025.",
+      "Explica: barcos más grandes, nuevo dique del puerto, moda del Mediterráneo, pandemia y recuperación.",
+      "Relaciona con el modelo: monocultivo turístico, temporada corta, ocio nocturno, vivienda carísima y trabajadores sin casa.",
+      "Impacto y medidas: calles llenas unas horas, emisiones en puerto, residuos y agua. Tope de barcos al día, conexión eléctrica en muelle, tasa y diversificar la economía."
+    ],
+    terminos: [["Turista de tránsito", "visitante que no pernocta."], ["Monocultivo turístico", "dependencia de una sola actividad."], ["Capacidad de carga", "número de visitantes que un lugar soporta sin degradarse."]],
+    error: "Leer el cero de 2020 como una crisis económica corriente."
+  },
+  "ib-2026-e-a-arte": {
+    pista: "La luz no entra por la ventana. ¿De dónde viene?",
+    pasos: [
+      "Identifica: Caravaggio, óleo sobre lienzo. Su primer gran encargo público.",
+      "Cuenta el tema: Jesús llama a un recaudador de impuestos. El examen ya daba el título y el autor, así que ve pronto al análisis.",
+      "Analiza: luz diagonal que sigue el gesto de Cristo, muro desnudo, ropa del siglo XVI y figuras que casi salen del cuadro.",
+      "Interpreta: la gracia entra en una taberna. La mano repite la de Adán en la Sixtina. Se discute quién es Mateo: el barbudo o el joven que cuenta monedas.",
+      "Relaciona: Contrarreforma y arte cercano al pueblo; _El martirio de san Mateo_, enfrente; Ribera, Velázquez y La Tour."
+    ],
+    terminos: [["Tenebrismo", "contraste fuerte de luz y sombra."], ["Naturalismo", "representación fiel de la realidad."], ["Contrarreforma", "reacción católica frente al protestantismo."]],
+    error: "Perder tiempo en identificarla cuando el título está escrito."
+  },
+  "ib-2026-e-b-historia": {
+    pista: "Pactan el reparto en abril y la isla cae en agosto. ¿Qué buscaba cada uno?",
+    pasos: [
+      "Clasifica: fuente secundaria que analiza una primaria. Distingue los dos niveles: 1235 y el historiador moderno.",
+      "Resume el pacto: inversión, riesgo y reparto. La fe va en la primera cláusula; la sal, en la última.",
+      "Contextualiza: Jaime I conquista Mallorca en 1229 y cede Ibiza a quien la tome. La toma es el 8 de agosto de 1235.",
+      "Explica el valor de la isla: puerto, control del mar y salinas. Señorío de la Iglesia de Tarragona.",
+      "Destaca la crítica de fuentes: el autor detecta una interpolación. Es lo mejor del texto, y conviene decirlo."
+    ],
+    terminos: [["Feudatario", "quien tiene un bien a cambio de fidelidad a un señor."], ["Interpolación", "añadido posterior en un documento."], ["Carta de franquicias", "privilegios concedidos a los nuevos pobladores."]],
+    error: "Hablar solo de Jaime I. Aquí actúan señores con su permiso."
+  },
+  "ib-2026-e-b-geografia": {
+    pista: "Llueve en enero y es verano. ¿En qué hemisferio estás?",
+    pasos: [
+      "Lee: 22,8 °C de media, 1266 mm, amplitud de unos 6 °C, lluvias de noviembre a marzo y sequía de mayo a septiembre.",
+      "Clasifica: tropical con estación seca, Aw. La fuente escribe As; como el seco es el invierno austral, corresponde Aw. Hemisferio sur.",
+      "Explica: la zona de convergencia intertropical baja en verano; el resto del año manda el anticiclón.",
+      "Describe el paisaje: sabana con acacias, baobabs, hierba alta y bosques galería; suelos rojos lavados.",
+      "Relaciona con la foto: agricultura de lluvia, leña, casa ligera y trabajo de mujeres y niños. Impacto: deforestación, guerra civil y ciclón Idai (2019). Medidas: parque que da empleo, cocinas mejoradas y alertas."
+    ],
+    terminos: [["Sabana", "hierbas altas con árboles dispersos."], ["Bosque galería", "bosque que sigue el curso de un río."], ["Agricultura de roza", "la que quema el monte para cultivar unos años."]],
+    error: "Copiar la etiqueta «As» del gráfico sin comprobarla."
+  },
+  "ib-2026-e-b-arte": {
+    pista: "Mira la esquina. Todo el edificio gira a su alrededor.",
+    pasos: [
+      "Identifica: modernismo catalán en Mallorca. Hoy es un centro cultural, CaixaForum Palma.",
+      "Analiza: planta en esquina, mirador poligonal, piedra tallada con flores y animales, cerámica y hierro.",
+      "Explica la estructura: muros más ligeros, grandes huecos y servicios modernos para la época.",
+      "Contextualiza: primeros hoteles de lujo de la isla, viajeros ricos y arranque del turismo.",
+      "Relaciona: Palau de la Música y Hospital de Sant Pau; en Palma, Can Casasayas y Gaudí en la catedral. La reforma de los años noventa recuperó la fachada."
+    ],
+    terminos: [["Modernismo", "estilo de hacia 1900 con formas naturales y artes aplicadas."], ["Mirador", "balcón cerrado con cristales."], ["Artes aplicadas", "las que decoran objetos y edificios."]],
+    error: "Atribuirlo a Gaudí, que trabajaba en Palma por esos años."
+  },
+  "ib-2024-e-a-historia": {
+    pista: "Lee el artículo 24 y piensa por qué hizo falta escribirlo.",
+    pasos: [
+      "Clasifica: texto legal de la Corona, primera legislación general para las Indias, del 27 de diciembre de 1512.",
+      "Resume en dos columnas: protección, como descanso, trato y embarazo; y sumisión, como traslado, evangelización y minas.",
+      "Contextualiza: hundimiento de la población de La Española, sermón de Montesinos en 1511 y junta de teólogos en Burgos. Fernando gobierna en nombre de Juana.",
+      "Explica: legaliza la encomienda, y la suaviza. El indio es libre, pero tiene que trabajar.",
+      "Valora: apenas se cumplió. Sigue con el Requerimiento (1513), las Leyes Nuevas (1542) y el debate de Valladolid."
+    ],
+    terminos: [["Encomienda", "reparto de indios a un español que cobra su trabajo o tributo."], ["Cacique", "jefe indígena."], ["Aculturación", "cambio de una cultura por contacto o imposición."]],
+    error: "Presentarlas como unos derechos humanos adelantados o como puro engaño."
+  },
+  "ib-2024-e-a-geografia": {
+    pista: "Busca dónde está el bulto de cada una. ¿Y por qué una tiene más personas mayores?",
+    pasos: [
+      "Clasifica: tres pirámides en porcentajes, que permiten comparar grupos de tamaño distinto.",
+      "Describe: la española, regresiva, con el máximo hacia los 40-49; la no comunitaria, muy concentrada entre 30 y 44; la comunitaria, entre 35 y 49 y con más jubilados.",
+      "Explica: inmigración laboral para turismo, construcción y cuidados; y europeos que trabajan o se retiran en las islas.",
+      "Concluye: rejuvenece, sostiene empleo y nacimientos, y cambia la escuela. También tensiona vivienda, servicios y lengua.",
+      "Medidas: vivienda asequible, aulas de acogida, homologación de títulos y lucha contra la temporalidad. Advierte de que los porcentajes no dicen cuántas personas hay."
+    ],
+    terminos: [["Pirámide regresiva", "la de base estrecha y cima ancha."], ["Migración laboral", "la que busca trabajo."], ["Tasa de dependencia", "relación entre personas en edad no activa y activa."]],
+    error: "Comparar tamaños. Cada gráfica suma cien."
+  },
+  "ib-2024-e-a-arte": {
+    pista: "En las dos hay una cola de gente. ¿En cuál oyes el ruido?",
+    pasos: [
+      "Identifica las dos: Quattrocento florentino en tondo y Barroco flamenco en lienzo enorme.",
+      "Analiza la primera: temple, colores claros, dibujo limpio, multitud ordenada y símbolos como el pavo real, de la vida eterna.",
+      "Analiza la segunda: óleo, diagonal, antorchas, cuerpos forzudos y telas brillantes. Rubens la amplió en Madrid y se retrató a caballo.",
+      "Compara: calma y detalle frente a movimiento y masa; devoción doméstica, quizá de los Médici, frente a un encargo político del Ayuntamiento de Amberes para la tregua de 1609.",
+      "Concluye: el mismo relato permite hablar de riqueza, comercio y paz. Relaciona con Gentile da Fabriano y Botticelli, y con Tiziano."
+    ],
+    terminos: [["Tondo", "pintura o relieve circular."], ["Composición diagonal", "la que ordena la escena en oblicuo para dar movimiento."], ["Epifanía", "manifestación de Cristo a los Magos."]],
+    error: "Hacer dos fichas seguidas sin cruzarlas."
+  },
+  "ib-2024-e-b-historia": {
+    pista: "«A los cristianos y a todos». No dice que el cristianismo sea la religión del Imperio.",
+    pasos: [
+      "Clasifica: documento oficial transmitido por un autor cristiano. En rigor es una carta a los gobernadores, posterior a la reunión de Milán.",
+      "Resume: libertad de culto para todos y devolución de bienes a las iglesias como comunidad.",
+      "Contextualiza: gran persecución de Diocleciano desde 303, edicto de Galerio de 311 y victoria de Constantino en el Puente Milvio en 312.",
+      "Explica el motivo: tener a todos los dioses a favor y ganar unidad. La Iglesia obtiene personalidad jurídica.",
+      "Cierra: concilio de Nicea (325) y Edicto de Tesalónica (380), que sí impone una fe. Critica a Lactancio: es parte."
+    ],
+    terminos: [["Augusto", "título del emperador principal en la tetrarquía."], ["Fisco", "tesoro del emperador."], ["Edicto de Tesalónica", "norma de 380 que hace oficial el cristianismo niceno."]],
+    error: "Decir que hizo oficial el cristianismo. Eso llega en 380."
+  },
+  "ib-2024-e-b-geografia": {
+    pista: "Busca la forma de los campos de 1956 en las calles de 2022.",
+    pasos: [
+      "Clasifica: dos ortofotos del mismo lugar. Permiten medir el cambio de uso del suelo.",
+      "Describe 1956: pueblo junto al muelle, parcelas de secano, playa libre y agua clara con praderas.",
+      "Describe 2022: manzanas continuas, hoteles en la orilla, puerto deportivo y diques, y algún resto agrícola.",
+      "Explica: Plan de Estabilidad, aeropuerto internacional, turismo británico barato e inmigración peninsular. De pescadores y payeses a servicios.",
+      "Impacto y medidas: playa y posidonia dañadas, suelo sellado, agua escasa, empleo de temporada y vivienda cara. Reconvertir hoteles viejos, saneamiento, límite al alquiler turístico y protección de la bahía."
+    ],
+    terminos: [["Ortofoto", "foto aérea corregida para poder medir en ella."], ["Balearización", "urbanización turística masiva de la costa."], ["Payés", "campesino de las islas."]],
+    error: "Decir solo que hay más casas. Explica qué actividad las ha traído."
+  },
+  "ib-2024-e-b-arte": {
+    pista: "Son casi del mismo año. En una el hierro se esconde; en la otra se convierte en planta.",
+    pasos: [
+      "Identifica las dos: Escuela de Chicago y _art nouveau_ belga.",
+      "Analiza Wainwright: esqueleto de acero, base, cuerpo de oficinas iguales y remate decorado. La vertical manda.",
+      "Analiza Tassel: casa entre medianeras, mirador de vidrio, patio de luz, hierro visto en tallos y mosaicos que siguen la curva.",
+      "Compara: suelo caro y ascensor frente a burguesía culta; repetición frente a pieza única. Ambos usan metal y decoran con motivos vegetales.",
+      "Relaciona: «la forma sigue a la función», Wright y el rascacielos; Gaudí, Guimard y Van de Velde."
+    ],
+    terminos: [["Esqueleto metálico", "armazón que sostiene el edificio y libera los muros."], ["Art nouveau", "estilo de hacia 1900 inspirado en la naturaleza."], ["Medianera", "muro común entre dos casas."]],
+    error: "Presentar a Sullivan como enemigo del ornamento. Lo usó mucho."
+  },
+  "ib-2024-n-a-historia": {
+    pista: "A unos les promete un «hogar nacional». A los otros los nombra por lo que no son.",
+    pasos: [
+      "Contexto: guerra estancada, Estados Unidos recién entrado y Rusia en revolución. Londres busca apoyos y asegurar el canal de Suez. El sionismo existe desde Herzl (1897).",
+      "Entente: promesa a Husayn (1915), Sykes-Picot (1916) y esta carta. Compromisos difíciles de encajar.",
+      "Reparto: San Remo y Sèvres (1920). Mandato británico en Palestina, Transjordania e Irak; francés en Siria y Líbano.",
+      "Consecuencias: inmigración judía, sobre todo en los años treinta, revuelta árabe de 1936, plan de la ONU de 1947 y Estado de Israel en 1948.",
+      "Evolución: guerras de 1948, 1956, 1967 y 1973, refugiados, Camp David, intifadas, Oslo, Gaza y Cisjordania, y el 7 de octubre de 2023 y la guerra posterior. Usa fechas y distingue Gobiernos de pueblos."
+    ],
+    terminos: [["Sionismo", "movimiento por un Estado judío."], ["Nakba", "«catástrofe»: expulsión y huida de palestinos en 1948."], ["Mandato", "territorio que la Sociedad de Naciones confió a una potencia."]],
+    error: "Decir que prometía un Estado. Dice «hogar nacional», a propósito."
+  },
+  "ib-2024-n-a-geografia": {
+    pista: "Las capas están casi planas y, sin embargo, están a más de mil metros.",
+    pasos: [
+      "Describe: calizas en capas horizontales, torres, callejones y grietas, con matorral en los huecos.",
+      "Explica: sedimentos marinos del Jurásico, levantados sin apenas plegarse en la orogenia alpina. Fracturas y agua hacen el modelado kárstico.",
+      "Explica el papel del clima: lluvia que disuelve y hielo que rompe. Mediterráneo de montaña, con más lluvia que la vega de Antequera.",
+      "Relaciona con la economía: pastoreo antiguo, cantería, paraje natural y turismo de naturaleza y astronomía. Antequera, cruce de caminos y nudo logístico.",
+      "Impacto y medidas: pisoteo y coches; senderos señalizados, autobús y centro de visitantes. Patrimonio mundial en 2016 junto a los dólmenes."
+    ],
+    terminos: [["Karst", "relieve formado al disolverse la caliza."], ["Lapiaz", "surcos que el agua abre en la roca."], ["Gelifracción", "rotura de la roca por el hielo."]],
+    error: "Llamarlo granito o berrocal. Las capas lo delatan."
+  },
+  "ib-2024-n-a-arte": {
+    pista: "El agua, el vestido y la barca están hechos con el mismo gesto.",
+    pasos: [
+      "Identifica: Berthe Morisot, impresionismo, 1879. Escena en el Bosque de Bolonia, en París.",
+      "Contextualiza: Tercera República, ocio burgués y pintura al aire libre. Expuso en siete de las ocho muestras del grupo.",
+      "Analiza: pinceladas en zigzag, poca línea, colores fríos con toques amarillos, encuadre muy cercano y horizonte fuera.",
+      "Interpreta: tiempo libre respetable para dos mujeres. No cuenta una historia: recoge un momento.",
+      "Relaciona: Manet, Monet y Renoir. Habla de los límites sociales que marcaban sus temas y de su recuperación por la crítica."
+    ],
+    terminos: [["Plein air", "pintura hecha al aire libre."], ["Encuadre", "la parte de la escena que se decide mostrar."], ["Pincelada suelta", "la que se ve y no funde los colores."]],
+    error: "Llamarla discípula de Manet y quedarse ahí."
+  },
+  "ib-2024-n-b-historia": {
+    pista: "Tiene 17 años y le dice que no al hombre más poderoso de Europa.",
+    pasos: [
+      "Contexto: Felipe es regente. Paz de Crépy con Francia en 1544 y guerra próxima contra los príncipes protestantes. Carlos pide más dinero.",
+      "Impuestos: alcabala, casi siempre encabezada; servicios de Cortes, que pagan los pecheros; tercias, cruzada, subsidio y el quinto de la plata. Nobles y clero, exentos de los servicios.",
+      "Hacienda y banca: préstamos o asientos con los Fugger y los Welser, después genoveses, a cambio de rentas futuras y juros.",
+      "Consecuencias: Castilla paga las guerras, suben los precios, se hunden manufacturas y crece la deuda. Suspensiones de pagos en 1557, 1575 y 1596.",
+      "Valora la fuente: cruda y privada, con datos de primera mano; también es una negociación entre padre e hijo."
+    ],
+    terminos: [["Pechero", "quien paga impuestos directos."], ["Asiento", "contrato de préstamo con un banquero."], ["Juro", "título de deuda que da una renta."]],
+    error: "Creer que la plata de América pagaba todo."
+  },
+  "ib-2024-n-b-geografia": {
+    pista: "Seis preguntas. La primera se contesta con una palabra; las otras cinco la explican.",
+    pasos: [
+      "Proceso: gentrificación. Barrio popular y degradado, rehabilitación pública, compra por inversores y vecinos nuevos con más renta.",
+      "Políticas: planes de reforma, ayudas y colaboración con promotores. El Ayuntamiento prepara el terreno y el mercado cobra la subida.",
+      "Turismo: del sol y playa al fin de semana cultural y a los hoteles con encanto. El casco antiguo se vuelve producto.",
+      "Patrimonio: se arreglan fachadas y conventos, y ese valor sube los alquileres. Lo que se protege es la piedra, no la gente.",
+      "Vecinos: expulsión de inquilinos mayores, pérdida de tiendas y redes. El movimiento pasa de reivindicar mejoras a dividirse y renacer contra la vivienda turística. Medidas: vivienda pública, límite a los pisos turísticos y locales protegidos."
+    ],
+    terminos: [["Gentrificación", "sustitución de vecinos humildes por otros con más dinero."], ["Financiarización", "trato de la vivienda como inversión financiera."], ["Turistificación", "cambio de un barrio para servir a los visitantes."]],
+    error: "Presentarla como un efecto natural del mercado. El autor señala decisiones políticas."
+  },
+  "ib-2024-n-b-arte": {
+    pista: "La curva de la planta baja no es un capricho. Mide el giro de un coche.",
+    pasos: [
+      "Identifica: racionalismo o Movimiento Moderno, casa de fin de semana cerca de París.",
+      "Aplica los cinco puntos: pilares, planta libre, fachada libre, ventana corrida y terraza jardín. Señálalos en los planos.",
+      "Analiza el recorrido: entrada en coche, rampa que cruza la casa y termina en la cubierta. «Paseo arquitectónico».",
+      "Relaciona los modelos: barcos, coches, proporciones clásicas y purismo. Compara con Mies y Gropius.",
+      "Cuenta la vida real: goteras, frío, abandono en la guerra y rescate. Patrimonio mundial desde 2016."
+    ],
+    terminos: [["Pilotis", "pilares que levantan el edificio del suelo."], ["Máquina de habitar", "idea de casa pensada para funcionar."], ["Purismo", "movimiento que busca formas simples y universales."]],
+    error: "Recitar los cinco puntos sin localizarlos en el dibujo."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

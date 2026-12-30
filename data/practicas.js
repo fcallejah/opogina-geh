@@ -8787,6 +8787,621 @@ const practicas = [
     ]
   },
   {
+    id: "ib-2026-m-a-historia",
+    examen: "ib-2026-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un articulista con seudónimo muy conocido",
+    apartados: [
+      "A partir de la lectura del siguiente texto, y sirviéndose de él, redacte un comentario de texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Artículo titulado «¿Democracia?», firmado por Jakim Boor en el diario «Arriba» el 5 de enero de 1947. Ataca a la ONU por el «caso de España»: dice que actuó sin jurisdicción, contra sus estatutos y con un comité parcial. Después pregunta dónde está la democracia de quienes juzgan, y cita a la Unión Soviética, Ucrania, Bielorrusia, Polonia, Checoslovaquia, Bulgaria, Rumanía y Yugoslavia. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Francisco Franco, con el seudónimo de Jakim Boor, _Arriba_, 5 de enero de 1947.",
+        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-a.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2026-m-a-geografia",
+    examen: "ib-2026-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Las islas que no se pueden urbanizar",
+    apartados: [
+      "Comente el siguiente mapa."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2026-m-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 895,
+        alt: "Mapa de las Illes Balears con los espacios naturales protegidos en distintos colores",
+        solucion: "Espacios protegidos de las Illes Balears, 2026.",
+        credito: "Imagen tomada del examen. Fuente: Govern de les Illes Balears."
+      }
+    ]
+  },
+  {
+    id: "ib-2026-m-a-arte",
+    examen: "ib-2026-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un edificio que duró ocho meses",
+    apartados: [
+      "Analice, comente y contextualice la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2026-m-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 769,
+        alt: "Edificio bajo de cubierta plana junto a un estanque, con muros de piedra y vidrio",
+        solucion: "Ludwig Mies van der Rohe, Pabellón de Alemania en la Exposición Internacional de Barcelona, 1929; reconstruido en 1983-1986.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2026-m-b-historia",
+    examen: "ib-2026-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Una revolución que no hizo caso al libro",
+    apartados: [
+      "A partir de la lectura del siguiente texto, y sirviéndose de él, redacte un comentario de texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«La revolución de los bolcheviques se ha injertado definitivamente en la revolución general del pueblo ruso. […]",
+          "La revolución de los bolcheviques está hecha más de ideología que de hechos. […] Es la revolución contra “El capital” de Karl Marx. “El capital” de Marx era, en Rusia, el libro de los burgueses más que el de los proletarios. Era la demostración crítica de la necesidad fatal de que en Rusia se formara una burguesía, se iniciara una era capitalista, se instaurase una civilización de tipo occidental, antes de que el proletariado pudiera siquiera pensar en su desquite. […] Los hechos han superado las ideologías. […]",
+          "La prédica socialista ha creado la voluntad social del pueblo ruso. ¿Por qué debería esperar ese pueblo a que la historia de Inglaterra se repita en Rusia? […]»."
+        ],
+        solucion: "Antonio Gramsci, «La revolución contra “El capital”», _Il Grido del Popolo_, 1 de diciembre de 1917.",
+        credito: "Fragmentos en traducción propia. El examen llevaba el texto en catalán y más extenso.",
+        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2026-m-b-geografia",
+    examen: "ib-2026-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Rojo alrededor de Madrid, verde alrededor de casi todo",
+    apartados: [
+      "Comente el siguiente mapa."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2026-m-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 518,
+        alt: "Mapa de los municipios de España coloreados según la variación de su población entre 2017 y 2024",
+        solucion: "Tasa de variación de la población por municipios, 2017-2024.",
+        credito: "Imagen tomada del examen. Fuente: _Ciudad y Territorio. Estudios Territoriales_, con datos del INE."
+      }
+    ]
+  },
+  {
+    id: "ib-2026-m-b-arte",
+    examen: "ib-2026-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "La pintora se pone el traje de otra",
+    apartados: [
+      "Analice, comente y contextualice la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2026-m-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 1212,
+        alt: "Mujer con turbante y vestido azul que toca un laúd y mira de frente",
+        solucion: "Artemisia Gentileschi, _Autorretrato como tañedora de laúd_, hacia 1615-1618. Wadsworth Atheneum, Hartford.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2026-e-a-historia",
+    examen: "ib-2026-e-a",
+    parte: "Ibiza y Formentera, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "De la ley a la ley",
+    apartados: [
+      "Haga el comentario de esta fuente."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Remitido a consulta de la Nación y ratificado por mayoría de votos en el referéndum celebrado el día quince de diciembre de mil novecientos setenta y seis el Proyecto de Ley para la Reforma Política, de rango Fundamental […], dispongo:",
+          "Artículo primero. Uno. La democracia, en el Estado español, se basa en la supremacía de la Ley, expresión de la voluntad soberana del pueblo. Los derechos fundamentales de la persona son inviolables y vinculan a todos los órganos del Estado. Dos. La potestad de elaborar y aprobar las leyes reside en las Cortes. El Rey sanciona y promulga las leyes.",
+          "Artículo segundo. Uno. Las Cortes se componen del Congreso de los Diputados y del Senado. Dos. Los Diputados del Congreso serán elegidos por sufragio universal, directo y secreto de los españoles mayores de edad. Tres. Los Senadores serán elegidos en representación de las Entidades territoriales. El Rey podrá designar para cada legislatura Senadores en número no superior a la quinta parte del de los elegidos. […]",
+          "Artículo tercero. Uno. La iniciativa de reforma constitucional corresponderá: a) Al Gobierno. b) Al Congreso de los Diputados. […] Tres. El Rey, antes de sancionar una Ley de Reforma Constitucional, deberá someter el Proyecto a referéndum de la Nación. […]",
+          "Disposición final. La presente Ley tendrá rango de Ley Fundamental»."
+        ],
+        solucion: "Ley 1/1977, de 4 de enero, para la Reforma Política. _BOE_, 5 de enero de 1977.",
+        credito: "Texto oficial, abreviado. El examen lo daba completo.",
+        enlaces: [["Leer la ley completa en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-a-2.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2026-e-a-geografia",
+    examen: "ib-2026-e-a",
+    parte: "Ibiza y Formentera, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Cero cruceristas y, cuatro años después, el récord",
+    apartados: [
+      "Analice y comente la gráfica con los datos de la tabla estadística.",
+      "Relacione esta dinámica con el modelo productivo de la isla y sus repercusiones a escala social y ambiental."
+    ],
+    documentos: [
+      {
+        nombre: "Gráfico de líneas y tabla",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2026-e-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 1184,
+        alt: "Gráfico de líneas y tabla con los cruceristas en tránsito en el puerto de Ibiza de 2006 a 2025",
+        solucion: "Cruceristas en régimen de tránsito en el puerto de Ibiza, 2006-2025.",
+        credito: "Imagen tomada del examen. Datos de IBESTAT y de la Autoridad Portuaria de Baleares."
+      }
+    ]
+  },
+  {
+    id: "ib-2026-e-a-arte",
+    examen: "ib-2026-e-a",
+    parte: "Ibiza y Formentera, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "¿A quién señala el dedo?",
+    apartados: [
+      "Analice y comente la obra siguiente."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2026-e-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 605,
+        alt: "Grupo de hombres alrededor de una mesa con monedas; a la derecha, dos figuras en penumbra y una mano que señala",
+        solucion: "Caravaggio, _La vocación de san Mateo_, 1599-1600. Capilla Contarelli, San Luis de los Franceses, Roma.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2026-e-b-historia",
+    examen: "ib-2026-e-b",
+    parte: "Ibiza y Formentera, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Repartirse una isla antes de tomarla",
+    apartados: [
+      "Haga el comentario de esta fuente."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El autor explica el convenio del 12 de abril de 1235 por el que Guillem de Montgrí, el infante Pedro de Portugal y Nuño Sánchez, conde del Rosellón, acuerdan conquistar Ibiza y Formentera. Avisa de que solo se conserva una copia impresa del siglo XVII, con algún añadido posterior. Resume las cláusulas: fundar una parroquia, compensar los gastos con el botín, repartir castillo y villa en tres partes, con los otros dos como feudatarios de Montgrí, y dividir el resto, con las salinas, según los soldados que aporte cada uno. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Joan Marí Cardona, _La conquista catalana de 1235_, sobre el convenio de conquista de Ibiza y Formentera.",
+        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2026-e-b-geografia",
+    examen: "ib-2026-e-b",
+    parte: "Ibiza y Formentera, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "La hoguera junto a la sabana",
+    apartados: [
+      "Relacione el climograma con la imagen adjunta.",
+      "Identifique y caracterice el tipo de clima, describa el paisaje bioclimático resultante y razone la influencia que el medio ejerce sobre el modo de vida de la población."
+    ],
+    documentos: [
+      {
+        nombre: "Climograma",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2026-e-b-geografia-1.jpg",
+        ancho: 968,
+        alto: 715,
+        alt: "Climograma con lluvias fuertes de noviembre a marzo y meses secos en el centro del año",
+        solucion: "Climograma de Gorongosa (Mozambique). Clima tropical con estación seca.",
+        credito: "Imagen tomada del examen. Fuente: climate-data.org."
+      },
+      {
+        tipo: "Fotografía",
+        texto: "Una mujer cocina en una olla sobre el fuego, delante de una choza de ramas y paja. Hay niños sentados alrededor, tierra desnuda, un termitero y monte bajo al fondo. La fotografía, de Charlie Hamilton James para National Geographic, tiene derechos: se describe y se enlaza.",
+        solucion: "Vida cotidiana cerca del Parque Nacional de Gorongosa.",
+        enlaces: [["Ver la fotografía en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2026-e-b-arte",
+    examen: "ib-2026-e-b",
+    parte: "Ibiza y Formentera, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un hotel con piel de cerámica",
+    apartados: [
+      "Analice y comente el edificio de la imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2026-e-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 817,
+        alt: "Edificio de esquina de piedra clara con miradores, escultura y remates de cerámica",
+        solucion: "Lluís Domènech i Montaner, Gran Hotel de Palma, 1901-1903.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-e-a-historia",
+    examen: "ib-2024-e-a",
+    parte: "Ibiza y Formentera, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Una ley que protege y reparte a la vez",
+    apartados: [
+      "Haga el comentario de esta fuente."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Doña Juana, reina de Castilla […] por cuanto que el rey mi señor y padre y la reina mi señora madre que esté en Santa Gloria, siempre tuvieron mucha voluntad en que los caciques e indios de la isla Española viniesen en conocimiento de nuestra santa fe católica […]",
+          "Artículo 1. Ordenamos y mandamos […] mudar a los indios y hacerles sus estancias junto con las de los españoles […] a quien estén encomendados […]",
+          "Artículo 4. Ordenamos y mandamos que cada quincena el encomendero examine a los indios a su cargo para comprobar lo que han aprendido […]",
+          "Artículo 11. Ordenamos y mandamos que ninguna persona […] eche carga a cuestas a los indios […]",
+          "Artículo 13. Ordenamos y mandamos […] que cojan oro con los indios que […] tuvieran encomendados cinco meses al año y que cumplidos estos cinco meses huelguen los dichos indios cuarenta días […]",
+          "Artículo 18. Ordenamos y mandamos que a ninguna mujer preñada de más de cuatro meses se le envíe a las minas […]",
+          "Artículo 24. Ordenamos y mandamos que nadie ose pegar o insultar a ningún indio […]"
+        ],
+        solucion: "Leyes de Burgos, 1512: _Ordenanzas reales para el buen regimiento y tratamiento de los indios_.",
+        credito: "Selección de los artículos que daba el examen, ya adaptados.",
+        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-a.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2024-e-a-geografia",
+    examen: "ib-2024-e-a",
+    parte: "Ibiza y Formentera, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Tres poblaciones en una misma isla",
+    apartados: [
+      "Haga el comentario de estas gráficas, compárelas y aporte unas conclusiones sobre la incidencia en las Illes Balears de esta realidad."
+    ],
+    documentos: [
+      {
+        nombre: "Pirámide 1",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2024-e-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 653,
+        alt: "Pirámide de la población española de Baleares",
+        solucion: "Población española en Baleares, 2018.",
+        credito: "Imagen tomada del examen. Observatori Balear de la Cooperació i les Migracions, con datos del INE."
+      },
+      {
+        nombre: "Pirámide 2",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2024-e-a-geografia-2.jpg",
+        ancho: 1100,
+        alto: 763,
+        alt: "Pirámide de la población extranjera no comunitaria, muy ancha entre 30 y 45 años",
+        solucion: "Población extranjera no comunitaria.",
+        credito: "Imagen tomada del examen. Misma fuente."
+      },
+      {
+        nombre: "Pirámide 3",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2024-e-a-geografia-3.jpg",
+        ancho: 1100,
+        alto: 723,
+        alt: "Pirámide de la población extranjera comunitaria, ancha entre 35 y 50 años",
+        solucion: "Población extranjera comunitaria.",
+        credito: "Imagen tomada del examen. Misma fuente."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-e-a-arte",
+    examen: "ib-2024-e-a",
+    parte: "Ibiza y Formentera, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Los mismos Reyes, dos mundos",
+    apartados: [
+      "Comente, analice y compare estas dos obras."
+    ],
+    documentos: [
+      {
+        nombre: "Obra a",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2024-e-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 1071,
+        alt: "Pintura circular con una larga comitiva que llega ante la Virgen y el Niño junto a un establo",
+        solucion: "Fra Angelico y Fra Filippo Lippi, _La Adoración de los Magos_, hacia 1440-1460. National Gallery of Art, Washington.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra b",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2024-e-a-arte-2.jpg",
+        ancho: 1100,
+        alto: 779,
+        alt: "Escena agitada con reyes, criados musculosos y caballos ante la Virgen y el Niño",
+        solucion: "Peter Paul Rubens, _La Adoración de los Magos_, 1609 y 1628-1629. Museo del Prado, Madrid.",
+        credito: "Imagen tomada del examen, girada: allí salía tumbada."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-e-b-historia",
+    examen: "ib-2024-e-b",
+    parte: "Ibiza y Formentera, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Dos emperadores permiten creer",
+    apartados: [
+      "Haga el comentario de esta fuente."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Habiéndonos reunido felizmente en Milán yo, Constantino Augusto, y yo, Licinio Augusto, y habiendo tratado de todo lo que toca al bienestar y a la seguridad públicos, creímos que […] debía regularse ante todo lo relativo al respeto a la divinidad: dar a los cristianos y a todos libre facultad de seguir la religión que cada uno quiera, para que cuanto hay de divino en la sede celeste nos sea favorable y propicio a nosotros y a todos los que están bajo nuestro poder. […]",
+          "Además, hemos decidido establecer respecto a los cristianos que, si alguien parece haber comprado antes, a nuestro fisco o a cualquier otro, los lugares en que solían reunirse […], los devuelva a los cristianos sin dinero y sin pedir precio alguno […].",
+          "Y como se sabe que esos mismos cristianos no solo tenían los lugares en que solían reunirse, sino también otros que pertenecían a su comunidad, es decir, a las iglesias y no a personas particulares, […] mandarás que se devuelvan»."
+        ],
+        solucion: "El llamado Edicto de Milán, 313, según Lactancio, _Sobre la muerte de los perseguidores_, 48.",
+        credito: "El mismo pasaje que cayó, en traducción propia del latín y abreviado.",
+        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-b.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2024-e-b-geografia",
+    examen: "ib-2024-e-b",
+    parte: "Ibiza y Formentera, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "La misma bahía con 66 años de diferencia",
+    apartados: [
+      "Haga el comentario comparado de estas imágenes, atendiendo a los aspectos relativos a la transformación del territorio, los cambios de actividad económica y las consecuencias derivadas a nivel humano y físico."
+    ],
+    documentos: [
+      {
+        nombre: "1956",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ib-2024-e-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 586,
+        alt: "Fotografía aérea en blanco y negro de una bahía con un pueblo pequeño y campos de cultivo",
+        solucion: "La bahía de Sant Antoni de Portmany (Ibiza) en 1956.",
+        credito: "Imagen tomada del examen. Infraestructura de Dades Espacials de les Illes Balears."
+      },
+      {
+        nombre: "2022",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ib-2024-e-b-geografia-2.jpg",
+        ancho: 1100,
+        alto: 582,
+        alt: "Fotografía aérea en color de la misma bahía, con puerto deportivo y edificios por toda la orilla",
+        solucion: "La misma bahía en 2022.",
+        credito: "Imagen tomada del examen. Misma fuente."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-e-b-arte",
+    examen: "ib-2024-e-b",
+    parte: "Ibiza y Formentera, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Dos maneras de estrenar el hierro",
+    apartados: [
+      "Comente, analice y compare estas dos obras."
+    ],
+    documentos: [
+      {
+        nombre: "Obra a",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2024-e-b-arte-1.jpg",
+        ancho: 1021,
+        alto: 1250,
+        alt: "Edificio alto de ladrillo con ventanas repetidas entre pilares verticales y cornisa saliente",
+        solucion: "Louis Sullivan y Dankmar Adler, edificio Wainwright, San Luis (Misuri), 1890-1891.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra b, fachada",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2024-e-b-arte-2.jpg",
+        ancho: 911,
+        alto: 1212,
+        alt: "Fachada estrecha de piedra con un mirador curvo de hierro y vidrio",
+        solucion: "Victor Horta, casa Tassel, Bruselas, 1892-1893. Fachada.",
+        credito: "Imagen tomada del examen, girada: allí salía tumbada."
+      },
+      {
+        nombre: "Obra b, escalera",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2024-e-b-arte-3.jpg",
+        ancho: 954,
+        alto: 1212,
+        alt: "Escalera interior con barandilla y columnas de hierro en forma de tallos",
+        solucion: "Victor Horta, casa Tassel. Escalera.",
+        credito: "Imagen tomada del examen, girada."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-n-a-historia",
+    examen: "ib-2024-n-a",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Sesenta y siete palabras con larga historia",
+    apartados: [
+      "Explique el contexto histórico en el que se realizó esta declaración.",
+      "¿Cuál era la posición de las potencias de la Entente respecto a la región de Oriente Medio?",
+      "Describa el reparto territorial de esta región tras los tratados de paz, una vez acabada la Primera Guerra Mundial.",
+      "¿Qué implicó a la larga esta declaración para la región de Palestina?",
+      "Describa la evolución de las relaciones entre árabes y judíos desde la formación del Estado de Israel hasta la actualidad."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«El Gobierno de Su Majestad contempla con agrado el establecimiento en Palestina de un hogar nacional para el pueblo judío, y hará todo lo posible por facilitar el logro de este objetivo, quedando claramente entendido que no se hará nada que pueda perjudicar los derechos civiles y religiosos de las comunidades no judías existentes en Palestina, ni los derechos y el estatuto político de que gozan los judíos en cualquier otro país»."
+        ],
+        solucion: "Declaración Balfour, 2 de noviembre de 1917.",
+        credito: "Traducción propia del inglés. En el examen estaba en catalán."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-n-a-geografia",
+    examen: "ib-2024-n-a",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Una ciudad de piedra que nadie construyó",
+    apartados: [
+      "Comente estas dos imágenes con referencia a la geomorfología, a la climatología y al desarrollo económico del lugar donde están ubicadas."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ib-2024-n-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 723,
+        alt: "Rocas grises en capas horizontales, como platos apilados, entre matorral",
+        solucion: "El Torcal de Antequera (Málaga).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ib-2024-n-a-geografia-2.jpg",
+        ancho: 1100,
+        alto: 738,
+        alt: "Torres de roca caliza en capas bajo un cielo con nubes",
+        solucion: "El Torcal de Antequera (Málaga).",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-n-a-arte",
+    examen: "ib-2024-n-a",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un paseo en barca con el pincel suelto",
+    apartados: [
+      "Comente la obra siguiendo estas pautas: identificación y datación del estilo (concrete al máximo si conoce la obra: autor o autora, fecha, ubicación, etc.); contexto histórico y características del estilo; análisis técnico y formal; y aspectos iconográficos y función."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2024-n-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 671,
+        alt: "Dos mujeres con sombrero en una barca, con agua verde y un pato detrás",
+        solucion: "Berthe Morisot, _Día de verano_, 1879. National Gallery, Londres.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-n-b-historia",
+    examen: "ib-2024-n-b",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un hijo escribe a su padre que ya no hay dinero",
+    apartados: [
+      "Desarrolle el contexto histórico en el que se inscribe esta carta.",
+      "Describa cómo era el sistema impositivo castellano en el momento de redacción de la misiva.",
+      "Relacione la política internacional de Carlos I y Felipe II con el problema de la hacienda castellana y el papel de la banca extranjera.",
+      "Explique las consecuencias económicas y sociales que se derivan de esta acción política."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Y porque viene a propósito, no quiero dejar de decir a V. M. que la comparación que hace del servicio que el reino de Francia ha hecho ahora a su Rey, estando consumido de amigos y enemigos, no es igual para todos los reinos, porque, además de que la fertilidad de aquel reino es tan grande que lo puede sufrir y soportar, la esterilidad de estos reinos es la que V. M. sabe, y de un año contrario queda la gente muy pobre […]. La gente común, a quien toca pagar los servicios, está reducida a tan extrema calamidad y miseria que muchos de ellos andan desnudos, sin tener con qué cubrirse, y es tan universal el daño que no solo se extiende esta pobreza a los vasallos de V. M., sino que aún es mayor en los de los señores, que ni les pueden pagar sus rentas ni tienen con qué, y las cárceles están llenas y todos se van a perder»."
+        ],
+        solucion: "El príncipe Felipe al emperador Carlos V, Valladolid, 25 de marzo de 1545.",
+        credito: "Versión propia a partir del texto en catalán del examen, que lo tomaba de Ramón Carande, _Carlos V y sus banqueros_."
+      }
+    ]
+  },
+  {
+    id: "ib-2024-n-b-geografia",
+    examen: "ib-2024-n-b",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Cuando arreglar el barrio echa a los vecinos",
+    apartados: [
+      "¿Cuál es el proceso del que habla el autor? ¿Cómo se ha manifestado?",
+      "¿Cómo ha influido la neoliberalización de las políticas urbanísticas?",
+      "¿Qué papel ha tenido la reestructuración del modelo turístico balear?",
+      "¿Cómo ha afectado el proceso a la promoción del patrimonio cultural?",
+      "¿Cuáles son las implicaciones sociales para los residentes?",
+      "¿Cómo ha evolucionado el movimiento vecinal y cuál ha sido su respuesta ante este proceso?"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El texto presenta un estudio etnográfico sobre sa Calatrava, barrio del centro histórico de Palma. Sostiene que la llegada de inversores no se debe solo al auge inmobiliario de comienzos de siglo, sino a un proceso largo en el que se mezclan políticas urbanísticas neoliberales, cambio del modelo turístico, promoción del patrimonio y pérdida de autonomía del movimiento vecinal nacido contra el franquismo. Tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Jaume Franquesa, _Sa Calatrava mon amour. Etnografia d’un barri atrapat en la geografia del capital_, 2010. Gentrificación.",
+        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-b-2.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2024-n-b-arte",
+    examen: "ib-2024-n-b",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una caja blanca sobre patas",
+    apartados: [
+      "Comente el edificio siguiendo estas pautas: identificación y datación del estilo (concrete al máximo si conoce la obra: autor o autora, fecha, ubicación); contexto histórico y características del estilo; análisis formal (cuestiones constructivas, técnicas y funcionales, etc.); modelos e influencias; y función."
+    ],
+    documentos: [
+      {
+        nombre: "Vista exterior",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2024-n-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 490,
+        alt: "Casa blanca elevada sobre pilares delgados, con una ventana corrida",
+        solucion: "Le Corbusier y Pierre Jeanneret, villa Saboya, Poissy, 1928-1931.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Plantas y alzados",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2024-n-b-arte-2.jpg",
+        ancho: 1100,
+        alto: 540,
+        alt: "Plantas, alzados y sección de la casa",
+        solucion: "Villa Saboya: plantas, alzados y sección.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",
