@@ -73,8 +73,8 @@ a { color: inherit; }
 .topbar nav { display: flex; gap: clamp(17px, 2.3vw, 32px); margin-left: auto; }
 .topbar nav a { text-decoration: none; color: var(--secondary); font-size: 13px; font-weight: 600; }
 .topbar nav a { white-space: nowrap; }
-@media (max-width: 1450px) { .topbar .header-label { display: none; } }
-@media (max-width: 1340px) {
+@media (max-width: 1800px) { .topbar .header-label { display: none; } }
+@media (max-width: 1560px) {
   .topbar { flex-wrap: wrap; height: auto; padding-block: 14px; row-gap: 12px; }
   .topbar nav { order: 1; width: 100%; margin: 0; justify-content: space-between; gap: 8px; }
   .topbar .appearance { margin-left: auto; }
@@ -405,3 +405,31 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .figure-viewer p { max-width: 900px; margin: 0 auto; padding: 12px 70px 16px 18px; font-size: 14px; line-height: 1.45; }
 .figure-viewer button { position: absolute; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); width: 46px; height: 46px; border: 1px solid #ffffff77; border-radius: 50%; background: #0d1412; color: #fff; font-size: 24px; cursor: pointer; }
 @media print { .art-figure img, .art-figure.is-tall img { width: auto; max-width: 100%; max-height: 95mm; margin: 0 auto; } .art-figure { margin: 16pt 0; } }
+
+/* Iconos del menú: a la izquierda; encima del texto cuando falta sitio. */
+.topbar nav a { display: inline-flex; align-items: center; gap: 6px; }
+.topbar nav a::before { content: ""; flex: none; width: 17px; height: 17px; background: currentColor; -webkit-mask: var(--icono) center / contain no-repeat; mask: var(--icono) center / contain no-repeat; }
+.topbar nav a { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 6.5C10 4.8 7 4.2 3 4.5v14c4-.3 7 .3 9 2 2-1.700 5-2.300 9-2v-14c-4-.3-7 .3-9 2zM12 6.500v14%22/%3E%3C/svg%3E"); }
+.topbar nav a[href$="empieza.html"] { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M5 21V4M5 4h13l-3 4.5L18 13H5%22/%3E%3C/svg%3E"); }
+.topbar nav a[href$="almacen.html"] { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M3 4h18v5H3zM5 9v11h14V9M10 13h4%22/%3E%3C/svg%3E"); }
+.topbar nav a[href$="banco.html"] { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22m21 15-5-5L5 20M3 4h18v16H3z%22/%3E%3Ccircle cx=%228.500%22 cy=%229%22 r=%221.500%22/%3E%3C/svg%3E"); }
+.topbar nav a[href$="simulacro.html"] { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%224%22 y=%224%22 width=%2216%22 height=%2216%22 rx=%223%22/%3E%3Cpath d=%22M8.500 8.500h.01M15.500 8.500h.01M12 12h.01M8.500 15.500h.01M15.500 15.500h.01%22 stroke-width=%222.800%22/%3E%3C/svg%3E"); }
+.topbar nav a[href$="guias.html"] { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500%22/%3E%3C/svg%3E"); }
+.topbar nav a[href$="programacion.html"] { --icono: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 14h3M8 17h6%22/%3E%3C/svg%3E"); }
+@media (max-width: 1000px) {
+  .topbar nav { align-items: flex-start; }
+  .topbar nav a { flex-direction: column; gap: 4px; text-align: center; }
+  .topbar nav a[href$="empieza.html"] { align-self: auto; margin-block: 0; padding: 0; border: 0; border-radius: 0; background: none; color: var(--green); }
+  .topbar nav a[href$="empieza.html"]::before { box-sizing: content-box; }
+}
+@media (max-width: 700px) {
+  .topbar nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px 6px; }
+  .topbar nav a { white-space: normal; font-size: 12px; line-height: 1.25; }
+  .topbar nav a::before { width: 20px; height: 20px; }
+}
+.catalog-filters button[type="reset"] { border-color: #c0392b; color: #a32a1e; }
+.catalog-filters button[type="reset"]:hover { background: #a32a1e; color: #fff; }
+[data-theme="dark"] .catalog-filters button[type="reset"] { border-color: #e58a7f; color: #f0a59b; }
+[data-theme="dark"] .catalog-filters button[type="reset"]:hover { background: #e58a7f; color: #1b1110; }
+.topbar nav a:not([href$="empieza.html"]) { padding-block: 4px; border-bottom: 2px solid transparent; }
+.topbar nav a[aria-current]:not([href$="empieza.html"]) { border-bottom-color: var(--gold); }
