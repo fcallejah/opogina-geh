@@ -4299,6 +4299,222 @@ const pautas = {
     terminos: [["Pilotis", "pilares que levantan el edificio del suelo."], ["Máquina de habitar", "idea de casa pensada para funcionar."], ["Purismo", "movimiento que busca formas simples y universales."]],
     error: "Recitar los cinco puntos sin localizarlos en el dibujo."
   },
+  "ib-2023-a-historia": {
+    pista: "Coloca primero cada isla en su bando. Una de ellas no cambió hasta febrero de 1939.",
+    pasos: [
+      "Sitúa: en julio de 1936 Mallorca e Ibiza quedan con los sublevados y Menorca con la República. Bayo recupera Ibiza en agosto, fracasa en Mallorca y se retira en septiembre.",
+      "Clasifica el texto elegido: el 1 y el 3 son estudios de historiadores; el 2, una obra de 1940 que justifica a los vencedores.",
+      "Explica lo internacional: Comité de No Intervención, aviones italianos en Mallorca, temor británico y francés por la ruta de Gibraltar y Argel, acuerdo anglo-italiano de 1937.",
+      "Baja a la isla: bombardeos sobre Barcelona y Valencia desde Mallorca, represión del «conde Rossi», hambre y aislamiento en Menorca.",
+      "Cierra: rendición de Menorca en febrero de 1939 con mediación del crucero británico Devonshire, que evacuó a cientos de republicanos."
+    ],
+    terminos: [["Comité de No Intervención", "grupo de países que prometió no ayudar a ningún bando."], ["Aviación Legionaria", "fuerza aérea italiana que combatió con Franco."], ["Expedición de Bayo", "desembarco republicano en Mallorca de agosto de 1936."]],
+    error: "Hablar de «las Baleares» como si las cuatro islas hubieran vivido la misma guerra."
+  },
+  "ib-2023-a-arte": {
+    pista: "Más de la mitad del cuadro es cielo. ¿Qué parte de la ciudad recibe el sol?",
+    pasos: [
+      "Parte de lo dado: autor, título, fecha y medidas ya están en el examen. No los repitas, úsalos.",
+      "Analiza la técnica: empastes con arena en los tejados, puntos de luz en las barcas y posible uso de cámara oscura.",
+      "Lee la composición: cuatro franjas horizontales, nube oscura arriba, primer término en sombra y sol sobre la Nieuwe Kerk.",
+      "Interpreta: orgullo de ciudad. En esa iglesia está enterrado Guillermo de Orange. Vermeer mueve algún edificio para ordenar la vista.",
+      "Contextualiza: Siglo de Oro holandés, clientela burguesa y paisaje como género propio. Compáralo con Ruisdael; Proust lo hizo famoso en su novela."
+    ],
+    terminos: [["Veduta", "vista de una ciudad."], ["Cámara oscura", "caja que proyecta la imagen exterior en una superficie."], ["Empaste", "capa gruesa de pintura."]],
+    error: "Tratarlo como una fotografía fiel de Delft."
+  },
+  "ib-2023-a-geografia": {
+    pista: "El gráfico no habla de edificios, sino de quién vive en ellos.",
+    pasos: [
+      "Nombra el fenómeno: gentrificación o elitización de un barrio histórico.",
+      "Lee el gráfico: titulados superiores, del 4 % a principios de los ochenta al 40 % en 2016. El salto llega después de 2001.",
+      "Explica: suelo barato y céntrico, reforma pública (Rambla del Raval, MACBA, 1995), universidades, turismo e inversión. Entran jóvenes titulados y también inmigrantes.",
+      "Describe los efectos: sube el alquiler, se van vecinos mayores y pobres, cambia el comercio y se pierden redes; también mejoran viviendas y calles.",
+      "Propón: vivienda social en el barrio, límite a pisos turísticos, ayudas al comercio de siempre, protección ante desahucios y participación vecinal."
+    ],
+    terminos: [["Gentrificación", "sustitución de los vecinos de un barrio por otros con más renta."], ["Turistificación", "transformación de un barrio para el visitante."], ["Rent gap", "diferencia entre la renta que da un suelo y la que podría dar."]],
+    error: "Confundirla con la rehabilitación. Rehabilitar no obliga a expulsar."
+  },
+  "ib-2023-b-historia": {
+    pista: "Cuidado: el fragmento cuenta la tesis que las autoras van a criticar, no la suya.",
+    pasos: [
+      "Identifica: comparación de imperios, tesis de la divergencia y peso de las instituciones. Es historiografía económica reciente.",
+      "Contextualiza: monarquía compuesta de los Austrias, consejos, virreyes, venta de cargos y «se obedece, pero no se cumple». Mucho se negociaba.",
+      "Matiza con los Borbones: intendencias, comercio libre de 1778 y más impuestos, que provocan protestas criollas como la de Túpac Amaru (1780) o los comuneros de Nueva Granada (1781).",
+      "Compara el siglo XIX: crisis de 1808, constitución de 1812 a los dos lados, guerras civiles, pronunciamientos y caudillos, desamortización y deuda. En España, monarquía; en América, repúblicas.",
+      "Concluye: hay paralelismo en la difícil construcción del Estado liberal, sin igualar los casos. Cuba y Puerto Rico siguen siendo españolas hasta 1898."
+    ],
+    terminos: [["Situado", "dinero que una caja real enviaba a otra para pagar la defensa."], ["Monarquía compuesta", "la que une reinos con leyes propias."], ["Criollo", "descendiente de españoles nacido en América."]],
+    error: "Atribuir a las autoras la idea de que España era simplemente absolutista."
+  },
+  "ib-2023-b-geografia": {
+    pista: "Un mar casi cerrado tarda unos cien años en renovar su agua.",
+    pasos: [
+      "Explica el papel del océano: absorbe cerca del 90 % del exceso de calor y una cuarta parte del CO₂, y reparte calor con las corrientes.",
+      "Caracteriza el Mediterráneo: semicerrado, evapora más de lo que recibe, entra agua por Gibraltar y tiene masas de agua a distinta profundidad.",
+      "Describe los impactos: olas de calor marinas, subida del nivel, acidificación, lluvias torrenciales y especies tropicales que entran por Suez.",
+      "Baja al mar Balear: mortandad de posidonia y gorgonias, playas en retroceso, medusas, pesca y turismo de verano afectados.",
+      "Propón y distingue: mitigar es reducir emisiones (renovables, transporte, edificios) y conservar la posidonia, que fija carbono; adaptarse es retirar edificios de la costa y ahorrar agua."
+    ],
+    terminos: [["Mitigación", "reducción de las causas del cambio climático."], ["Adaptación", "ajuste a sus efectos."], ["Carbono azul", "el que almacenan los ecosistemas marinos."]],
+    error: "Mezclar mitigación y adaptación. La pregunta pide la primera."
+  },
+  "ib-2023-b-arte": {
+    pista: "Mira el flequillo. En Roma el peinado identificaba al emperador.",
+    pasos: [
+      "Elige según lo que puedas decir: en A, el tipo militar; en B, el bronce; en C, la propaganda.",
+      "Comenta la técnica: mármol tallado con puntero y trépano, o bronce fundido a la cera perdida con ojos incrustados.",
+      "Explica la iconografía: la coraza presenta al mando del ejército; el flequillo «en pinza» es de Augusto; su juventud es ideal, no real.",
+      "Relaciona con la función: retratos oficiales que se copian y envían a las provincias, presentes en foros y santuarios del culto imperial.",
+      "Escribe la romanización: Metelo conquista Mallorca y Menorca en 123 a. C. y funda Palma y Pollentia; Ebusus, púnica, es ciudad aliada y recibe el rango de municipio con los Flavios. Calzadas, teatro de Pollentia, latín y salazones."
+    ],
+    terminos: [["Thoracata", "estatua vestida con coraza."], ["Culto imperial", "honores religiosos al emperador."], ["Romanización", "adopción, con intercambio, de la cultura romana."]],
+    error: "Contar la romanización de Ibiza como la de Mallorca. Ibiza era púnica y aliada."
+  },
+  "ib-2022-m-a-historia": {
+    pista: "¿Qué pruebas da el autor de que fueran piratas? ¿A quién le conviene que lo fueran?",
+    pasos: [
+      "Clasifica: fuente narrativa, resumen escrito en el siglo II, casi trescientos años después de los hechos.",
+      "Resume: motivo, ataque de los honderos y victoria romana.",
+      "Critica: el bárbaro salvaje justifica la guerra. Contrasta con Estrabón, que culpa de la piratería a unos pocos.",
+      "Contextualiza: Roma domina ya Hispania y el sur de la Galia y quiere una ruta segura. Los honderos habían servido a Cartago; los «túmulos» parecen los talayots.",
+      "Explica las consecuencias: triunfo y sobrenombre de Baleárico en 121 a. C., fundación de Palma y Pollentia con unos tres mil colonos de Hispania."
+    ],
+    terminos: [["Hondero", "soldado que lanza piedras con honda."], ["Cultura talayótica", "la de las torres de piedra de Mallorca y Menorca en la Edad del Hierro."], ["Epítome", "resumen de una obra extensa."]],
+    error: "Dar por probada la piratería porque la afirma Floro."
+  },
+  "ib-2022-m-a-geografia": {
+    pista: "La población crece más cuando las dos curvas están más lejos, no cuando nacen más niños.",
+    pasos: [
+      "Clasifica: gráfico lineal teórico. No tiene cifras ni fechas.",
+      "Describe las fases: antes de «a», tasas altas; de «a» a «b», baja la mortalidad; en «b», la mayor diferencia; de «b» a «c», baja la natalidad; tras «c», tasas bajas.",
+      "Explica: alimentos, higiene y medicina bajan la mortalidad; ciudad, escuela, trabajo de las mujeres y anticonceptivos bajan la natalidad.",
+      "Aplica: Inglaterra empieza en el siglo XVIII; España, hacia 1900, y en 1975 cae la fecundidad; en África la segunda fase aún sigue.",
+      "Critica: se basa en Europa y olvida las migraciones y las crisis. Añade la segunda transición y el envejecimiento, con sus medidas."
+    ],
+    terminos: [["Transición demográfica", "paso de tasas altas a tasas bajas."], ["Crecimiento natural", "nacimientos menos defunciones."], ["Segunda transición", "etapa de fecundidad muy baja y nuevas formas de familia."]],
+    error: "Leer la curva de crecimiento como si fuera el número de habitantes."
+  },
+  "ib-2022-m-a-arte": {
+    pista: "Tiene pilares para dejar pasar el suelo y colores solo por dentro de los balcones.",
+    pasos: [
+      "Identifica: vivienda colectiva moderna. Si dudas entre Marsella y Berlín, di el modelo y razona la duda.",
+      "Analiza: hormigón visto, pilares en la base, fachada en retícula, balcones que dan sombra y viviendas en dúplex encajadas.",
+      "Explica la idea: el Modulor fija las medidas; calle interior, tiendas, guardería y terraza común en el proyecto original.",
+      "Contextualiza: falta de viviendas tras la guerra, Carta de Atenas y ciudad de bloques entre zonas verdes.",
+      "Valora: origen del brutalismo e imitada en todo el mundo, muchas veces sin sus servicios. En Marsella es Patrimonio Mundial desde 2016."
+    ],
+    terminos: [["Pilotis", "pilares que levantan el edificio del suelo."], ["Modulor", "sistema de medidas basado en el cuerpo humano."], ["Brutalismo", "arquitectura que deja a la vista el hormigón."]],
+    error: "Culpar a este edificio de todos los polígonos de viviendas."
+  },
+  "ib-2022-m-b-historia": {
+    pista: "El día de publicación tampoco es casual: el 20 de noviembre se recordaba la muerte de José Antonio.",
+    pasos: [
+      "Clasifica: artículo de prensa del partido único, doctrinal. La autora dirige la Sección Femenina de 1934 a 1977.",
+      "Resume: la mujer sirve callada, en casa, y forma a la siguiente generación.",
+      "Señala la paradoja: predica el hogar una mujer soltera, con cargo político y presencia pública.",
+      "Contextualiza: Fuero del Trabajo de 1938, que «libera» a la casada del taller; Servicio Social obligatorio; fin del divorcio, de la coeducación y del voto con valor político.",
+      "Valora: control, pero también escuelas, cátedras ambulantes y folclore. Contrasta con Clara Campoamor o Mujeres Libres."
+    ],
+    terminos: [["Sección Femenina", "rama de mujeres de la Falange."], ["Servicio Social", "prestación obligatoria de las mujeres para obtener títulos o empleo."], ["Nacionalcatolicismo", "unión de Iglesia y Estado bajo el franquismo."]],
+    error: "Quedarse en la indignación. Hay que explicar para qué servía ese discurso."
+  },
+  "ib-2022-m-b-geografia": {
+    pista: "Mira en qué meses la curva toca el suelo.",
+    pasos: [
+      "Lee: unos 25 °C en enero y febrero y 13 °C en julio; amplitud de unos 12 °C. Lluvia cercana a 590 mm, con más de 100 mm en junio y julio.",
+      "Sitúa: el mínimo de temperatura en julio indica hemisferio sur.",
+      "Clasifica: verano seco y cálido, invierno suave y lluvioso. Csa de Köppen, mediterráneo. Cuenta los meses secos con Gaussen.",
+      "Explica: en verano manda el anticiclón subtropical; en invierno llegan las borrascas del oeste. Zonas posibles: Perth, El Cabo o Chile central.",
+      "Relaciona: bosque y matorral de hoja dura, _mallee_ en Australia, _fynbos_ en Sudáfrica. Impacto: incendios, viña y regadío, agua escasa. Medidas: desalación, ahorro y quemas controladas."
+    ],
+    terminos: [["Csa", "templado de verano seco y cálido."], ["Esclerófila", "planta de hoja dura que resiste la sequía."], ["Anticiclón subtropical", "zona de altas presiones de los 30° de latitud."]],
+    error: "Decir que llueve en verano porque las barras altas están en junio y julio."
+  },
+  "ib-2022-m-b-arte": {
+    pista: "Durante siglos se atribuyó a un pintor de cámara. ¿Por qué costó tanto decir quién lo hizo?",
+    pasos: [
+      "Identifica: retrato de corte. Se atribuyó a Alonso Sánchez Coello; hoy se da a Anguissola.",
+      "Analiza: tres cuartos, de pie, vestido negro con mangas doradas, columna, fondo oscuro y luz en la cara y las manos.",
+      "Interpreta: la columna es firmeza; la miniatura del rey, lealtad y alianza. La seriedad es parte del cargo.",
+      "Contextualiza: Paz de Cateau-Cambrésis (1559) y boda con la princesa francesa. Sofonisba llega como dama y maestra de pintura de la reina.",
+      "Relaciona: Antonio Moro y Sánchez Coello. No firmó como pintora de cámara ni cobró como tal: eso explica las atribuciones."
+    ],
+    terminos: [["Retrato de aparato", "el que muestra el rango del personaje."], ["Miniatura", "retrato muy pequeño que se lleva encima."], ["Dama de la reina", "cargo de confianza en la casa real."]],
+    error: "Hablar de ella solo como excepción y no analizar el cuadro."
+  },
+  "ib-2022-e-a-arte": {
+    pista: "Compara el sitio del verdugo y el de la víctima. Ha cambiado el lado del cuadro, no la historia.",
+    pasos: [
+      "Identifica las dos: óleo de 1814, pintado seis años después de los hechos; óleo sobre contrachapado de 1951, en plena guerra.",
+      "Compara la composición: dos grupos enfrentados y un vacío en medio. En Goya, víctimas a la izquierda; en Picasso, a la derecha.",
+      "Analiza a los personajes: verdugos sin rostro en ambos. En Goya la luz sale de un farol; Picasso convierte a los soldados en máquinas.",
+      "Contextualiza: levantamiento contra los franceses; guerra de Corea y militancia comunista de Picasso.",
+      "Concluye: de la escena concreta a la denuncia universal. Cita el eslabón: Manet, _La ejecución de Maximiliano_, y el propio _Guernica_."
+    ],
+    terminos: [["Pintura de historia", "la que narra hechos públicos."], ["Romanticismo", "movimiento de emoción y libertad frente a la norma."], ["Cita visual", "referencia de un artista a la obra de otro."]],
+    error: "Comentar primero una y después la otra sin compararlas."
+  },
+  "ib-2022-e-a-historia": {
+    pista: "Hay dos fechas que importan: la de la muralla y la de quien la describe.",
+    pasos: [
+      "Clasifica: libro de viajes ilustrado, escrito por un noble austriaco. Es fuente secundaria para el siglo XVI y primaria para el XIX.",
+      "Resume: quién la hizo, por qué, cómo se pagó y cómo es la puerta.",
+      "Explica el siglo XVI: ataques turcos y berberiscos (Mahón en 1535, Ciudadela en 1558), artillería y baluartes. Calvi empieza en 1555; Fratín amplía con Felipe II.",
+      "Explica el siglo XIX: murallas inútiles, derribos en Barcelona o Palma y miedo a la revolución: el puente se rehízo en 1867, un año antes de «la Gloriosa».",
+      "Comenta el grabado: mirada romántica, rebaño y ruina. Cierra con Dalt Vila, Patrimonio Mundial desde 1999."
+    ],
+    terminos: [["Baluarte", "saliente en ángulo de una muralla para cruzar el fuego."], ["Traza italiana", "sistema de fortificación baja y con baluartes contra la artillería."], ["Berberisco", "corsario del norte de África."]],
+    error: "Comentar solo la muralla y olvidar quién escribe y cuándo."
+  },
+  "ib-2022-e-a-geografia": {
+    pista: "Las flechas van casi todas en el mismo sentido. ¿Qué mapa parecido recuerdas?",
+    pasos: [
+      "Clasifica: mapa de flujos cualitativo. No da cantidades: es una limitación.",
+      "Describe: salen de América del Norte, Europa occidental, Japón, Corea y Australia; llegan a China, India, África occidental, México, Brasil y Europa del Este.",
+      "Explica: consumo rápido, reciclaje caro y normas estrictas en origen; mano de obra barata y poco control en destino. Se envían como «segunda mano».",
+      "Analiza los impactos: plomo, mercurio y humos, trabajo infantil, suelos y agua dañados; también empleo y metales recuperados. Agbogbloshie, en Ghana, fue el caso más conocido.",
+      "Matiza y propón: China prohibió esa importación en 2018 y los flujos han cambiado. Convenio de Basilea, responsabilidad del fabricante, derecho a reparar y control en puertos."
+    ],
+    terminos: [["RAEE", "residuos de aparatos eléctricos y electrónicos."], ["Convenio de Basilea", "acuerdo de 1989 sobre el movimiento de residuos peligrosos."], ["Obsolescencia programada", "vida corta prevista en el diseño."]],
+    error: "Presentar el mapa como actual sin decir que China cerró la puerta."
+  },
+  "ib-2022-e-b-arte": {
+    pista: "Uno acaba de vencer y el otro todavía no. ¿Dónde está el enemigo en cada caso?",
+    pasos: [
+      "Identifica: mármol barroco y bronce del Quattrocento. Las dos piezas narran el mismo pasaje bíblico.",
+      "Compara el momento: Verrocchio enseña el resultado, con la cabeza de Goliat; Bernini, el instante del tiro.",
+      "Compara la forma: contraposto sereno y perfil limpio frente a torsión, diagonal y ceño apretado. El Goliat de Bernini está en el espacio del espectador.",
+      "Explica al cliente: los Médici y la Florencia republicana, que se ve como David; el cardenal Scipione Borghese, en la Roma papal.",
+      "Cierra con la serie: Donatello, Verrocchio, Miguel Ángel y Bernini. Sirve para contar dos siglos de escultura."
+    ],
+    terminos: [["Contraposto", "peso del cuerpo sobre una pierna, con leve giro."], ["Bel composto", "unión barroca de las artes en un efecto."], ["Punto de vista único", "posición desde la que la obra se entiende mejor."]],
+    error: "Empezar por la descripción de uno y dejar la comparación para la última línea."
+  },
+  "ib-2022-e-b-historia": {
+    pista: "Está preso, vencido y con tiempo. ¿Para quién habla?",
+    pasos: [
+      "Clasifica: testimonio autobiográfico recogido en el destierro. Fuente primaria muy interesada.",
+      "Resume: batallas, código, ascenso personal, soberanía del pueblo y mérito.",
+      "Comprueba: el Código Civil (1804), los liceos, el Banco de Francia y la carrera por méritos son ciertos.",
+      "Contradice: golpe de Brumario, censura, policía, plebiscitos dirigidos, nobleza nueva, trono para sus hermanos y esclavitud restablecida en 1802.",
+      "Contextualiza: Waterloo (1815), Restauración y Congreso de Viena. De aquí sale la leyenda napoleónica, que ayuda a Luis Napoleón en 1848."
+    ],
+    terminos: [["Bonapartismo", "poder personal fuerte apoyado en plebiscitos."], ["Plebiscito", "consulta directa al pueblo."], ["Meritocracia", "acceso a los cargos por mérito."]],
+    error: "Aceptar que el Imperio «fue una especie de república»."
+  },
+  "ib-2022-e-b-geografia": {
+    pista: "En 2019 pasa algo en la tabla de Ibiza que no había pasado nunca.",
+    pasos: [
+      "Clasifica: series anuales con tabla, barras y líneas. Unidad: hectómetro cúbico.",
+      "Describe Ibiza: el total sube de 14,9 a 18,8 en 2019. La subterránea baja de 11,0 a 6,6 en 2020 y la desalinizada pasa de 3,9 a 9,8; la supera desde 2019.",
+      "Describe Formentera: todo es desalinizado, en torno a 0,5-0,7, y pierde menos agua.",
+      "Explica: turismo, población, acuíferos salinizados, desaladora de Santa Eulalia y conexión de plantas. En 2020 cae el consumo por la pandemia.",
+      "Impacto y medidas: energía y salmuera, acuíferos agotados. Arreglar fugas, que rondan el 30 % en Ibiza; reutilizar agua depurada, tarifa por tramos y límite de plazas. El uso agrario no aparece."
+    ],
+    terminos: [["Intrusión marina", "entrada de agua salada en un acuífero."], ["Desalinización", "obtención de agua dulce del mar."], ["Agua no registrada", "la suministrada que no llega a medirse, por fugas u otras causas."]],
+    error: "Tomar toda el agua «no contabilizada» como fuga."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

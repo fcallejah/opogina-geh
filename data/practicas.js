@@ -9476,6 +9476,490 @@ const practicas = [
     ]
   },
   {
+    id: "ib-2023-a-historia",
+    examen: "ib-2023-a",
+    parte: "Opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Tres miradas a unas islas partidas en dos",
+    apartados: [
+      "De los tres textos que se presentan elija uno. A partir del texto elegido, y sirviéndose de él, analice y comente el contexto internacional, español e insular."
+    ],
+    documentos: [
+      {
+        nombre: "Texto 1",
+        tipo: "Texto",
+        texto: "Cuenta el ataque de la aviación republicana al acorazado alemán Deutschland ante el puerto de Ibiza, el 29 de mayo de 1937, y la represalia: el bombardeo de Almería dos días después. El episodio dejó en evidencia al Comité de No Intervención. Por lo demás, Ibiza y Formentera tuvieron un papel secundario en la guerra. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Artur Parron, _La guerra civil a Eivissa i Formentera_, 2000."
+      },
+      {
+        nombre: "Texto 2",
+        tipo: "Texto",
+        texto: "El autor explica por qué no se ha tomado Menorca: las baterías de La Mola y San Felipe la hacen fuerte, y basta con sitiarla. Defiende el valor estratégico de las Baleares para la independencia de España y relaciona con ellas la actitud de Francia e Inglaterra. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "R. Gay de Montellà, _Atalayas de Mallorca. La guerra en el mar latino_, 1940. Escrito desde el bando vencedor."
+      },
+      {
+        nombre: "Texto 3",
+        tipo: "Texto",
+        texto: "Retrata al comandante militar de las Baleares, Benjumeda, amigo de Franco. Aceptaba la ayuda italiana, pero trataba con frialdad a Rossi, el jefe fascista enviado a Mallorca. Censuraba la prensa sin favorecer a los británicos, cuyo crucero en Palma vigilaba a los italianos. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Josep Massot i Muntaner, _El cònsol Alan Hillgarth i les Illes Balears_, 1995."
+      }
+    ]
+  },
+  {
+    id: "ib-2023-a-arte",
+    examen: "ib-2023-a",
+    parte: "Opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "La ciudad después de la lluvia",
+    apartados: [
+      "Se proporciona la identificación de la obra. Base el comentario en la técnica, el tema, el estilo, la función y la composición."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2023-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 912,
+        alt: "Vista de una ciudad con torres y puertas junto al agua, bajo un cielo de nubes",
+        solucion: "Johannes Vermeer, _Vista de Delft_, hacia 1660-1661. Óleo sobre lienzo, 96,5 × 115,7 cm. Mauritshuis, La Haya.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2023-a-geografia",
+    examen: "ib-2023-a",
+    parte: "Opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "El barrio que cambió de vecinos",
+    apartados: [
+      "A partir de las imágenes y los datos que se proporcionan, analice el fenómeno que representan, describa sus efectos y proponga posibles soluciones."
+    ],
+    documentos: [
+      {
+        nombre: "Una calle",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ib-2023-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 619,
+        alt: "Calle estrecha con persianas pintadas, una joven con dos perros y un hombre apoyado en la pared",
+        solucion: "Barrio del Raval, Barcelona, 2017.",
+        credito: "Imagen tomada del examen. Foto: M. Cedrón."
+      },
+      {
+        nombre: "Otra calle",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ib-2023-a-geografia-2.jpg",
+        ancho: 1100,
+        alto: 619,
+        alt: "Calle con fachadas antiguas y escaparates de tiendas modernas",
+        solucion: "Calle de Joaquín Costa, barrio del Raval.",
+        credito: "Imagen tomada del examen. Foto: Time Out."
+      },
+      {
+        nombre: "Los datos",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2023-a-geografia-3.jpg",
+        ancho: 1100,
+        alto: 656,
+        alt: "Gráfico de barras que sube de cuatro a cuarenta entre los años ochenta y 2016",
+        solucion: "Población con estudios superiores en el Raval, 1981-2016.",
+        credito: "Imagen tomada del examen. Datos: Martínez y Departamento de Estadística del Ayuntamiento de Barcelona."
+      }
+    ]
+  },
+  {
+    id: "ib-2023-b-historia",
+    examen: "ib-2023-b",
+    parte: "Opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "¿Un imperio tan absoluto como dicen?",
+    apartados: [
+      "Identifique las ideas principales de este texto.",
+      "Contextualice una de las ideas que ha extraído. Utilice su conocimiento histórico, siempre referido al caso español.",
+      "Más allá de la cronología de este texto, y utilizando la fuente y sus conocimientos, argumente si se puede establecer algún paralelismo entre el siglo XIX español y el siglo XIX hispanoamericano."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Las autoras recuerdan que el Imperio español suele estudiarse en comparación con el británico. De ahí sale un relato clásico: España sería absolutista, centralista y ansiosa de impuestos; Inglaterra, parlamentaria, y habría dejado a sus colonias gobernarse. Con él se ha explicado por qué fueron tan distintas las naciones que nacieron de cada imperio. El título de su trabajo, «Absolutismo negociado», adelanta que lo discuten. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Alejandra Irigoin y Regina Grafe, «Absolutismo negociado: la trayectoria hispana en la formación del Estado y el Imperio», 2012."
+      }
+    ]
+  },
+  {
+    id: "ib-2023-b-geografia",
+    examen: "ib-2023-b",
+    parte: "Opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Un mar que guarda el calor",
+    apartados: [
+      "A partir de la lectura del texto, mencione la contribución de los mares y océanos a la estabilidad climática.",
+      "Analice los impactos del cambio climático sobre el mar Mediterráneo, con especial referencia a los efectos sobre el mar Balear.",
+      "Proponga medidas de mitigación para que el impacto sea menor."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "La cuenca mediterránea soporta turismo, transporte, pesca y extracción de energía, y es uno de los puntos calientes del cambio climático. Se esperan veranos más secos, cambios en la lluvia de invierno, más episodios extremos y daños en cultivos y bosques. En el mar, los primeros indicios aparecieron en las aguas profundas, cuya temperatura sube unas milésimas de grado al año. (Resumen de OPÓgina.)",
+        pagina: 3,
+        solucion: "José Antonio Vives y Gabriel Jordà, «Escenaris de canvi climàtic regionalitzats per al mar Balear», _Revista de Menorca_, 98, 2019."
+      }
+    ]
+  },
+  {
+    id: "ib-2023-b-arte",
+    examen: "ib-2023-b",
+    parte: "Opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Roma en tres piezas isleñas",
+    apartados: [
+      "De las tres figuras que se presentan elija una para hacer el comentario: contexto, técnica e iconografía.",
+      "A continuación complete el ejercicio con un texto sobre la romanización de las islas Baleares y Pitiusas."
+    ],
+    documentos: [
+      {
+        nombre: "Figura A",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2023-b-arte-1.jpg",
+        ancho: 574,
+        alto: 1224,
+        alt: "Estatua de mármol sin cabeza ni brazos, vestida con coraza",
+        solucion: "Estatua _thoracata_, 1,68 m. Museo Arqueológico de Ibiza y Formentera.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Figura B",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2023-b-arte-2.jpg",
+        ancho: 579,
+        alto: 808,
+        alt: "Cabeza masculina de bronce con flequillo recto y ojos claros",
+        solucion: "Retrato del emperador Tiberio, 38,7 cm. Bibliothèque nationale de France; copia en el Museo de Menorca.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Figura C",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2023-b-arte-3.jpg",
+        ancho: 512,
+        alto: 670,
+        alt: "Cabeza masculina joven de mármol con mechones sobre la frente",
+        solucion: "Retrato del emperador Augusto, 38,5 cm. Museo de Mallorca.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-m-a-historia",
+    examen: "ib-2022-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Piedras contra una flota",
+    apartados: [
+      "A partir de la lectura del siguiente texto, y sirviéndose de él, redacte un comentario de texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Como la familia de Metelo estaba acostumbrada a los sobrenombres de guerra (a uno de sus hijos lo llamaban Crético), no hubo que esperar mucho para que al otro lo llamaran Baleárico.",
+          "Por aquel tiempo los isleños de las Baleares habían infestado los mares con furor de piratas. Sorprende que unos hombres feroces y salvajes se atrevieran siquiera a mirar el mar desde sus peñas; pues hasta subían a naves mal construidas y aterraban con ataques inesperados a los que pasaban navegando.",
+          "Al ver venir de alta mar la flota romana, la creyeron una presa y se atrevieron a atacarla, y en el primer choque la cubrieron con una enorme nube de piedras y cantos (…). Pero la pedrea no asustó mucho tiempo a los romanos. Cuando se llegó de cerca a los espolones y les cayeron encima los dardos, huyeron hacia la costa gritando como un rebaño y se dispersaron por los túmulos vecinos, y hubo que buscarlos para vencerlos»."
+        ],
+        solucion: "Floro, _Epítome de la historia de Tito Livio_, I, 43: conquista de Mallorca y Menorca por Quinto Cecilio Metelo, 123 a. C.",
+        credito: "Versión propia en castellano del texto del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-m-a-geografia",
+    examen: "ib-2022-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Dos curvas que se separan y se encuentran",
+    apartados: [
+      "Comente la siguiente representación gráfica."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2022-m-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 835,
+        alt: "Curvas de natalidad, mortalidad y crecimiento natural con tres momentos marcados",
+        solucion: "Modelo general de la transición demográfica, según Massimo Livi Bacci (2002).",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-m-a-arte",
+    examen: "ib-2022-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una ciudad puesta en vertical",
+    apartados: [
+      "Analice, comente y contextualice la siguiente obra arquitectónica."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2022-m-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 913,
+        alt: "Gran bloque de viviendas de hormigón sobre pilares, con balcones de colores",
+        solucion: "Le Corbusier, _Unité d’Habitation_. El modelo es la de Marsella, 1947-1952; la fachada y los pilares de la foto parecen los de la unidad de Berlín, 1957.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-m-b-historia",
+    examen: "ib-2022-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "El servicio en silencio",
+    apartados: [
+      "A partir de la lectura del siguiente texto, y sirviéndose de él, redacte un comentario de texto."
+    ],
+    documentos: [
+      {
+        nombre: "El artículo",
+        tipo: "Texto",
+        texto: "Artículo titulado «Manera de servir». La autora pide a las mujeres de la Sección Femenina abnegación y silencio, sin salir a la calle a que las vean. Las compara con una madre universal que educa a las que después educarán a sus hijos, y así influye en todos los hogares. Termina con un largo fragmento de un discurso de José Antonio. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Pilar Primo de Rivera, «Manera de servir», _Arriba_, 20 de noviembre de 1940."
+      },
+      {
+        nombre: "El discurso que cita",
+        tipo: "Texto",
+        lectura: [
+          "«La Falange también es así. Los que militamos en ella tenemos que renunciar a las comodidades, al descanso, incluso a amistades antiguas y a afectos muy hondos. Tenemos que tener nuestra carne dispuesta a la desgarradura de las heridas. Tenemos que contar con la muerte; bien nos lo enseñaron bastante nuestros mejores, como acto de servicio. (…) Por cada uno que cae, heroico; por cada uno que deserta, acobardado, surgen diez, cien, quinientos, para ocupar el sitio.",
+          "Ved, mujeres, cómo hemos hecho virtud capital de una virtud, la abnegación, que es, sobre todo, vuestra. Ojalá lleguemos en ella a tanta altura; ojalá lleguemos a ser en esto tan femeninos que algún día podáis de veras considerarnos ¡hombres!»."
+        ],
+        solucion: "José Antonio Primo de Rivera, discurso a las mujeres en Don Benito (Badajoz), 1935."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-m-b-geografia",
+    examen: "ib-2022-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Un verano que empieza en diciembre",
+    apartados: [
+      "Comente el siguiente climograma."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2022-m-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 910,
+        alt: "Climograma con lluvias máximas en junio y julio y temperatura mínima en los mismos meses",
+        solucion: "Clima mediterráneo del hemisferio sur, Csa. El examen no dice el lugar; los valores recuerdan a los del suroeste de Australia.",
+        credito: "Imagen tomada del examen. Fuente: Climate-Data.org."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-m-b-arte",
+    examen: "ib-2022-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una reina con otro rey en la mano",
+    apartados: [
+      "Analice, comente y contextualice la siguiente obra pictórica."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2022-m-b-arte-1.jpg",
+        ancho: 738,
+        alto: 1250,
+        alt: "Dama de pie con vestido negro y joyas, que sostiene un pequeño retrato junto a una columna",
+        solucion: "Sofonisba Anguissola, _Isabel de Valois sosteniendo un retrato de Felipe II_, 1561-1565. Museo Nacional del Prado.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-e-a-arte",
+    examen: "ib-2022-e-a",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Los que disparan no tienen cara",
+    apartados: [
+      "Clasifique y comente estas dos obras pictóricas y analícelas de forma comparada."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2022-e-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 851,
+        alt: "Soldados de espaldas apuntan a un hombre con camisa blanca y brazos en alto, de noche",
+        solucion: "Francisco de Goya, _El 3 de mayo en Madrid_ o _Los fusilamientos_, 1814. Museo Nacional del Prado.",
+        credito: "Imagen tomada del examen, puesta derecha."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2022-e-a-arte-2.jpg",
+        ancho: 1100,
+        alto: 451,
+        alt: "Figuras con armaduras y armas apuntan a un grupo de mujeres y niños desnudos",
+        solucion: "Pablo Picasso, _Masacre en Corea_, 1951. Museo Picasso de París.",
+        credito: "© Sucesión Pablo Picasso / VEGAP. Imagen tomada del examen, puesta derecha; se incluye como cita con fin docente."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-e-a-historia",
+    examen: "ib-2022-e-a",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Una muralla vista por un archiduque",
+    apartados: [
+      "Realice un comentario de los siguientes documentos históricos."
+    ],
+    documentos: [
+      {
+        nombre: "El texto",
+        tipo: "Texto",
+        lectura: [
+          "«La forma de la muralla determinó la construcción de la ciudad; por eso hay que conocer primero la fortificación para entender la disposición urbana. Fue Carlos V quien mandó levantar la muralla que aún existe alrededor de la ciudad, y confió la dirección al famoso ingeniero Gianbattista Calvi, constructor de las fortificaciones de Rosas, de Perpiñán y de una parte de Cádiz. Debía proteger la ciudad contra un ataque de los berberiscos que la amenazaban. Como al Estado le faltaban medios, se pidió un préstamo de 20 000 ducados al arzobispo de Valencia, entonces santo Tomás de Villanueva. Pero fue Felipe II quien acabó la obra empezada por su padre (…). Hoy la fortaleza ha perdido todo su significado militar; por eso el Gobierno tenía la intención de derribarla, pero el proyecto se abandonó por demasiado costoso.",
+          "Entre estos dos baluartes (…) está la puerta principal, llamada portal de ses Taules o Principal, a la que se sube por un camino (…) que parte de la plaza de la Constitución, en la Marina (…). El portal es sencillo y de dovelas toscas. Encima hay un gran escudo español, tallado en piedra, con esta inscripción: “Siendo Felipe rey católico e invictísimo de las Españas y de las Indias Orientales y Occidentales se construyó esto, y para bien de esta isla era su gobernador y capitán general el noble don Fernando Zanoguera. Año 1585”»."
+        ],
+        solucion: "Archiduque Luis Salvador de Austria, _Die Balearen_, volumen I, _Las antiguas Pitiusas_, 1869.",
+        credito: "Versión propia en castellano, algo abreviada, del texto del examen."
+      },
+      {
+        nombre: "El grabado",
+        tipo: "Grabado",
+        imagen: "assets/practicas/ib-2022-e-a-historia-2.jpg",
+        ancho: 1100,
+        alto: 880,
+        alt: "Grabado de una rampa que sube a la puerta de una muralla, con un rebaño",
+        solucion: "«Subida al portal», grabado de _Die Balearen_, 1869.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-e-a-geografia",
+    examen: "ib-2022-e-a",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Donde acaban los móviles viejos",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2022-e-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 560,
+        alt: "Mapa del mundo con zonas de origen en naranja, destinos en verde y flechas entre unas y otros",
+        solucion: "«La ruta de la basura electrónica»: flujos de residuos entre países ricos y países receptores.",
+        credito: "Imagen tomada del examen, puesta derecha. Fuente: «Derribando el muro digital», _El Periódico_."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-e-b-arte",
+    examen: "ib-2022-e-b",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Antes y después de la piedra",
+    apartados: [
+      "Clasifique y comente estas obras escultóricas y analícelas de forma comparada."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2022-e-b-arte-1.jpg",
+        ancho: 937,
+        alto: 1250,
+        alt: "Joven de mármol que gira el cuerpo con una honda tensa",
+        solucion: "Gian Lorenzo Bernini, _David_, 1623-1624. Galería Borghese, Roma.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2022-e-b-arte-2.jpg",
+        ancho: 715,
+        alto: 1250,
+        alt: "Joven de bronce con coraza ceñida y espada, con una cabeza cortada a los pies",
+        solucion: "Andrea del Verrocchio, _David_, hacia 1466-1475. Museo Nacional del Bargello, Florencia.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-e-b-historia",
+    examen: "ib-2022-e-b",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un emperador escribe su propia leyenda",
+    apartados: [
+      "Realice un comentario del siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«A pesar de todas las difamaciones, no tengo ningún miedo por mi fama futura. He librado cincuenta batallas campales, la mayoría de las cuales he ganado. He estructurado y llevado a cabo un código de leyes que llevará mi nombre a la más lejana posteridad. Me he hecho a mí mismo de la nada hasta ser el monarca más poderoso del mundo. Europa estuvo a mis pies.",
+          "Siempre he sido de la opinión de que la soberanía reside en el pueblo. De hecho, el gobierno imperial fue una especie de república. Habiéndome llamado la nación a dirigirla, mi máxima fue: “la carrera está abierta al talento, sin distinción de nacimiento o fortuna”, y por ese sistema igualitario es por lo que la oligarquía me odia tanto».",
+          "Isla de Santa Elena, 3 de marzo de 1817."
+        ],
+        solucion: "Napoleón Bonaparte, conversación en Santa Elena, 3 de marzo de 1817.",
+        credito: "Versión propia en castellano del texto del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2022-e-b-geografia",
+    examen: "ib-2022-e-b",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "De cada tres litros, uno no llega al contador",
+    apartados: [
+      "Haga un análisis de las siguientes estadísticas y fundamente sus conclusiones."
+    ],
+    documentos: [
+      {
+        nombre: "Ibiza",
+        tipo: "Tabla",
+        imagen: "assets/practicas/ib-2022-e-b-geografia-1.jpg",
+        ancho: 1001,
+        alto: 1250,
+        alt: "Tabla y gráfico del agua subterránea y desalinizada de Ibiza entre 2000 y 2020",
+        solucion: "Abastecimiento urbano de agua en Ibiza, 2000-2020, en hectómetros cúbicos.",
+        credito: "Imagen tomada del examen. Fuente: Portal de l’Aigua de les Illes Balears."
+      },
+      {
+        nombre: "Formentera",
+        tipo: "Tabla",
+        imagen: "assets/practicas/ib-2022-e-b-geografia-2.jpg",
+        ancho: 1100,
+        alto: 1168,
+        alt: "Tabla y gráfico del agua desalinizada de Formentera entre 2000 y 2020",
+        solucion: "Abastecimiento urbano de agua en Formentera, 2000-2020, en hectómetros cúbicos.",
+        credito: "Imagen tomada del examen. Fuente: Portal de l’Aigua de les Illes Balears."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

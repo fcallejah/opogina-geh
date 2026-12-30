@@ -531,6 +531,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
+    id: "ib-2023-a",
     ccaa: "ES-IB", ano: 2023, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2023 · Illes Balears", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/16Vi0COJLzwTdw9CSbIZ_XoQ-hylppk0P/view",
@@ -538,6 +539,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=07_0590005A.PDF&convoc=83" }
   },
   {
+    id: "ib-2023-b",
     ccaa: "ES-IB", ano: 2023, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2023 · Illes Balears", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1B658D8x6H9-FeHJrEh3KlnqX3fylhgTC/view",
@@ -652,6 +654,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ib-2022-m-a",
     ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2022 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/17BoyE-jFu0EnE_TRU9xuEq8gg_CReLIi/view",
@@ -659,6 +662,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=61" }
   },
   {
+    id: "ib-2022-m-b",
     ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2022 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1JI04aiHRW6qNMazhdfygk741m-SUqb74/view",
@@ -666,6 +670,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=071_0590005B.PDF&convoc=61" }
   },
   {
+    id: "ib-2022-e-a",
     ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2022 · Eivissa", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1wVNB7ZSeFZXDua_ZWY0ggsyjm-MxEz8k/view",
@@ -673,6 +678,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=61" }
   },
   {
+    id: "ib-2022-e-b",
     ccaa: "ES-IB", ano: 2022, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2022 · Eivissa", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/12rrTV9-tjmgDPl-Pb6wVmPp2FtdUsqZy/view",
