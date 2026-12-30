@@ -76,10 +76,6 @@
   .practice-card h3 { font-size: 23px; }
 }
 .bank-title { margin: 0 0 4px; font: clamp(27px, 3vw, 36px)/1.2 Georgia, serif; }
-.bank-totals { display: flex; flex-wrap: wrap; gap: 10px 34px; margin: 0 0 22px; padding: 0; list-style: none; color: var(--secondary); font-size: 14px; }
-.bank-totals[hidden] { display: none; }
-.bank-totals strong { margin-right: 4px; color: var(--green); font: 30px/1 Georgia, serif; }
-.bank-totals a { color: inherit; text-underline-offset: 4px; }
 .bank-lead { margin: 0 0 18px; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .practice-links :is(.pdf-link, .drive-link) { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px; border: 1px solid var(--green); color: var(--green); text-decoration: none; }
 .practice-links :is(.pdf-link, .drive-link) svg { width: 19px; flex: none; }

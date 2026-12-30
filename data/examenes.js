@@ -164,10 +164,12 @@ const examenes = [
     nota: "En catalán."
   },
   {
-    ccaa: "ES-CB", ano: 2024, titulo: "Supuestos prácticos de Secundaria",
+    id: "cb-2024",
+    ccaa: "ES-CB", ano: 2024, titulo: "Primera prueba, parte B: práctica, opciones A y B",
     convocatoria: "Proceso selectivo 2024", tipo: "Práctico",
-    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/54326798/SECUNDARIA+Y+OTROS+CUERPOS.zip/9678ebb0-9739-2c5c-74c7-b09e4b3a64b8" },
-    nota: "ZIP con todas las especialidades. No se ha podido guardar copia: el archivo se abre en la web oficial."
+    drive: "https://drive.google.com/file/d/1mZ2oZFvsTOvh-216rdOU6-cmcdKZ2B5f/view",
+    pdf: "examenes/2024-cantabria-practico.pdf",
+    fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documents/39930/54326798/SECUNDARIA+Y+OTROS+CUERPOS.zip/9678ebb0-9739-2c5c-74c7-b09e4b3a64b8" }
   },
   {
     ccaa: "ES-MC", ano: 2023, titulo: "Tema (estabilización)",

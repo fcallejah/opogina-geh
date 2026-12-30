@@ -5403,6 +5403,80 @@ const pautas = {
     terminos: [["Renacimiento carolingio", "impulso cultural de la corte de Carlomagno."], ["Cruz inscrita", "planta de cruz dentro de un cuadrado."], ["Iconoclasia", "rechazo de las imágenes religiosas."]],
     error: "Comentarlo como si todo lo visible fuera del siglo IX."
   },
+  "cb-2024-a-historia": {
+    pista: "Un mes antes el rey castigó a dos reinos enteros. Aquí responde a los que se quejaron. ¿Qué les devuelve y qué no?",
+    pasos: [
+      "Introducción: fuente primaria, jurídica y pública. Felipe V legisla para sus vasallos de Aragón y Valencia en plena guerra de Sucesión, tras la batalla de Almansa (25 de abril de 1707).",
+      "Análisis: tres partes. Recuerda el decreto de junio, reconoce que hubo muchos leales y separa dos cosas: confirma privilegios de personas y lugares, pero no el gobierno ni los fueros del reino.",
+      "Comentario, antecedentes: monarquía compuesta de los Austrias, proyecto de Olivares, testamento de Carlos II y división entre Felipe de Borbón y el archiduque Carlos.",
+      "Comentario, consecuencias: Aragón recupera su derecho civil en 1711; siguen Mallorca en 1715 y Cataluña en 1716. Audiencias, capitanes generales, corregidores y nuevos impuestos como el equivalente.",
+      "Crítica: el primer decreto alegaba rebelión y conquista; este añade otro motivo, la uniformidad. Navarra y las provincias vascas, leales, conservaron sus fueros: la regla no era tan general."
+    ],
+    terminos: [["Fueros", "leyes e instituciones propias de un reino o lugar."], ["Infanzón", "hidalgo aragonés."], ["Nueva Planta", "decretos que reorganizan el gobierno de la Corona de Aragón, 1707-1716."]],
+    error: "Presentarlo como una marcha atrás. El rey perdona a personas, no devuelve las instituciones."
+  },
+  "cb-2024-a-geografia": {
+    pista: "La roca parece apilada a mano. ¿Qué la cortó en vertical y qué en horizontal?",
+    pasos: [
+      "Identifica: fotografía de un paisaje natural. Relieve calizo, muy probablemente El Torcal de Antequera, en las cordilleras Béticas.",
+      "Relieve: caliza en estratos casi horizontales, partida por fracturas verticales. La disolución y el hielo ensanchan las grietas y abren pasillos. Define lapiaz, dolina, sima y poljé.",
+      "Suelo, clima y agua: suelo escaso y rojizo en las grietas; clima mediterráneo de montaña; el agua no corre por fuera, se infiltra y sale en manantiales.",
+      "Vegetación y fauna: matorral mediterráneo, encinas y arces refugiados en los pasillos, plantas de roca, cabra montés y rapaces.",
+      "Origen: sedimentos marinos del Jurásico, levantados en la orogenia alpina sin apenas plegarse, y erosión posterior. Reparte la España caliza: una Z invertida, del Prepirineo y la montaña Cantábrica al Sistema Ibérico y las Béticas, más Baleares. Canarias queda fuera, porque es volcánica.",
+      "Ser humano, impacto y medidas: pastoreo y turismo; pisoteo, basura y contaminación rápida del acuífero. Paraje natural y sitio de los Dólmenes de Antequera, patrimonio mundial desde 2016: senderos marcados y aforo."
+    ],
+    terminos: [["Karst", "relieve formado por la disolución de rocas como la caliza."], ["Lapiaz", "surcos y aristas que abre el agua en la caliza."], ["Diaclasa", "grieta de la roca sin desplazamiento."]],
+    error: "Llamarlo berrocal. Las capas horizontales delatan caliza, no granito."
+  },
+  "cb-2024-a-arte": {
+    pista: "Las dos son de entreguerras. Una se cubre de metal; la otra es metal lleno de huecos.",
+    pasos: [
+      "Identifica A: autorretrato, óleo sobre tabla, 1929, para la portada de la revista alemana _Die Dame_.",
+      "Analiza A: encuadre cortado como en el cine, diagonal del coche, volúmenes lisos y metálicos, pocos colores y mirada fría. Herencia de Ingres y de un cubismo suavizado.",
+      "Identifica y analiza B: escultura de más de dos metros, hecha en yeso en 1933 y fundida en bronce después de morir Gargallo. Cóncavo por convexo y vacío que hace de volumen: la mitad del cuerpo la completa quien mira.",
+      "Contexto: Europa entre guerras. En A, la mujer moderna, la velocidad y el lujo de los años veinte; en B, un grito y un aviso el año en que Hitler llega al poder.",
+      "Relaciona: A con el art déco, el futurismo y la nueva objetividad; B con Picasso, Julio González y el san Juan Bautista de la tradición. Hay copias en Zaragoza y en el Reina Sofía."
+    ],
+    terminos: [["Art déco", "estilo decorativo y elegante de los años veinte y treinta."], ["Hueco", "vacío que en escultura cuenta como forma."], ["Entreguerras", "periodo de 1918 a 1939."]],
+    error: "Mezclar las dos en un solo comentario. El enunciado pide hacerlo por separado."
+  },
+  "cb-2024-b-historia": {
+    pista: "¿Por qué lee un texto sobre Italia? Fíjate en la última frase.",
+    pasos: [
+      "Introducción: fuente primaria, política, oral y recogida en el _Diario de Sesiones_. Autor: líder del Bloque Nacional y ministro de Hacienda con Primo de Rivera. Habla a la Cámara, pero se dirige a los agricultores.",
+      "Análisis: tres partes. La cita sobre Italia en 1920, la comparación con España y la conclusión: ni el Parlamento ni los partidos, sino un Estado corporativo. Explica _bienio rojo_, socialización y sindicatos fascistas.",
+      "Comentario, antecedentes: problema de la tierra, reforma agraria de 1932 y su freno en 1934-1935, triunfo del Frente Popular en febrero y ocupaciones de fincas en Badajoz en marzo de 1936.",
+      "Comentario, consecuencias: asesinato del teniente Castillo y de Calvo Sotelo el 12 y el 13 de julio, golpe del 17 y 18, ya preparado, y contrarreforma agraria y sindicato vertical del franquismo.",
+      "Crítica: usa la comparación para justificar una salida autoritaria. Calla la violencia de las escuadras fascistas y las causas de la protesta: jornales, paro y reparto de la tierra."
+    ],
+    terminos: [["Estado corporativo", "el que sustituye partidos y sindicatos libres por corporaciones de patronos y obreros."], ["Frente Popular", "coalición de izquierdas que gana en febrero de 1936."], ["Bloque Nacional", "alianza monárquica y autoritaria creada en 1934."]],
+    error: "Decir que el asesinato causó la guerra. La conspiración militar venía de meses antes."
+  },
+  "cb-2024-b-geografia": {
+    pista: "En el mapa de abajo no hay ninguna borrasca sobre España. ¿Dónde está el problema?",
+    pasos: [
+      "Identifica: A es un mapa de altura, con isohipsas en metros e isotermas; por las cotas, la topografía de 500 hPa. B es un mapa de superficie, con isobaras y frentes. No llevan fecha.",
+      "Analiza A: vaguada en el Atlántico, dorsal con alta sobre las islas británicas y, al sur, una baja cerrada con aire a -28 °C sobre la Península. Está aislada de la corriente del oeste.",
+      "Analiza B: anticiclón de más de 1 028 hPa en las islas británicas, borrasca y frentes lejos, en el Atlántico, y presión más baja en el norte de África. Entre ambos llega viento del este al Mediterráneo.",
+      "Explica: el chorro se ondula, una vaguada se estrangula y queda una bolsa de aire frío. Si debajo hay aire cálido y húmedo del mar, el aire sube con fuerza.",
+      "Efectos: lluvias muy intensas en Levante, sureste y Baleares, más por el relieve costero. El riesgo es mayor en otoño, con el mar aún caliente; en invierno puede dar nieve. En el Cantábrico el tiempo suele ser más tranquilo.",
+      "Clima, impacto y medidas: un mar más cálido aporta más vapor y favorece lluvias más fuertes. Cita octubre de 2024 en Valencia. Medidas: avisos, no construir en zonas inundables y recuperar cauces."
+    ],
+    terminos: [["DANA", "depresión aislada en niveles altos."], ["Isohipsa", "línea que une puntos de igual altura de una superficie de presión."], ["Vaguada y dorsal", "entrante de aire frío hacia el sur y de aire cálido hacia el norte."]],
+    error: "Comentar solo el mapa de superficie y anunciar buen tiempo por el anticiclón."
+  },
+  "cb-2024-b-arte": {
+    pista: "Las dos tienen que ver con Cantabria.",
+    pasos: [
+      "Identifica A: planta de iglesia pequeña y casi cuadrada, con tres naves, tres cabeceras rectas y cámaras a los pies.",
+      "Analiza A: espacio partido en casillas, cada una con su bóveda de cañón. Los pilares llevan columnas adosadas para recibir los arcos, que son de herradura. La tradición la une a los condes de Liébana, Alfonso y Justa.",
+      "Contexto de A: repoblación del siglo X, con rasgos asturianos, visigodos y andalusíes. Compárala con San Miguel de Escalada y San Cebrián de Mazote. Discute el nombre «mozárabe».",
+      "Identifica y analiza B: óleo de la pintora santanderina en París. Figuras grandes en un cuarto cerrado, planos angulosos, luz metálica y contraste de rojo y verde sobre gris. Las manos concentran la emoción.",
+      "Contexto de B: vuelta al orden tras la Primera Guerra Mundial. Blanchard trabajó junto a Juan Gris y dejó el cubismo hacia 1920. Compárala con _La comulgante_ y con la suerte de otras pintoras olvidadas."
+    ],
+    terminos: [["Arte de repoblación", "el de los reinos cristianos del norte en el siglo X."], ["Pilar compuesto", "el que lleva columnas adosadas."], ["Vuelta al orden", "regreso a la figura en el arte de los años veinte."]],
+    error: "Clasificar la planta como románica por los pilares. Los compartimentos y las cabeceras rectas son anteriores."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

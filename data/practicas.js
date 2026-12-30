@@ -11684,6 +11684,177 @@ const practicas = [
     ]
   },
   {
+    id: "cb-2024-a-historia",
+    examen: "cb-2024",
+    parte: "Opción A · Ejercicio 1 de 3 (40 %). Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Los leales también pierden sus fueros",
+    apartados: [
+      "a) Introducción: naturaleza del texto, circunstancias espacio-temporales, autor o autores, destinatarios… (Hasta 1 punto)",
+      "b) Análisis del documento: defina los términos relevantes, aclare las alusiones históricas y resuma o explique brevemente sus partes. (Hasta 2 puntos)",
+      "c) Comentario: visión general del proceso en el que se inscribe el texto (antecedentes y consecuencias) y, si es así, sus implicaciones posteriores. (Hasta 5 puntos)",
+      "d) Crítica del texto que ponga de manifiesto su trascendencia histórica. (Hasta 1 punto)",
+      "e) Expresión escrita y lenguaje científico y técnico preciso. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Por mi Real decreto de 29 de junio próximo (ley anterior) fui servido derogar que todos los fueros, leyes, usos y costumbres de los Reynos de Aragón y Valencia, mandando se gobiernen por las leyes de Castilla.",
+          "Y respecto de que en los motivos que en el citado decreto se expresan, suenan generalmente comprehendidos ambos reinos y sus habitadores, por haber ocasionado sus motivos la mayor parte de los pueblos; y porque muchos de ellos, y de las ciudades, villas y lugares, y demás Comunes y particulares, así eclesiásticos como seculares, y en todos los más de los Nobles, Caballeros, Infanzones, Hidalgos y Ciudadanos honrados han sido muy finos y leales, padeciendo la pérdida de sus haciendas, y otras persecuciones y trabajos que ha sufrido su constante y acrisolada fidelidad; y siendo esto notorio, en ningún caso puede haberse entendido con razón fuese mi Real ánimo notar, ni castigar como delincuentes a los que conozco por leales.",
+          "Pero para que más claramente conste de esta distinción, no solo declaro que la mayor parte de la Nobleza, y otros buenos vasallos del estado general, y muchos pueblos enteros han conservado en ambos Reinos pura e indemne su fidelidad, rindiéndose solo a la fuerza incontrastable de los enemigos los que no han podido defenderse, pero también les concedo la manutención de todos sus privilegios, exenciones, franquezas y libertades concedidas por los Señores Reyes mis antecesores, o por otro justo título adquiridas, de que mandaré expedir nuevas confirmaciones a favor de los referidos lugares, casas, familias y personas (de cuya fidelidad estoy enterado): no entendiéndose esto en cuanto al modo de gobierno, leyes y fueros de dichos reinos, así porque los que gozaban, y la diferencia de gobierno fue en gran parte ocasión de las turbaciones pasadas, como porque en el modo de gobernarse los reinos y pueblos no debe haber diferencia de leyes y estilos, que han de ser comunes a todos para la conservación de la paz y humana sociedad: y porque mi Real intención es, que todo el continente de España se gobierne por unas mismas leyes, en que son más interesados Aragoneses y Valencianos, por la comunicación que mi benignidad les franquea con los Castellanos en los puestos, honores, y otras conveniencias que van experimentando en los reinos de Castilla algunos de los leales vasallos de Aragón y Valencia»."
+        ],
+        solucion: "Felipe V, segundo decreto de Nueva Planta de Aragón y Valencia, 29 de julio de 1707. El primero, que el texto cita, es del 29 de junio."
+      }
+    ]
+  },
+  {
+    id: "cb-2024-a-geografia",
+    examen: "cb-2024",
+    parte: "Opción A · Ejercicio 2 de 3 (30 %). Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Tortas de piedra",
+    apartados: [
+      "Comente la imagen del siguiente paisaje natural:",
+      "a) Identifique la imagen según criterios como su tipología, características… (Hasta 1 punto)",
+      "b) Analice la información: conceptos relevantes, tipología morfoestructural, áreas peninsulares en las que se distribuye… (Hasta 3 puntos)",
+      "c) Describa el origen y la evolución que explican la distribución del fenómeno y relaciónelo con otros procesos que configuran el paisaje peninsular e insular. (Hasta 5 puntos)",
+      "d) Lenguaje técnico adecuado, expresión y ortografía. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/cb-2024-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 727,
+        alt: "Torres de roca gris en capas horizontales apiladas, con bloques sueltos y matorral en un pasillo entre ellas",
+        solucion: "El Torcal de Antequera (Málaga): modelado kárstico en calizas jurásicas de estratos horizontales.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2024-a-arte",
+    examen: "cb-2024",
+    parte: "Opción A · Ejercicio 3 de 3 (30 %). Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una conductora y un profeta",
+    apartados: [
+      "Comente separadamente las siguientes imágenes:",
+      "a) Identificación: título, autor, estilo y cronología. (Hasta 2 puntos)",
+      "b) Analice las obras desde el punto de vista formal, material… (Hasta 4 puntos)",
+      "c) Contexto histórico-artístico y posibles relaciones con otras obras o periodos. (Hasta 3 puntos)",
+      "d) Lenguaje técnico, expresión escrita y corrección ortográfica. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "A",
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2024-a-arte-1.jpg",
+        ancho: 920,
+        alto: 1202,
+        alt: "Mujer con casco y guantes al volante de un coche verde, mirando de reojo",
+        solucion: "Tamara de Lempicka, _Autorretrato en el Bugatti verde_, 1929. Art déco. Colección particular.",
+        credito: "© Tamara de Lempicka Estate. Imagen tomada del examen; se incluye como cita con fin docente."
+      },
+      {
+        nombre: "B",
+        tipo: "Escultura",
+        imagen: "assets/practicas/cb-2024-a-arte-2.jpg",
+        ancho: 779,
+        alto: 1078,
+        alt: "Figura de bronce hueca, de pie, con un brazo en alto y un bastón en la otra mano",
+        solucion: "Pablo Gargallo, _El profeta_, 1933. Bronce.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2024-b-historia",
+    examen: "cb-2024",
+    parte: "Opción B · Ejercicio 1 de 3 (40 %). Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un discurso sobre Italia que habla de España",
+    apartados: [
+      "a) Introducción: naturaleza del texto, circunstancias espacio-temporales, autor o autores, destinatarios… (Hasta 1 punto)",
+      "b) Análisis del documento: defina los términos relevantes, aclare las alusiones históricas y resuma o explique brevemente sus partes. (Hasta 2 puntos)",
+      "c) Comentario: visión general del proceso en el que se inscribe el texto (antecedentes y consecuencias) y, si es así, sus implicaciones posteriores. (Hasta 5 puntos)",
+      "d) Crítica del texto que ponga de manifiesto su trascendencia histórica. (Hasta 1 punto)",
+      "e) Expresión escrita y lenguaje científico y técnico preciso. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Ya voy a terminar, rogando a todos que escuchen la lectura de un párrafo que es instructivo […]. En él se hace una descripción de la situación del campo en Italia, en 1920. Esta era: “La agricultura partía de un desorden inaudito de muchos años y de la guerra social que había tocado intensivamente a muchas de las más ricas comarcas agrícolas de Italia. Durante el año 1920 hubo 189 huelgas agrarias, en las cuales participaron un millón de huelguistas, las invasiones en las tierras que no se impedían, las contribuciones comunales destinadas abiertamente por la Administración socialista a la confiscación de la propiedad, una política manteniendo los precios de los productos alimenticios por debajo del nivel general de los precios, la revolución monetaria y la imposibilidad de toda previsión seria en la organización de la producción, transferencias de tierras de propietarios empobrecidos y entregadas a los especuladores y obreros no capacitados para dirigir la explotación agraria. Las clases rurales, consternadas y atontadas por las continuas intervenciones del Estado, que no tenían por objeto los fines superiores de la nación, respondiendo únicamente a las reclamaciones parlamentarias del momento, a las pequeñas combinaciones y a los compromisos de las fuerzas sociales en lucha entre ellas y con el Estado, o no respondiendo, por lo menos, a las necesidades urgentes del momento, sedientas, más que ninguna otra clase, del orden, del trabajo productivo, de la autoridad, de la obediencia, habían dado en los años 1920-22 una amplia contribución al movimiento fascista. Antes la burguesía agrícola, en grandes masas de paisanos, había participado en este movimiento, particularmente pequeños propietarios, cansados de la tiranía de los jefes socialistas y adversarios de la socialización de la tierra y de la proletarización que aquellos anhelaban. En el año 1922, más de un tercio de los miembros inscritos en el partido fascista estaba formado por miembros rurales. En los Sindicatos, dos terceras partes eran rurales”.",
+          "Esta era la situación de Italia en 1920. ¡Parece un reflejo exacto de la situación del campo español de 1936! Pues bien: yo digo a los agricultores españoles, especialmente a la pequeña y media burguesía rural, y a los arrendatarios, y a los cultivadores de la tierra, que hoy ven ensombrecido su horizonte por falta absoluta de fijeza en la situación presente y de seguridad en la situación del porvenir; yo les digo que su remedio no está en este Parlamento, ni en otro que como este se elija, ni en el Gobierno actual, ni en otro Gobierno que el Frente Popular forjase, ni en el Frente Popular mismo, ni en los partidos políticos […]. Yo les digo a los agricultores españoles que la solución de sus problemas se logrará en un Estado corporativo…»."
+        ],
+        solucion: "José Calvo Sotelo, discurso en las Cortes, 1 de julio de 1936, doce días antes de su asesinato. El párrafo que lee procede, según él, de un trabajo presentado en la Conferencia Internacional de Economía Agraria de Bad Eilsen (1934)."
+      }
+    ]
+  },
+  {
+    id: "cb-2024-b-geografia",
+    examen: "cb-2024",
+    parte: "Opción B · Ejercicio 2 de 3 (30 %). Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Dos mapas para una sola tormenta",
+    apartados: [
+      "Comente la siguiente imagen, compuesta por dos mapas, que se corresponden a la misma situación meteorológica:",
+      "a) Identifique la imagen según criterios como su tipología, características… (Hasta 1 punto)",
+      "b) Analice la información: conceptos relevantes, centros de acción y su correspondencia con la circulación en altura, áreas afectadas… (Hasta 3 puntos)",
+      "c) Describa el origen de la situación, sus posibles efectos en el tiempo y su relación con los ciclos estacionales y la evolución climática. (Hasta 5 puntos)",
+      "d) Lenguaje técnico adecuado, expresión y ortografía. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cb-2024-b-geografia-1.jpg",
+        ancho: 903,
+        alto: 1250,
+        alt: "Dos mapas del tiempo de Europa occidental: arriba, altura de una superficie de presión en metros; abajo, isobaras en superficie con un anticiclón sobre las islas británicas",
+        solucion: "Mapas de altura (500 hPa, por sus cotas de 5 280 a 5 700 m) y de superficie de una misma situación: DANA o gota fría sobre la península ibérica, con anticiclón en las islas británicas. Fuente citada en la imagen: Martín Vide, _Interpretación de los mapas del tiempo_, 1984.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "cb-2024-b-arte",
+    examen: "cb-2024",
+    parte: "Opción B · Ejercicio 3 de 3 (30 %). Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una planta de casillas y un abrazo",
+    apartados: [
+      "Comente separadamente las siguientes imágenes:",
+      "a) Identificación: título, autor, estilo y cronología. (Hasta 2 puntos)",
+      "b) Analice las obras desde el punto de vista formal, material… (Hasta 4 puntos)",
+      "c) Contexto histórico-artístico y posibles relaciones con otras obras o periodos. (Hasta 3 puntos)",
+      "d) Lenguaje técnico, expresión escrita y corrección ortográfica. (Hasta 1 punto)"
+    ],
+    documentos: [
+      {
+        nombre: "A",
+        tipo: "Planta",
+        imagen: "assets/practicas/cb-2024-b-arte-1.jpg",
+        ancho: 873,
+        alto: 671,
+        alt: "Planta rectangular dividida en compartimentos, con tres cabeceras cuadradas y cuatro pilares con medias columnas",
+        solucion: "Santa María de Lebeña (Cantabria), hacia 925. Arte de repoblación o mozárabe. Identificación de OPÓgina por la forma de la planta; el examen no la nombra.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "B",
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2024-b-arte-2.jpg",
+        ancho: 874,
+        alto: 1250,
+        alt: "Dos muchachas abrazadas en una habitación gris, una de rojo y otra de verde, junto a una mesa con un tiesto",
+        solucion: "María Blanchard, _Las dos hermanas_, 1921. Regreso a la figuración desde el cubismo.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

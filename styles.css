@@ -138,7 +138,7 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) { [data-marca] svg { animation: none !important; } }
 @media print { .marks { display: none; } }
 
-/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y las baldas, que se vuelven transparentes con ella. */
+/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y el barrido que borra las baldas a la vez. */
 @property --tapa { syntax: "<number>"; inherits: true; initial-value: 0; }
 @property --filo { syntax: "<color>"; inherits: true; initial-value: transparent; }
 .word-opaque { position: relative; display: inline-block; margin-inline: .04em; padding: 0 .13em; background: #14211e; color: #f6f1e4; line-height: .98; }
@@ -148,7 +148,8 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 @media print { .word-opaque { padding: 0; background: none; color: inherit; } }
 .hero-art { position: relative; overflow: hidden; background-color: var(--base); background-image: var(--cover); }
 /* Estantería: cuatro baldas con las portadas de los 72 temas. La madera es la misma en todas las paletas. */
-:root .bookcase { display: flex; flex-direction: column; justify-content: center; gap: 13px; min-width: 0; margin-left: -110px; padding: 18px 0 22px 136px; background: #fbf6ee url("assets/madera.webp") 0 0 / 360px 450px; background-blend-mode: multiply; }
+.shelves { display: flex; flex-direction: column; gap: 13px; min-width: 0; margin-bottom: -26px; padding-bottom: 26px; }
+:root .bookcase { display: flex; flex-direction: column; justify-content: center; min-width: 0; margin-left: -110px; padding: 18px 0 22px 136px; background: #fbf6ee url("assets/madera.webp") 0 0 / 360px 450px; background-blend-mode: multiply; }
 /* El fondo del texto se funde con la madera. */
 .bookcase::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 150px; background: linear-gradient(90deg, var(--cream), color-mix(in srgb, var(--cream) 82%, transparent) 30%, color-mix(in srgb, var(--cream) 30%, transparent) 70%, transparent); pointer-events: none; }
 .hero-copy { position: relative; z-index: 1; }
@@ -177,9 +178,9 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 [data-theme="dark"] .shelf::before { background: linear-gradient(#2c1c0f, #5a3c22 35%, #8a6239 92%, #a87c4d); }
 [data-theme="dark"] .shelf::after { background: linear-gradient(#8d6237 0 9%, #744c28 14%, #603d1e 78%, #3c2410); box-shadow: 0 13px 14px -5px #000b; }
 [data-theme="dark"] .shelf-books img { box-shadow: 14px 6px 20px -2px #000a; }
-/* --cristal pasa de 0 a 1 en titular.js: libros y madera se transparentan. */
-@property --cristal { syntax: "<number>"; inherits: true; initial-value: 0; }
-.shelf::before, .shelf::after, .shelf-books a::after, .shelf-books img, .shelf-books span::before { opacity: calc(1 - .9 * var(--cristal)); }
+/* Barrido (titular.js): una barra diagonal cruza las baldas de izquierda a derecha y las borra a su paso; detrás solo queda la pared. */
+@property --barra { syntax: "<percentage>"; inherits: false; initial-value: -60%; }
+.shelves.is-shining { --barra: -60%; mask: linear-gradient(112deg, #000 calc(var(--barra) - .8%), #0000 var(--barra) calc(var(--barra) + 24%), #000 calc(var(--barra) + 24.8%) calc(var(--barra) + 30%), #0000 calc(var(--barra) + 30.8%) calc(var(--barra) + 35%), #000 calc(var(--barra) + 35.8%)); }
 @media (prefers-reduced-motion: reduce) { .shelf-books :is(a, span), .shelf-books a::after { transition: none; } }
 .credits-scroll { overflow-x: auto; }
 .principles { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1200px; margin: auto; padding: 32px 24px; }
@@ -440,6 +441,14 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 select, input[type="search"] { -webkit-appearance: none; appearance: none; border-radius: 0 !important; }
 select { padding-right: 38px !important; background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2335564c%22 stroke-width=%222.6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22m6 9 6 6 6-6%22/%3E%3C/svg%3E") !important; background-position: right 11px center !important; background-size: 17px !important; background-repeat: no-repeat !important; }
 :is([data-theme="dark"], .audio-row) select { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23dfe8e3%22 stroke-width=%222.6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22m6 9 6 6 6-6%22/%3E%3C/svg%3E") !important; }
+/* Cifras de lo reunido (banco y almacén). */
+.totals { display: flex; flex-wrap: wrap; gap: 10px 34px; margin: 0 0 22px; padding: 0; list-style: none; color: var(--secondary); font-size: 14px; }
+.totals[hidden] { display: none; }
+.totals strong { margin-right: 4px; color: var(--green); font: 30px/1 Georgia, serif; }
+.totals a { color: inherit; text-underline-offset: 4px; }
+.totals.is-sum { gap: 10px 14px; align-items: baseline; }
+@media (max-width: 700px) { .totals.is-sum { gap: 6px 7px; font-size: 12px; } .is-sum strong { margin-right: 0; font-size: 24px; } .is-sum i { margin-right: 5px; font-size: 19px; } }
+.totals i { margin-right: 14px; color: var(--muted); font: 24px/1 Georgia, serif; }
 /* Buscadores: lupa dentro y borrador pegado a la derecha. */
 input[type="search"] { padding-left: 42px !important; background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2335564c%22 stroke-width=%222.2%22 stroke-linecap=%22round%22%3E%3Ccircle cx=%2210.5%22 cy=%2210.5%22 r=%226.5%22/%3E%3Cpath d=%22m15.5 15.5 5 5%22/%3E%3C/svg%3E") !important; background-position: left 13px center !important; background-size: 19px !important; background-repeat: no-repeat !important; }
 [data-theme="dark"] input[type="search"] { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23dfe8e3%22 stroke-width=%222.2%22 stroke-linecap=%22round%22%3E%3Ccircle cx=%2210.5%22 cy=%2210.5%22 r=%226.5%22/%3E%3Cpath d=%22m15.5 15.5 5 5%22/%3E%3C/svg%3E") !important; }

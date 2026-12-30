@@ -233,3 +233,20 @@ async function cargarMapa() {
 recuperarSeleccion();
 actualizar();
 cargarMapa();
+
+// Qué hay en el archivo: las rúbricas se cuentan aparte porque no son exámenes.
+const totales = document.querySelector("#totales");
+const rubricas = examenes.filter(item => item.tipo === "Rúbricas").length;
+for (const [signo, cifra, nombre] of [["", examenes.length, "documentos"], ["=", examenes.length - rubricas, "exámenes"], ["+", rubricas, "rúbricas"]]) {
+  const dato = document.createElement("li");
+  const numero = document.createElement("strong");
+  numero.textContent = cifra;
+  if (signo) {
+    const operacion = document.createElement("i");
+    operacion.textContent = signo;
+    dato.append(operacion);
+  }
+  dato.append(numero, ` ${nombre}`);
+  totales.append(dato);
+}
+totales.hidden = false;
