@@ -287,6 +287,7 @@ const examenes = [
     nota: "Desde la página 4, el PDF incluye las orientaciones oficiales para resolverlo. Según Rafael Montes, salieron los temas 19, 22, 31, 35 y 48."
   },
   {
+    id: "mc-2018",
     ccaa: "ES-MC", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/15OEV0gbxuguK_r1Bdlh4ljHB8haymauj/view",
@@ -887,6 +888,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ar-2018",
     ccaa: "ES-AR", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1BwFWQe-UrKC1N3FM6FKDq0DRqAFV3RHD/view",
@@ -912,6 +914,7 @@ const examenes = [
     fuente: { tipo: "Copia del enunciado · 4Docentes", url: "https://api.4docent.es/api/supuestos-oficiales/copia/c4316d95-efdb-4b20-b953-36a1e9926776/" }
   },
   {
+    id: "ga-2018",
     ccaa: "ES-GA", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1sZEmKlYmQIxTkLwNjN3KYkZjHvAU14pE/view",
@@ -921,6 +924,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ex-2018",
     ccaa: "ES-EX", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1fEcoApNVUQlMXrz0ozGSYKQ2MXbuAiDo/view",

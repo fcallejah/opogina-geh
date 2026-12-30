@@ -5407,6 +5407,535 @@ const practicas = [
     ]
   },
   {
+    id: "ga-2018-a-historia",
+    examen: "ga-2018",
+    parte: "Opción A, ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Con las armas en la mano",
+    apartados: [
+      "Comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Españoles: obligados por la necesidad, viendo que la verdad no puede llegar a oídos del Rey, sitiado a toda costa por sus consejeros, a menos que ésta se le presente de una manera a propósito para hacerla respetar, hemos tomado la resolución terrible, pero indispensable, de reclamar con las armas en la mano lo que se ha negado a nuestras solicitudes.",
+          "Nuestro objeto es el de España entera: una monarquía sometida a leyes justas y sabias, y constituida de una manera que sea una garantía, lo mismo de las prerrogativas del trono que de los derechos de la nación. Pedimos la convocación de Cortes nombradas por el pueblo, y que estas tengan la capacidad de hacer en la Constitución proclamada por las Cortes extraordinarias, los cambios que exige nuestra situación, que aconseja la experiencia, que nos indiquen las leyes constitucionales de las otras monarquías»."
+        ],
+        solucion: "Juan Díaz Porlier, manifiesto del pronunciamiento de A Coruña, 1815."
+      }
+    ]
+  },
+  {
+    id: "ga-2018-a-geografia",
+    examen: "ga-2018",
+    parte: "Opción A, ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Dónde sobra y dónde falta agua",
+    apartados: [
+      "Realice el comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2018-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 779,
+        alt: "Mapa de España con círculos de distinto tamaño, blancos en el norte y el centro y rojos en el este y el sureste",
+        solucion: "Excedentes y déficits de agua por cuencas.",
+        credito: "Mapa redibujado por OPÓgina con los datos del examen; base de Natural Earth, dominio público."
+      }
+    ]
+  },
+  {
+    id: "ga-2018-a-arte",
+    examen: "ga-2018",
+    parte: "Opción A, ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Tres escenas sobre una puerta",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2018-a-arte-1.jpg",
+        ancho: 499,
+        alto: 642,
+        alt: "Portada de arcos de medio punto con un tímpano esculpido con tres escenas",
+        solucion: "Puerta del Perdón, San Isidoro de León, siglo XII: Descendimiento, las Marías ante el sepulcro y Ascensión.",
+        credito: "Lourdes Cardenal, CC BY-SA 3.0, Wikimedia Commons, recortada."
+      }
+    ]
+  },
+  {
+    id: "ga-2018-b-historia",
+    examen: "ga-2018",
+    parte: "Opción B, ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Un partido que no se jugó",
+    apartados: [
+      "Comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Un reportaje de 2012 cuenta el viaje de tres mil ultras del Estrella Roja de Belgrado a Zagreb, el 13 de mayo de 1990, para el partido contra el Dinamo. Una semana antes, las primeras elecciones habían dado la victoria en Croacia al nacionalista Franjo Tudjman. En el estadio Maksimir los esperaban los Bad Blue Boys. Aquel choque se considera a menudo un anuncio de la guerra. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Nacho Carretero, «Yugoslavia, de la grada a la trinchera», _Jot Down_, 2012. El final de Yugoslavia.",
+        enlaces: [["Leer el artículo en Jot Down", "https://www.jotdown.es/2012/07/yugoslavia-de-la-grada-a-la-trinchera/"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2018-b-geografia",
+    examen: "ga-2018",
+    parte: "Opción B, ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "De Alaska a Florida en línea recta",
+    apartados: [
+      "Comente las unidades de relieve que atraviesa la línea marcada en el siguiente mapa mudo de Norteamérica."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2018-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 980,
+        alt: "Mapa geológico y del relieve de Norteamérica con una línea negra que lo cruza del noroeste al sureste",
+        solucion: "Norteamérica, de Alaska a Florida.",
+        credito: "Mapa equivalente, no el del examen: Servicio Geológico de Estados Unidos, dominio público; línea añadida por OPÓgina."
+      }
+    ]
+  },
+  {
+    id: "ga-2018-b-arte",
+    examen: "ga-2018",
+    parte: "Opción B, ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una fachada sin iglesia detrás",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2018-b-arte-1.jpg",
+        ancho: 831,
+        alto: 1250,
+        alt: "Fachada barroca de granito con volúmenes geométricos y una hornacina con una santa",
+        solucion: "Simón Rodríguez, fachada del convento de Santa Clara, Santiago de Compostela, siglo XVIII. Barroco compostelano.",
+        credito: "Iagocasabiell, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-1a-arte",
+    examen: "ex-2018",
+    parte: "Parte 1.A.1, opción A",
+    disciplina: "Historia del Arte",
+    titulo: "Un pasillo de piedra hacia una cámara",
+    apartados: [
+      "Parte 1.A.1. Consta de cuatro opciones; el aspirante elige una.",
+      "Opción A: comente estas imágenes referidas al mismo monumento."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ex-2018-1a-arte-1.jpg",
+        ancho: 1100,
+        alto: 730,
+        alt: "Corredor largo y oscuro con losas verticales de piedra a los lados",
+        solucion: "Dolmen del Toriñuelo, Jerez de los Caballeros (Badajoz), III milenio a. C.",
+        credito: "El mismo monumento: en el examen eran la planta y la cámara. Foto de Amfeli, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-1b-geografia",
+    examen: "ex-2018",
+    parte: "Parte 1.A.1, opción B",
+    disciplina: "Geografía",
+    titulo: "Un mapa de vías rápidas",
+    apartados: [
+      "Parte 1.A.1. Consta de cuatro opciones; el aspirante elige una.",
+      "Opción B: comente el siguiente mapa temático."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ex-2018-1b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 851,
+        alt: "Mapa de España con líneas ferroviarias que salen sobre todo de Madrid",
+        solucion: "La red ferroviaria de alta velocidad en España.",
+        credito: "Mapa equivalente, no el del examen: servicios de alta velocidad y larga distancia. Alejandro Navarro López Manchego, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-1c-arte",
+    examen: "ex-2018",
+    parte: "Parte 1.A.1, opción C",
+    disciplina: "Historia del Arte",
+    titulo: "Dos rostros pegados",
+    apartados: [
+      "Parte 1.A.1. Consta de cuatro opciones; el aspirante elige una.",
+      "Opción C: comente la siguiente obra de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ex-2018-1c-arte-1.jpg",
+        ancho: 955,
+        alto: 1250,
+        alt: "Una mujer con manto verde sostiene y mira muy de cerca el rostro de un hombre muerto",
+        solucion: "Luis de Morales, _La Piedad_, hacia 1553-1554. Catedral de Badajoz.",
+        credito: "El mismo autor y tema: aquí se reproduce la versión de Pollok House, Glasgow. Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-1d-historia",
+    examen: "ex-2018",
+    parte: "Parte 1.A.1, opción D",
+    disciplina: "Historia",
+    titulo: "Creados iguales, y creadas",
+    apartados: [
+      "Parte 1.A.1. Consta de cuatro opciones; el aspirante elige una.",
+      "Opción D: comente el siguiente texto histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Cuando, en el desarrollo de la historia, un sector de la humanidad se ve obligado a asumir una posición diferente de la que hasta entonces ha ocupado, pero justificada por las leyes de la naturaleza y del entorno que Dios le ha entregado, el respeto merecido por las opiniones humanas exige que se declaren las causas que impulsan hacia tal empresa.",
+          "Mantenemos que estas verdades son evidentes: que todos los hombres y mujeres son creados iguales; que están dotados por el Creador de ciertos derechos inalienables, entre los que figuran la vida, la libertad y el empeño de la felicidad; que para asegurar estos derechos son establecidos los gobiernos, cuyos justos poderes derivan del consentimiento de los gobernados. Siempre que una forma de gobierno atente contra esos fines, el derecho de los que sufren por ello consiste en negarle su lealtad y reclamar la formación de uno nuevo, cuyas bases se asienten en los principios mencionados y cuyos poderes se organicen de la manera que les parezca más adecuada para su seguridad y felicidad.",
+          "La prudencia impondrá, ciertamente, que los gobiernos largamente establecidos no debieran ser sustituidos por motivos intrascendentes y pasajeros, y consecuentemente, la experiencia ha mostrado que el ser humano está más dispuesto a sufrir, cuando los males son soportables, que a corregirlos mediante la abolición de los sistemas de gobierno a los que está acostumbrado. No obstante, cuando una larga cadena de abusos y usurpaciones, que invariablemente persiguen el mismo objetivo, muestra la intención de someter a la humanidad a un despotismo absoluto, el deber de ésta consiste en derribar semejante gobierno y prepararse a defender su seguridad futura. Tal ha sido la paciente tolerancia de las mujeres respecto a este gobierno y tal es ahora la necesidad que las empuja a exigir la igualdad a que tienen derecho.",
+          "La historia de la humanidad es la historia de las repetidas vejaciones y usurpaciones perpetradas por el hombre contra la mujer, con el objetivo directo de establecer una tiranía absoluta sobre ella. Para demostrarlo vamos a presentarle estos hechos al ingenuo mundo»."
+        ],
+        solucion: "Declaración de Seneca Falls, 1848."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-2a-historia",
+    examen: "ex-2018",
+    parte: "Parte 1.A.2, ejercicio A",
+    disciplina: "Historia",
+    titulo: "Una guerra sin frente claro",
+    apartados: [
+      "Parte 1.A.2. Realice los tres ejercicios.",
+      "A. Comente el siguiente mapa histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ex-2018-2a-historia-1.jpg",
+        ancho: 881,
+        alto: 1250,
+        alt: "Mapa de Indochina con Vietnam dividido, zonas de guerrilla y rutas de abastecimiento por Laos y Camboya",
+        solucion: "Guerra de Vietnam.",
+        credito: "Mapa equivalente, no el del examen: la guerra entre 1964 y 1967. CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-2b-arte",
+    examen: "ex-2018",
+    parte: "Parte 1.A.2, ejercicio B",
+    disciplina: "Historia del Arte",
+    titulo: "Un cuerpo con agujeros",
+    apartados: [
+      "Parte 1.A.2. Realice los tres ejercicios.",
+      "B. Comente esta obra de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ex-2018-2b-arte-1.jpg",
+        ancho: 1000,
+        alto: 725,
+        alt: "Figura reclinada de piedra, de formas redondeadas y con huecos",
+        solucion: "Henry Moore, _Figura reclinada_, 1938. Tate, Londres.",
+        credito: "© The Henry Moore Foundation, VEGAP. Fotografía: Tate. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "ex-2018-2c-geografia",
+    examen: "ex-2018",
+    parte: "Parte 1.A.2, ejercicio C",
+    disciplina: "Geografía",
+    titulo: "Mucha agua, salvo en agosto",
+    apartados: [
+      "Parte 1.A.2. Realice los tres ejercicios.",
+      "C. Comente los siguientes gráficos y datos referidos al mismo clima."
+    ],
+    documentos: [
+      {
+        nombre: "Climograma",
+        tipo: "Climograma",
+        imagen: "assets/practicas/ex-2018-2c-geografia-1.jpg",
+        ancho: 1100,
+        alto: 644,
+        alt: "Climograma con lluvias muy abundantes en invierno y casi nulas en julio y agosto",
+        solucion: "Clima de montaña, de influencia oceánica, con verano seco.",
+        credito: "Rehecho por OPÓgina con los datos del examen."
+      },
+      {
+        nombre: "Tabla",
+        tipo: "Datos",
+        texto: "Temperatura en °C y precipitación en mm, de enero a diciembre: 2,7/225,5; 4/217,3; 6,3/164,4; 8,5/157,3; 11,8/131,4; 17,1/62,4; 20,8/16,1; 20,4/7; 16,7/74,8; 11,1/182,2; 6,1/233,5; 3,3/217,9. Temperatura media anual: 10,7 °C. Precipitaciones anuales: 1 689 mm. Precipitaciones entre octubre y marzo: 1 241 mm, el 73,4 %."
+      }
+    ]
+  },
+  {
+    id: "mc-2018-geografia",
+    examen: "mc-2018",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Dos mapas sin leyenda",
+    apartados: [
+      "1.º Comente comparativamente los siguientes documentos geográficos. Mapas 1 y 2."
+    ],
+    documentos: [
+      {
+        nombre: "Mapas 1 y 2",
+        tipo: "Mapa",
+        texto: "Dos mapas de España, los dos sin leyenda. En el primero, dos círculos con centro verde marcan Madrid y Barcelona, y otro blanco, Bilbao; unas bandas siguen el valle del Ebro, la costa mediterránea, la cantábrica y el litoral atlántico andaluz; dos flechas salen de Madrid hacia el noreste y el sur, y hay puntos, rombos y triángulos repartidos. El segundo lleva el título «Paisajes agrarios de España»: un gris cubre la franja cantábrica y Galicia; otro más oscuro, las montañas; unas rayas, el interior; y otras, el litoral mediterráneo y el valle del Guadalquivir. Son de autoría ajena: se describen y se enlazan.",
+        solucion: "Espacios industriales y paisajes agrarios de España.",
+        enlaces: [["Ver los mapas en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2391"]]
+      }
+    ]
+  },
+  {
+    id: "mc-2018-historia",
+    examen: "mc-2018",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "Un territorio, cinco mapas",
+    apartados: [
+      "2.º Comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Serie de mapas",
+        tipo: "Mapa",
+        texto: "Serie de mapas de Israel y Palestina: el plan de partición de la ONU de 1947; Israel desde 1949 y lo ocupado en junio de 1967; la etapa de 1967 a 1995, con la anexión del Golán en 1981; los acuerdos de Oslo, con las áreas A, B y C de Cisjordania; y la situación de 2011, con Gaza bajo Hamás. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "El conflicto entre israelíes y palestinos, de 1947 a 2011.",
+        enlaces: [["Ver la serie en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2391"]]
+      },
+      {
+        nombre: "Mapa equivalente 1",
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2018-historia-2.jpg",
+        ancho: 676,
+        alto: 1250,
+        alt: "Mapa del plan de partición de Palestina de 1947 con dos Estados y Jerusalén",
+        solucion: "Plan de partición de la ONU, 1947.",
+        credito: "Mapa equivalente: CIA, dominio público."
+      },
+      {
+        nombre: "Mapa equivalente 2",
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2018-historia-3.jpg",
+        ancho: 820,
+        alto: 1250,
+        alt: "Mapa de Cisjordania y Gaza con las zonas repartidas por colores",
+        solucion: "Territorios palestinos ocupados.",
+        credito: "Mapa equivalente: Wickey-nl, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "mc-2018-arte",
+    examen: "mc-2018",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Un templo pequeño y una calle mojada",
+    apartados: [
+      "3.º Comente en su contexto histórico y cronológico estas obras de arte. Indique autor, título y la etapa artística a la que pertenece. Establezca las influencias."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Plano",
+        imagen: "assets/practicas/mc-2018-arte-1.jpg",
+        ancho: 1100,
+        alto: 882,
+        alt: "Planta de una iglesia de tres naves con cabecera recta y pórtico lateral",
+        solucion: "San Salvador de Valdediós (Asturias), consagrada en 893: arte asturiano.",
+        credito: "El mismo edificio, en otro dibujo: Ch1902, dominio público. En el examen iban la planta, el alzado, una sección y una perspectiva."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/mc-2018-arte-2.jpg",
+        ancho: 1100,
+        alto: 834,
+        alt: "Calle ancha y mojada con adoquines, edificios iguales y personas con paraguas",
+        solucion: "Gustave Caillebotte, _Calle de París, tiempo lluvioso_, 1877. Art Institute of Chicago.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ar-2018-a1-historia",
+    examen: "ar-2018",
+    parte: "Apartado a, texto 1",
+    disciplina: "Historia",
+    titulo: "Un partido sin caudillo",
+    apartados: [
+      "a) Análisis y comentario de uno de los siguientes documentos históricos."
+    ],
+    documentos: [
+      {
+        tipo: "Prensa",
+        lectura: [
+          "LA ORGANIZACIÓN DE LAS DERECHAS. EL PARTIDO SOCIAL POPULAR.",
+          "— ¿Un partido sin jefe?",
+          "— El partido social popular se distingue de los demás partidos, primeramente, en que no tiene caudillo. Cada uno de los que forman el Directorio han ido a él con su responsabilidad personal. Dentro de ese organismo superior nadie dispone ni quiere disponer del voto de otro y todos vienen obligados a seguir únicamente los dictados de su conciencia. El señor Ossorio se expresó sobre este punto con tanto desinterés como claridad en la sesión de clausura: «erigir a alguien en jefe hubiera sido la mayor de las torpezas. Porque así no ha sido estoy yo aquí… Nos hemos reunido en este partido hombres que procedemos de diversos campos, reuniéndonos alrededor de un ideario…»",
+          "— ¿El alcance de la unión?",
+          "— Nosotros, al hacer la convocatoria, no podíamos determinar, porque no teníamos autoridad para ello, quiénes habían de estar dentro y quiénes habían de quedar fuera. Llamamos a todos los que estuvieran conformes con las líneas generales del programa que había de ser base de las deliberaciones de la Asamblea.",
+          "— ¿Qué quiénes han venido? Muchos más de los que podíamos esperar. Ver en el Directorio de un partido, trabajando cordialmente, a don Manuel Simó, que es a nuestro juicio la primera figura del jaimismo; a don Ricardo Oreja, el diputado tradicionalista (mellista) por Tolosa y a don Ángel Ossorio, de una alta significación en el maurismo, es una cosa insólita, jamás vista en España. A esto hay que añadir otra novedad: la presencia en el Directorio de un cultísimo obrero católico, el Presidente de la Confederación de Levante, señor Barrachina…",
+          "— ¿Cambio de posición?",
+          "— Todo esto cambia completamente la posición de la política española en lo que se refiere a las derechas. Hasta ahora ha sido fácil oponerse a los intereses de unión, tratando de claudicantes o de interesados a los que la predicábamos…",
+          "— Era consolador oír voces de tan varios campos (sin que faltara el regionalismo catalán) unidos en perfecto acuerdo de pensamiento, admitiendo enmiendas, procurando llegar a los mayores aciertos de expresión. La fórmula relativa al regionalismo —y este es un detalle significativo— ha sido elaborada por los señores Moneva y Pradera.",
+          "— ¿Unión de sectores políticos?",
+          "— Pero no solo ha sido un triunfo de la Asamblea desde el punto de vista de la unión de sectores políticos hasta ahora lamentablemente separados. Tiene además la virtualidad de incorporar a una actuación política regeneradora a los hombres de acción social como Severino Aznar, como León Corral, Juan Francisco Correa, Luis Jordana, católicos independientes como Álvarez Ude, prestigios tan altos como el ilustre ingeniero don Carlos Mendoza, don Indalecio Abril, sin olvidar a los jóvenes que desde dentro de la Asociación Nacional de Propagandistas trabajan con tanto fervor bajo las inspiraciones del director de «El Debate» y uno de los cuales, el señor Fuentes Pila, forma parte también del Directorio.",
+          "— Bien se comprende, pues, que esta es la más fuerte y amplia concentración de las derechas de ideas que hasta ahora ha podido formarse en España.",
+          "EL NOTICIERO"
+        ],
+        solucion: "_El Noticiero_ (Zaragoza), sobre la fundación del Partido Social Popular, 1922."
+      }
+    ]
+  },
+  {
+    id: "ar-2018-a2-historia",
+    examen: "ar-2018",
+    parte: "Apartado a, texto 2",
+    disciplina: "Historia",
+    titulo: "El vientre y los miembros",
+    apartados: [
+      "a) Análisis y comentario de uno de los siguientes documentos históricos."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Había en la ciudad un miedo enorme, y el temor mutuo lo tenía todo en suspenso. La plebe que los suyos habían dejado atrás temía la violencia de los senadores; los senadores temían a la plebe que seguía en la ciudad, y no sabían si preferían que se quedara o que se fuera. ¿Cuánto tiempo iba a estar tranquila la multitud que se había retirado? ¿Qué pasaría si entretanto estallaba una guerra exterior? No veían más esperanza que la concordia de los ciudadanos: había que devolvérsela a la ciudad a cualquier precio.",
+          "Se decidió, pues, enviar a la plebe como portavoz a Menenio Agripa, hombre elocuente y querido por ella, porque de ella procedía. Admitido en el campamento, se dice que, con aquel estilo antiguo y tosco, no hizo más que contar esto: en el tiempo en que en el hombre no estaba todo de acuerdo como ahora, sino que cada miembro tenía su propia opinión y su propio lenguaje, las demás partes se indignaron de que con su cuidado, su trabajo y su servicio se procurase todo al vientre, mientras el vientre, tranquilo en medio, no hacía sino gozar de los placeres que le daban. Conspiraron, entonces, para que las manos no llevasen el alimento a la boca, ni la boca aceptase lo que se le daba, ni los dientes masticasen lo que recibían. Con esta ira, mientras querían domar al vientre por hambre, los propios miembros y el cuerpo entero llegaron a una extrema consunción. Entonces quedó claro que tampoco el servicio del vientre era ocioso, y que alimentaba tanto como era alimentado, al devolver a todas las partes del cuerpo esta sangre de la que vivimos y tomamos fuerza, repartida por igual en las venas una vez digerida la comida. Al comparar con ello hasta qué punto la discordia interna del cuerpo se parecía a la ira de la plebe contra los senadores, doblegó los ánimos de aquellos hombres.",
+          "Se empezó después a tratar de la concordia, y se convino en que la plebe tuviera sus propios magistrados, inviolables, con derecho a prestar auxilio frente a los cónsules, y que a ningún patricio le fuese lícito ocupar esa magistratura»."
+        ],
+        solucion: "Tito Livio, _Ab urbe condita_, II, 32-33: la secesión de la plebe, el apólogo de Menenio Agripa y los tribunos de la plebe, 494 a. C.",
+        credito: "El mismo pasaje que cayó, en traducción propia."
+      }
+    ]
+  },
+  {
+    id: "ar-2018-b1-geografia",
+    examen: "ar-2018",
+    parte: "Apartado b, documento 1",
+    disciplina: "Geografía",
+    titulo: "Cuatro ciudades en una",
+    apartados: [
+      "b) Análisis, comentario y resolución de uno de los siguientes documentos y problemas geográficos."
+    ],
+    documentos: [
+      {
+        tipo: "Esquema",
+        imagen: "assets/practicas/ar-2018-b1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 458,
+        alt: "Cuatro esquemas circulares de ciudad, cada uno más grande y más fragmentado que el anterior",
+        solucion: "Modelo de evolución de la ciudad latinoamericana.",
+        credito: "Esquema equivalente, no el del examen: elaborado por OPÓgina a partir del modelo de Borsdorf, Bähr y Janoschka."
+      }
+    ]
+  },
+  {
+    id: "ar-2018-b2-geografia",
+    examen: "ar-2018",
+    parte: "Apartado b, documento 2",
+    disciplina: "Geografía",
+    titulo: "Un río que cambia de sitio",
+    apartados: [
+      "b) Análisis, comentario y resolución de uno de los siguientes documentos y problemas geográficos."
+    ],
+    documentos: [
+      {
+        nombre: "Croquis",
+        tipo: "Esquema",
+        imagen: "assets/practicas/ar-2018-b2-geografia-1.jpg",
+        ancho: 896,
+        alto: 913,
+        alt: "Croquis de un río con dos curvas muy cerradas, cauces abandonados, gravas, vegetación y un escarpe",
+        solucion: "Meandros del Ebro en el galacho de Juslibol, Zaragoza.",
+        credito: "Croquis redibujado por OPÓgina con las mismas formas y la misma leyenda, sin escala."
+      }
+    ]
+  },
+  {
+    id: "ar-2018-c1-arte",
+    examen: "ar-2018",
+    parte: "Apartado c, repertorio 1",
+    disciplina: "Historia del Arte",
+    titulo: "Una torre y un pintor obsesionado",
+    apartados: [
+      "c) Análisis y comentario de una imagen y un texto relacionados con la Historia del Arte. La imagen vale siete puntos y el texto, tres."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ar-2018-c1-arte-1.jpg",
+        ancho: 505,
+        alto: 1250,
+        alt: "Torre de planta ovalada y remate redondeado cubierta de cristal de colores",
+        solucion: "Jean Nouvel y b720, torre Agbar (hoy Glòries), Barcelona, 2005.",
+        credito: "El mismo edificio: en el examen eran un alzado, una sección y la planta. Foto de Diliff, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Texto",
+        tipo: "Texto",
+        lectura: [
+          "«Paolo Uccello habría sido, desde Giotto hasta hoy, el ingenio más gracioso y original del arte de la pintura si se hubiera esforzado tanto en las figuras y en los animales como se esforzó y perdió el tiempo en las cosas de la perspectiva. Aunque sean ingeniosas y bellas, quien las sigue sin medida derrocha un tiempo tras otro, fatiga su naturaleza, llena de dificultades el ingenio y muchas veces, de fértil y fácil, lo vuelve estéril y difícil»."
+        ],
+        solucion: "Giorgio Vasari, _Las vidas_, vida de Paolo Uccello.",
+        credito: "El mismo pasaje, en traducción propia."
+      }
+    ]
+  },
+  {
+    id: "ar-2018-c2-arte",
+    examen: "ar-2018",
+    parte: "Apartado c, repertorio 2",
+    disciplina: "Historia del Arte",
+    titulo: "Una carta vista desde la puerta",
+    apartados: [
+      "c) Análisis y comentario de una imagen y un texto relacionados con la Historia del Arte. La imagen vale siete puntos y el texto, tres."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ar-2018-c2-arte-1.jpg",
+        ancho: 1083,
+        alto: 1250,
+        alt: "Interior visto a través de una puerta: una dama con laúd recibe una carta de su criada",
+        solucion: "Johannes Vermeer, _La carta de amor_, hacia 1669-1670. Rijksmuseum, Ámsterdam.",
+        credito: "Dominio público, Wikimedia Commons."
+      },
+      {
+        nombre: "Texto",
+        tipo: "Texto",
+        texto: "Un arquitecto alemán defiende dos ideas: el hombre moderno viste ropa de su tiempo y necesita también una casa y unos objetos de su tiempo; y un objeto se define por su función, así que hay que estudiarla antes de diseñarlo, para que sea útil, duradero, económico y bello. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Walter Gropius, «Principios de la producción de la Bauhaus», 1926.",
+        enlaces: [["Leer el fragmento en la copia del preparador, página 9", "https://rafaelmontes.net/?descargar_pdf=2963"]]
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

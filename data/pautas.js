@@ -2220,6 +2220,271 @@ const pautas = {
     terminos: [["Gótico mediterráneo", "variante de naves anchas y muros macizos."], ["Policromía", "capa de color sobre la talla."], ["_Piedad_", "la Virgen con Cristo muerto en brazos."]],
     error: "Olvidar la identificación de las otras dos, que también puntúa."
   },
+  "ga-2018-a-historia": {
+    pista: "No pide volver sin más a la Constitución. ¿Qué quiere hacer con ella?",
+    pasos: [
+      "Clasifica: manifiesto político, fuente primaria. Lo dirige un militar a los españoles para justificar una sublevación.",
+      "Analiza: culpa a los consejeros y no al rey, pide Cortes elegidas y admite reformar la Constitución de 1812.",
+      "Contextualiza: Fernando VII anula la obra de Cádiz en mayo de 1814. Porlier, héroe de la guerra, se levanta en A Coruña en septiembre de 1815 y es ahorcado.",
+      "Relaciona con la serie: Mina (1814), Lacy (1817) y Riego (1820), el único que triunfa.",
+      "Valora: el pronunciamiento se convierte en la vía habitual del liberalismo ante un régimen sin cauces legales."
+    ],
+    terminos: [["Pronunciamiento", "rebelión de un grupo militar que espera el apoyo del resto para cambiar el Gobierno."], ["Sexenio absolutista", "periodo de 1814 a 1820."], ["Cortes extraordinarias", "las reunidas en Cádiz entre 1810 y 1813."]],
+    error: "Confundirlo con el pronunciamiento de Riego, que es de 1820 y sí triunfó."
+  },
+  "ga-2018-a-geografia": {
+    pista: "Fíjate en el color de los círculos antes que en su tamaño.",
+    pasos: [
+      "Clasifica: mapa de símbolos proporcionales por cuencas, en hectómetros cúbicos. El color separa saldo positivo y negativo.",
+      "Describe: grandes excedentes en Galicia y el Norte, Ebro, Tajo y Duero; déficit en el Júcar, el Segura, el Sur, el Pirineo oriental y las islas.",
+      "Explica: menos lluvia y más evaporación en el este, unidas a regadío, turismo y población.",
+      "Impacto: acuíferos agotados, salinización y conflictos entre territorios. Cita el trasvase Tajo-Segura, en servicio desde 1979.",
+      "Medidas: ahorro, modernizar regadíos, reutilizar, desalar y revisar la demanda. Matiza que «excedente» no significa agua sin uso: el río también la necesita."
+    ],
+    terminos: [["Balance hídrico", "diferencia entre los recursos y la demanda."], ["Caudal ecológico", "el mínimo que un río necesita para mantener su vida."], ["Estrés hídrico", "demanda cercana o superior a los recursos."]],
+    error: "Concluir que basta con trasvasar. Es una opción, con costes y conflictos."
+  },
+  "ga-2018-a-arte": {
+    pista: "Las tres escenas cuentan una sola historia. Ordénalas.",
+    pasos: [
+      "Identifica: portada románica del Camino de Santiago, en el brazo sur del crucero de San Isidoro de León, siglo XII.",
+      "Analiza: arquivoltas, columnas y tímpano en tres partes. Descendimiento en el centro, Ascensión y Marías ante el sepulcro a los lados.",
+      "Observa el estilo: figuras que se adaptan al marco, pliegues marcados y más volumen que en la puerta del Cordero. Se vincula al maestro Esteban.",
+      "Interpreta: muerte, resurrección y ascensión, junto a la puerta por la que el peregrino buscaba el perdón.",
+      "Contextualiza: patrocinio de la monarquía leonesa y llegada de formas de Toulouse y Santiago."
+    ],
+    terminos: [["Tímpano", "espacio entre el dintel y las arquivoltas de una portada."], ["Arquivolta", "cada arco de una portada abocinada."], ["Mocheta", "pieza saliente que sostiene el dintel."]],
+    error: "Describir cada figura y no decir para qué servía una puerta así."
+  },
+  "ga-2018-b-historia": {
+    pista: "¿Fue el partido la causa de la guerra o el lugar donde se vio lo que ya pasaba?",
+    pasos: [
+      "Clasifica: reportaje periodístico, fuente secundaria, escrito veintidós años después.",
+      "Resume: unas elecciones ganadas por nacionalistas, dos hinchadas enfrentadas y un estadio que estalla.",
+      "Contextualiza: muerte de Tito en 1980, crisis económica, ascenso de Milošević y elecciones libres de 1990.",
+      "Sigue el hilo: independencia de Eslovenia y Croacia en 1991, guerra de Bosnia (1992-1995) con la matanza de Srebrenica, Dayton y Kosovo.",
+      "Critica la fuente: un episodio simbólico atrae, pero no sustituye a las causas políticas y económicas."
+    ],
+    terminos: [["Limpieza étnica", "expulsión o muerte de un grupo para dominar un territorio."], ["Acuerdos de Dayton", "los que pusieron fin a la guerra de Bosnia en 1995."], ["Balcanización", "división de un Estado en otros enfrentados."]],
+    error: "Explicar la guerra por odios eternos entre pueblos."
+  },
+  "ga-2018-b-geografia": {
+    pista: "Sigue la línea con el dedo. Solo hay montañas altas en un extremo.",
+    pasos: [
+      "Clasifica el mapa y nombra el recorrido: del noroeste al sureste.",
+      "Ordena las unidades: cordilleras de Alaska y el Yukón, Rocosas canadienses, Grandes Llanuras, Tierras Bajas centrales y Misisipi, sur de los Apalaches y llanura costera.",
+      "Explica el origen: cordillera joven de borde activo al oeste, zócalo antiguo cubierto por sedimentos en el centro, montañas viejas y gastadas al este.",
+      "Relaciona: petróleo y gas en las llanuras, trigo y maíz, y el Misisipi como eje de transporte.",
+      "Cierra con los riesgos: terremotos al oeste, tornados en el centro y huracanes al sureste."
+    ],
+    terminos: [["Escudo", "zona de rocas muy antiguas y estables, como el canadiense."], ["Orogenia", "proceso de formación de montañas."], ["Llanura costera", "franja baja de sedimentos recientes junto al mar."]],
+    error: "Recitar todo el relieve de Norteamérica. Solo cuenta lo que cruza la línea."
+  },
+  "ga-2018-b-arte": {
+    pista: "Arriba hay un gran cilindro de piedra que parece a punto de caer.",
+    pasos: [
+      "Identifica: barroco de placas compostelano, de Simón Rodríguez, primera mitad del siglo XVIII.",
+      "Analiza: granito, planchas recortadas y superpuestas, volúmenes gruesos y poca figura. Rematan unos rollos de piedra que parecen en equilibrio.",
+      "Observa el engaño: es una fachada telón. Da paso a un patio, y la iglesia está al fondo.",
+      "Contextualiza: Santiago en obras tras la fachada del Obradoiro, con rentas eclesiásticas abundantes.",
+      "Compara con el barroco decorativo castellano de los Churriguera: aquí manda la geometría."
+    ],
+    terminos: [["Barroco de placas", "decoración con planchas de piedra geométricas."], ["Fachada telón", "la que no se corresponde con lo que hay detrás."], ["Hornacina", "hueco en el muro para una imagen."]],
+    error: "Llamarlo churrigueresco. Comparte época, no lenguaje."
+  },
+  "ex-2018-1a-arte": {
+    pista: "¿Para qué mover piedras tan grandes si las casas eran de barro y ramas?",
+    pasos: [
+      "Identifica: sepulcro megalítico de corredor con cámara circular, III milenio a. C.",
+      "Analiza: ortostatos, corredor largo, cámara de falsa cúpula y túmulo que lo cubre todo. Recuerda los grabados de soles o discos.",
+      "Interpreta: enterramiento colectivo, culto a los antepasados y marca del territorio.",
+      "Contextualiza: Calcolítico del suroeste, con agricultura, ganadería y primeros metales. Relaciona con Antequera y Valencina.",
+      "Valora qué dice de la sociedad: trabajo coordinado y, quizá, diferencias que empiezan."
+    ],
+    terminos: [["Ortostato", "losa vertical que forma la pared."], ["Falsa cúpula", "la que se cierra con hiladas que avanzan hacia el centro."], ["Túmulo", "montículo de tierra o piedra que cubre la tumba."]],
+    error: "Llamar dolmen a cualquier piedra. Aquí hay corredor y cámara."
+  },
+  "ex-2018-1b-geografia": {
+    pista: "Cuenta cuántas líneas salen de una sola ciudad.",
+    pasos: [
+      "Clasifica: mapa de redes, con líneas por tipo de servicio y nodos.",
+      "Describe: red radial con centro en Madrid, buen servicio al este, noreste y sur, y vacíos en el oeste.",
+      "Explica: herencia del trazado del siglo XIX, decisión política desde la línea de Sevilla de 1992 y demanda entre grandes ciudades.",
+      "Valora lo bueno: tiempo, menos emisiones que el avión y ciudades más conectadas. Y lo malo: coste alto, efecto túnel y abandono del tren convencional.",
+      "Cierra con medidas: corredor mediterráneo y atlántico, mercancías y cercanías. Extremadura es buen ejemplo de déficit."
+    ],
+    terminos: [["Efecto túnel", "la línea atraviesa un territorio sin darle servicio."], ["Red radial", "la que converge en un centro."], ["Ancho ibérico", "distancia entre carriles mayor que la europea."]],
+    error: "Dar por actual un mapa antiguo. Di la fecha o que no la sabes."
+  },
+  "ex-2018-1c-arte": {
+    pista: "No hay cruz ni paisaje. ¿Qué consigue el pintor al quitarlos?",
+    pasos: [
+      "Identifica: Luis de Morales, «el Divino», activo en Badajoz. Manierismo español del siglo XVI.",
+      "Analiza: medias figuras muy cercanas, fondo oscuro, figuras alargadas y acabado liso, casi de esmalte.",
+      "Rastrea influencias: detalle flamenco y difuminado que recuerda a Leonardo.",
+      "Interpreta: imagen para rezar a solas, en la línea de la devoción personal del momento.",
+      "Contextualiza: clientela religiosa extremeña, taller amplio y muchas repeticiones del mismo tema."
+    ],
+    terminos: [["Manierismo", "arte del siglo XVI que altera la proporción clásica."], ["_Sfumato_", "contornos difuminados."], ["Imagen de devoción", "obra pensada para la oración privada."]],
+    error: "Leerla como tristeza del pintor. Responde a un uso religioso concreto."
+  },
+  "ex-2018-1d-historia": {
+    pista: "Te sonará de otro texto famoso. ¿Qué dos palabras han añadido?",
+    pasos: [
+      "Clasifica: manifiesto político, fuente primaria, leído en una convención en Seneca Falls (Nueva York) en julio de 1848.",
+      "Descubre el modelo: sigue la Declaración de Independencia de 1776, y añade «y mujeres».",
+      "Analiza la estructura: principios, derecho a resistir y lista de agravios.",
+      "Contextualiza: Elizabeth Cady Stanton y Lucretia Mott, movimiento contra la esclavitud y revoluciones de 1848.",
+      "Proyecta: el voto femenino llegó a todo el país en 1920. Señala lo que falta: apenas habla de las mujeres negras y obreras."
+    ],
+    terminos: [["Sufragismo", "movimiento por el voto femenino."], ["Derechos inalienables", "los que no se pueden quitar ni ceder."], ["Abolicionismo", "movimiento contra la esclavitud."]],
+    error: "Reducirla al voto. También reclama propiedad, educación y trabajo."
+  },
+  "ex-2018-2a-historia": {
+    pista: "La línea divisoria está en el paralelo 17, pero la guerra pasa por otros países.",
+    pasos: [
+      "Clasifica: mapa histórico-militar, fuente secundaria. Lee la leyenda antes de empezar.",
+      "Describe: dos Estados, zonas controladas por la guerrilla en el sur y la ruta Ho Chi Minh por Laos y Camboya.",
+      "Contextualiza: derrota francesa en Dien Bien Phu, acuerdos de Ginebra de 1954 y doctrina del dominó.",
+      "Ordena los hechos: Tonkín (1964), ofensiva del Tet (1968), acuerdos de París (1973) y caída de Saigón (1975).",
+      "Concluye: descolonización y guerra fría a la vez, con enorme coste civil y un límite al poder de Estados Unidos."
+    ],
+    terminos: [["Contención", "política de Estados Unidos para frenar el comunismo."], ["Viet Cong", "nombre dado a la guerrilla comunista del sur."], ["Agente naranja", "defoliante químico usado por Estados Unidos."]],
+    error: "Contarla solo desde Washington."
+  },
+  "ex-2018-2b-arte": {
+    pista: "El hueco no es un defecto. ¿Qué deja ver?",
+    pasos: [
+      "Identifica: Henry Moore, 1938. Escultura moderna británica, entre la figuración y la abstracción.",
+      "Analiza: piedra tallada directamente, formas redondas y continuas, y huecos que cuentan tanto como la masa.",
+      "Relaciona: el _chacmool_ maya-tolteca, el surrealismo de Arp y las formas de la naturaleza, como huesos y guijarros.",
+      "Interpreta: cuerpo y paisaje se confunden; las rodillas y el torso parecen colinas.",
+      "Sitúa: después de 1945 el tema será escultura pública en muchas ciudades."
+    ],
+    terminos: [["Talla directa", "trabajar el material sin modelo previo."], ["Biomorfismo", "formas abstractas que recuerdan a seres vivos."], ["_Chacmool_", "escultura mesoamericana de una figura recostada."]],
+    error: "Decir que es abstracta. La figura sigue ahí."
+  },
+  "ex-2018-2c-geografia": {
+    pista: "Llueve el triple que en Madrid, pero dos meses son secos. ¿Dónde se juntan las dos cosas?",
+    pasos: [
+      "Clasifica: gráfico combinado de doble eje, línea con marcadores para la temperatura y barras para la precipitación, con su tabla.",
+      "Calcula: amplitud de 18,1 °C, 1 689 mm y dos meses secos, julio y agosto, según Gaussen.",
+      "Clasifica el clima: montaña con ritmo mediterráneo. La lluvia de invierno llega del Atlántico y el relieve la multiplica.",
+      "Localiza con prudencia: sierras del Sistema Central occidental, como Gredos o Béjar.",
+      "Consecuencias: robledal y pastos, gargantas con mucha agua, castaño, cerezo en bancales y ganadería.",
+      "Impacto y medidas: incendios, despoblación y turismo de fin de semana; prevención, pastoreo y servicios comarcales."
+    ],
+    terminos: [["Lluvia orográfica", "la que se forma al subir el aire húmedo por una montaña."], ["Amplitud térmica", "diferencia entre el mes más cálido y el más frío."], ["Índice de Gaussen", "mes seco si P ≤ 2T."]],
+    error: "Llamarlo oceánico por la cantidad de lluvia: el verano seco lo impide."
+  },
+  "mc-2018-geografia": {
+    pista: "Uno habla de fábricas y el otro, de campos. ¿Dónde coinciden las dos cosas?",
+    pasos: [
+      "Avisa de que no hay leyenda y de que vas a deducirla. Identifica: mapa de símbolos y ejes industriales, y mapa corocromático de paisajes agrarios.",
+      "Mapa 1: áreas desarrolladas (Madrid y Barcelona), en reconversión (Bilbao y el Cantábrico), ejes en expansión (Ebro y Mediterráneo) y focos aislados.",
+      "Mapa 2: paisaje oceánico, de montaña, mediterráneo de interior y mediterráneo litoral.",
+      "Compara: el litoral mediterráneo y el Ebro unen agricultura de exportación e industria; el interior queda peor en los dos.",
+      "Concluye: el resultado es un desequilibrio entre centro, ejes e interior. Cita Murcia como agroindustria."
+    ],
+    terminos: [["Eje de desarrollo", "franja que concentra actividad a lo largo de una vía."], ["Reconversión industrial", "ajuste de sectores en crisis en los años ochenta."], ["Agroindustria", "la que transforma productos del campo."]],
+    error: "Comentar un mapa y luego el otro. Se pide compararlos."
+  },
+  "mc-2018-historia": {
+    pista: "Cada mapa responde a una guerra o a un acuerdo. Pon la fecha a cada cambio.",
+    pasos: [
+      "Clasifica: serie cartográfica, fuente secundaria. Di que el modo de elegir y colorear los mapas también comunica una postura.",
+      "Ordena: mandato británico y plan de 1947; guerra de 1948-1949; Seis Días en 1967; paz con Egipto en 1979; Oslo en 1993-1995; Gaza desde 2007.",
+      "Explica los nudos: refugiados, asentamientos, Jerusalén, seguridad y reconocimiento mutuo.",
+      "Usa términos precisos: la ONU considera ocupados los territorios de 1967. Recoge los argumentos de las dos partes.",
+      "Actualiza: el atentado de Hamás del 7 de octubre de 2023 y la guerra de Gaza cambiaron la situación. Remite al tema 69."
+    ],
+    terminos: [["Nakba", "«catástrofe», nombre palestino del éxodo de 1948."], ["Línea Verde", "límite del armisticio de 1949."], ["Áreas A, B y C", "reparto de Cisjordania fijado en los acuerdos de Oslo."]],
+    error: "Tomar partido en lugar de explicar. El tribunal valora el rigor."
+  },
+  "mc-2018-arte": {
+    pista: "En la segunda, fíjate en la ciudad tanto como en la gente.",
+    pasos: [
+      "Valdediós: final del reino de Asturias, con Alfonso III. Tres naves abovedadas, cabecera recta triple, pórtico real y tribuna.",
+      "Influencias: tradición local, herencia visigoda y elementos andalusíes, como arcos de herradura, alfiz y celosías.",
+      "Caillebotte: óleo expuesto con los impresionistas en 1877. Perspectiva muy marcada, encuadre que corta figuras y dibujo preciso.",
+      "Contexto: el París de Haussmann, burguesía que pasea y gusto por la fotografía y la estampa japonesa.",
+      "No hay que compararlas a la fuerza: trata cada una en su tiempo y cierra con lo que documentan de su sociedad."
+    ],
+    terminos: [["Alfiz", "marco rectangular que rodea un arco."], ["Tribuna", "espacio alto, aquí reservado al rey."], ["Bulevar", "avenida ancha y arbolada del París reformado."]],
+    error: "Llamar prerrománico a Valdediós sin decir que es arte asturiano."
+  },
+  "ar-2018-a1-historia": {
+    pista: "Presume de no tener jefe. ¿A qué partidos critica sin nombrarlos?",
+    pasos: [
+      "Clasifica: artículo de prensa en forma de preguntas y respuestas, fuente primaria. _El Noticiero_ era un diario católico: no es neutral.",
+      "Analiza: unión de carlistas, mauristas y católicos sociales en torno a un programa y no a un caudillo.",
+      "Contextualiza: crisis de la Restauración, partidos dinásticos rotos, Annual en 1921, conflictividad social y ejemplo del Partido Popular Italiano de Sturzo.",
+      "Sigue el final: dividido ante la dictadura de Primo de Rivera, en 1923. Ossorio se opuso; otros colaboraron.",
+      "Valora: antecedente de la democracia cristiana y de la derecha católica de los años treinta."
+    ],
+    terminos: [["Maurismo", "movimiento en torno a Antonio Maura."], ["Jaimismo", "carlismo fiel a don Jaime de Borbón."], ["Catolicismo social", "respuesta católica a la cuestión obrera, desde _Rerum novarum_."]],
+    error: "Confundirlo con el Partido Popular actual o con la CEDA, que es de 1933."
+  },
+  "ar-2018-a2-historia": {
+    pista: "El cuento da la razón a unos, pero el último párrafo da algo a los otros.",
+    pasos: [
+      "Clasifica: texto historiográfico latino, escrito casi quinientos años después de los hechos, en tiempos de Augusto.",
+      "Resume: la plebe abandona Roma, Menenio cuenta la fábula del cuerpo y se crea una magistratura propia.",
+      "Interpreta la fábula: defiende un orden en el que cada parte tiene su función. Es un argumento de los patricios.",
+      "Contextualiza: conflicto de los órdenes, deudas, servicio militar y conquistas: tribunos, Doce Tablas, leyes Licinio-Sextias y Hortensia (287 a. C.).",
+      "Critica la fuente: Livio busca ejemplos morales; los detalles son legendarios."
+    ],
+    terminos: [["Tribuno de la plebe", "magistrado inviolable con derecho de veto."], ["_Secessio_", "retirada de la plebe como forma de presión."], ["Apólogo", "cuento breve con enseñanza."]],
+    error: "Tomar el relato como una crónica de lo que pasó."
+  },
+  "ar-2018-b1-geografia": {
+    pista: "Busca dónde viven los ricos en el primero y en el último.",
+    pasos: [
+      "Clasifica: esquema teórico en cuatro fases, un modelo y no un plano real.",
+      "Describe el cambio: ciudad compacta colonial, sectorial, polarizada y fragmentada.",
+      "Explica: independencia y ferrocarril, industrialización y éxodo rural, y globalización con autopistas, centros comerciales y barrios cerrados.",
+      "Pon ejemplos: São Paulo, Ciudad de México o Buenos Aires.",
+      "Impacto y medidas: segregación, vivienda informal y horas de transporte; mejora de barrios, metro o teleférico, como en Medellín."
+    ],
+    terminos: [["Barrio cerrado", "urbanización vallada con acceso controlado."], ["Asentamiento informal", "barrio levantado sin plan ni título de propiedad."], ["Fragmentación", "mezcla de piezas ricas y pobres que no se comunican."]],
+    error: "Aplicarlo a la ciudad europea. Es un modelo regional."
+  },
+  "ar-2018-b2-geografia": {
+    pista: "Las líneas discontinuas dicen por dónde iba antes.",
+    pasos: [
+      "Clasifica: croquis geomorfológico con leyenda. Señala la orientación y que falta la escala.",
+      "Describe: meandros muy cerrados, gravas en la orilla interior, escarpe al norte y cauces abandonados.",
+      "Explica: el agua erosiona la orilla cóncava y deposita en la convexa; el lóbulo se estrecha hasta que una crecida lo corta.",
+      "Relaciona: el escarpe es de yeso, y el galacho queda como laguna con bosque de ribera.",
+      "Impacto y medidas: defensas que estrechan el río, avenidas y pérdida de humedales; dar espacio al río y conservar el galacho."
+    ],
+    terminos: [["Galacho", "nombre aragonés del meandro abandonado."], ["Orilla cóncava", "la exterior de la curva, donde el río erosiona."], ["Llanura de inundación", "terreno que el río ocupa en las crecidas."]],
+    error: "Decir que el río se ha desbordado. Se ve un cambio de cauce, no una inundación."
+  },
+  "ar-2018-c1-arte": {
+    pista: "Vasari critica a quien se deja llevar por la técnica. ¿Vale también para la torre?",
+    pasos: [
+      "Torre: Jean Nouvel con b720. Dos cilindros ovalados de hormigón, huecos repartidos con irregularidad y piel de vidrio con luz.",
+      "Relaciona: la forma recuerda a Montserrat y a un géiser; el color dialoga con Gaudí y el _trencadís_.",
+      "Contexto: Barcelona posolímpica, distrito 22@ y edificios icono.",
+      "Texto: Vasari funda la historia del arte por biografías. Admira a Uccello, pero opone técnica y naturalidad.",
+      "Une las dos partes con una idea: qué lugar ocupa el alarde técnico en el arte."
+    ],
+    terminos: [["Edificio icono", "el que se convierte en imagen de una ciudad."], ["Doble piel", "fachada con dos capas y una cámara entre ellas."], ["Perspectiva lineal", "sistema para representar la profundidad."]],
+    error: "Olvidar el texto: vale tres de los diez puntos."
+  },
+  "ar-2018-c2-arte": {
+    pista: "El cuadro nos coloca en un cuarto oscuro. ¿Por qué no nos deja entrar?",
+    pasos: [
+      "Pintura: Vermeer, Barroco holandés. Escena doméstica vista desde un umbral, luz lateral y suelo en perspectiva.",
+      "Lee los indicios: laúd, carta, zapatillas, escoba y un cuadro con un barco, asociado entonces al amor.",
+      "Contexto: burguesía de las Provincias Unidas y mercado libre de pinturas.",
+      "Texto: Gropius en Dessau, 1926. La Bauhaus quiere unir arte, artesanía e industria en objetos útiles y baratos.",
+      "Une ambos: el espacio cotidiano como asunto del arte, contemplado en el siglo XVII y proyectado en el XX."
+    ],
+    terminos: [["Pintura de género", "la que muestra escenas de la vida diaria."], ["Bauhaus", "escuela alemana de arte y diseño, 1919-1933."], ["Funcionalismo", "idea de que la forma depende del uso."]],
+    error: "Quedarse en la anécdota de la carta."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [
