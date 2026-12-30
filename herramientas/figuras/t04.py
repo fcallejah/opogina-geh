@@ -22,11 +22,12 @@ def koppen():
     for i,(n,t) in enumerate(col): x=16+(i//3)*198; y=Y+(i%3)*42; b+=rect(x,y,30,28,C[n])+tx(x+38,y+13,n,17,V,w=700)+tx(x+38,y+30,t,16)
     guarda('4-koppen',W0,632,b,'Climas del mundo según Köppen-Geiger')
 def climogramas():
-    E=[('SNM00048698',1991,'Singapur','Ecuatorial (Af)'),('NG000001052',1961,'Niamey, Níger','Tropical seco (BSh)'),('AG000060680',1961,'Tamanrasset, Argelia','Desértico (BWh)'),('IT000016239',1961,'Roma, Italia','Mediterráneo (Csa)'),('EI000003953',1961,'Valentia, Irlanda','Oceánico (Cfb)'),('RSM00027612',1961,'Moscú, Rusia','Continental (Dfb)')]
+    E=[('SNM00048698',1991,'A','Tropical','Singapur · Af',240,0),('AG000060680',1961,'B','Seco','Tamanrasset, Argelia · BWh',120,0),('IT000016239',1961,'C','Templado','Roma, Italia · Csa',120,0),('RSM00027612',1961,'D','Continental','Moscú, Rusia · Dfb',120,-20),('USW00027502',1961,'E','Polar','Utqiagvik, Alaska · ET',80,-40),('CHM00055591',1961,'H','Alta montaña','Lhasa, Tíbet · 3 650 m',120,-20)]
     b=''
-    for i,(s,a,n,t) in enumerate(E):
-        T_,P_,*_=normal(s,a,a+29); print(n,T_,P_); b+=climo(10+(i%2)*495,10+(i//2)*340,485,330,n,f'{t} · {es(np.mean(T_),1)} °C · {sum(P_)} mm',T_,P_,240 if i in(0,1,4) else 120,-20 if i==5 else 0)
-    guarda('4-climogramas',1000,1030,b,'Seis climogramas')
+    for i,(s,a,k,n,t,pm,tm) in enumerate(E):
+        T_,P_,*_=normal(s,a,a+29); print(n,T_,P_,round(np.mean(T_),1),sum(P_)); x,y=10+(i%2)*495,10+(i//2)*340
+        b+=climo(x,y,485,330,n,f'{t} · {es(np.mean(T_),1)} °C · {sum(P_)} mm',T_,P_,pm,tm)+rect(x+10,y+8,32,32,V)+tx(x+26,y+32,k,23,'#fff','middle',700)
+    guarda('4-climogramas',1000,1030,b,'Los seis grupos de climas')
 def circulacion():
     b=rect(0,0,1000,640,'#fff'); cx,cy,r=330,330,250
     import math as m
