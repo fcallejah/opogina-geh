@@ -9960,6 +9960,430 @@ const practicas = [
     ]
   },
   {
+    id: "ib-2021-m-a-historia",
+    examen: "ib-2021-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Justicia, justicia, justicia",
+    apartados: [
+      "La autora se refiere a una fracción revolucionaria en el bando agermanado. ¿Qué sabe de ella? (5 %)",
+      "¿Fue la Germanía fruto de la espontaneidad? Razone la respuesta. (20 %)",
+      "De acuerdo con las afirmaciones y citas del texto, analice si la Germanía fue una revuelta o una revolución. (20 %)",
+      "En el último párrafo hay una referencia a la represión. Indique las consecuencias que tuvo el aplastamiento de la Germanía sobre la estructura socioeconómica de Mallorca. (35 %)",
+      "¿Qué tratamiento historiográfico ha tenido la Germanía? (20 %)"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Desde septiembre de 1521 domina en Mallorca el sector más radical, con Joanot Colom, y empieza el cerco de Alcúdia. Los agermanados, sobre todo menestrales, se enfrentan a los caballeros y quieren ocupar su lugar en las fortalezas y en el gobierno. Piden justicia, igualdad ante los impuestos, control de las cuentas públicas y «libertad», entendida como gobierno propio elegido por la comunidad. «Agermanarse» era ayudarse por encima de las rivalidades. La derrota por las armas trajo represión e indemnizaciones durante años. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Eulàlia Duran, «Aspectes ideològics de les Germanies», _Pedralbes_, 2, 1982."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-m-a-arte",
+    examen: "ib-2021-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Dos mujeres hacen fuerza",
+    apartados: [
+      "Elabore el comentario formal e iconográfico y deduzca el estilo, la escuela y la autoría, con referencia a las influencias presentes en la obra. (40 %)",
+      "Realice la interpretación iconológica de la obra y relaciónela con la trayectoria del artista. (25 %)",
+      "Valore la trascendencia de esta escuela en la pintura europea y su influencia en las demás escuelas, con referencia a los autores más significativos. (35 %)"
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2021-m-a-arte-1.jpg",
+        ancho: 887,
+        alto: 1171,
+        alt: "Dos mujeres sujetan a un hombre sobre una cama y una de ellas le corta el cuello",
+        solucion: "Artemisia Gentileschi, _Judit decapitando a Holofernes_, hacia 1620. Galería de los Uffizi, Florencia.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-m-a-geografia",
+    examen: "ib-2021-m-a",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Querer a alguien, según el país",
+    apartados: [
+      "Elabore una descripción y una definición del fenómeno geográfico representado. (40 %)",
+      "De acuerdo con la información de la fuente, ¿cuál es el panorama de los Estados miembros de las Naciones Unidas en relación con las leyes sobre la orientación sexual en el mundo? (40 %)",
+      "¿En base a qué disposiciones se aplica la pena de muerte por actos sexuales consentidos entre personas del mismo sexo en países como Arabia Saudí, Brunéi o Irán? (20 %)"
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2021-m-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 782,
+        alt: "Mapa del mundo con los países en azul, crema, naranja y rojo según sus leyes",
+        solucion: "«Leyes sobre orientación sexual en el mundo», ILGA Mundo, diciembre de 2020.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-m-b-historia",
+    examen: "ib-2021-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Ni un hogar sin lumbre, ni un español sin pan",
+    apartados: [
+      "De acuerdo con lo que se expone en el texto y sus conocimientos, ¿es el régimen de Franco un régimen fascista canónico? Razone la respuesta. (30 %)",
+      "De acuerdo con el texto, el racionamiento de los alimentos no contribuyó a paliar el hambre e incentivó la aparición del mercado negro y la corrupción. Describa los mecanismos de funcionamiento del mercado negro y analice las reacciones del régimen ante la corrupción. (30 %)",
+      "¿Qué balance se puede hacer del boicot a los tranvías de Barcelona en 1951? (10 %)",
+      "En el texto se cita el lema falangista «ni un hogar sin lumbre, ni un español sin pan». De acuerdo con este lema y sus conocimientos, evalúe la política económica del Nuevo Estado en la década tratada. (30 %)"
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Los autores discuten si el hambre de los años cuarenta fue un arma buscada por el régimen para someter a los vencidos, como sostiene Michael Richards. Creen que la autarquía y el racionamiento fueron decisiones voluntarias y que el control social era un objetivo, pero no la miseria en sí: las autoridades locales la vivían como un problema grave que les quitaba apoyo. La gente culpaba a la corrupción y al mercado negro. El malestar estalló en Barcelona en 1951, con el boicot a los tranvías y una huelga de unos 300 000 trabajadores. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Carme Molinero y Pere Ysàs, «El malestar popular por las condiciones de vida», _Ayer_, 52, 2003."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-m-b-geografia",
+    examen: "ib-2021-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "El fuego cambia de hemisferio",
+    apartados: [
+      "Describa y justifique la distribución del fuego en el continente africano utilizando la leyenda. (40 %)",
+      "Al hablar del fuego estamos condicionados por sus efectos negativos, pero las sociedades tradicionales africanas ven en él efectos positivos. ¿Cuáles son los efectos negativos desde nuestra perspectiva y cuáles los positivos que ven en África? Justifique la respuesta. (40 %)",
+      "La FAO propone desde 1996 una gestión comunitaria de los incendios. ¿En qué consiste? (20 %)"
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2021-m-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 1128,
+        alt: "Mapa de África con puntos de colores según los meses en que ardió cada zona",
+        solucion: "Áreas quemadas en África entre noviembre de 1990 y octubre de 1991, a partir de imágenes de satélite.",
+        credito: "Imagen tomada del examen. Fuente: Barbosa, 1997."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-m-b-arte",
+    examen: "ib-2021-m-b",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un caballero con Palma al fondo",
+    apartados: [
+      "Elabore el análisis formal e iconográfico y deduzca el estilo, la escuela y la autoría, con referencia a las influencias presentes en la obra. (40 %)",
+      "Realice el análisis iconológico y establezca las conexiones con el contexto histórico en que se produce la obra. (25 %)",
+      "Sintetice la evolución de este estilo en el ámbito insular, con referencia a los principales autores y obras. (35 %)"
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2021-m-b-arte-1.jpg",
+        ancho: 733,
+        alto: 1250,
+        alt: "San Jorge a caballo clava la lanza a un dragón; detrás, una princesa, un castillo y una ciudad con puerto",
+        solucion: "Pere Niçard, con Rafel Móger, _San Jorge y el dragón_, tabla central de un retablo, 1468-1470. Museo Diocesano de Mallorca.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-e-a-historia",
+    examen: "ib-2021-e-a",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Instrucciones enviadas por quien no puede ir",
+    apartados: [
+      "Comente este texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Escribo estas líneas el 8 de octubre, con poca esperanza de que lleguen a manos de los camaradas de Petrogrado para el 9 (…). Está claro que todo el poder debe pasar a los Sóviets (…). En lo que sí hay que detenerse es en algo que seguramente no está del todo claro para todos los camaradas: que el paso del poder a los Sóviets significa hoy, en la práctica, la insurrección armada (…). Renunciar hoy a ella significaría renegar de la consigna principal del bolchevismo, “¡Todo el poder a los Sóviets!”.",
+          "Pero la insurrección armada es un tipo especial de lucha política, sometido a leyes especiales (…). Karl Marx escribió que “la insurrección es un arte, lo mismo que la guerra”. Entre sus reglas más importantes destaca estas: 1. No jugar nunca a la insurrección y, una vez empezada, saber que hay que llevarla hasta el final. 2. Concentrar en el lugar y en el momento decisivos fuerzas muy superiores. 3. Una vez empezada, obrar con la mayor energía y pasar a la ofensiva. “La defensiva es la muerte de todo alzamiento armado”. 4. Sorprender al enemigo mientras sus tropas estén dispersas. 5. Conquistar éxitos cada día, aunque sean pequeños (…).",
+          "Aplicado a Rusia y a octubre de 1917, esto quiere decir: ofensiva simultánea, y lo más repentina y rápida posible, sobre Petrogrado; (…) combinar nuestras tres fuerzas principales, la flota, los obreros y las unidades militares, para ocupar y mantener, cueste lo que cueste: a) la central de teléfonos, b) la central de telégrafos, c) las estaciones y d) los puentes en primer lugar (…). El triunfo de la revolución rusa y de la revolución mundial depende de dos o tres días de lucha»."
+        ],
+        solucion: "Lenin, _Consejos de un ausente_, 8 de octubre de 1917 (21 de octubre en nuestro calendario).",
+        credito: "Versión propia en castellano, abreviada, del texto del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-e-a-geografia",
+    examen: "ib-2021-e-a",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Agua de una fuente para un valle entero",
+    apartados: [
+      "Comente esta imagen con referencia al espacio agrario, el desarrollo rural y la sostenibilidad."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ib-2021-e-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 836,
+        alt: "Valle verde con bancales sostenidos por muros de piedra, frutales y pinar",
+        solucion: "Es Broll de Buscastell (Ibiza): bancales regados con el agua de una fuente.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-e-a-arte",
+    examen: "ib-2021-e-a",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Catorce personas en una barca",
+    apartados: [
+      "Comente esta pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2021-e-a-arte-1.jpg",
+        ancho: 885,
+        alto: 1142,
+        alt: "Barca con vela que se levanta entre olas, con figuras asustadas y una luz a la izquierda",
+        solucion: "Rembrandt, _La tormenta en el mar de Galilea_, 1633. Óleo sobre lienzo, 160 × 127 cm. Robada en 1990 del museo Isabella Stewart Gardner, de Boston.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-e-b-historia",
+    examen: "ib-2021-e-b",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Tres caminos para hacerse rey de España",
+    apartados: [
+      "Comente este texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Tenga Vuestra Majestad por el negocio más importante de su monarquía el hacerse rey de España; quiero decir, Señor, que no se contente Vuestra Majestad con ser rey de Portugal, de Aragón, de Valencia, conde de Barcelona, sino que trabaje y piense con consejo maduro y secreto por reducir estos reinos de que se compone España al estilo y las leyes de Castilla (…).",
+          "Tres son, Señor, los caminos que a Vuestra Majestad le puede ofrecer la ocasión y la atención en esta parte (…). El primero, Señor, y el más dificultoso de conseguir, pero el mejor pudiendo ser, sería que Vuestra Majestad favoreciese los de aquellos reinos introduciéndolos en Castilla, casándolos en ella y los de acá allá (…).",
+          "El segundo sería si hallándose Vuestra Majestad con alguna gruesa armada y gente desocupada introdujese el tratar de estas materias por vía de negociación, dándole la mano a aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere (…).",
+          "El tercer camino, aunque no con medio tan justificado, pero el más eficaz, sería que, hallándose Vuestra Majestad con esta fuerza que dije, fuera en persona como a visitar aquel reino donde hubiere de hacer el efecto y hacer que se ocasione algún tumulto popular grande, y con este pretexto meter la gente, y con ocasión de sosiego general y prevención en adelante, como por nueva conquista, asentar y disponer las leyes en la conformidad de las de Castilla, y de esta misma manera irlo ejecutando en los otros reinos»."
+        ],
+        solucion: "Conde-duque de Olivares, _Gran Memorial_ a Felipe IV, diciembre de 1624.",
+        credito: "Fragmento del examen, algo abreviado."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-e-b-geografia",
+    examen: "ib-2021-e-b",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "De los Picos de Europa a Gredos en una línea",
+    apartados: [
+      "Comente estas imágenes con referencia a la evolución geomorfológica, la influencia en la climatología y la incidencia en las actividades económicas."
+    ],
+    documentos: [
+      {
+        nombre: "El corte",
+        tipo: "Corte topográfico",
+        imagen: "assets/practicas/ib-2021-e-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 529,
+        alt: "Perfil de norte a sur con montañas a los lados y una llanura en el centro",
+        solucion: "Esquema norte-sur de la llanura del Duero y su enlace con las montañas.",
+        credito: "Imagen tomada del examen. Fuente: Méndez y Molinero (coords.), _Geografía de España_, 1993."
+      },
+      {
+        nombre: "El trazado",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2021-e-b-geografia-2.jpg",
+        ancho: 1032,
+        alto: 727,
+        alt: "Mapa físico de la península ibérica con una línea roja de norte a sur",
+        solucion: "Mapa físico con el trazado del corte.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-e-b-arte",
+    examen: "ib-2021-e-b",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un museo que atrapa la luz por el techo",
+    apartados: [
+      "Comente estas imágenes."
+    ],
+    documentos: [
+      {
+        nombre: "El edificio",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2021-e-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 726,
+        alt: "Edificio blanco de volúmenes cúbicos con lucernarios curvos y una torre",
+        solucion: "Josep Lluís Sert, Fundació Joan Miró, Barcelona, 1972-1975.",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "La planta",
+        tipo: "Planta",
+        imagen: "assets/practicas/ib-2021-e-b-arte-2.jpg",
+        ancho: 706,
+        alto: 696,
+        alt: "Planta con salas alrededor de un patio y una torre octogonal",
+        solucion: "Planta de la Fundació Joan Miró.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-n-a-historia",
+    examen: "ib-2021-n",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "¡Ahí queda eso!",
+    apartados: [
+      "Contextualice históricamente la imagen y explique el proceso que se narra a partir de los elementos simbólicos y de los personajes que aparecen en ella."
+    ],
+    documentos: [
+      {
+        tipo: "Caricatura",
+        imagen: "assets/practicas/ib-2021-n-a-historia-1.jpg",
+        ancho: 1100,
+        alto: 723,
+        alt: "Un hombre con el número 191 en la espalda da una patada a un fardo de banderas ante varios políticos; en el trono pone «Se alquila»",
+        solucion: "Caricatura sobre la abdicación de Amadeo I, febrero de 1873.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-n-a-geografia",
+    examen: "ib-2021-n",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Dos pirámides y muchas flechas",
+    apartados: [
+      "Comente las siguientes pirámides de población con referencia a los elementos que aparecen en ellas para reforzar sus argumentos."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2021-n-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 627,
+        alt: "Pirámides de población de España en 2018 y 2050, con flechas que añaden inmigrantes en las edades de trabajo",
+        solucion: "Pirámides de población de España, 2018 y proyección a 2050, con la aportación de la inmigración.",
+        credito: "Imagen tomada del examen, puesta derecha. Fuente: INE."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-n-a-arte",
+    examen: "ib-2021-n",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Leones y pavos en el suelo",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        nombre: "La reconstrucción",
+        tipo: "Dibujo",
+        imagen: "assets/practicas/ib-2021-n-a-arte-1.jpg",
+        ancho: 1054,
+        alto: 692,
+        alt: "Reconstrucción de una iglesia pequeña con mosaicos en el suelo y un altar",
+        solucion: "Reconstrucción de la basílica de es Fornàs de Torelló (Mahón, Menorca).",
+        credito: "Imagen tomada del examen."
+      },
+      {
+        nombre: "El mosaico",
+        tipo: "Mosaico",
+        imagen: "assets/practicas/ib-2021-n-a-arte-2.jpg",
+        ancho: 1100,
+        alto: 380,
+        alt: "Vista desde arriba de un mosaico alargado con nudos, leones y aves",
+        solucion: "Mosaico de la basílica de es Fornàs de Torelló, siglo VI.",
+        credito: "Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-n-b-historia",
+    examen: "ib-2021-n",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Siete días de cañones sobre Ciudadela",
+    apartados: [
+      "Analice y contextualice el siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Ítem, que dichos regente y capitán, viéndose cercados de los enemigos, quisieron ver y saber en secreto qué gente había dentro de la villa para poder pelear (…), y hallaron que los de Ciudadela eran unos cuatrocientos hombres, los de Alayor ciento diez, los de Mercadal cien y los de Mahón siete u ocho, que entre todos eran seiscientos veinte, con cuarenta soldados de la compañía del capitán Negrete. Ítem, que dicha armada turca tenía ciento cuarenta velas, todas galeras, salvo seis o siete galeotas (…); y sacó veinticuatro cañones gruesos, con los que durante siete días seguidos, de día y de noche, batieron y derribaron la muralla (…).",
+          "Ítem, (…) aunque la gente era poca, con la ayuda de las mujeres y doncellas se fortificaban con ramas, leña y tierra, lanas, colchones, sacas de ropa y otras cosas, y así trabajaban de noche y de día hasta caer en tierra de puro sueño y cansancio (…). Ítem, que habiendo gastado la mayor parte de la munición, prendió fuego en la casa de la Universidad, donde se quemó todo lo que quedaba (…).",
+          "Ítem, que los jurados y capitanes de la villa (…) requirieron al regente y al capitán que una noche abandonasen la villa y con buen orden se fueran, llevándose a mujeres y niños, hacia Mahón (…). Ítem, que por la mañana, avisados los turcos de todo por algunos que prendieron aquella noche, atacaron con gran ímpetu la muralla, donde, hallando poca resistencia, entraron en la villa y mataron a muchos hombres que resistían con valor (…), y así entraron matando, saqueando y quemando con mucha crueldad»."
+        ],
+        solucion: "_Acta de Constantinopla_, del notario Pere Quintana, 7 de octubre de 1558: asalto turco a Ciudadela, 9 de julio de 1558.",
+        credito: "Versión propia en castellano, abreviada, del texto en catalán del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-n-b-geografia",
+    examen: "ib-2021-n",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Molinos nuevos en el mapa de Europa",
+    apartados: [
+      "Analice y comente el siguiente mapa referido al consumo de energía eólica."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2021-n-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 1078,
+        alt: "Mapa de Europa con círculos de cuatro colores y la potencia de cada país",
+        solucion: "Potencia eólica instalada en Europa a finales de 2012, en megavatios.",
+        credito: "Imagen tomada del examen. Fuente: EWEA, informe anual de 2012."
+      }
+    ]
+  },
+  {
+    id: "ib-2021-n-b-arte",
+    examen: "ib-2021-n",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "La espada entra y ella arruga la frente",
+    apartados: [
+      "Desarrolle el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2021-n-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 779,
+        alt: "Una joven con camisa blanca corta el cuello a un hombre en la cama; una anciana espera al lado",
+        solucion: "Caravaggio, _Judit y Holofernes_, hacia 1599. Galería Nacional de Arte Antiguo, Palacio Barberini, Roma.",
+        credito: "Imagen tomada del examen, puesta derecha."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

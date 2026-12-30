@@ -686,6 +686,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073_0590005B.PDF&convoc=61" }
   },
   {
+    id: "ib-2021-m-a",
     ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2020 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1kPxc3cxFDpEEch3BZGhkIAsd2IMk6bzA/view",
@@ -693,6 +694,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=41" }
   },
   {
+    id: "ib-2021-m-b",
     ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2020 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1U0KBLHSlGC0hQ83IcT4gak8jBzYHmwMl/view",
@@ -700,6 +702,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=071_0590005B.PDF&convoc=41" }
   },
   {
+    id: "ib-2021-e-a",
     ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción A",
     convocatoria: "Convocatoria 2020 · Eivissa", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1cxfBwJ5_CymoGOxr5YesDX415I165PKm/view",
@@ -707,6 +710,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=41" }
   },
   {
+    id: "ib-2021-e-b",
     ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opción B",
     convocatoria: "Convocatoria 2020 · Eivissa", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1ooWNKogAEp5E41BBrA1LA2EzfmtlJ6Ko/view",
@@ -714,6 +718,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=B&id=073_0590005B.PDF&convoc=41" }
   },
   {
+    id: "ib-2021-n",
     ccaa: "ES-IB", ano: 2021, titulo: "Práctico, opciones A y B",
     convocatoria: "Convocatoria 2020 · Menorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1D-J6OfWqXcZFq2uHCrsQpEqrtCApC7jl/view",

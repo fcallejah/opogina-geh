@@ -4515,6 +4515,222 @@ const pautas = {
     terminos: [["Intrusión marina", "entrada de agua salada en un acuífero."], ["Desalinización", "obtención de agua dulce del mar."], ["Agua no registrada", "la suministrada que no llega a medirse, por fugas u otras causas."]],
     error: "Tomar toda el agua «no contabilizada» como fuga."
   },
+  "ib-2021-m-a-historia": {
+    pista: "Fíjate en los porcentajes: la pregunta de las consecuencias vale más que ninguna.",
+    pasos: [
+      "Fracción radical: la de Joanot Colom, bonetero, que desplaza a Joan Crespí, muerto en prisión en 1521.",
+      "Espontaneidad: no. Había deuda pública, impuestos sobre el consumo y tensión entre campo y ciudad desde las revueltas de 1391 y 1450; Valencia dio el ejemplo.",
+      "Revuelta o revolución: pide sustituir a los señores y suprimir los censos, más que corregir abusos. Le falta un proyecto estable y no discute al rey. Defiende una respuesta y admite la otra.",
+      "Consecuencias: rendición de Palma en marzo de 1523, ejecuciones, multas a las villas e indemnizaciones. Campesinos endeudados venden tierras; se concentra la propiedad en la nobleza y crece el jornalero.",
+      "Historiografía: condena de los cronistas, relectura liberal y romántica del siglo XIX (Quadrado) y enfoque social del XX (Duran, Josep Juan Vidal). Compárala con las Comunidades."
+    ],
+    terminos: [["Menestral", "artesano de un oficio."], ["Mascarat", "nombre dado a los contrarios a la Germanía."], ["Censal", "préstamo que se cobra como renta anual sobre una tierra."]],
+    error: "Contar la Germanía de Valencia y olvidar la de Mallorca."
+  },
+  "ib-2021-m-a-arte": {
+    pista: "El enunciado dice «el artista». Comprueba quién firma en la espada.",
+    pasos: [
+      "Forma: triángulo de brazos que se cierran en la cabeza, fondo negro, luz lateral, dorado y rojo, sangre a chorro.",
+      "Tema: libro de Judit. La criada es joven y participa, a diferencia de la versión de Caravaggio.",
+      "Atribuye: caravaggismo, etapa florentina. Hay otra versión anterior en Nápoles, con vestido azul.",
+      "Iconología: virtud que vence al tirano. La lectura biográfica, por la violación y el juicio de 1612, es posible, pero no la única; el cuadro se hizo para los Médici.",
+      "Trascendencia: Ribera y el Nápoles español, Utrecht (Honthorst), Georges de La Tour, Velázquez joven y Rembrandt."
+    ],
+    terminos: [["Tenebrismo", "contraste fuerte de luz y sombra."], ["Iconología", "interpretación del significado profundo de la imagen."], ["Caravaggista", "pintor que sigue el modelo de Caravaggio."]],
+    error: "Reducir el cuadro a una venganza personal."
+  },
+  "ib-2021-m-a-geografia": {
+    pista: "El mapa muestra leyes, no costumbres. ¿Qué cambia eso?",
+    pasos: [
+      "Clasifica: mapa temático de coropletas por países, cualitativo, con dos escalas opuestas: azul, protección; rojo, castigo. Los iconos añaden matrimonio, adopción y censura.",
+      "Define: geografía de los derechos. El Estado, y no la cultura sola, dibuja el límite.",
+      "Describe: protección en Europa, América y Oceanía, y en Sudáfrica; castigo en África, Oriente Próximo y sur de Asia. En 2020, 69 Estados penalizaban, dos de ellos solo de hecho, y en 11 podía haber pena de muerte: seis con certeza y cinco sin ella.",
+      "Explica: herencia de leyes coloniales británicas, interpretación religiosa y tipo de régimen; al otro lado, movimientos sociales y tribunales.",
+      "Pena de muerte: normas basadas en una lectura estricta de la _sharia_. Irán, Código Penal Islámico de 2013; Brunéi, código de 2013 aplicado desde 2019, con moratoria; Arabia Saudí, sin código escrito, por decisión judicial. Cierra con los Principios de Yogyakarta y avisa de que el mapa ha cambiado desde 2020."
+    ],
+    terminos: [["Despenalizar", "dejar de castigar por ley."], ["_De facto_", "de hecho, aunque la ley no lo diga."], ["Coropletas", "mapa que colorea cada zona según un dato."]],
+    error: "Usar el mapa de 2020 como si fuera de hoy o culpar a una religión en bloque."
+  },
+  "ib-2021-m-b-historia": {
+    pista: "El texto matiza a otro historiador. Di primero en qué están de acuerdo.",
+    pasos: [
+      "Régimen: rasgos fascistas hasta 1942-1945 (partido único, sindicato vertical, culto al jefe), con peso decisivo del Ejército y la Iglesia. Cita el debate: Linz, autoritarismo; otros, fascismo o dictadura fascistizada.",
+      "Mercado negro: tasa por debajo del coste, el productor oculta la cosecha, el estraperlista la vende al doble o al triple. Fiscalía de Tasas desde 1940: multa al pequeño y protege al grande.",
+      "Tranvías: suben más que en Madrid; boicot desde el 1 de marzo y huelga el 12. Se retira la subida y caen el gobernador y el alcalde. Primera gran protesta tras la guerra.",
+      "Política económica: autarquía, INI (1941), Servicio Nacional del Trigo. La renta no recupera el nivel de 1935 hasta entrados los años cincuenta. El lema queda en propaganda.",
+      "Cierra: cambio de gobierno en 1951, fin de la cartilla en 1952 y ayuda de Estados Unidos en 1953."
+    ],
+    terminos: [["Estraperlo", "venta ilegal de productos racionados."], ["Autarquía", "política de producirlo todo sin depender del exterior."], ["Cartilla de racionamiento", "cupo de alimentos por persona, vigente de 1939 a 1952."]],
+    error: "Achacar toda el hambre a la guerra o a la sequía, como hacía el régimen."
+  },
+  "ib-2021-m-b-geografia": {
+    pista: "Los colores son meses. Compáralos con la estación seca de cada lado del ecuador.",
+    pasos: [
+      "Describe: franja al norte del ecuador, de Senegal a Etiopía, que arde de noviembre a febrero; otra al sur, de Angola a Mozambique y Madagascar, de mayo a octubre.",
+      "Justifica: arde la sabana en su estación seca, que se alterna según la zona de convergencia intertropical. No arde el desierto, sin combustible, ni la selva del Congo, siempre húmeda.",
+      "Efectos negativos: emisiones, erosión, pérdida de árboles y fauna, humo y riesgo para las casas.",
+      "Efectos positivos: rebrota el pasto, abona con ceniza, limpia para sembrar, controla garrapatas y matorral, y quema poco si se hace pronto. Es parte del ecosistema de sabana.",
+      "Gestión comunitaria: los vecinos deciden cuándo, dónde y cómo se quema, con quemas tempranas, cortafuegos, normas locales y formación. Funciona si conservan derechos sobre la tierra."
+    ],
+    terminos: [["Quema temprana", "la que se hace al empezar la estación seca, con poca intensidad."], ["Zona de convergencia intertropical", "franja de lluvias que se mueve con el sol."], ["Roza y quema", "cultivo de unos años en un terreno quemado."]],
+    error: "Tratar el fuego solo como catástrofe."
+  },
+  "ib-2021-m-b-arte": {
+    pista: "La ciudad del fondo no es imaginaria del todo. Tiene bahía y murallas.",
+    pasos: [
+      "Forma: óleo y temple sobre tabla, detalle minucioso, armadura con reflejos, paisaje continuo y luz natural.",
+      "Tema: san Jorge salva a la princesa. En el suelo, restos de las víctimas; al fondo, una ciudad inspirada en Palma.",
+      "Atribuye: estilo hispano-flamenco. Niçard, pintor de Niza, trae la influencia de Van Eyck, quizá por un modelo perdido.",
+      "Iconología: encargo de la cofradía de caballeros de San Jorge. El santo es patrón de la Corona de Aragón y modelo de la nobleza, en años de revueltas y de miedo al turco.",
+      "Evolución insular: italogótico (Joan Loert, retablo de Santa Quiteria), gótico internacional (Francesc Comes, Gabriel Móger) e hispano-flamenco (Niçard, Pere Terrencs, Alonso de Sedano)."
+    ],
+    terminos: [["Hispano-flamenco", "pintura gótica del siglo XV influida por Flandes."], ["Retablo", "conjunto de tablas o esculturas detrás del altar."], ["Predela", "banco inferior de un retablo."]],
+    error: "Llamarla renacentista por el paisaje."
+  },
+  "ib-2021-e-a-historia": {
+    pista: "Teléfono, telégrafo, estaciones y puentes. No dice nada del palacio.",
+    pasos: [
+      "Clasifica: carta política e instrucción militar, fuente primaria. Lenin está escondido en Finlandia desde julio.",
+      "Resume: ahora o nunca. Cita a Marx como manual y da una lista de objetivos.",
+      "Contextualiza: jornadas de julio, golpe fallido de Kornílov en agosto, mayoría bolchevique en los sóviets de Petrogrado y Moscú y guerra perdida.",
+      "Explica el desacuerdo: Zinóviev y Kámenev se oponen. El Comité Central decide la insurrección dos días después; Trotski la organiza con el Comité Militar Revolucionario.",
+      "Cierra: 25 de octubre (7 de noviembre), decretos de paz y tierra, disolución de la Asamblea Constituyente y guerra civil. Debate: ¿revolución popular o golpe de un partido?"
+    ],
+    terminos: [["Sóviet", "consejo de obreros, soldados o campesinos."], ["Tesis de Abril", "programa de Lenin contra el gobierno provisional."], ["Calendario juliano", "el que usaba Rusia, trece días por detrás del nuestro."]],
+    error: "Fechar el texto en noviembre o decir que Lenin ya estaba al mando en la capital."
+  },
+  "ib-2021-e-a-geografia": {
+    pista: "Busca la línea que separa lo verde claro de lo verde oscuro: es un muro.",
+    pasos: [
+      "Describe: fondo de valle con bancales de piedra seca, naranjos y huerta, casas dispersas y pinar en las laderas.",
+      "Explica lo físico: relieve calizo, clima mediterráneo seco y una fuente que da agua todo el año, algo raro en la isla.",
+      "Explica lo humano: acequias y albercas de origen andalusí, turnos de riego y pequeña propiedad. Policultivo de regadío junto al secano.",
+      "Señala los problemas: abandono desde el turismo de los años sesenta, muros caídos, pinar sin limpiar, fuente con menos caudal y chalés.",
+      "Propón: ayudas de la PAC a la pequeña explotación, custodia del territorio, venta directa y producto ecológico, senderismo ordenado y uso de agua depurada en otros campos. La piedra seca es Patrimonio Inmaterial de la Unesco desde 2018."
+    ],
+    terminos: [["Bancal", "terreno llano sostenido por un muro en una ladera."], ["Piedra seca", "técnica de construcción sin argamasa."], ["Custodia del territorio", "acuerdo para conservar una finca privada."]],
+    error: "Describir un paisaje natural. Casi todo lo que se ve está hecho a mano."
+  },
+  "ib-2021-e-a-arte": {
+    pista: "Son Jesús y doce discípulos. Entonces sobra uno, y te mira.",
+    pasos: [
+      "Parte de lo dado: título, autor, fecha, medidas y paradero desconocido. No hace falta deducirlos.",
+      "Analiza: diagonal del mástil, mitad iluminada y mitad en sombra, pincelada suelta en la espuma. Unos luchan con la vela; otros despiertan a Cristo.",
+      "Interpreta: miedo frente a fe. El hombre que se sujeta el gorro y mira fuera se considera un autorretrato.",
+      "Contextualiza: primeros años en Ámsterdam, 27 años de edad. República protestante y marinera; cuadros bíblicos para casas y no para iglesias.",
+      "Relaciona: es su única marina conocida. Compárala con _La lección de anatomía del doctor Tulp_ (1632) y cuenta el robo de 1990, del que no se ha recuperado nada."
+    ],
+    terminos: [["Claroscuro", "modelado con luz y sombra."], ["Marina", "pintura de tema marítimo."], ["Diagonal barroca", "línea inclinada que da movimiento."]],
+    error: "Dedicar medio comentario al robo."
+  },
+  "ib-2021-e-b-historia": {
+    pista: "El plan va de las bodas a los soldados. ¿Por qué se guarda en secreto?",
+    pasos: [
+      "Clasifica: informe reservado de un valido a su rey, de 19 años. Fuente primaria, conocida por copias.",
+      "Resume: unificar las leyes según Castilla por matrimonio y cargos, por negociación con fuerza detrás o provocando un tumulto.",
+      "Explica el problema: monarquía compuesta. Castilla paga casi todo y está agotada; los demás reinos tienen cortes y fueros.",
+      "Sigue el hilo: Unión de Armas (1626), rechazo de las Cortes catalanas, guerra con Francia desde 1635, _Corpus de Sang_ y sublevación de Portugal en 1640; caída de Olivares en 1643.",
+      "Valora: Elliott destaca que quería también repartir cargos entre todos los reinos. Relaciónalo con los Decretos de Nueva Planta (1707-1716)."
+    ],
+    terminos: [["Valido", "persona de confianza en quien el rey delega el gobierno."], ["Unión de Armas", "ejército común de 140 000 hombres pagado por todos los reinos."], ["Fuero", "ley o privilegio propio de un territorio."]],
+    error: "Presentar a Olivares como nacionalista español del siglo XIX."
+  },
+  "ib-2021-e-b-geografia": {
+    pista: "La llanura está a 750 metros. Casi ninguna capital europea está tan alta.",
+    pasos: [
+      "Lee el corte: Picos de Europa (2648 m), páramos y campiñas a 750-850 m, bloque de Ávila y Gredos (2592 m), y caída brusca a la fosa del Tiétar.",
+      "Cuenta la evolución: zócalo paleozoico arrasado, sedimentos marinos, orogenia alpina que pliega el norte y rompe el sur en bloques, y cuenca rellena en el Terciario y vaciada después por el Duero.",
+      "Nombra las formas: páramo calizo, cuesta, campiña arcillosa, raña, _horst_ y fosa.",
+      "Explica el clima: las montañas cierran el paso al mar. Inviernos largos, heladas tardías, 400-500 mm, inversión térmica y sombra de lluvia.",
+      "Relaciona la economía: cereal de secano, ribera regada con viña y remolacha, ganadería en la montaña, despoblación. Impacto: nitratos y erosión. Medidas: regadío eficiente, rotación, turismo y servicios comarcales."
+    ],
+    terminos: [["Cuenca sedimentaria", "zona hundida que se rellena de materiales."], ["_Horst_", "bloque levantado entre fallas."], ["Raña", "manto de cantos al pie de una sierra."]],
+    error: "Describir el dibujo sin fijarse en que la escala vertical está exagerada."
+  },
+  "ib-2021-e-b-arte": {
+    pista: "Recorre la planta con el dedo: no vuelves por donde has venido.",
+    pasos: [
+      "Identifica: racionalismo mediterráneo. El título y el autor ya se dan.",
+      "Analiza: hormigón blanco, módulos cúbicos, lucernarios en cuarto de cilindro que dan luz sin sol directo, patios y torre octogonal para la biblioteca y el auditorio.",
+      "Explica la planta: salas en torno a un patio con olivo; recorrido circular y vistas a la ciudad.",
+      "Contextualiza: Sert, del GATCPAC, exiliado en Estados Unidos y decano en Harvard, vuelve por su amigo Miró. Se abre en 1975, meses antes de morir Franco.",
+      "Relaciona: taller de Miró en Palma (1956), Fundación Maeght (1964) y pabellón de la República de 1937. En Ibiza, Can Pep Simó."
+    ],
+    terminos: [["Lucernario", "abertura en el techo para dar luz."], ["GATCPAC", "grupo catalán de arquitectos modernos, desde 1930."], ["Módulo", "unidad que se repite en un edificio."]],
+    error: "Hablar de Miró y olvidar que se pide el edificio."
+  },
+  "ib-2021-n-a-historia": {
+    pista: "El número de la espalda no es un dorsal: son votos.",
+    pasos: [
+      "Identifica al personaje: Amadeo I, elegido por las Cortes con 191 votos en noviembre de 1870. Lleva la maleta de viaje y el trono tiene un cartel de «Se alquila».",
+      "Lee los símbolos: el fardo reúne los problemas que deja, con banderas y partidos; la de la estrella recuerda a Cuba. Los políticos dudan y la República espera tras la cortina, con gorro frigio.",
+      "Cuenta el proceso: revolución de 1868, Constitución de 1869, asesinato de Prim, división de progresistas en Sagasta y Ruiz Zorrilla.",
+      "Suma los conflictos: guerra de Cuba, guerra carlista de 1872, alfonsinos, republicanos y conflicto de los artilleros, que precipita la salida.",
+      "Cierra: abdica el 11 de febrero de 1873 y las Cortes proclaman la Primera República. Comenta la fuerza de la prensa satírica, como _La Flaca_."
+    ],
+    terminos: [["Gorro frigio", "símbolo de la libertad y la república."], ["Sexenio Democrático", "etapa de 1868 a 1874."], ["Alfonsino", "partidario del futuro Alfonso XII."]],
+    error: "Confundirlo con la salida de Isabel II o de Alfonso XIII."
+  },
+  "ib-2021-n-a-geografia": {
+    pista: "Las barras vacías de la segunda son las de 2018. Las flechas dicen cuánta gente falta.",
+    pasos: [
+      "Lee: edad por grupos de cinco años y población absoluta. En rojo, mayores de 65 (18,1 % y 30,9 %) y razón de dependencia (27,5 y 55,7 por cada 100).",
+      "Describe 2018: forma de bulbo, base estrecha, máximo en 40-44 años por el _baby boom_ y la inmigración.",
+      "Describe 2050: cima ancha con más mujeres, centro vacío. Sin inmigrantes, la población activa se hunde.",
+      "Explica: fecundidad cercana a 1,2 hijos, esperanza de vida muy alta y llegada de extranjeros jóvenes.",
+      "Consecuencias y medidas: pensiones, sanidad, cuidados y despoblación. Conciliación y vivienda, integración, vida laboral más larga y productividad. Una proyección no es una predicción."
+    ],
+    terminos: [["Razón de dependencia", "personas mayores por cada 100 en edad de trabajar."], ["Fecundidad", "número medio de hijos por mujer."], ["Proyección", "cálculo de futuro según unas hipótesis."]],
+    error: "Decir que la inmigración arregla por sí sola el envejecimiento."
+  },
+  "ib-2021-n-a-arte": {
+    pista: "El suelo te dice dónde podías entrar. Hay tres zonas.",
+    pasos: [
+      "Identifica: arte paleocristiano balear, con lazos con el norte de África y Oriente.",
+      "Describe el edificio: planta rectangular pequeña, presbiterio con altar y pila bautismal cercana.",
+      "Lee el mosaico: tapiz geométrico en la nave, dos leones ante una palmera en el paso y vid con aves y dos pavos junto al altar.",
+      "Interpreta: la vid es la Eucaristía; el pavo, la inmortalidad; los leones guardan el espacio sagrado.",
+      "Contextualiza: isla vándala y después bizantina (534). Relaciona con las basílicas de Son Bou, el Cap des Port y la Illa del Rei, y con los mosaicos de Túnez."
+    ],
+    terminos: [["_Opus tessellatum_", "mosaico de piezas pequeñas y cuadradas."], ["Presbiterio", "zona del altar, reservada al clero."], ["Baptisterio", "lugar donde se bautiza."]],
+    error: "Llamarlo romano o románico. Está entre los dos."
+  },
+  "ib-2021-n-b-historia": {
+    pista: "El notario no escribe desde Menorca. ¿Dónde está y por qué?",
+    pasos: [
+      "Clasifica: acta notarial, fuente primaria, redactada por cautivos en Constantinopla. Quiere dejar constancia de que se defendieron bien.",
+      "Resume: poca gente, siete días de artillería, incendio de la munición, salida fallida y saqueo.",
+      "Contextualiza: Solimán aliado de Francia contra los Habsburgo; armada de Piali Bajá. Barbarroja había saqueado Mahón en 1535.",
+      "Explica las consecuencias: villa arrasada, unos 3400 cautivos llevados a Constantinopla, rescates durante años y torres y murallas nuevas.",
+      "Relaciona: política mediterránea de Felipe II, Djerba (1560), Malta (1565) y Lepanto (1571). Ciudadela recuerda la fecha cada 9 de julio, «s’Any de sa Desgràcia»."
+    ],
+    terminos: [["Universidad", "aquí, el gobierno municipal."], ["Jurado", "miembro del gobierno de una villa."], ["Galeota", "galera pequeña y rápida."]],
+    error: "Leer «Universidad» como centro de estudios."
+  },
+  "ib-2021-n-b-geografia": {
+    pista: "El enunciado dice «consumo». Lee la letra pequeña y las unidades: MW.",
+    pasos: [
+      "Corrige con tacto: el mapa muestra potencia instalada en MW, no consumo ni producción. Es de 2012.",
+      "Describe: Alemania (31 308) y España (22 796) destacan; siguen Reino Unido, Italia y Francia. Poca en el este y en Suiza.",
+      "Explica: viento de costa atlántica y mar del Norte, primas públicas, industria propia (Siemens, Gamesa, Vestas) y objetivo europeo para 2020.",
+      "Matiza: en relación con la población o el consumo, Dinamarca va por delante. Desde 2012, España frenó con el fin de las primas y crecieron los parques marinos.",
+      "Impacto y medidas: paisaje, aves y reparto en el territorio frente a menos CO₂ y menos dependencia. En Menorca, el parque de es Milà (2004) y la condición de Reserva de la Biosfera."
+    ],
+    terminos: [["Potencia instalada", "máximo que puede producir una central."], ["Factor de capacidad", "relación entre lo producido y ese máximo."], ["Repotenciación", "cambio de molinos viejos por otros mayores."]],
+    error: "Dar los datos como actuales o como consumo."
+  },
+  "ib-2021-n-b-arte": {
+    pista: "Compara las tres caras: grita, duda y mira fijo.",
+    pasos: [
+      "Identifica: Caravaggio, primer cuadro de acción violenta, para el banquero Ottavio Costa.",
+      "Analiza: tres figuras en un plano, fondo negro, cortina roja y luz lateral. El instante elegido es el del corte.",
+      "Interpreta: Judit salva a su pueblo. Belleza y repulsión en su gesto; la criada vieja subraya la juventud.",
+      "Contextualiza: Roma de la Contrarreforma, heroína usada como imagen de la Iglesia que vence a la herejía.",
+      "Compara con la versión de Artemisia Gentileschi: allí la criada ayuda y hay más fuerza. Cita el cuadro hallado en Toulouse en 2014, de atribución discutida."
+    ],
+    terminos: [["Tenebrismo", "contraste fuerte de luz y sombra."], ["Naturalismo", "representación fiel de la realidad."], ["Libro deuterocanónico", "el que católicos y ortodoxos aceptan y los protestantes no."]],
+    error: "Confundirla con Salomé. Judit empuña la espada."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [
