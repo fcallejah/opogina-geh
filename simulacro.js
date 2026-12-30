@@ -61,6 +61,7 @@
     return { todos, elegidos: todos.filter(n => estados[n]), repasar: todos.filter(n => repasar.includes(`tema-${n}`)) }[$("#bombo").value];
   }
 
+  const laminaBola = numero => `assets/sorteo/bola-${numero < 20 ? "geografia" : numero < 55 ? "historia" : numero < 66 ? "arte" : "actual"}.webp`;
   function crearBola(numero, orden) {
     const [nombre] = bloques.find(([, desde, hasta]) => numero >= desde && numero <= hasta);
     const linea = crear("li");
@@ -145,6 +146,7 @@
       const salen = [];
       const total = Math.min(cuantas, temasPosibles.length);
       while (salen.length < total) salen.push(...temasPosibles.splice(azar(temasPosibles.length), 1));
+      if (animacion !== "saco") for (const n of salen) new Image().src = laminaBola(n); // Se cargan mientras gira el aparato.
       await mover(salen[0]);
       resultado.replaceChildren(...salen.map(crearBola));
       const estados = progreso.leer();
