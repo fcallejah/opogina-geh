@@ -81,6 +81,7 @@
         </div>
         <label class="gradient-option"><input type="checkbox"> Degradado</label>
       </div>
+      <button type="button" class="help-toggle" title="Ver la guía" aria-label="Ver la guía de la web" aria-haspopup="dialog">?</button>
       <button type="button" class="theme-toggle" aria-label="Modo oscuro">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path class="moon" d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>
@@ -167,6 +168,7 @@
         sincronizar();
       }
     });
+    controles.querySelector(".help-toggle").addEventListener("click", abrirTutorial);
     document.querySelector("#ver-guia")?.addEventListener("click", abrirTutorial); // En «Empieza aquí».
     sincronizar();
     abrirPrimeraVez();

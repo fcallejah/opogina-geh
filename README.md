@@ -9,7 +9,7 @@ Web estática y adaptable con materiales de las oposiciones de Geografía e Hist
 
 No hay frecuencias históricas calculadas.
 
-El botón «Ver la guía animada» de «Empieza aquí» abre la bienvenida (`tutorial.js` y `tutorial.css`): una pregunta inicial y ventanas cortas. Quien dice que es su primera vez ve también cómo son las oposiciones. Se abre sola una única vez, en la portada o en «Empieza aquí» (`localStorage`, clave `opogina-geh:tutorial`); no aparece al llegar por un enlace directo a un tema o a una práctica.
+El botón «?» de la cabecera y «Ver la guía animada», en «Empieza aquí», abren la bienvenida (`tutorial.js` y `tutorial.css`): una pregunta inicial y ventanas cortas. Quien dice que es su primera vez ve también cómo son las oposiciones. Se abre sola una única vez, en la portada o en «Empieza aquí» (`localStorage`, clave `opogina-geh:tutorial`); no aparece al llegar por un enlace directo a un tema o a una práctica.
 
 Los otros dos botones de la derecha de la cabecera permiten elegir entre seis paletas y alternar el modo claro y el oscuro. La paleta inicial es Petróleo con degradado. «Restablecer» recupera esos colores sin cambiar el modo de lectura. El modo sigue el ajuste del dispositivo hasta que se pulsa la luna o el sol. `apariencia.js` guarda la elección en el navegador (`localStorage`, clave `opogina-geh:apariencia`) para todas las páginas del sitio. Los apuntes se imprimen sobre fondo blanco.
 

@@ -1,4 +1,4 @@
-// Bienvenida en ventanas. La abre el botón de «Empieza aquí» y, en la primera visita, cualquier página (ver apariencia.js).
+// Bienvenida en ventanas. La abren el botón «?» y el de «Empieza aquí» y, en la primera visita, cualquier página (ver apariencia.js).
 window.abrirTutorial = (() => {
   const raiz = new URL(".", document.currentScript.src);
   const ruta = archivo => new URL(archivo, raiz).href;
@@ -171,10 +171,10 @@ window.abrirTutorial = (() => {
         ]);
         return () => { parar(); clearTimeout(cierre); };
       }],
-    ["Ponlo a tu gusto", "Cambia los colores o el modo oscuro. Esta guía te espera en «Empieza aquí».",
+    ["Ponlo a tu gusto", "Cambia los colores o el modo oscuro. Con «?» vuelves a ver esta guía.",
       () => `<div class="tuto-tools"><div class="tuto-web" data-paleta="petroleo"><header><b></b><i></i><i></i></header><h4>Tema ${uno([5, 23, 44, 60])}</h4><p></p><p></p><p></p><span>Estudiar</span></div>
         <div class="tuto-side"><div class="tuto-colors"><span data-paleta="petroleo"></span><span data-paleta="azul"></span><span data-paleta="morado"></span><span data-paleta="tierra"></span></div>
-        <div class="tuto-buttons"><span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></span></div></div>
+        <div class="tuto-buttons"><span class="help">?</span><span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></span></div></div>
       </div>${mano}`,
       // Los cambios se ven solo en esta ventana; la página no se toca.
       escena => {
