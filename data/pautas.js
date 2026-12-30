@@ -5115,6 +5115,294 @@ const pautas = {
     terminos: [["Objeto surrealista", "unión inesperada de cosas comunes."], ["_Ready-made_", "objeto fabricado que se presenta como arte."], ["Fetichismo", "atracción o valor simbólico puesto en un objeto."]],
     error: "Describirlo como una broma y no analizar los materiales."
   },
+  "an-2004-1-arte": {
+    pista: "No busques parecidos: los cuatro tienen casi la misma cara.",
+    pasos: [
+      "Identifica: escultura tardorromana en pórfido, piedra reservada al emperador. Vino de Constantinopla tras el saqueo de 1204.",
+      "Analiza: cuerpos cúbicos, proporción corta, frontalidad, ojos grandes y pliegues como rayas.",
+      "Interpreta: importa el cargo y no la persona. El abrazo es la concordia; la mano en la espada, la fuerza.",
+      "Contextualiza: crisis del siglo III y reforma de Diocleciano en 293, con dos augustos y dos césares.",
+      "Relaciona: del retrato realista romano al gusto simbólico; arco de Constantino, coloso de Constantino y arte bizantino."
+    ],
+    terminos: [["Tetrarquía", "gobierno de cuatro emperadores."], ["Pórfido", "piedra roja muy dura, símbolo imperial."], ["Antigüedad tardía", "etapa entre el mundo clásico y el medieval."]],
+    error: "Llamarla torpe. Es un cambio de lenguaje, no de habilidad."
+  },
+  "an-2004-2-arte": {
+    pista: "Dibuja dos triángulos opuestos y verás aparecer una estrella.",
+    pasos: [
+      "Identifica: Barroco romano, capilla de la universidad papal, al fondo de un patio anterior de Giacomo della Porta.",
+      "Analiza la planta: dos triángulos equiláteros que forman una estrella de seis puntas, con ábsides semicirculares y puntas cortadas. Muros que avanzan y se retiran.",
+      "Explica el espacio: la cúpula sigue la misma planta y la lleva hasta la linterna sin tambor visible dentro; fuera, remate en espiral.",
+      "Interpreta: Salomón, sabiduría y Trinidad; abejas de los Barberini. Son lecturas, no certezas.",
+      "Compara: Sant’Andrea al Quirinale de Bernini, oval y rica en mármoles; aquí, blanco y geometría. Influencia en Guarini y Centroeuropa."
+    ],
+    terminos: [["Planta centralizada", "la que se organiza alrededor de un punto."], ["Linterna", "cuerpo con ventanas sobre la cúpula."], ["Entablamento", "parte horizontal que apoya en las columnas."]],
+    error: "Confundirla con San Carlo alle Quattro Fontane, del mismo autor."
+  },
+  "an-2004-3-arte": {
+    pista: "El cuadro era más grande. Lo que falta también cuenta.",
+    pasos: [
+      "Identifica: Manet, etapa española. Es el trozo de una _Escena de corrida_ del Salón de 1864, que él mismo cortó tras las burlas.",
+      "Analiza: escorzo diagonal, fondo liso, negros intensos, rosa del capote y luz frontal que aplana.",
+      "Señala la modernidad: ni historia ni moral. La muerte se pinta fría, como un bodegón.",
+      "Relaciona: Velázquez, a quien admira, y un _Soldado muerto_ que se le atribuía entonces; gusto por lo español en el París del Segundo Imperio.",
+      "Sitúa: puente entre realismo e impresionismo, tras _Olympia_ y _El almuerzo sobre la hierba_, ambos de 1863."
+    ],
+    terminos: [["Escorzo", "figura colocada en profundidad hacia el espectador."], ["Salón", "exposición oficial de París."], ["Hispanismo", "interés por la cultura española."]],
+    error: "Llamarlo impresionista sin matizar."
+  },
+  "an-2006-1-arte": {
+    pista: "La frase se atribuye al propio retratado. ¿Qué vio en su cara?",
+    pasos: [
+      "Identifica: segundo viaje a Italia, óleo sobre lienzo. En el papel lleva la firma y el cargo del pintor.",
+      "Analiza: rojo sobre rojo, blanco del roquete a pinceladas sueltas, tres cuartos y mirada de lado.",
+      "Interpreta: poder y carácter. No adula ni acusa.",
+      "Contextualiza: Roma del Barroco, comprador de obras para Felipe IV y deseo de honores: ingreso en la Orden de Santiago en 1659. Antes pintó a Juan de Pareja.",
+      "Relaciona: Rafael (_Julio II_) y Tiziano (_Pablo III_); Francis Bacon lo convirtió en grito en el siglo XX."
+    ],
+    terminos: [["Pincelada suelta", "la que se ve y se une a distancia."], ["Retrato psicológico", "el que muestra el carácter."], ["Roquete", "prenda blanca de encaje de los prelados."]],
+    error: "Quedarse en la cita y no describir la técnica."
+  },
+  "an-2006-2-arte": {
+    pista: "Fíjate en lo que no tiene a los lados.",
+    pasos: [
+      "Identifica: jónico, mármol pentélico, atribuido a Calícrates.",
+      "Analiza: anfipróstilo y tetrástilo, columnas de una pieza, arquitrabe de tres bandas y friso corrido.",
+      "Explica el sitio: sobre un bastión junto a los Propileos. El tamaño se adapta a una terraza estrecha.",
+      "Contextualiza: guerra del Peloponeso. Niké es la victoria que Atenas pide; el friso muestra luchas contra persas y griegos.",
+      "Relaciona: Partenón y Erecteion; relieves del antepecho, como la Niké que se ata la sandalia, y los paños mojados. Ha sido desmontado y rehecho varias veces."
+    ],
+    terminos: [["Anfipróstilo", "con columnas en los dos frentes y no a los lados."], ["Tetrástilo", "de cuatro columnas en la fachada."], ["Paños mojados", "telas que se pegan al cuerpo en la escultura."]],
+    error: "Llamarla Niké Áptera como si fuera otro templo."
+  },
+  "as-2006-1-geografia": {
+    pista: "Traza una raya en 2,1. ¿Cuándo la cruza cada país?",
+    pasos: [
+      "Clasifica: gráfico de líneas, comparado. Unidad: hijos por mujer, no nacimientos por mil.",
+      "Describe: todos bajan. Suecia y Francia caen antes y se recuperan en parte; Italia y España lo hacen después de 1975 y llegan a mínimos cercanos a 1,2.",
+      "Explica: anticonceptivos, trabajo de las mujeres, más estudios, matrimonio y maternidad tardíos. En España, además, fin de la dictadura y crisis de 1973.",
+      "Compara modelos: ayudas, guarderías y permisos en Suecia y Francia; en el sur, familia como único apoyo y paro juvenil.",
+      "Consecuencias y medidas: envejecimiento, inmigración, pensiones. Conciliación, vivienda y empleo estable. Completa con el dato actual del INE."
+    ],
+    terminos: [["Nivel de reemplazo", "2,1 hijos por mujer."], ["Índice sintético de fecundidad", "hijos que tendría una mujer con las tasas de un año."], ["Segunda transición demográfica", "etapa de fecundidad baja y nuevas familias."]],
+    error: "Decir «natalidad» cuando el gráfico mide fecundidad."
+  },
+  "as-2006-1-arte": {
+    pista: "El original era de bronce. ¿Qué piezas sobran en el mármol?",
+    pasos: [
+      "Identifica: clasicismo pleno. Atleta que se ciñe la cinta del vencedor. Copia de un bronce perdido.",
+      "Analiza: contraposto, cabeza de siete módulos, equilibrio de miembros tensos y sueltos; más gracia que en el Doríforo.",
+      "Explica el canon: Policleto escribió un tratado sobre la proporción entre las partes.",
+      "Señala la copia: tronco y apoyos que el bronce no necesitaba.",
+      "Relaciona: ideal de cuerpo y virtud, juegos y polis; Fidias, y la curva de Praxíteles en el siglo IV. Copias halladas en Delos y Vaison."
+    ],
+    terminos: [["Canon", "regla de proporciones."], ["Contraposto", "peso del cuerpo sobre una pierna."], ["Módulo", "medida que se repite."]],
+    error: "Tratar la copia romana como el original griego."
+  },
+  "as-2006-2-arte": {
+    pista: "El cuadro tiene un abuelo de 1814 y un padre de 1937.",
+    pasos: [
+      "Identifica: óleo sobre contrachapado, casi en grises y verdes. Picasso militaba en el Partido Comunista francés desde 1944.",
+      "Analiza: dos bandos, vacío en medio y un camino al fondo; soldados mecánicos frente a mujeres embarazadas y niños.",
+      "Interpreta: denuncia de la guerra contra civiles. No hay banderas: el título da el lugar.",
+      "Contextualiza: guerra de Corea desde 1950 y Guerra Fría. No gustó a los comunistas, por poco clara, ni en Estados Unidos.",
+      "Relaciona: _Los fusilamientos_ de Goya, _La ejecución de Maximiliano_ de Manet y _Guernica_."
+    ],
+    terminos: [["Arte comprometido", "el que toma posición política."], ["Grisalla", "pintura en tonos grises."], ["Realismo socialista", "estilo oficial soviético, muy distinto de este cuadro."]],
+    error: "Buscar en el cuadro un hecho concreto y fechado."
+  },
+  "as-2006-3-arte": {
+    pista: "Alberti no vio la obra terminada. ¿Qué parte es suya de verdad?",
+    pasos: [
+      "Identifica: Quattrocento, encargo de Ludovico Gonzaga para guardar la reliquia de la Sangre de Cristo.",
+      "Lee la planta: cruz latina, una sola nave, capillas grandes y pequeñas alternas y cúpula en el crucero.",
+      "Lee el interior: bóveda de cañón con casetones de unos 18 metros, que apoya en los muros de las capillas; ritmo de arco de triunfo.",
+      "Explica la idea: templo etrusco de Vitruvio y basílica romana. La fachada une frente de templo y arco triunfal.",
+      "Relaciona: Alberti proyecta y Fancelli construye; cúpula de Juvarra en el siglo XVIII. Modelo para Il Gesù y la iglesia jesuítica."
+    ],
+    terminos: [["Casetón", "hueco cuadrado que decora un techo."], ["Orden gigante", "columna o pilastra que ocupa varios pisos."], ["Tratadista", "autor de textos teóricos de arte."]],
+    error: "Atribuir la cúpula a Alberti."
+  },
+  "cm-2006-historia": {
+    pista: "«Meridiano 9° Este»: nadie preguntó a quien vivía allí.",
+    pasos: [
+      "Clasifica: tratado internacional, fuente primaria de tipo jurídico.",
+      "Resume: fija los límites de la futura Guinea española por ríos, paralelos y meridianos.",
+      "Contextualiza: tras 1898, España busca un pequeño espacio en África; Francia manda en la negociación. Regla de la ocupación efectiva desde Berlín (1884-1885).",
+      "Explica el resultado: de unos 300 000 km² reclamados quedan unos 26 000 en Río Muni, más el Sáhara. Los fang quedan repartidos entre colonias.",
+      "Sigue el hilo: explotación de madera, café y cacao; provincias en 1959, autonomía en 1964 e independencia en 1968. Relaciona con Marruecos y el Rif."
+    ],
+    terminos: [["Ocupación efectiva", "control real exigido para reclamar una colonia."], ["_Thalweg_", "línea más honda del cauce de un río."], ["Hinterland", "territorio interior que depende de un puerto o una costa."]],
+    error: "Hablar solo de geografía y olvidar el reparto de África."
+  },
+  "cm-2006-arte": {
+    pista: "Pablo ve la luz con los ojos cerrados.",
+    pasos: [
+      "Identifica: óleo sobre lienzo, encargo de Tiberio Cerasi. Hay una primera versión rechazada o sustituida, en la colección Odescalchi.",
+      "Analiza: caballo enorme, primer plano muy cerca, escorzo de Pablo y luz sin fuente visible.",
+      "Interpreta: la gracia llega por dentro. No hay Cristo ni ángeles; el mozo ni se entera.",
+      "Contextualiza: Contrarreforma, pobreza y cercanía al fiel; enfrente, _La crucifixión de san Pedro_; en el altar, Annibale Carracci.",
+      "Relaciona: _La vocación de san Mateo_ y su influencia en Ribera, Zurbarán y Velázquez."
+    ],
+    terminos: [["Tenebrismo", "contraste fuerte de luz y sombra."], ["Escorzo", "figura colocada en profundidad."], ["Decoro", "adecuación de la imagen a lo que representa."]],
+    error: "Contar el pasaje bíblico y no explicar qué ha quitado el pintor."
+  },
+  "cl-2006-geografia": {
+    pista: "La temperatura baja justo cuando debería ser verano pleno.",
+    pasos: [
+      "Lee: máximo de temperatura en mayo o junio, antes de las lluvias; casi toda la lluvia de junio a septiembre; invierno seco y suave.",
+      "Clasifica: monzónico, tropical o templado de invierno seco según el mes más frío (Aw o Cwa). Di el dato que te hace elegir.",
+      "Explica: monzón del Índico, calor de Asia, barrera del Himalaya y retirada de la zona de convergencia.",
+      "Relaciona el paisaje: bosque que pierde la hoja en la estación seca, llanura del Ganges, arroz en verano y trigo en invierno, población muy densa.",
+      "Impacto y medidas: inundación, sequía si el monzón falla, río contaminado y olas de calor. Embalses y aljibes, depuradoras, avisos tempranos y cultivos resistentes."
+    ],
+    terminos: [["Monzón", "viento que cambia de sentido según la estación."], ["Kharif y rabi", "cosechas de verano y de invierno en la India."], ["Amplitud térmica", "diferencia entre el mes más cálido y el más frío."]],
+    error: "Llamarlo ecuatorial por la cantidad de lluvia."
+  },
+  "cl-2006-1-arte": {
+    pista: "Hay algo parecido en Córdoba, siete siglos antes.",
+    pasos: [
+      "Identifica: Barroco piamontés. Guarini es monje teatino, matemático y arquitecto de los Saboya.",
+      "Analiza: ocho pares de nervios que se cruzan y dejan un octógono en el centro; ventanas entre ellos; la luz deshace el peso.",
+      "Explica la estructura: lo que se ve no es todo lo que sujeta. Los apoyos reales quedan escondidos.",
+      "Relaciona: cúpulas califales de Córdoba, bóvedas góticas y geometría de Borromini.",
+      "Interpreta: infinito, ciencia y mística. Compárala con la capilla de la Sábana Santa, del mismo autor, y con Sant’Ivo."
+    ],
+    terminos: [["Nervio", "arco que refuerza o dibuja una bóveda."], ["Trampantojo estructural", "el que oculta cómo se sostiene un edificio."], ["Teatinos", "orden religiosa de la Contrarreforma."]],
+    error: "Dar por segura la copia de Córdoba. Es una relación posible."
+  },
+  "cl-2006-2-arte": {
+    pista: "Acababan de matar a un Médici cuando se encargó.",
+    pasos: [
+      "Identifica: busto de mármol sin terminar; su ayudante Tiberio Calcagni trabajó el manto.",
+      "Analiza: giro brusco del cuello, perfil duro, mandíbula tensa; contraste entre piel acabada y pelo apenas marcado.",
+      "Interpreta: elogio de quien mata al tirano. Lo pide Donato Giannotti para el cardenal Ridolfi, exiliados contrarios a los Médici.",
+      "Contextualiza: asesinato del duque Alejandro de Médici por Lorenzino en 1537; Miguel Ángel vive en Roma.",
+      "Relaciona: retratos de Caracalla, _non finito_ de los _Esclavos_ y debate: Dante pone a Bruto en el infierno."
+    ],
+    terminos: [["_Non finito_", "obra dejada sin terminar."], ["Tiranicidio", "muerte de un gobernante injusto."], ["Busto", "escultura de cabeza y parte del pecho."]],
+    error: "Leerlo como un retrato romano antiguo."
+  },
+  "ex-2006-arte": {
+    pista: "Es un cuadro para rezar solo, no para un altar lejano.",
+    pasos: [
+      "Identifica: Luis de Morales, «el Divino», pintor de Badajoz.",
+      "Analiza: medias figuras muy cerca, fondo negro, cuerpos delgados, piel fina y acabado casi de esmalte.",
+      "Interpreta: devoción íntima, sin sangre exagerada ni testigos. Está cerca de la mística de fray Luis de Granada.",
+      "Relaciona: _sfumato_ de Leonardo, detalle flamenco y alargamiento manierista. Compárala con la _Piedad_ de Miguel Ángel.",
+      "Contextualiza: obispado de Badajoz con san Juan de Ribera, Contrarreforma y taller que repite los modelos con éxito."
+    ],
+    terminos: [["Manierismo", "estilo que alarga y estiliza las formas del Renacimiento."], ["_Sfumato_", "contorno difuminado."], ["Imagen de devoción", "la pensada para la oración privada."]],
+    error: "Fecharlo en el Barroco por el fondo oscuro."
+  },
+  "ga-2006-historia": {
+    pista: "Mira la fecha: dos meses después de la rendición de Alemania.",
+    pasos: [
+      "Clasifica: ley fundamental del franquismo, fuente primaria jurídica y política.",
+      "Resume: enumera derechos y deberes, con límites que los vacían.",
+      "Contextualiza: derrota del Eje, condena internacional y lavado de cara. El mismo mes entra en el Gobierno el católico Martín-Artajo.",
+      "Critica: sin tribunal que los defienda, sin partidos ni sindicatos libres; el Gobierno puede suspenderlos, como hizo varias veces. La confesión católica es la del Estado.",
+      "Relaciona: Fuero del Trabajo (1938), Ley de Cortes (1942), Referéndum (1945), Sucesión (1947) y Constitución de 1978 como contraste."
+    ],
+    terminos: [["Ley fundamental", "norma básica del régimen de Franco."], ["Carta otorgada", "derechos concedidos por el poder y no por el pueblo."], ["Democracia orgánica", "representación por familia, municipio y sindicato."]],
+    error: "Leerlo como una declaración de derechos auténtica."
+  },
+  "ga-2006-1-arte": {
+    pista: "Compárala con la de Caravaggio: ¿quién hace fuerza?",
+    pasos: [
+      "Identifica: caravaggismo, etapa florentina. Existe otra versión anterior en Capodimonte, Nápoles.",
+      "Analiza: brazos en triángulo, espada en el centro, luz lateral, fondo negro y sangre que salta.",
+      "Interpreta: heroína del Antiguo Testamento. La lectura autobiográfica es posible, pero no la única.",
+      "Contextualiza: primera mujer en la Academia del Dibujo de Florencia, en 1616; mecenas Médici.",
+      "Relaciona: Caravaggio (hacia 1599), Donatello y Botticelli con el mismo tema. Recuperación por la crítica feminista desde los años setenta."
+    ],
+    terminos: [["Caravaggismo", "influencia de Caravaggio."], ["Claroscuro", "modelado con luz y sombra."], ["Iconografía", "estudio de los temas y símbolos."]],
+    error: "Dar solo la versión de Nápoles o la de Florencia sin decir cuál es."
+  },
+  "ga-2006-2-arte": {
+    pista: "¿Por qué está tumbada? Mira la forma de la piedra y el gesto de la serpiente.",
+    pasos: [
+      "Identifica: escultura románica borgoñona. Atribuida a Gislebertus, cuyo nombre aparece en el tímpano oeste.",
+      "Analiza: cuerpo ondulado en un marco largo, piernas de perfil, torso de frente y plantas que tapan el sexo.",
+      "Interpreta: arranca el fruto sin mirarlo y se lleva la mano a la cara: susurro a Adán o arrepentimiento. Enfrente estaba Adán, perdido.",
+      "Contextualiza: iglesia de peregrinos de san Lázaro; portada por la que entraban los penitentes. Se halló en 1856 reutilizada en una casa.",
+      "Relaciona: ley del marco, Moissac y Vézelay. Desnudo sensual muy raro en el Románico."
+    ],
+    terminos: [["Ley del marco", "adaptación de la figura al espacio que la contiene."], ["Dintel", "pieza horizontal sobre una puerta."], ["Tímpano", "espacio entre el dintel y el arco de una portada."]],
+    error: "Decir que el Románico no sabía hacer desnudos."
+  },
+  "md-2006-arte": {
+    pista: "Entre las ventanas hay más pilares de los que hacen falta.",
+    pasos: [
+      "Identifica: Escuela de Chicago, aunque está en San Luis. Estructura de acero.",
+      "Analiza: base de dos plantas, cuerpo de pilares verticales y remate con ventanas redondas y cornisa, como una columna.",
+      "Señala la contradicción: solo uno de cada dos pilares lleva acero dentro; el resto subraya la altura. «La forma sigue a la función», pero también la expresa.",
+      "Contextualiza: ascensor de Otis, acero barato, suelo caro y oficinas. Incendio de Chicago de 1871.",
+      "Relaciona: Home Insurance de Le Baron Jenney, Guaranty Building y el joven Frank Lloyd Wright, que trabajaba en el estudio."
+    ],
+    terminos: [["Estructura de acero", "esqueleto que soporta el edificio y libera el muro."], ["Escuela de Chicago", "grupo de arquitectos que crea el rascacielos."], ["Terracota", "barro cocido que decora la fachada."]],
+    error: "Llamarlo racionalista porque no parece tener adornos: los tiene."
+  },
+  "mc-2006-historia": {
+    pista: "Ese mismo año hubo hogueras en Valladolid y en Sevilla.",
+    pasos: [
+      "Clasifica: norma del rey, fuente primaria jurídica.",
+      "Resume: nadie puede ir a estudiar ni enseñar fuera, y quien esté fuera vuelve en cuatro meses. Penas: rentas, bienes y destierro.",
+      "Contextualiza: focos protestantes de 1558, autos de fe de 1559 e Índice de libros de Valdés. Trento sigue abierto.",
+      "Matiza: había excepciones, como Bolonia, Roma, Nápoles y Coímbra, y no se cumplió siempre. No aplicaba igual en la Corona de Aragón.",
+      "Valora: discute el tópico del aislamiento. Pesaron también la crisis de las universidades y el coste. Cita la leyenda negra y la polémica de la ciencia española."
+    ],
+    terminos: [["Pragmática", "ley dada por el rey con fuerza de cortes."], ["Temporalidades", "rentas que cobra un eclesiástico."], ["Índice", "lista de libros prohibidos."]],
+    error: "Afirmar que España quedó cerrada a Europa de un día para otro."
+  },
+  "mc-2006-geografia": {
+    pista: "Cambias tres veces de roca y tres de paisaje.",
+    pasos: [
+      "Ordena el recorrido: macizo Galaico, montes de León, cuenca del Duero, Sistema Central, cuenca del Tajo y La Mancha, sierras béticas y campo de Cartagena.",
+      "Roca silícea al oeste: granito, pizarra y cuarcita. Suelos ácidos; prados, maíz, patata, castaño y viñedo de Rías Baixas y el Bierzo.",
+      "Arcilla y yeso en las cuencas, con páramos calizos: cereal, girasol, viña, regadío en las vegas; olivar y azafrán en La Mancha.",
+      "Caliza en el borde bético y sedimentos recientes en la costa: almendro, olivo, vid en Jumilla; huerta y cítricos en el Segura; hortalizas bajo plástico en Cartagena.",
+      "Impacto y medidas: erosión, acuíferos agotados y el Mar Menor lleno de nitratos. Riego preciso, menos abono, cubiertas vegetales y control de pozos. Nombra el trasvase Tajo-Segura."
+    ],
+    terminos: [["Litología", "tipo de rocas de una zona."], ["Páramo", "llanura alta con capa de caliza."], ["Eutrofización", "exceso de nutrientes que agota el oxígeno del agua."]],
+    error: "Hacer dos listas, rocas y cultivos, sin unirlas."
+  },
+  "mc-2006-1-arte": {
+    pista: "Es el edificio griego menos simétrico. No fue un descuido.",
+    pasos: [
+      "Identifica: jónico, atribuido a Filocles o Mnesicles. Sustituye al viejo templo de Atenea.",
+      "Lee la planta: cella partida para varios cultos, pórtico norte alto, pórtico este de seis columnas y tribuna de las cariátides al sur.",
+      "Explica: terreno en dos niveles y lugares sagrados que no se podían tocar: marca del tridente, olivo de Atenea y tumba de Cécrope.",
+      "Contextualiza: guerra del Peloponeso; se conservan las cuentas de la obra, con ciudadanos, metecos y esclavos con igual jornal.",
+      "Relaciona: Partenón y su simetría. Usos posteriores: iglesia, palacio y harén. Una cariátide está en el Museo Británico."
+    ],
+    terminos: [["Cariátide", "escultura de mujer que hace de columna."], ["Cella", "sala interior del templo."], ["Pórtico", "espacio cubierto con columnas."]],
+    error: "Dibujar solo la tribuna de las cariátides."
+  },
+  "mc-2006-2-arte": {
+    pista: "Está en Granada por una reina que coleccionaba pintura flamenca.",
+    pasos: [
+      "Identifica: temple sobre tabla, última etapa de Botticelli. Procede de la colección de Isabel la Católica.",
+      "Analiza: cerca de cañas, roca en alto, figuras de tamaño distinto según su importancia, línea dura y color claro.",
+      "Interpreta: soledad y aceptación. El ángel ofrece el cáliz; Pedro, Santiago y Juan duermen.",
+      "Contextualiza: Florencia de Savonarola y crisis del humanismo de los Médici. Comercio de arte con España.",
+      "Relaciona: del mundo pagano de _La primavera_ a esta sencillez casi gótica. Compárala con Mantegna y Bellini."
+    ],
+    terminos: [["Temple", "pintura con yema de huevo como aglutinante."], ["Perspectiva jerárquica", "la que da más tamaño a lo más importante."], ["Quattrocento", "siglo XV italiano."]],
+    error: "Suponer que Botticelli es solo mitología."
+  },
+  "vc-2008-arte": {
+    pista: "El dueño era obispo, poeta y de origen hispano.",
+    pasos: [
+      "Identifica: arte carolingio. Lo manda hacer Teodulfo de Orleans, consejero de Carlomagno.",
+      "Analiza: planta de cruz inscrita en un cuadrado, torre central, ábsides y arcos de herradura.",
+      "Señala lo mejor: mosaico del ábside con el Arca de la Alianza y dos querubines; ninguna imagen de Cristo.",
+      "Explica: Teodulfo participa en los _Libri Carolini_, contrarios al culto de las imágenes. Lazos con Bizancio, Armenia y el mundo visigodo.",
+      "Matiza: la restauración de 1867-1876 lo rehízo casi entero. Relaciona con Aquisgrán y Santa Comba de Bande."
+    ],
+    terminos: [["Renacimiento carolingio", "impulso cultural de la corte de Carlomagno."], ["Cruz inscrita", "planta de cruz dentro de un cuadrado."], ["Iconoclasia", "rechazo de las imágenes religiosas."]],
+    error: "Comentarlo como si todo lo visible fuera del siglo IX."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

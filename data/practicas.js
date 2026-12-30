@@ -11169,6 +11169,521 @@ const practicas = [
     ]
   },
   {
+    id: "an-2004-1-arte",
+    examen: "an-2004",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Cuatro emperadores en un abrazo",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/an-2004-1-arte-1.jpg",
+        ancho: 833,
+        alto: 1250,
+        alt: "Cuatro figuras de piedra oscura con espada, abrazadas de dos en dos",
+        solucion: "_Los tetrarcas_, hacia el año 300. Pórfido. San Marcos de Venecia.",
+        credito: "La misma obra que recordaron los opositores: Nino Barbieri, CC BY 2.5, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2004-2-arte",
+    examen: "an-2004",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Una iglesia dibujada con triángulos",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Planta",
+        imagen: "assets/practicas/an-2004-2-arte-1.jpg",
+        ancho: 1100,
+        alto: 1168,
+        alt: "Planta de una iglesia que combina triángulos y semicírculos",
+        solucion: "Francesco Borromini, planta de Sant’Ivo alla Sapienza, Roma, 1642-1660.",
+        credito: "Grabado de Sebastiano Giannini, 1720, Getty Research Institute, dominio público. No se sabe qué dibujo de la planta se usó en el examen."
+      }
+    ]
+  },
+  {
+    id: "an-2004-3-arte",
+    examen: "an-2004",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Un torero sin toro",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/an-2004-3-arte-1.jpg",
+        ancho: 1100,
+        alto: 538,
+        alt: "Hombre vestido de torero tendido en el suelo, visto en escorzo",
+        solucion: "Édouard Manet, _El torero muerto_, 1864. National Gallery of Art, Washington.",
+        credito: "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "an-2006-1-arte",
+    examen: "an-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "«Demasiado verdadero»",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/an-2006-1-arte-1.jpg",
+        ancho: 980,
+        alto: 1250,
+        alt: "Hombre maduro sentado en un sillón, con manto rojo y mirada desconfiada",
+        solucion: "Diego Velázquez, _Retrato de Inocencio X_, 1650. Galería Doria Pamphilj, Roma.",
+        credito: "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "an-2006-2-arte",
+    examen: "an-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Un templo pequeño en el borde de la roca",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/an-2006-2-arte-1.jpg",
+        ancho: 1100,
+        alto: 765,
+        alt: "Templo griego pequeño con cuatro columnas jónicas en el frente",
+        solucion: "Calícrates, templo de Atenea Niké, Acrópolis de Atenas, hacia 427-421 a. C.",
+        credito: "La misma obra que recordaron los opositores: Jebulon, CC0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "as-2006-1-geografia",
+    examen: "as-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Geografía",
+    titulo: "Cuatro países que dejan de tener hijos",
+    apartados: [
+      "Analice y comente el siguiente gráfico."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/as-2006-1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 674,
+        alt: "Líneas de fecundidad de Francia, España, Italia y Suecia entre 1960 y 1999, todas descendentes",
+        solucion: "Tasa de fecundidad de Francia, España, Italia y Suecia, 1960-1999.",
+        credito: "Gráfico rehecho por OPÓgina con los países y los años que recordaron los opositores. Datos: Banco Mundial, CC BY 4.0."
+      }
+    ]
+  },
+  {
+    id: "as-2006-1-arte",
+    examen: "as-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "El que se ata la cinta",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/as-2006-1-arte-1.jpg",
+        ancho: 723,
+        alto: 1250,
+        alt: "Joven atleta desnudo con los brazos levantados hacia la cabeza",
+        solucion: "Policleto, _Diadúmeno_, hacia 430 a. C. Copia romana del Museo Arqueológico Nacional de Atenas.",
+        credito: "La misma obra que recordaron los opositores; puede ser otra copia: CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "as-2006-2-arte",
+    examen: "as-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Robots contra madres",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/as-2006-2-arte-1.jpg",
+        ancho: 1100,
+        alto: 576,
+        alt: "Figuras con armaduras apuntan a un grupo de mujeres y niños desnudos",
+        solucion: "Pablo Picasso, _Masacre en Corea_, 1951. Museo Picasso de París.",
+        credito: "© Sucesión Pablo Picasso / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "as-2006-3-arte",
+    examen: "as-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Un arco de triunfo a la puerta de misa",
+    apartados: [
+      "En el examen se daban la planta y el interior del siguiente edificio. Analícelo y coméntelo."
+    ],
+    documentos: [
+      {
+        nombre: "La planta",
+        tipo: "Planta",
+        imagen: "assets/practicas/as-2006-3-arte-1.jpg",
+        ancho: 710,
+        alto: 1250,
+        alt: "Planta de una iglesia de una nave con capillas y cúpula en el crucero",
+        solucion: "Leon Battista Alberti, planta de San Andrés de Mantua, proyectada hacia 1470.",
+        credito: "El mismo edificio; puede ser otro dibujo. Charles Herbert Moore, dominio público."
+      },
+      {
+        nombre: "El interior",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/as-2006-3-arte-2.jpg",
+        ancho: 905,
+        alto: 1250,
+        alt: "Interior con gran bóveda de cañón con casetones y capillas a los lados",
+        solucion: "Interior de San Andrés de Mantua.",
+        credito: "El mismo edificio; puede ser otra fotografía. Zairon, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cm-2006-historia",
+    examen: "cm-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia",
+    titulo: "Una frontera trazada con regla en París",
+    apartados: [
+      "Analice y comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Art. 4.º El límite entre las posesiones españolas y francesas del Golfo de Guinea partirá del punto de intersección del thalweg del río Muni con una línea recta trazada desde la punta Coco Beach hasta la punta Dieké. Después seguirá por el thalweg del río Muni y el del río Utamboni hasta el punto en que este último río es cortado por primera vez por el primer grado de latitud Norte […]. A partir de este punto, la línea de demarcación estará formada por dicho meridiano 9° Este de París, hasta su encuentro con la frontera meridional de la colonia alemana de Camarones»."
+        ],
+        solucion: "Convenio entre España y Francia sobre el Sáhara y el golfo de Guinea, París, 27 de junio de 1900.",
+        credito: "El mismo tratado que recordaron los opositores; el fragmento puede variar. Wikisource."
+      }
+    ]
+  },
+  {
+    id: "cm-2006-arte",
+    examen: "cm-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "El protagonista es el caballo",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cm-2006-arte-1.jpg",
+        ancho: 951,
+        alto: 1250,
+        alt: "Hombre caído en el suelo con los brazos abiertos, bajo un caballo",
+        solucion: "Caravaggio, _La conversión de san Pablo_, 1600-1601. Capilla Cerasi, Santa Maria del Popolo, Roma.",
+        credito: "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "cl-2006-geografia",
+    examen: "cl-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Geografía",
+    titulo: "Un diluvio con fecha de llegada",
+    apartados: [
+      "Analice y comente el siguiente climograma."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cl-2006-geografia-1.jpg",
+        ancho: 1100,
+        alto: 698,
+        alt: "Climograma con lluvias muy altas de junio a septiembre y casi nulas el resto del año",
+        solucion: "Climograma de Benarés (Varanasi), India.",
+        credito: "Climograma rehecho por OPÓgina, de la misma ciudad que recordaron los opositores. Datos: India Meteorological Department, 1991-2020."
+      }
+    ]
+  },
+  {
+    id: "cl-2006-1-arte",
+    examen: "cl-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Una cúpula tejida con arcos",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/cl-2006-1-arte-1.jpg",
+        ancho: 1100,
+        alto: 1246,
+        alt: "Cúpula vista desde abajo, con nervios que se cruzan y forman una estrella",
+        solucion: "Guarino Guarini, cúpula de San Lorenzo, Turín, 1668-1687.",
+        credito: "La misma obra que recordaron los opositores: Elisa Marianini, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cl-2006-2-arte",
+    examen: "cl-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Un asesino con cara de héroe",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2006-2-arte-1.jpg",
+        ancho: 938,
+        alto: 1250,
+        alt: "Busto de hombre con la cabeza girada y manto sujeto con un broche",
+        solucion: "Miguel Ángel, _Bruto_, hacia 1539-1540. Museo Nacional del Bargello, Florencia.",
+        credito: "La misma obra que recordaron los opositores: Miguel Hermoso Cuesta, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2006-arte",
+    examen: "ex-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "El dolor en voz baja",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ex-2006-arte-1.jpg",
+        ancho: 955,
+        alto: 1250,
+        alt: "Virgen con manto oscuro que abraza a Cristo muerto sobre fondo negro",
+        solucion: "Luis de Morales, _La Piedad_, segunda mitad del siglo XVI. Versión de Pollok House, Glasgow.",
+        credito: "El mismo autor y tema que recordaron los opositores; puede ser otra versión. Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "ga-2006-historia",
+    examen: "ga-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia",
+    titulo: "Derechos, siempre que no molesten",
+    apartados: [
+      "Analice y comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Artículo 1. El Estado español proclama como principio rector de sus actos el respeto a la dignidad, la integridad y la libertad de la persona humana, reconociendo al hombre, en cuanto portador de valores eternos y miembro de una comunidad nacional, titular de deberes y derechos, cuyo ejercicio garantiza en orden al bien común.",
+          "Artículo 2. Los españoles deben servicio fiel a la Patria, lealtad al Jefe del Estado y obediencia a las leyes. […]",
+          "Artículo 12. Todo español podrá expresar libremente sus ideas mientras no atenten a los principios fundamentales del Estado. […]",
+          "Artículo 33. El ejercicio de los derechos que se reconocen en este Fuero no podrá atentar a la unidad espiritual, nacional y social de España»."
+        ],
+        solucion: "_Fuero de los Españoles_, 17 de julio de 1945.",
+        credito: "La misma ley que recordaron los opositores; el fragmento puede variar. Wikisource."
+      }
+    ]
+  },
+  {
+    id: "ga-2006-1-arte",
+    examen: "ga-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Una criada que ya no mira a otro lado",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ga-2006-1-arte-1.jpg",
+        ancho: 1028,
+        alto: 1250,
+        alt: "Dos mujeres sujetan a un hombre en la cama y una le corta el cuello",
+        solucion: "Artemisia Gentileschi, _Judit decapitando a Holofernes_, hacia 1620. Galería de los Uffizi, Florencia.",
+        credito: "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "ga-2006-2-arte",
+    examen: "ga-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Eva se tumba en un dintel",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2006-2-arte-1.jpg",
+        ancho: 1100,
+        alto: 657,
+        alt: "Relieve de una mujer desnuda tendida entre plantas, con una mano en la mejilla",
+        solucion: "Gislebertus, _Eva_, hacia 1130. Dintel de la portada norte de San Lázaro de Autun; Musée Rolin.",
+        credito: "La misma obra que recordaron los opositores: Benjamin Smith, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "md-2006-arte",
+    examen: "md-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Diez pisos que quieren parecer altos",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/md-2006-arte-1.jpg",
+        ancho: 1100,
+        alto: 1232,
+        alt: "Edificio de ladrillo rojo con pilares verticales seguidos y gran cornisa",
+        solucion: "Louis Sullivan y Dankmar Adler, Wainwright Building, San Luis (Misuri), 1890-1891.",
+        credito: "La misma obra que recordaron los opositores: HABS, dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "mc-2006-historia",
+    examen: "mc-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia",
+    titulo: "Prohibido estudiar fuera",
+    apartados: [
+      "Analice y comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Fue acordado: que debíamos mandar y mandamos a todas las Justicias de nuestros Reynos y a todas cualesquier personas de cualquier calidad que sean a quien toca y atañe lo que en esta ley está contenido, que de aquí adelante ninguno de los nuestros súbditos y naturales, eclesiásticos y seglares, frailes y clérigos ni otros algunos, no puedan ir ni salir de estos Reinos a estudiar ni enseñar ni aprender, ni estar ni residir en Universidades, Estudios ni Colegios fuera de estos Reinos; y que los que fasta agora y al presente estuvieren y residieren en las tales Universidades Estudios y Colegios, se salgan y no estén más en ellos dentro de cuatro meses después de la data y publicación de nuestra ley. Y que las dichas personas que, contra lo contenido y mandado en esta nuestra carta, fueren y salieren a estudiar seyendo frailes o clérigos pierdan y les sean tomadas las temporalidades que en ellos tuvieren; y los legos, caigan o incurran en perdimiento de todos sus bienes y destierro perpetuo de estos Reinos»."
+        ],
+        solucion: "Pragmática de Felipe II que prohíbe estudiar en universidades extranjeras, 1559.",
+        credito: "La misma ley que recordaron los opositores; el fragmento puede variar."
+      }
+    ]
+  },
+  {
+    id: "mc-2006-geografia",
+    examen: "mc-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Geografía",
+    titulo: "Un viaje en diagonal de Galicia a Murcia",
+    apartados: [
+      "Comente la composición litológica de la península ibérica y los cultivos regionales a lo largo de la línea trazada entre la Estaca de Bares y el cabo de Palos."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/mc-2006-geografia-1.jpg",
+        ancho: 1100,
+        alto: 941,
+        alt: "Mapa físico de España con una línea del norte de Galicia al cabo de Palos",
+        solucion: "Mapa del relieve con la línea entre la Estaca de Bares y el cabo de Palos.",
+        credito: "Mapa equivalente, con la misma línea que recordaron los opositores: Captain Blood, CC BY-SA 3.0; línea añadida."
+      }
+    ]
+  },
+  {
+    id: "mc-2006-1-arte",
+    examen: "mc-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Un templo que tuvo que pedir perdón a todos",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Planta",
+        imagen: "assets/practicas/mc-2006-1-arte-1.jpg",
+        ancho: 1100,
+        alto: 914,
+        alt: "Planta irregular de un templo con pórticos distintos en tres lados",
+        solucion: "Planta del Erecteion, Acrópolis de Atenas, 421-406 a. C.",
+        credito: "La misma obra que recordaron los opositores; puede ser otro dibujo de la planta: UndercoverClassicist, CC BY-SA 4.0, Wikimedia Commons; rótulos borrados."
+      }
+    ]
+  },
+  {
+    id: "mc-2006-2-arte",
+    examen: "mc-2006",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Tres duermen y uno suda sangre",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/mc-2006-2-arte-1.jpg",
+        ancho: 865,
+        alto: 1250,
+        alt: "Cristo arrodillado ante un ángel en un huerto; abajo, tres discípulos dormidos",
+        solucion: "Sandro Botticelli, _La oración en el huerto_, hacia 1498-1500. Capilla Real de Granada.",
+        credito: "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "vc-2008-arte",
+    examen: "vc-2008",
+    parte: "Recordado por opositores; no se conserva el enunciado",
+    disciplina: "Historia del Arte",
+    titulo: "Carlomagno en pequeño",
+    apartados: [
+      "Analice y comente la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/vc-2008-arte-1.jpg",
+        ancho: 1100,
+        alto: 884,
+        alt: "Iglesia de piedra pequeña con ábsides semicirculares y torre central",
+        solucion: "Oratorio de Germigny-des-Prés (Loiret, Francia), consagrado en 806.",
+        credito: "El mismo edificio que recordaron los opositores: Manfred Heyde, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

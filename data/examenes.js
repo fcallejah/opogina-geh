@@ -1219,6 +1219,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. No se conocen los temas."
   },
   {
+    id: "vc-2008",
     ccaa: "ES-VC", ano: 2008, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2008", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1rWXrWcPsNp4V0_vXN0uJzJeIwshkTt1B/view",
@@ -1228,6 +1229,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "md-2006",
     ccaa: "ES-MD", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1XMW_bch41BpwL6cuIaWqSuurvE8Fve-V/view",
@@ -1237,6 +1239,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "as-2006",
     ccaa: "ES-AS", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1w-GEuJ1B_beW89lD0gNKSSe-u69MM39j/view",
@@ -1246,6 +1249,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "mc-2006",
     ccaa: "ES-MC", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1TVqHAzZVlFsinUftxFtd3AhaKpPO5M2J/view",
@@ -1255,6 +1259,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "cl-2006",
     ccaa: "ES-CL", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1bIcmN6XKUpnChyPQhE_LyIs2OtcfPqiI/view",
@@ -1264,6 +1269,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "cm-2006",
     ccaa: "ES-CM", ano: 2006, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/10NRtZ4LEOinWzacFO33Dnb09fGT8SnN0/view",
@@ -1273,6 +1279,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "ga-2006",
     ccaa: "ES-GA", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1TrvNuqid7R2yvo7Ej2FJNdDREVydnJBW/view",
@@ -1282,6 +1289,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "ex-2006",
     ccaa: "ES-EX", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1Uszy0G-azZgw1dupqy5_eoWYyqLpu_tZ/view",
@@ -1291,6 +1299,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
+    id: "an-2006",
     ccaa: "ES-AN", ano: 2006, titulo: "Tema y práctico (testimonio)",
     convocatoria: "Proceso selectivo 2006", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1l7UvOE3dsLh1qXX0ABqi819h1PaWxWbf/view",
@@ -1309,6 +1318,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Es de las menos seguras: se sabe qué ejercicios hubo, pero no los documentos exactos. El texto de Historia es una aproximación para practicar. Naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "an-2004",
     ccaa: "ES-AN", ano: 2004, titulo: "Práctico (testimonio)",
     convocatoria: "Proceso selectivo 2004", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1AqRhzrat_aXhIgOFDnwe4hBT7FgyReRE/view",
