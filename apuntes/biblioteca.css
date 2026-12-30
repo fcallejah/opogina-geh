@@ -1,14 +1,9 @@
-.library-jump { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-.library-jump a { padding: 14px 16px; border: 1px solid var(--edge); background: var(--surface); color: var(--green); text-decoration: none; }
-.library-jump a:hover { border-color: var(--green); }
-.library-jump strong { display: block; font: 19px/1.25 Georgia, serif; }
-.library-jump span { color: var(--muted); font-size: 12.5px; }
-.library-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 26px; }
+.library-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .library-tools[hidden], .library [hidden] { display: none; }
 .library-tools label { flex-basis: 100%; margin-bottom: -4px; font-size: 13px; font-weight: 700; }
 .library-tools input { flex: 1 1 250px; min-width: 0; min-height: 44px; padding: 0 14px; border: 1px solid var(--edge); border-radius: 0; background: var(--surface); color: var(--ink); font: inherit; font-size: 16px; }
 .library-tools .fine { flex-basis: 100%; margin: 0; }
-.library-block { margin-top: 44px; scroll-margin-top: 16px; }
+.library-block { margin-top: 26px; scroll-margin-top: 16px; }
 .library-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding-bottom: 10px; border-bottom: 2px solid var(--green); }
 .library-head h2 { margin: 0; font: clamp(25px, 3vw, 32px)/1.2 Georgia, serif; }
 .library-count { color: var(--muted); font-size: 13px; }
@@ -28,9 +23,10 @@
 .library-card .marks button { min-height: 40px; padding: 6px 10px; font-size: 12px; }
 .library-card .marks svg { width: 15px; height: 15px; }
 @media (max-width: 700px) {
-  .library-jump { grid-template-columns: 1fr 1fr; }
   .library-card { grid-template-columns: 108px minmax(0, 1fr); gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .library-cover { transition: none; } }
-.library-listen { margin: 0 0 20px; }
+.library-listen { margin: 36px 0 0; }
 .library-listen a { color: var(--green); font-size: 14px; font-weight: 700; }
+
+.library > h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

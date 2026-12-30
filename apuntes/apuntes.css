@@ -161,3 +161,5 @@
   .law-box { padding: calc(8 * var(--pt)) calc(10 * var(--pt)); background: white; font-size: calc(12 * var(--pt)); }
   .law-inline { background: none; color: inherit; }
 }
+
+.topic-ediciones { margin: 0 0 14px; color: var(--muted); font-size: 13px; line-height: 1.6; }

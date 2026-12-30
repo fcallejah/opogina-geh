@@ -12,6 +12,7 @@
   let vista = "todos";
   try { vista = localStorage.getItem(claveVista) || vista; } catch (error) { /* Se empieza por todos. */ }
   if (!document.querySelector(`[data-vista="${CSS.escape(vista)}"]`)) vista = "todos";
+  if (location.hash) vista = "todos"; // Desde la portada se llega a un bloque concreto.
   let voces;
 
   function pintar() {
@@ -51,8 +52,6 @@
 
   ponerMarcas();
   for (const boton of document.querySelectorAll("[data-vista]")) boton.addEventListener("click", () => { elegir(boton.dataset.vista); pintar(); });
-  // Un bloque oculto por el filtro no se podría alcanzar desde los accesos de arriba.
-  for (const enlace of document.querySelectorAll(".library-jump a")) enlace.addEventListener("click", mostrarTodo);
   $("#buscar").addEventListener("input", pintar);
   $(".library-tools").hidden = false;
   pintar();
