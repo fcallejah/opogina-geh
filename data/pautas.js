@@ -4947,6 +4947,174 @@ const pautas = {
     terminos: [["Regeneracionismo", "movimiento que quería modernizar España a finales del siglo XIX."], ["Cacique", "persona que controla el voto y los favores de un lugar."], ["Política hidráulica", "plan de embalses y riegos a cargo del Estado."]],
     error: "Leerlo como un ataque a la libertad. Pide que sea real."
   },
+  "ct-2021-1-arte": {
+    pista: "El dinero de la viña está en el altar. Une las tres cuestiones con ese hilo.",
+    pasos: [
+      "Cuestión 1: tras la sentencia de Guadalupe (1486), el _mas_ se transmite entero a un heredero. La enfiteusis da el dominio útil a cambio de un censo; el payés rico subarrienda y se enriquece.",
+      "Cuestión 2: viña y aguardiente para exportar, _rabassa morta_, roturaciones, riego, paz tras 1714, más población y puertos abiertos a América desde 1765-1778.",
+      "Cuestión 3: retablos de madera dorada, columnas salomónicas, santos protectores (Roque, Isidro, Rosario), talleres familiares como los Sunyer o los Pujol y encargo de cofradías.",
+      "La sesión: visita con una ficha por papeles (quién lo paga, quién lo hace, qué cuenta, cómo se conserva). Grupos de cuatro de pueblos distintos y puesta en común en puzle.",
+      "Atiende y evalúa: audio y poco texto para la dislexia; investigación en el archivo para altas capacidades. Producto: visita guiada para las familias, con rúbrica y diana de coevaluación."
+    ],
+    terminos: [["Enfiteusis", "cesión larga del uso de una tierra a cambio de un censo."], ["_Rabassa morta_", "contrato que dura lo que viven las cepas."], ["Zona escolar rural", "agrupación de escuelas pequeñas que comparten profesorado."]],
+    error: "Escribir una programación entera. Se pide una sola sesión bien contada."
+  },
+  "ct-2021-2-historia": {
+    pista: "Pasa de la bruja del cuento a la mujer procesada: ese es el aprendizaje.",
+    pasos: [
+      "Cuestión 1: leyenda negra es la imagen hostil y repetida de España desde el siglo XVI, que mezcla hechos y propaganda; _fake news_ es la noticia falsa difundida a propósito. Ejemplos: el _Malleus maleficarum_, los grabados de De Bry y los rumores de peste.",
+      "Cuestión 2: escala pequeña con preguntas grandes, cruce de fuentes y crítica. Archivo parroquial y notarial, procesos señoriales, toponimia, memoria oral y edificios.",
+      "Cuestión 3: a favor, cercanía, motivación y trabajo de historiador; en contra, localismo, anécdota y pocas fuentes accesibles.",
+      "La sesión: «Juicio al juicio». Cada equipo recibe una fuente de un proceso de 1618-1622 y busca de qué se acusa, quién acusa y qué pasaba ese año (malas cosechas, granizo). En Cataluña ahorcaron más los tribunales locales que la Inquisición.",
+      "Para el grupo difícil: roles claros, tarea corta y visible, y éxito pronto. Evalúa con una tabla de fiabilidad de fuentes y un cartel para la playa que corrija la leyenda."
+    ],
+    terminos: [["Microhistoria", "estudio de un caso pequeño para entender una época."], ["Bandolerismo", "violencia de cuadrillas ligadas a menudo a bandos nobiliarios."], ["Toponimia", "estudio de los nombres de lugar."]],
+    error: "Quedarse en lo pintoresco y convertir la clase en una fiesta de brujas."
+  },
+  "ct-2021-3-historia": {
+    pista: "Compara siempre lo mismo en cada epidemia: por dónde llegó, a quién mató más y a quién se culpó.",
+    pasos: [
+      "Cuestión 1: pandemia es una enfermedad que se extiende por muchos países. No indica gravedad. Distínguela de epidemia y endemia.",
+      "Cuestión 2: peste de Justiniano (541), peste negra (1348), viruela en América (siglo XVI), cólera (siglo XIX), gripe de 1918, sida y covid. Rutas comerciales, ciudades y guerra; culpables inventados, salarios al alza, leyes sanitarias.",
+      "Cuestión 3: parón de oferta y demanda, turismo cerrado, brecha digital y cuidados sobre las mujeres. Respuestas: ERTE, ingreso mínimo vital, fondos Next Generation y compra común de vacunas.",
+      "La sesión: línea del tiempo mural con imágenes. Cada grupo base mezcla lenguas; tarjetas con pictogramas y traducción; cada alumno añade un caso de su país de origen.",
+      "Evalúa: ficha de cambios y continuidades, y pregunta de salida. Cuida lo emocional: hubo duelos. No obligues a contar lo vivido."
+    ],
+    terminos: [["ERTE", "suspensión temporal de empleo con ayuda pública."], ["Brecha digital", "desigualdad en el acceso y uso de la tecnología."], ["Aula de acogida", "apoyo para aprender la lengua de la escuela."]],
+    error: "Contar solo la historia de Europa en un aula con cinco nacionalidades."
+  },
+  "ct-2021-4-historia": {
+    pista: "Pregunta primero quién no votaba. Ahí empieza la comparación.",
+    pasos: [
+      "Cuestión 1: gobierno del pueblo. En Atenas, directa: asamblea, consejo de los Quinientos, sorteo y pago por cargos; fuera, mujeres, esclavos y metecos. Hoy, representativa, con sufragio universal, constitución y derechos.",
+      "Cuestión 2: monarquía, tiranía y oligarquía entre los griegos; dictadura, teocracia y totalitarismo en el mundo actual. Cita a Aristóteles.",
+      "Cuestión 3: a favor, consulta rápida, transparencia y participación local (Decidim Barcelona); en contra, brecha digital, manipulación, secreto del voto y prisa.",
+      "La sesión: asamblea en clase. Se reparte por sorteo quién vota; el resto protesta. Después, tabla de parecidos y diferencias y votación de una norma real.",
+      "Apoya al alumno con TEA con guion visual y papel previsible; a la alumna, con el ostracismo como caso. Evalúa la tabla y el argumento, no la opinión."
+    ],
+    terminos: [["Meteco", "extranjero libre que vivía en Atenas."], ["Ostracismo", "destierro de diez años votado por la asamblea."], ["Sorteo", "forma ateniense de repartir la mayoría de los cargos."]],
+    error: "Presentar Atenas como modelo perfecto o como un engaño."
+  },
+  "ct-2021-5-arte": {
+    pista: "La salida ya está cerrada. A ti te piden lo que pasa antes, en el aula.",
+    pasos: [
+      "Cuestión 1: arquitectura del siglo XI hecha por maestros de tradición del norte de Italia. Puig i Cadafalch la llamó primer Románico.",
+      "Cuestión 2: canteros itinerantes, el abad Oliba y los condes. Piedra pequeña, arquillos y bandas lombardas, bóveda de cañón y torres altas: Sant Vicenç de Cardona, Santa Maria de Ripoll y Sant Climent de Taüll (1123).",
+      "Cuestión 3: ábside de Sant Climent: Cristo en mandorla, alfa y omega, tetramorfos y Lázaro. Dios juez y luz del mundo. Se ve en el MNAC; en la iglesia, una proyección. Explica por qué se arrancó en 1919-1923.",
+      "La sesión: con fotos y planos, los equipos aprenden a reconocer cinco rasgos y escriben tres preguntas para llevar al valle. Maqueta de un arco con bloques.",
+      "Para el TDAH, turnos cortos y material que se toca; para altas capacidades, el debate sobre dónde deben estar las pinturas. Evalúa el cuaderno de campo que se completará en la salida."
+    ],
+    terminos: [["Mandorla", "marco en forma de almendra que rodea a Cristo."], ["Tetramorfos", "símbolos de los cuatro evangelistas."], ["_Strappo_", "técnica para arrancar una pintura mural."]],
+    error: "Contar la excursión en lugar de la clase que la prepara."
+  },
+  "ct-2021-6-historia": {
+    pista: "Trabaja con datos y con leyes: es más difícil discutirlos que una consigna.",
+    pasos: [
+      "Cuestión 1: mismos derechos, deberes y oportunidades. En la escuela: LOE con la LOMLOE (2020), coeducación, planes de igualdad y lenguaje. Distingue igualdad y equidad.",
+      "Cuestión 2: Olympe de Gouges (1791), Seneca Falls (1848), voto en Nueva Zelanda (1893) y España (1931), Convención de la ONU (1979), leyes españolas de 2004 y 2007 y movilización del 8 de marzo.",
+      "Cuestión 3: presencia equilibrada, entre el 40 y el 60 %. Listas electorales, consejos de administración, brecha salarial y cuidados. Paridad no es lo mismo que igualdad.",
+      "La sesión: cada equipo analiza un gráfico del INE y busca el derecho que falta; contraste con un anuncio o una canción. Normas de debate pactadas al empezar.",
+      "Evalúa: infografía con fuente citada y un compromiso concreto del grupo. Si aparece un caso real, protocolo del centro y no debate en clase."
+    ],
+    terminos: [["Coeducación", "educación conjunta que evita estereotipos."], ["Brecha salarial", "diferencia media de salario entre hombres y mujeres."], ["Sufragismo", "movimiento por el voto de las mujeres."]],
+    error: "Señalar a los alumnos varones en lugar de trabajar los estereotipos."
+  },
+  "ct-2024-a-historia": {
+    pista: "Cada cuestión pide «brevemente». Guarda tiempo para la sesión.",
+    pasos: [
+      "Cuestión 1: máquinas que aprenden de datos. Compárala con la mecanización y la informática: productividad, empleos que cambian, sesgos, noticias falsas, energía. Reglamento europeo de 2024.",
+      "Cuestión 2: Ucrania: independencia de 1991, Maidán y Crimea (2014), invasión de 2022, sanciones, gas y OTAN. Árabe-israelí: 1947-1948, 1967, Oslo (1993), Gaza desde el 7 de octubre de 2023. Expón los hechos y las posturas con equilibrio.",
+      "Cuestión 3: menos Estado y mercado libre (Hayek, Milei); mercado con regulación e inversión pública; impuestos, sanidad y servicios (socialdemocracia). Añade decrecimiento y los ODS. Señala ventajas y críticas de cada una.",
+      "La sesión: minicumbre. Cada equipo representa una postura con dos datos reales; quien escucha rellena una tabla y vota qué argumento estaba mejor probado.",
+      "Atiende y evalúa: guion visual y papel fijo para el alumno con TEA, glosario con imágenes para los recién llegados. Rúbrica de argumentación y pregunta de salida."
+    ],
+    terminos: [["Multipolaridad", "reparto del poder mundial entre varias potencias."], ["Sesgo algorítmico", "error que perjudica a un grupo por los datos usados."], ["Socialdemocracia", "economía de mercado con impuestos y servicios públicos amplios."]],
+    error: "Dar tu opinión sobre los conflictos en vez de enseñar a contrastar fuentes."
+  },
+  "ct-2024-b-geografia": {
+    pista: "Compara los dos trazos del mapa: uno es el camino de Vasco da Gama.",
+    pasos: [
+      "Cuestión 1: ruta de la seda y especias; Vasco da Gama (1498), Manila y las compañías holandesa e inglesa; Suez (1869), vapor y contenedor (1956). De la pimienta y la porcelana a los microchips.",
+      "Cuestión 2: guerra de Yemen desde 2014, hutíes apoyados por Irán, ataques a barcos desde noviembre de 2023 por la guerra de Gaza. Desvío por El Cabo: unos diez días más, fletes y seguros más caros.",
+      "Cuestión 3: robo en el mar sin permiso de un Estado; el corsario sí lo tiene. Caribe y Berbería; abolición del corso en 1856; Somalia desde 2008, pesca ilegal y Estado roto, operación Atalanta.",
+      "La sesión: cada equipo sigue un producto de casa y mide las dos rutas con hilo sobre el globo: días, coste y emisiones. Las familias de Ghana y Marruecos aportan puertos conocidos.",
+      "Evalúa: mapa anotado y mensaje breve para la red internacional. Tarea por pasos para el TDAH; ruta del Ártico como reto para altas capacidades."
+    ],
+    terminos: [["Flete", "precio del transporte por mar."], ["Patente de corso", "permiso de un Estado para atacar barcos enemigos."], ["Estrecho estratégico", "paso angosto por el que circula mucho comercio."]],
+    error: "Hacer del pirata un personaje simpático y olvidar por qué aparece."
+  },
+  "cn-2018-1-geografia": {
+    pista: "No uses las tres redes. Elige una y que se note en todas las sesiones.",
+    pasos: [
+      "Sitúa: criterio de 1.º de ESO del currículo canario, competencias y pregunta guía: «¿por qué mi pueblo no tiene el mismo tiempo que el sur?».",
+      "Elige red: GLOBE permite medir temperatura y lluvia cada día y comparar con otros países. El huerto da suelo y agua.",
+      "Secuencia: del patio al planeta. Datos propios, climograma, perfil de la isla, mapamundi de relieve y zonas bioclimáticas.",
+      "La salida: recorrido corto por un barranco con cultivos abandonados y urbanización. Medir, dibujar un corte y entrevistar a un agricultor, que acerca a las familias.",
+      "Atiende y evalúa: papel de responsable de la estación para el alumno absentista, vocabulario ilustrado para el INTARSE y rúbrica del boletín del tiempo del centro."
+    ],
+    terminos: [["INTARSE", "alumnado de integración tardía en el sistema educativo español."], ["ECOPHE", "alumnado con especiales condiciones personales o historia escolar."], ["Zona rururbana", "espacio donde se mezclan campo y ciudad."]],
+    error: "Hacer una lista de proyectos del centro sin usar ninguno."
+  },
+  "cn-2018-2-historia": {
+    pista: "Un grupo con ocho nacionalidades sabe mucho de llegar a un sitio donde ya vive alguien.",
+    pasos: [
+      "Sitúa el contenido: población de origen bereber desde los primeros siglos de la era; conquista señorial (1402, Béthencourt) y realenga (Gran Canaria, 1483; La Palma, 1493; Tenerife, 1496).",
+      "Sesiones 1 y 2: quiénes eran; cerámica, momias, grano y organización en bandos y menceyatos. Fuentes arqueológicas frente a crónicas.",
+      "Sesiones 3 y 4: por qué llegan; conquista, enfermedades, esclavitud, reparto de tierras y agua, azúcar. Ensayo de América.",
+      "Sesiones 5 y 6: visita al casco y exposición a dos voces, con cartelas en español e inglés. Cada equipo, una sala.",
+      "Atiende: apoyo visual, subtítulos y lugar cerca para el alumno con discapacidad auditiva; tutoría entre iguales. Evalúa cartela, explicación oral y uso de dos fuentes opuestas."
+    ],
+    terminos: [["AICLE", "aprendizaje de una materia en lengua extranjera."], ["Mencey", "jefe de un territorio aborigen de Tenerife."], ["Conquista realenga", "la dirigida por la Corona."]],
+    error: "Hablar de «guanches» en todas las islas: el nombre corresponde a Tenerife."
+  },
+  "cn-2018-3-geografia": {
+    pista: "Cincuenta años antes de 2018 es 1968. Ya tienes el principio de la historia.",
+    pasos: [
+      "Reto: «¿Cómo era este barrio cuando abrió el instituto?». Contenidos de 4.º: desarrollismo, turismo, emigración, Transición, autonomía y globalización.",
+      "Fases: lanzamiento con una foto antigua, formación de equipos entre los tres grupos, preguntas, investigación, borrador, crítica, producto y presentación.",
+      "Fuentes: archivo del centro, fotos aéreas de GRAFCAN, censos, prensa y entrevistas a antiguos alumnos y abuelos.",
+      "Producto: mapa digital con audios, fotos y textos en español e inglés, y panel con códigos QR en la fiesta. Un trabajo que se pueda hacer con un móvil y en horario escolar.",
+      "Atiende y evalúa: calendario visible, papeles elegidos, audio en vez de texto y pareja lingüística. Rúbrica por fases, diario de equipo y coevaluación. El producto público ayuda contra el absentismo."
+    ],
+    terminos: [["Aprendizaje basado en proyectos", "el que parte de un reto y acaba en un producto real."], ["Historia oral", "la que usa entrevistas como fuente."], ["Codocencia", "dos docentes que trabajan juntos en un grupo."]],
+    error: "Dejar el producto para la última semana."
+  },
+  "ri-2023-historia": {
+    pista: "Lo normal era culpar a los que se iban. ¿A quién señala él?",
+    pasos: [
+      "Clasifica: discurso institucional por radio y televisión, fuente primaria. El autor es dramaturgo, disidente y presidente desde hacía tres días.",
+      "Resume: la herencia del régimen no es solo económica, sino moral. La responsabilidad es común.",
+      "Contextualiza: Primavera de Praga aplastada (1968), «normalización», Carta 77, Gorbachov, caída del Muro y manifestación del 17 de noviembre de 1989.",
+      "Relaciona: su ensayo _El poder de los sin poder_ (1978) y el «vivir en la verdad». Compara con Polonia, Hungría y la violencia de Rumanía.",
+      "Cierra: elecciones de 1990, reformas de mercado, separación pacífica de checos y eslovacos en 1993 y entrada en la OTAN (1999) y la Unión Europea (2004)."
+    ],
+    terminos: [["Revolución de Terciopelo", "fin pacífico del régimen comunista checoslovaco en 1989."], ["Carta 77", "manifiesto de disidentes por los derechos humanos."], ["Normalización", "endurecimiento político tras la invasión de 1968."]],
+    error: "Resumirlo como un ataque a los comunistas."
+  },
+  "ri-2023-geografia": {
+    pista: "Los dientes de la línea apuntan hacia el bloque que se ha movido por encima.",
+    pasos: [
+      "Clasifica: mapa geológico. El color indica la edad y el tipo de roca; los signos, fallas, pliegues y buzamientos. Fuente: IGME.",
+      "Distingue: rocas mesozoicas al sur, plegadas; conglomerados, areniscas, arcillas y yesos del Cenozoico al norte; terrazas y llanura de inundación recientes.",
+      "Explica el origen: cuenca de Cameros llena de sedimentos del Jurásico y Cretácico; la compresión alpina la levanta y la empuja unos 25 kilómetros hacia el norte.",
+      "Sigue la evolución: la sierra se erosiona y rellena la depresión, cerrada al mar hasta que el Ebro sale al Mediterráneo; después, terrazas y glacis.",
+      "Relaciona y propón: viñedo en terrazas y glacis, huerta en la vega, ganado y despoblación en la sierra, huellas de dinosaurio y aguas termales de Arnedillo. Riesgos: inundación y ladera. Medidas: respetar la llanura de inundación y proteger el geoparque y sus yacimientos."
+    ],
+    terminos: [["Cabalgamiento", "falla de compresión en la que un bloque monta sobre otro."], ["Buzamiento", "inclinación de un estrato."], ["Glacis", "rampa suave al pie de una sierra."]],
+    error: "Leer los colores como si fueran alturas."
+  },
+  "ri-2023-arte": {
+    pista: "Mira los tacones: llevan los adornos de papel que se ponen a un asado.",
+    pasos: [
+      "Identifica: objeto surrealista. Artista suiza nacida en Alemania, de 23 años, cercana a Giacometti, Man Ray y Breton.",
+      "Describe: zapatos blancos atados boca arriba, bandeja de plata y papel de cocina. Objetos comunes, sin función.",
+      "Interpreta: el calzado se vuelve pollo; el cuerpo femenino, comida servida y atada. Infancia, deseo y crítica al papel de la mujer.",
+      "Relaciona: _Desayuno con piel_, del mismo año; el _ready-made_ de Duchamp, con la diferencia de que aquí se busca un sentido; el fetichismo en Dalí.",
+      "Contextualiza: exposición de objetos surrealistas de 1936. Tras años de crisis vuelve en los sesenta y rechaza que la clasifiquen como arte femenino. Influye en el arte feminista y el pop."
+    ],
+    terminos: [["Objeto surrealista", "unión inesperada de cosas comunes."], ["_Ready-made_", "objeto fabricado que se presenta como arte."], ["Fetichismo", "atracción o valor simbólico puesto en un objeto."]],
+    error: "Describirlo como una broma y no analizar los materiales."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

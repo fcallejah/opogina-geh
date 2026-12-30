@@ -484,7 +484,8 @@ const examenes = [
     convocatoria: "Turno 3", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1-8FMOJhR8nz5eh-LrK0Ip4BKfqUidQW5/view",
     pdf: "examenes/2024-castilla-y-leon-practico-2.pdf",
-    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724747" }
+    fuente: { tipo: "Enunciado oficial · Junta de Castilla y León", url: "https://www.educa.jcyl.es/educacyl/cm/dpvalladolid/images?idMmedia=1724747" },
+    nota: "Es el mismo enunciado que el de los turnos 1 y 2. Sus tres prácticas están en el banco en esa ficha."
   },
   {
     id: "cl-2024-t5",
@@ -645,6 +646,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
+    id: "ri-2023",
     ccaa: "ES-RI", ano: 2023, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2023", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1qV_4VCicLDlRiIuhaFPSBIYu311UR19T/view",
@@ -1379,7 +1381,7 @@ const examenes = [
     pdf: "examenes/2020-cataluna-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2879" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal. Los seis casos coinciden con el documento oficial que aparece en 2021: sus prácticas están en esa ficha."
   },
   {
     id: "ce-2021",

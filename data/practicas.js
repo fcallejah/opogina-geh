@@ -10851,6 +10851,324 @@ const practicas = [
     ]
   },
   {
+    id: "ct-2021-1-arte",
+    examen: "ct-2021",
+    parte: "Supuesto 1. Se elige uno entre tres",
+    disciplina: "Historia del Arte",
+    titulo: "Un retablo que cuenta quién pagaba",
+    apartados: [
+      "Cuestión previa. Describa, brevemente, las características de la burguesía rural entre los siglos XVIII y XIX, la consolidación del campesinado acomodado y la relación con los contratos de enfiteusis.",
+      "Cuestión previa. Comente los factores principales que propician la revolución agraria del siglo XVIII en Cataluña.",
+      "Cuestión previa. Describa las principales características del Barroco rural.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto escuela rural unido a cuatro escuelas, creado para arraigar al alumnado y frenar la despoblación. En 3.º de ESO hay un alumno con altas capacidades y otro con dislexia. Se plantea un proyecto sobre el retablo barroco de la iglesia del pueblo, con trabajo cooperativo y grupos que mezclen a alumnos de pueblos distintos. (Resumen de OPÓgina.)",
+        pagina: 2,
+        solucion: "Supuesto didáctico: el Barroco rural y el patrimonio local."
+      }
+    ]
+  },
+  {
+    id: "ct-2021-2-historia",
+    examen: "ct-2021",
+    parte: "Supuesto 2. Se elige uno entre tres",
+    disciplina: "Historia",
+    titulo: "Las brujas de la playa eran vecinas",
+    apartados: [
+      "Cuestión previa. Defina los conceptos de «leyenda negra» y _fake news_ y ponga algunos ejemplos ligados a la unidad que plantea.",
+      "Cuestión previa. Mencione algunos de los principios metodológicos de la historia local, así como sus fuentes.",
+      "Cuestión previa. Argumente sobre el potencial pedagógico de la historia local e identifique sus limitaciones.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Centro de una población de 15 000 habitantes, con dos grupos de 3.º de ESO. En la Edad Moderna hubo allí hambre y peste, nuevas devociones, comercio de aguardiente y un baile del bandolero Serrallonga; pero lo que más atrae son las leyendas de brujas, muy presentes en la escuela y en los nombres de lugar. Se quiere trabajar por proyectos, algo nuevo en el centro. Un grupo está cohesionado; el otro, poco, con alumnos desmotivados en riesgo de abandono. (Resumen de OPÓgina.)",
+        pagina: 4,
+        solucion: "Supuesto didáctico: caza de brujas, bandolerismo e historia local en la Cataluña moderna."
+      }
+    ]
+  },
+  {
+    id: "ct-2021-3-historia",
+    examen: "ct-2021",
+    parte: "Supuesto 3. Se elige uno entre tres",
+    disciplina: "Historia",
+    titulo: "De la peste negra a la clase cerrada",
+    apartados: [
+      "Cuestión previa. Defina qué es una pandemia y ponga ejemplos.",
+      "Cuestión previa. Haga un breve repaso histórico de pandemias con gran impacto social: ¿cuándo se dieron?, ¿por qué?, ¿qué consecuencias tuvieron?",
+      "Cuestión previa. La pandemia y su gestión han agravado las desigualdades sociales y económicas. Explique los problemas de la economía «congelada», sus consecuencias económicas, sociales y políticas y las iniciativas para superar la crisis.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto de máxima complejidad en una ciudad dormitorio cercana a Barcelona. Dos grupos de 4.º de ESO, con alumnos de cinco nacionalidades, sobre todo magrebíes; en cada uno hay tres recién llegados que aún no hablan catalán ni castellano. Se propone una unidad inicial sobre la pandemia del coronavirus con la mirada de las ciencias sociales y trabajo cooperativo. (Resumen de OPÓgina.)",
+        pagina: 5,
+        solucion: "Supuesto didáctico: pandemias, desigualdad y pensamiento histórico."
+      }
+    ]
+  },
+  {
+    id: "ct-2021-4-historia",
+    examen: "ct-2021",
+    parte: "Supuesto 1. Alternativo; se elige uno entre tres",
+    disciplina: "Historia",
+    titulo: "Votar en Atenas y votar con el móvil",
+    apartados: [
+      "Cuestión previa. Defina el concepto de democracia y contextualícelo en la Antigüedad griega y en la actualidad.",
+      "Cuestión previa. Mencione y comente algunos de los sistemas políticos alternativos a este.",
+      "Cuestión previa. Comente las fortalezas y debilidades de un sistema que avanzase hacia la llamada «democracia digital participativa».",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Grupo de 1.º de ESO con 25 alumnos; una alumna tiene altas capacidades y un alumno, trastorno del espectro autista. El centro tiene como pilar los derechos y deberes democráticos. La unidad trata la polis griega y se propone una investigación cooperativa: parecidos y diferencias entre la democracia de Atenas y la actual. (Resumen de OPÓgina.)",
+        pagina: 6,
+        solucion: "Supuesto didáctico: democracia ateniense y ciudadanía actual."
+      }
+    ]
+  },
+  {
+    id: "ct-2021-5-arte",
+    examen: "ct-2021",
+    parte: "Supuesto 2. Alternativo; se elige uno entre tres",
+    disciplina: "Historia del Arte",
+    titulo: "Preguntar a las piedras antes de verlas",
+    apartados: [
+      "Cuestión previa. ¿Qué es el Románico de influencia lombarda?",
+      "Cuestión previa. Explique cómo llegó la influencia del Románico lombardo a los condados catalanes y sus principales características y realizaciones.",
+      "Cuestión previa. Explique las características iconográficas e iconológicas de una obra escultórica o pictórica del Románico catalán, solo una. Diga dónde se puede visitar.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto escuela de una capital de comarca con restos románicos. Dos grupos de 2.º de ESO, cada uno con un alumno con TDAH y una alumna con altas capacidades. El curso hará una estancia de tres días en la Vall de Boí, con una actividad sobre el Románico lombardo. Antes hay que preparar una unidad que sirva de introducción, con grupos cooperativos. (Resumen de OPÓgina.)",
+        pagina: 7,
+        solucion: "Supuesto didáctico: el Románico de la Vall de Boí."
+      }
+    ]
+  },
+  {
+    id: "ct-2021-6-historia",
+    examen: "ct-2021",
+    parte: "Supuesto 3. Alternativo; se elige uno entre tres",
+    disciplina: "Historia",
+    titulo: "Un barrio cómodo con un problema incómodo",
+    apartados: [
+      "Cuestión previa. Defina el concepto de igualdad de género y explique brevemente cómo se recoge en el sistema educativo.",
+      "Cuestión previa. Mencione y comente algunos de los hitos contemporáneos en la consecución de derechos sobre la igualdad de género.",
+      "Cuestión previa. Explique el concepto de «paridad de género» y ponga algún ejemplo de los ámbitos económico, social o político.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto de una zona residencial acomodada, con 25 alumnos de 4.º de ESO. El centro participa en un programa municipal contra la discriminación, porque en el barrio ha habido casos de bandas adolescentes ligados a estereotipos de género. La unidad trata el papel de las mujeres en el mundo actual, con una investigación cooperativa para concienciar al grupo. (Resumen de OPÓgina.)",
+        pagina: 8,
+        solucion: "Supuesto didáctico: igualdad de género y derechos de las mujeres."
+      }
+    ]
+  },
+  {
+    id: "ct-2024-a-historia",
+    examen: "ct-2024",
+    parte: "Opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Davos entra en clase de 4.º",
+    apartados: [
+      "Cuestión previa. Explique brevemente qué es y qué impacto tiene y puede tener la inteligencia artificial en nuestra sociedad, con perspectiva histórica.",
+      "Cuestión previa. Explique brevemente la guerra de Ucrania y el conflicto árabe-israelí y sus implicaciones geopolíticas.",
+      "Cuestión previa. Comente brevemente las diferentes propuestas económicas que se plantean en la actualidad para garantizar la supervivencia y el bienestar de la población del planeta.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto del cinturón industrial de Barcelona, 4.º de ESO, 25 alumnos: una alumna con altas capacidades, un alumno con trastorno del espectro autista y otros recién llegados del aula de acogida. Los contenidos se introducen con situaciones de aprendizaje a partir de los debates de Davos de enero de 2024: inteligencia artificial, fragmentación geopolítica y pulso ideológico entre ultraliberalismo, liberalismo con Estado y socialdemocracia. (Resumen de OPÓgina.)",
+        pagina: 3,
+        solucion: "Supuesto didáctico: el mundo actual a partir de la cumbre de Davos."
+      }
+    ]
+  },
+  {
+    id: "ct-2024-b-geografia",
+    examen: "ct-2024",
+    parte: "Opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "El barco que da la vuelta a África",
+    apartados: [
+      "Cuestión previa. Explique brevemente el inicio de las rutas transoceánicas entre Europa y Asia desde finales de la Edad Media hasta nuestros días: principales hitos, protagonistas y productos de intercambio.",
+      "Cuestión previa. Explique brevemente los orígenes y la evolución del actual conflicto del mar Rojo, así como sus consecuencias.",
+      "Cuestión previa. Defina el concepto de piratería y haga una pequeña síntesis de su evolución en la Edad Moderna y Contemporánea, con especial énfasis en la piratería actual del océano Índico y su incidencia en nuestro mundo globalizado.",
+      "Situación de aprendizaje. Describa con detalle el desarrollo de una sesión: actividades, organización y trabajo del alumnado y estrategias para garantizar la participación de todos.",
+      "Concrete los aprendizajes competenciales que prevé que adquiera el alumnado en esa sesión.",
+      "Concrete elementos relacionados con la evaluación de los aprendizajes previstos en la sesión."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto escuela rural de la Cataluña central, 2.º de ESO, 25 alumnos: una alumna con altas capacidades, un alumno con TDAH y tres recién llegados, de Marruecos y Ghana. El centro participa en una red internacional de debate en línea. Se proyecta el mapa de prensa como reto para una situación de aprendizaje sobre las rutas entre Europa y Asia, el canal de Suez, el colonialismo y el comercio mundial. (Resumen de OPÓgina.)",
+        pagina: 6,
+        solucion: "Supuesto didáctico: rutas marítimas y globalización."
+      },
+      {
+        nombre: "El mapa",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ct-2024-b-geografia-2.jpg",
+        ancho: 935,
+        alto: 823,
+        alt: "Mapa con dos rutas marítimas entre Asia y Europa: por Suez y rodeando África",
+        solucion: "Tráfico marítimo hacia Europa en la crisis del mar Rojo, 2024.",
+        credito: "Imagen tomada del examen. Fuente: A. Rodríguez Rata, _La Vanguardia_, 4 de febrero de 2024."
+      }
+    ]
+  },
+  {
+    id: "cn-2018-1-geografia",
+    examen: "cn-2018",
+    parte: "Supuesto 1 de 3. Se elige uno",
+    disciplina: "Geografía",
+    titulo: "El huerto, el volcán y la urbanización",
+    apartados: [
+      "Elabore una intervención didáctica que tenga en cuenta alguna de estas redes y que implique el aprendizaje de los elementos y unidades del relieve, los continentes, islas y archipiélagos más importantes, así como los elementos del clima y la identificación de las zonas bioclimáticas. El eje debe favorecer las actitudes ecológicas y la valoración del patrimonio natural e histórico.",
+      "Plantee también una salida."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Centro del norte de la isla, en una zona medio rural y medio urbana donde las urbanizaciones han sustituido a los cultivos. Poca participación de las familias. El centro forma parte de redes de medio ambiente: GLOBE, RedECOS y huertos escolares ecológicos. Grupo de 1.º de ESO de 24 alumnos, con un alumno de incorporación tardía al sistema educativo (INTARSE), otro con condiciones personales o historia escolar compleja (ECOPHE) y uno absentista. (Resumen de OPÓgina.)",
+        pagina: 1,
+        solucion: "Supuesto didáctico: relieve, clima y medio ambiente en Canarias."
+      }
+    ]
+  },
+  {
+    id: "cn-2018-2-historia",
+    examen: "cn-2018",
+    parte: "Supuesto 2 de 3. Se elige uno",
+    disciplina: "Historia",
+    titulo: "Dos mundos y seis sesiones",
+    apartados: [
+      "Programe seis sesiones, siguiendo el criterio o los criterios de evaluación correspondientes, que relacionen la sociedad de los antiguos pobladores de Canarias con la de los nuevos conquistadores y colonizadores de las islas, que pertenecían al mundo moderno.",
+      "Plantee una exposición final en la que participe todo el grupo, de manera que los objetivos queden constatados a través de los contenidos y las competencias trabajadas. También puede plantear una visita al casco histórico de la ciudad."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto de una ciudad grande, multicultural, con familias de nivel socioeconómico algo bajo. El departamento participa en el programa bilingüe AICLE. Grupo de 3.º de ESO de 29 alumnos, 14 chicos y 15 chicas, de ocho nacionalidades: un alumno con discapacidad auditiva, cuatro repetidores y una alumna de incorporación tardía. (Resumen de OPÓgina.)",
+        pagina: 1,
+        solucion: "Supuesto didáctico: aborígenes y conquista de Canarias en el siglo XV."
+      }
+    ]
+  },
+  {
+    id: "cn-2018-3-geografia",
+    examen: "cn-2018",
+    parte: "Supuesto 3 de 3. Se elige uno",
+    disciplina: "Geografía",
+    titulo: "Cincuenta años contados por sus alumnos",
+    apartados: [
+      "Diseñe un aprendizaje basado en proyectos que incluya todas las fases necesarias para vincular los contenidos, competencias y criterios de evaluación correspondientes al contexto de la actividad y que permita diseñar un producto final, preferentemente en formato digital."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Un centro urbano cumple cincuenta años y pide a los departamentos propuestas para el Día de Canarias, a finales de mayo. Mucho absentismo, profesorado implicado y familias con pocos recursos. Participan los tres grupos de 4.º de ESO, que coinciden en horario y tienen docentes distintos; uno sigue el programa AICLE. Hay un alumno con síndrome de Asperger, otro con dislexia, siete repetidores y una alumna que no domina el español. (Resumen de OPÓgina.)",
+        pagina: 1,
+        solucion: "Supuesto didáctico: medio siglo de cambios en Canarias."
+      }
+    ]
+  },
+  {
+    id: "ri-2023-historia",
+    examen: "ri-2023",
+    parte: "Supuesto práctico de Historia",
+    disciplina: "Historia",
+    titulo: "Una felicitación de Año Nuevo muy poco alegre",
+    apartados: [
+      "Comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El nuevo presidente dice a sus ciudadanos que viven en un ambiente moralmente podrido: se acostumbraron a decir una cosa y a pensar otra. El régimen redujo al hombre a fuerza de trabajo y a la naturaleza, a herramienta. Pero nadie fue solo víctima: todos, en distinta medida, sostuvieron la maquinaria totalitaria. Elogia la revolución pacífica y a los jóvenes, y pide que la política sea el arte de lo imposible, es decir, de hacernos mejores. (Resumen de OPÓgina.)",
+        solucion: "Václav Havel, discurso de Año Nuevo a Checoslovaquia, 1 de enero de 1990.",
+        enlaces: [["Leer el texto en la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=3025"]]
+      }
+    ]
+  },
+  {
+    id: "ri-2023-geografia",
+    examen: "ri-2023",
+    parte: "Supuesto práctico de Geografía",
+    disciplina: "Geografía",
+    titulo: "Una sierra que se monta sobre un valle",
+    apartados: [
+      "Analice y comente la siguiente imagen: tipo de documento y fuente de información; analice los elementos indicados, su diversidad y tipología; explique su origen y evolución; sintetice la información, valore su singularidad y sus implicaciones o relevancia."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Captura del mapa geológico de una zona próxima a Logroño. Una línea gruesa y dentada separa dos mundos: al sur, calizas y otras rocas mesozoicas de la sierra, en verdes y azules; al norte, los sedimentos cenozoicos de la depresión del Ebro, en amarillos y naranjas, con los depósitos de los ríos en gris. (Descripción de OPÓgina.)",
+        solucion: "Mapa geológico del IGME: cabalgamiento de la Sierra de Cameros sobre la depresión del Ebro.",
+        enlaces: [["Ver la imagen en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=3025"]]
+      }
+    ]
+  },
+  {
+    id: "ri-2023-arte",
+    examen: "ri-2023",
+    parte: "Supuesto práctico de Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Servidos en bandeja",
+    apartados: [
+      "Analice y comente la siguiente obra a partir de la imagen que se le presenta."
+    ],
+    documentos: [
+      {
+        tipo: "Objeto",
+        imagen: "assets/practicas/ri-2023-arte-1.jpg",
+        ancho: 1000,
+        alto: 809,
+        alt: "Zapatos blancos de tacón atados con cuerda sobre una bandeja de metal, con papel rizado en los tacones",
+        solucion: "Meret Oppenheim, _Ma gouvernante – My nurse – Mein Kindermädchen_ (_Mi institutriz_), 1936. Moderna Museet, Estocolmo.",
+        credito: "© Meret Oppenheim / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",
