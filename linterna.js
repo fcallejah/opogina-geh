@@ -1,4 +1,4 @@
-// Titular de la portada: la linterna deja «opaco» en sombra e ilumina «transparente».
+// Titular de la portada: la luz choca con «opaco» y atraviesa «transparente».
 document.addEventListener("DOMContentLoaded", () => {
   const titular = document.querySelector(".torch-title");
   const opaco = titular?.querySelector(".word-opaque");
@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const y = lugar.top - base.top + lugar.height * .6;
     const angulo = (a, b) => (Math.atan2(b - y, a - x) * 180 / Math.PI + 360) % 360;
     const largo = Math.max(Math.hypot(xc - x, yc - y) + ac * .62, Math.hypot(xo - x, yo - y) + ao * .8);
-    for (const [clave, valor] of Object.entries({ x: `${x}px`, y: `${y}px`, desde: `${angulo(xo, yo)}deg`, hasta: `${angulo(xc - ac * .08, yc)}deg`, largo: `${largo}px` })) escena.style.setProperty(`--torch-${clave}`, valor);
+    for (const [clave, valor] of Object.entries({ x: `${x}px`, y: `${y}px`, desde: `${angulo(xo, yo)}deg`, hasta: `${angulo(xc - ac * .08, yc)}deg`, largo: `${largo}px`, corto: `${Math.hypot(xo - x, yo - y)}px` })) escena.style.setProperty(`--torch-${clave}`, valor);
   }
 
   let fin;
@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
     void escena.offsetWidth;
     escena.classList.add("is-playing");
     clearTimeout(fin);
-    fin = setTimeout(() => escena.classList.remove("is-playing"), 5200);
+    fin = setTimeout(() => escena.classList.remove("is-playing"), 4000);
   }
 
   colocar();
