@@ -25,9 +25,8 @@
   const figuras = [...document.querySelectorAll(".art-figure img")];
   if (figuras.length) {
     const lupa = crear("dialog", "figure-viewer");
-    const lienzo = crear("div"), ampliada = crear("img"), pie = crear("p"), salir = crear("button", "", "×");
+    const lienzo = crear("div"), ampliada = crear("img"), pie = crear("p"), salir = crear("button", "", "Cerrar");
     salir.type = "button";
-    salir.setAttribute("aria-label", "Cerrar la imagen");
     lienzo.append(ampliada);
     lupa.append(lienzo, pie, salir);
     document.body.append(lupa);

@@ -830,7 +830,7 @@ const pautas = {
   "ex-2023-b-geografia": {
     pista: "Compara solo la barra de abajo en las dos pirámides. Después, la de arriba. Ya tienes medio comentario.",
     pasos: [
-      "Clasifica: dos pirámides de población, es decir, dobles histogramas horizontales. España, 1950 y 2022, con porcentajes por sexo y grupos de cinco años.",
+      "Clasifica: dos pirámides de población, es decir, dobles histogramas de barras horizontales. España, 1950 y 2022, con porcentajes por sexo y grupos de cinco años.",
       "1950: 28 millones, base ancha con muescas en los nacidos entre 1936 y 1945. Son la guerra y la posguerra.",
       "2022: 47,5 millones, base de un 2 % por sexo y ensanche entre 40 y 59 años. Más mujeres arriba.",
       "Explica: transición demográfica, _baby boom_, caída de la fecundidad e inmigración. Cierra con cuidados, pensiones y despoblación."
@@ -2024,7 +2024,7 @@ const pautas = {
   "ce-2021-b-geografia": {
     pista: "Fíjate en los grupos de 15 a 34 años. ¿Por qué hay menos que niños y que padres?",
     pasos: [
-      "Clasifica: pirámide de población, un doble histograma horizontal, en cifras absolutas.",
+      "Clasifica: pirámide de población, un doble histograma de barras horizontales, en cifras absolutas.",
       "Describe: base ancha para España, entrante entre 15 y 34 años, máximo entre 40 y 49 y cúspide estrecha.",
       "Explica: natalidad más alta que la media, salida de jóvenes a estudiar y trabajar, y presencia de militares y funcionarios. El máximo adulto es del _baby boom_.",
       "Compara con España: más joven y con menos mayores. Consecuencias: escuelas, empleo juvenil y densidad muy alta en unos 19 km²."
@@ -2267,7 +2267,7 @@ const pautas = {
   "mc-2021-geografia": {
     pista: "Localiza el tramo más ancho y calcula en qué años nació esa gente.",
     pasos: [
-      "Clasifica: pirámide de población, un doble histograma horizontal en porcentajes, por sexo y grupos de cinco años. España, 2019.",
+      "Clasifica: pirámide de población, un doble histograma de barras horizontales en porcentajes, por sexo y grupos de cinco años. España, 2019.",
       "Describe: base estrecha, máximo entre 40 y 49 años y cúspide ancha, con más mujeres. Forma regresiva, de urna o bulbo.",
       "Explica por generaciones: _baby boom_ de 1960 a 1975, caída de la natalidad desde 1975 e inmigración, sobre todo entre adultos jóvenes.",
       "Proyecta: jubilación de los más numerosos, dependencia, cuidados y diferencias entre regiones. Propón políticas posibles."
