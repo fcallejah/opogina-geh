@@ -9,7 +9,7 @@ Web estática y adaptable con materiales de las oposiciones de Geografía e Hist
 
 No hay frecuencias históricas calculadas.
 
-El botón «?» de la cabecera abre la bienvenida (`tutorial.js` y `tutorial.css`): una pregunta inicial y ventanas cortas. Quien dice que es su primera vez ve también cómo son las oposiciones. Se abre sola una única vez, en la portada o en «Empieza aquí» (`localStorage`, clave `opogina-geh:tutorial`); no aparece al llegar por un enlace directo a un tema o a una práctica.
+El botón «Ver la guía animada» de «Empieza aquí» abre la bienvenida (`tutorial.js` y `tutorial.css`): una pregunta inicial y ventanas cortas. Quien dice que es su primera vez ve también cómo son las oposiciones. Se abre sola una única vez, en la portada o en «Empieza aquí» (`localStorage`, clave `opogina-geh:tutorial`); no aparece al llegar por un enlace directo a un tema o a una práctica.
 
 Los otros dos botones de la derecha de la cabecera permiten elegir entre seis paletas y alternar el modo claro y el oscuro. La paleta inicial es Petróleo con degradado. «Restablecer» recupera esos colores sin cambiar el modo de lectura. El modo sigue el ajuste del dispositivo hasta que se pulsa la luna o el sol. `apariencia.js` guarda la elección en el navegador (`localStorage`, clave `opogina-geh:apariencia`) para todas las páginas del sitio. Los apuntes se imprimen sobre fondo blanco.
 
@@ -48,7 +48,7 @@ Cada práctica tiene su propio enlace: `banco.html?practica=` seguido de su `id`
 
 Solo se alojan imágenes de dominio público o con una licencia que lo permita, con su crédito. Las demás se describen con `texto` y se consultan en el examen o en la fuente enlazada.
 
-El mapa del almacén (`assets/mapa-espana.svg`) es propio. Los contornos salen de [Natural Earth](https://www.naturalearthdata.com/), de dominio público; Canarias, Ceuta y Melilla van en recuadros. Los perfiles de Ceuta y Melilla están simplificados a mano.
+El mapa del almacén (`assets/mapa-espana.svg`) es propio. Los contornos salen de [Natural Earth](https://www.naturalearthdata.com/), de dominio público; Canarias, Ceuta y Melilla van en recuadros. Los perfiles de Ceuta y Melilla salen de [OpenStreetMap](https://www.openstreetmap.org/copyright) (© sus colaboradores, ODbL), simplificados al mismo detalle.
 
 La sección de temario destaca la orden de 1993 y conserva las referencias de 1974 y 2011–2012 en un apartado histórico desplegable. El alcance del proyecto se limita a Geografía e Historia; la relación entre temarios y el uso efectivo del temario de 2011 en alguna prueba están pendientes de comprobación.
 
