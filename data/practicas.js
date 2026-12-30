@@ -10868,9 +10868,14 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto escuela rural unido a cuatro escuelas, creado para arraigar al alumnado y frenar la despoblación. En 3.º de ESO hay un alumno con altas capacidades y otro con dislexia. Se plantea un proyecto sobre el retablo barroco de la iglesia del pueblo, con trabajo cooperativo y grupos que mezclen a alumnos de pueblos distintos. (Resumen de OPÓgina.)",
+        lectura: [
+          "Como docente, ha sido destinado a un instituto rural donde la escuela y el instituto de la población se han fusionado este curso para convertirse en un Instituto Escuela vinculado a una Zona Escolar Rural (ZER). El centro comparte proyecto con cuatro escuelas rurales, que agrupan a 120 alumnos más. La voluntad de este proyecto es cohesionar y arraigar a los alumnos en el territorio para contribuir a frenar la despoblación y apostar por un modelo de transformación educativa para la mejora. Los casi 170 alumnos de entre P3 y 4.º de ESO han empezado el curso repartidos en comunidades, en lugar de ciclos.",
+          "En la clase de 3.º de ESO, donde imparte la materia de Ciencias Sociales, hay un alumno con altas capacidades y otro que presenta dislexia y tienen aprobado un plan de apoyo individual.",
+          "Con el fin de profundizar en la dimensión cultural y artística y valorar el patrimonio artístico de la localidad, ha enlazado la programación con dos contenidos clave: 12. Las manifestaciones artísticas en su contexto histórico. Valoración estética. Estilos y lenguajes expresivos, y 14. Defensa, protección y difusión del patrimonio histórico-artístico y cultural.",
+          "Para ello, se ha planteado hacer un proyecto sobre el terreno relacionado con el retablo barroco del ábside de la iglesia de la localidad y piensa que esta unidad se podría vincular con la dimensión de sociedad y cultura del área artística. Quiere incluir algunos elementos de trabajo cooperativo, que ya llevan trabajando desde primero, pero quiere romper la tendencia de unirse en grupos diferenciados entre alumnos procedentes del mismo pueblo."
+        ],
         pagina: 2,
-        solucion: "Supuesto didáctico: el Barroco rural y el patrimonio local."
+        solucion: "Supuesto didáctico: el Barroco rural y el patrimonio local. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -10892,9 +10897,14 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Centro de una población de 15 000 habitantes, con dos grupos de 3.º de ESO. En la Edad Moderna hubo allí hambre y peste, nuevas devociones, comercio de aguardiente y un baile del bandolero Serrallonga; pero lo que más atrae son las leyendas de brujas, muy presentes en la escuela y en los nombres de lugar. Se quiere trabajar por proyectos, algo nuevo en el centro. Un grupo está cohesionado; el otro, poco, con alumnos desmotivados en riesgo de abandono. (Resumen de OPÓgina.)",
+        lectura: [
+          "Ha sido destinado como docente a un centro de Cataluña situado en una población de 15 000 habitantes. Imparte la materia de Ciencias Sociales a los dos grupos que hay en 3.º de ESO. Como no conoce la localidad, decide buscar información sobre su historia y descubre que el territorio ha sido escenario de diferentes fenómenos durante la época moderna: episodios de hambre y peste, el inicio de las devociones locales a la Virgen del Rosario y a san Roque, la construcción de algunos edificios religiosos y civiles gracias al comercio del aguardiente o el vínculo colonial, por citar algunos ejemplos. Incluso en el cortejo de la fiesta mayor participa un Baile de Serrallonga.",
+          "Pero lo que más le llama la atención es la existencia de leyendas vinculadas a la brujería femenina, tan arraigadas en la villa que se han convertido en todo un referente popular desde hace unos pocos años gracias al papel difusor de la escuela, que las ha convertido en personajes de cuentos infantiles, y la existencia de topónimos ligados a este hecho, como la playa de las brujas.",
+          "Estos elementos le parecen muy atractivos para trabajar la historia del Principado en época moderna, así como los aprendizajes vinculados a las competencias de la dimensión histórica. Además, el nuevo equipo directivo quiere introducir el trabajo por proyectos y cree que esta temática se ajusta a sus objetivos, ya que se podría vincular con otras materias, como lenguas, ciencias naturales y tecnología.",
+          "En un principio, quiere desarrollar el trabajo cooperativo, pero en el centro no se ha hecho nunca y, presumiblemente, los alumnos no estén muy predispuestos a facilitar el cambio metodológico, ya que, a esta edad, las relaciones personales ya están muy definidas. Uno de los grupos está bastante cohesionado y el otro muy poco, y existe un pequeño grupo de alumnado muy desmotivado con riesgo de abandono de los estudios."
+        ],
         pagina: 4,
-        solucion: "Supuesto didáctico: caza de brujas, bandolerismo e historia local en la Cataluña moderna."
+        solucion: "Supuesto didáctico: caza de brujas, bandolerismo e historia local en la Cataluña moderna. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -10916,9 +10926,13 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto de máxima complejidad en una ciudad dormitorio cercana a Barcelona. Dos grupos de 4.º de ESO, con alumnos de cinco nacionalidades, sobre todo magrebíes; en cada uno hay tres recién llegados que aún no hablan catalán ni castellano. Se propone una unidad inicial sobre la pandemia del coronavirus con la mirada de las ciencias sociales y trabajo cooperativo. (Resumen de OPÓgina.)",
+        lectura: [
+          "Como docente, ha sido destinado a un instituto de máxima complejidad situado en una ciudad dormitorio de las cercanías de Barcelona. Tiene que impartir la materia común de Ciencias Sociales a dos grupos de 4.º de ESO. Tiene 3 alumnos recién llegados en cada grupo que desconocen las lenguas catalana y castellana y asisten al aula de acogida, pero los tiene en las horas de Ciencias Sociales dentro del aula.",
+          "Se ha planteado la posibilidad de iniciar la materia con una unidad introductoria sobre la pandemia del coronavirus con el objetivo de trabajar algunos aspectos de gran complejidad vividos estos meses, a partir de las miradas y las preguntas de las ciencias sociales (cambio y continuidad, temporalidad, causalidades, paisaje, arte y mentalidades, ciudadanía, economía, medios de comunicación, problemas ecosociales…).",
+          "El Departamento de Humanidades del centro ha acordado trabajar por proyectos y con grupos cooperativos las Ciencias Sociales de 4.º de ESO. Debe tener presente que los alumnos proceden de 5 nacionalidades diferentes, con predominio de los magrebíes."
+        ],
         pagina: 5,
-        solucion: "Supuesto didáctico: pandemias, desigualdad y pensamiento histórico."
+        solucion: "Supuesto didáctico: pandemias, desigualdad y pensamiento histórico. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -10940,9 +10954,14 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Grupo de 1.º de ESO con 25 alumnos; una alumna tiene altas capacidades y un alumno, trastorno del espectro autista. El centro tiene como pilar los derechos y deberes democráticos. La unidad trata la polis griega y se propone una investigación cooperativa: parecidos y diferencias entre la democracia de Atenas y la actual. (Resumen de OPÓgina.)",
+        lectura: [
+          "Este curso tendrá que impartir la materia de Ciencias Sociales de primero de ESO a un grupo de 25 alumnos, en el que hay dos alumnos que tienen aprobado un plan de apoyo individual: una chica con altas capacidades y un chico con TEA.",
+          "El instituto en el que trabaja incluye en su ideario, como uno de los pilares básicos de su proyecto educativo, el conocimiento y el ejercicio de los derechos, deberes y responsabilidades propios de una sociedad democrática y, por ello, han pedido a todos los departamentos didácticos que lo programen, de manera transversal, en algún momento del curso.",
+          "Está trabajando la unidad didáctica 4, que dedica, entre otros aspectos, al funcionamiento político de las polis griegas y, en concreto, al sistema democrático de Atenas. Se ha planteado una actividad cooperativa en grupos heterogéneos, que tiene como objetivo investigar para encontrar las semejanzas y diferencias de este sistema político de la Antigüedad con el actual.",
+          "En concreto, en esta unidad quiere trabajar las competencias de las dimensiones histórica y ciudadana, y las competencias transversales personal y digital."
+        ],
         pagina: 6,
-        solucion: "Supuesto didáctico: democracia ateniense y ciudadanía actual."
+        solucion: "Supuesto didáctico: democracia ateniense y ciudadanía actual. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -10964,9 +10983,13 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto escuela de una capital de comarca con restos románicos. Dos grupos de 2.º de ESO, cada uno con un alumno con TDAH y una alumna con altas capacidades. El curso hará una estancia de tres días en la Vall de Boí, con una actividad sobre el Románico lombardo. Antes hay que preparar una unidad que sirva de introducción, con grupos cooperativos. (Resumen de OPÓgina.)",
+        lectura: [
+          "Como docente, ha sido destinado a un instituto escuela situado en una capital de comarca con importantes restos de arte románico. Tiene que impartir la materia de Ciencias Sociales a dos grupos de 2.º de ESO. En cada grupo tiene un alumno con TDAH y una alumna con altas capacidades.",
+          "El equipo docente de 2.º de ESO tiene organizada una estancia de 3 días, entre el segundo y el tercer trimestre, en el campo de aprendizaje de la Vall de Boí; concretamente, trabajarán la actividad competencial «¿Las piedras hablan en la Vall de Boí?». Una de las actividades centrales que trabajarán en la estancia es «el románico lombardo». Uno de los contenidos de segundo curso del currículo es «El arte medieval: románico, gótico e islámico», y quiere profundizar en la dimensión cultural y artística.",
+          "Antes de realizar la estancia, tiene que realizar una unidad o proyecto como introducción o complemento del trabajo que se llevará a cabo en ella. El equipo docente ha acordado trabajar con grupos cooperativos las Ciencias Sociales de 2.º de ESO."
+        ],
         pagina: 7,
-        solucion: "Supuesto didáctico: el Románico de la Vall de Boí."
+        solucion: "Supuesto didáctico: el Románico de la Vall de Boí. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -10988,9 +11011,14 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto de una zona residencial acomodada, con 25 alumnos de 4.º de ESO. El centro participa en un programa municipal contra la discriminación, porque en el barrio ha habido casos de bandas adolescentes ligados a estereotipos de género. La unidad trata el papel de las mujeres en el mundo actual, con una investigación cooperativa para concienciar al grupo. (Resumen de OPÓgina.)",
+        lectura: [
+          "Este curso tendrá que impartir la materia de Ciencias Sociales de cuarto de ESO a un grupo de 25 alumnos.",
+          "El instituto en el que trabaja pertenece a una zona residencial de clase acomodada. La dirección del centro ha entrado en un programa municipal de concienciación ciudadana para combatir las situaciones de desigualdad, injusticia y discriminación social derivadas de estereotipos y prejuicios de género, dado que en el barrio se han dado últimamente casos de bandas adolescentes con esta problemática y temen que estas situaciones se reproduzcan entre el alumnado del centro.",
+          "Está trabajando una unidad didáctica que dedica, entre otros aspectos, a analizar el papel de las mujeres en el mundo actual y el proceso de lucha contra la discriminación por razón de género. Se ha planteado una actividad cooperativa en grupos heterogéneos, que tiene como objetivo investigar y concienciar al grupo clase sobre este tema.",
+          "En concreto, en esta unidad quiere trabajar las competencias de las dimensiones histórica y ciudadana, y las competencias transversales personal y digital."
+        ],
         pagina: 8,
-        solucion: "Supuesto didáctico: igualdad de género y derechos de las mujeres."
+        solucion: "Supuesto didáctico: igualdad de género y derechos de las mujeres. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -11012,9 +11040,17 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto del cinturón industrial de Barcelona, 4.º de ESO, 25 alumnos: una alumna con altas capacidades, un alumno con trastorno del espectro autista y otros recién llegados del aula de acogida. Los contenidos se introducen con situaciones de aprendizaje a partir de los debates de Davos de enero de 2024: inteligencia artificial, fragmentación geopolítica y pulso ideológico entre ultraliberalismo, liberalismo con Estado y socialdemocracia. (Resumen de OPÓgina.)",
+        lectura: [
+          "Ha sido destinado a un instituto del cinturón industrial de Barcelona. Imparte la materia de «Ciencias Sociales: Geografía e Historia» en 4.º de ESO. Tiene un grupo de 25 alumnos, en el que hay dos alumnos que tienen aprobado un plan de apoyo individual: una chica con altas capacidades y un chico con TEA. Asimismo, tiene 2 alumnos recién llegados que van al aula de acogida, pero hacen las Ciencias Sociales con el grupo clase, uno proveniente de Marruecos y el otro de Ucrania.",
+          "El instituto en el que trabaja ha pedido a los diferentes departamentos didácticos que introduzcan de forma sistemática y transversal el trabajo de los objetivos de desarrollo sostenible (ODS); en el caso de la asignatura de Geografía e Historia, con énfasis en los objetivos 5, 10, 11, 12, 13, 15 y 16. También en los vectores «ciudadanía democrática y conciencia global» y «perspectiva de género».",
+          "Para trabajar las Ciencias Sociales de 4.º de ESO, ha decidido partir de algunos de los debates que se han producido en la cumbre de Davos de enero de 2024 y de la admonición hecha por el secretario general de la ONU, António Guterres, que alerta de la pérdida de fe en la política y el sistema económico y del riesgo de un mundo «caótico»:",
+          "• Inteligencia artificial.",
+          "• Fragmentación geopolítica: guerra de Ucrania; conflicto árabe-israelí.",
+          "• Pulso ideológico: planteamientos del ultraliberalismo salvaje; liberalismo que cree en los poderes públicos; socialdemocracia.",
+          "Introducirá los contenidos de Ciencias Sociales de 4.º de ESO a través de situaciones de aprendizaje basadas en los debates de la cumbre de Davos."
+        ],
         pagina: 3,
-        solucion: "Supuesto didáctico: el mundo actual a partir de la cumbre de Davos."
+        solucion: "Supuesto didáctico: el mundo actual a partir de la cumbre de Davos. Traducido del catalán por OPÓgina."
       }
     ]
   },
@@ -11036,9 +11072,17 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto escuela rural de la Cataluña central, 2.º de ESO, 25 alumnos: una alumna con altas capacidades, un alumno con TDAH y tres recién llegados, de Marruecos y Ghana. El centro participa en una red internacional de debate en línea. Se proyecta el mapa de prensa como reto para una situación de aprendizaje sobre las rutas entre Europa y Asia, el canal de Suez, el colonialismo y el comercio mundial. (Resumen de OPÓgina.)",
+        lectura: [
+          "Ha sido destinado a un instituto escuela de una población rural de la Cataluña Central. Imparte la materia de «Ciencias Sociales: Geografía e Historia» en 2.º de ESO. Tiene un grupo de 25 alumnos, en el que hay dos alumnos que tienen aprobado un plan de apoyo individual: una chica con altas capacidades y un chico con TDAH. Asimismo, tiene 3 alumnos recién llegados que van al aula de acogida, pero hacen las Ciencias Sociales con el grupo clase, dos provenientes de Marruecos y el otro de Ghana.",
+          "Este instituto escuela participa en un programa _Global Scholars_ (programa internacional de aprendizaje en línea que conecta a estudiantes de escuelas situadas en ciudades de todo el mundo con el objetivo de prepararlos para ser ciudadanos globales. La iniciativa, dirigida a estudiantes de entre 10 y 13 años, facilita la interacción y el debate a través de foros en línea, permite que los jóvenes compartan ideas y experiencias, y promueve el desarrollo de proyectos multimedia en torno a temas de interés general). Desde la materia de Ciencias Sociales participa activamente, ya que le facilita el trabajo de los saberes «Retos del mundo actual», «Sociedades y territorios» y «Compromiso cívico» del currículo.",
+          "A través de una noticia de periódico, proyecta este mapa a sus alumnos, que le sirve como reto para diseñar una situación de aprendizaje: «El tráfico marítimo hacia Europa en la crisis del mar Rojo» (_La Vanguardia_, 4 de febrero de 2024).",
+          "La situación de aprendizaje le permitirá introducir diferentes cuestiones del currículo y establecer comparaciones históricas:",
+          "• Introducción de las rutas comerciales Europa-Asia y su control desde finales de la Edad Media hasta nuestros días por las grandes potencias mundiales.",
+          "• Apertura del canal de Suez, colonialismo, neocolonialismo y conflicto árabe-israelí, afectaciones a todo el Próximo Oriente.",
+          "• Inflación, globalización y comercio mundial, nuevos protagonistas geoeconómicos y geopolíticos."
+        ],
         pagina: 6,
-        solucion: "Supuesto didáctico: rutas marítimas y globalización."
+        solucion: "Supuesto didáctico: rutas marítimas y globalización. Traducido del catalán por OPÓgina."
       },
       {
         nombre: "El mapa",
@@ -11066,9 +11110,12 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Centro del norte de la isla, en una zona medio rural y medio urbana donde las urbanizaciones han sustituido a los cultivos. Poca participación de las familias. El centro forma parte de redes de medio ambiente: GLOBE, RedECOS y huertos escolares ecológicos. Grupo de 1.º de ESO de 24 alumnos, con un alumno de incorporación tardía al sistema educativo (INTARSE), otro con condiciones personales o historia escolar compleja (ECOPHE) y uno absentista. (Resumen de OPÓgina.)",
+        lectura: [
+          "Usted se encuentra en un centro situado en el norte de la isla, en un entorno rururbano, en el que se han ido abandonando las actividades agrícolas para construir urbanizaciones. El nivel socioeconómico es diverso y con escasa implicación de las familias en el centro educativo. Como señas de identidad, en el Proyecto Educativo se recoge que desea ser un centro que no quiere olvidar sus raíces, pero también abierto al exterior, intentando concienciar al alumnado a través de los diferentes proyectos y redes con los que se trabaja para lograr madurez y responsabilidad con el entorno natural.",
+          "Para ello participa en varios proyectos y en la Red Canaria de Centros GLOBE, Red Canaria de Centros Educativos para la Sostenibilidad (RedECOS) y Red Canaria de Huertos Escolares Ecológicos. Usted tiene un curso de 1.º de la ESO con 24 alumnos/as, con un alumno INTARSE, un ECOPHE y un alumno absentista."
+        ],
         pagina: 1,
-        solucion: "Supuesto didáctico: relieve, clima y medio ambiente en Canarias."
+        solucion: "Supuesto didáctico: relieve, clima y medio ambiente en Canarias. INTARSE: incorporación tardía al sistema educativo. ECOPHE: especiales condiciones personales o de historia escolar."
       }
     ]
   },
@@ -11086,9 +11133,12 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto de una ciudad grande, multicultural, con familias de nivel socioeconómico algo bajo. El departamento participa en el programa bilingüe AICLE. Grupo de 3.º de ESO de 29 alumnos, 14 chicos y 15 chicas, de ocho nacionalidades: un alumno con discapacidad auditiva, cuatro repetidores y una alumna de incorporación tardía. (Resumen de OPÓgina.)",
+        lectura: [
+          "Está destinado en un IES situado en una ciudad grande de las islas Canarias. El centro se caracteriza por su multiculturalidad y porque las familias tienen un índice socioeconómico ligeramente bajo. El centro está implicado en varios proyectos. El departamento de Geografía e Historia está integrado en el Programa Bilingüe AICLE.",
+          "Imparte docencia en un grupo de 3.º ESO con una ratio de 29 alumnos y alumnas: 14 chicos y 15 chicas; 1 alumno NEE con discapacidad auditiva, 4 repetidores y 1 alumna INTARSE. En su clase hay 8 nacionalidades diferentes, por lo que los niveles de aprendizaje son heterogéneos."
+        ],
         pagina: 1,
-        solucion: "Supuesto didáctico: aborígenes y conquista de Canarias en el siglo XV."
+        solucion: "Supuesto didáctico: aborígenes y conquista de Canarias en el siglo XV. INTARSE: incorporación tardía al sistema educativo. AICLE: aprendizaje integrado de contenidos y lenguas extranjeras."
       }
     ]
   },
@@ -11105,7 +11155,10 @@ const practicas = [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Un centro urbano cumple cincuenta años y pide a los departamentos propuestas para el Día de Canarias, a finales de mayo. Mucho absentismo, profesorado implicado y familias con pocos recursos. Participan los tres grupos de 4.º de ESO, que coinciden en horario y tienen docentes distintos; uno sigue el programa AICLE. Hay un alumno con síndrome de Asperger, otro con dislexia, siete repetidores y una alumna que no domina el español. (Resumen de OPÓgina.)",
+        lectura: [
+          "Un centro urbano celebra sus cincuenta años de existencia. Para el «Día de Canarias» se ha pedido a los distintos departamentos que realicen propuestas para implicar al alumnado en su celebración diseñando un producto que, a partir de los contenidos curriculares, sirva para integrar y exponer en el contexto de la celebración a finales de mayo. El centro se caracteriza por un elevado absentismo y una alta implicación del profesorado. Los alumnos provienen de familias con escasos recursos económicos.",
+          "El departamento de Geografía e Historia ha decidido trabajar con los tres cursos de 4.º de la ESO, compuestos por alumnado heterogéneo entre los que se encuentra un alumno asperger y un alumno con dislexia, siete repetidores, así como una alumna de reciente incorporación que no domina el español. Los tres grupos de cuarto de la ESO imparten la sesión de Geografía e Historia los mismos días y en la misma franja horaria, con tres docentes distintos, estando integrado uno de los grupos en el programa AICLE."
+        ],
         pagina: 1,
         solucion: "Supuesto didáctico: medio siglo de cambios en Canarias."
       }
