@@ -20,5 +20,5 @@ if 'dado' in sys.argv:
     for n in range(1,7): lamina([f'd/{n}-{f:02d}.png' for f in range(1,81)],f'dado-{n}.webp',8,78)
     lamina(['d/5-80.png'],'dado.webp',1,88)
 if 'bombo' in sys.argv:
-    lamina([f'b/{i:03d}.png' for i in range(66)],'bombo-giro.webp',8,78); lamina(['b/000.png'],'bombo.webp',1,88)
+    lamina([f'b/{i:03d}.png' for i in range(66)],'bombo-giro.webp',8,60); lamina(['b/000.png'],'bombo.webp',1,88)
     for c in('geografia','historia','arte','actual'): lamina([f'b/{c}-{s:02d}.png' for s in range(1,20)],f'bombo-{c}.webp',8,80)
