@@ -3566,12 +3566,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Climograma",
-        imagen: "assets/practicas/nc-2021-a-geografia-1.jpg",
-        ancho: 1397,
-        alto: 1400,
+        imagen: "assets/practicas/nc-2021-a-geografia-1.svg",
+        ancho: 760,
+        alto: 774,
         alt: "Climograma y tabla: máximo de lluvia en junio y mínimo térmico en julio",
         solucion: "Clima mediterráneo del hemisferio sur: el mes más frío es julio (9 °C) y el verano, seco, cae en enero. Suma 517 mm al año, con 15,7 °C de media y 13,2 °C de amplitud. El examen no indica la localidad.",
-        credito: "Imagen tomada del examen."
+        credito: "Redibujado por OPÓgina con los datos del examen."
       }
     ]
   },
@@ -4198,32 +4198,32 @@ const practicas = [
       {
         nombre: "Gráfico 1",
         tipo: "Gráfico",
-        imagen: "assets/practicas/mc-2023-rios-1.jpg",
-        ancho: 735,
-        alto: 384,
+        imagen: "assets/practicas/mc-2023-rios-1.svg",
+        ancho: 760,
+        alto: 540,
         alt: "Coeficientes de caudal del río Luchena en Valdeinfierno, con un pico en septiembre",
         solucion: "Luchena en Valdeinfierno (cuenca del Segura): régimen pluvial mediterráneo, vertiente mediterránea.",
-        credito: "Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
+        credito: "Redibujado por OPÓgina con los datos del examen. Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
       },
       {
         nombre: "Gráfico 2",
         tipo: "Gráfico",
-        imagen: "assets/practicas/mc-2023-rios-2.jpg",
-        ancho: 745,
-        alto: 352,
+        imagen: "assets/practicas/mc-2023-rios-2.svg",
+        ancho: 760,
+        alto: 540,
         alt: "Coeficientes de caudal del río Narcea en Corias, altos en invierno y bajos en verano",
         solucion: "Narcea en Corias (Asturias): régimen pluvial oceánico, vertiente cantábrica.",
-        credito: "Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
+        credito: "Redibujado por OPÓgina con los datos del examen. Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
       },
       {
         nombre: "Gráfico 3",
         tipo: "Gráfico",
-        imagen: "assets/practicas/mc-2023-rios-3.jpg",
-        ancho: 763,
-        alto: 382,
+        imagen: "assets/practicas/mc-2023-rios-3.svg",
+        ancho: 760,
+        alto: 540,
         alt: "Coeficientes de caudal del río Tormes en Puente Congosto, casi nulos en agosto",
         solucion: "Tormes en Puente Congosto (cuenca del Duero): régimen pluvial con algo de influencia nival y estiaje muy marcado, vertiente atlántica.",
-        credito: "Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
+        credito: "Redibujado por OPÓgina con los datos del examen. Fuente indicada en el examen: M.ª C. Muñoz-Delgado, Geografía 2.º Bachillerato, Anaya, 2023."
       }
     ]
   },
@@ -4617,22 +4617,22 @@ const practicas = [
       {
         nombre: "Ciudad 1",
         tipo: "Climograma",
-        imagen: "assets/practicas/cb-2021-b-geografia-1.jpg",
-        ancho: 717,
-        alto: 927,
+        imagen: "assets/practicas/cb-2021-b-geografia-1.svg",
+        ancho: 760,
+        alto: 518,
         alt: "Climograma con cuatro meses de verano casi sin lluvia, 490 mm al año",
         solucion: "Clima mediterráneo de verano seco y caluroso, con influencia atlántica. Los datos (19 m, 18,1 °C, 490 mm) corresponden, probablemente, a Huelva. Identificación de OPÓgina.",
-        credito: "Imagen tomada del examen."
+        credito: "Redibujado por OPÓgina con los datos del examen."
       },
       {
         nombre: "Ciudad 2",
         tipo: "Climograma",
-        imagen: "assets/practicas/cb-2021-b-geografia-2.jpg",
-        ancho: 720,
-        alto: 927,
+        imagen: "assets/practicas/cb-2021-b-geografia-2.svg",
+        ancho: 760,
+        alto: 518,
         alt: "Climograma con lluvias repartidas y mínimo en julio, 737 mm al año",
         solucion: "Clima mediterráneo húmedo, con máximos en primavera y otoño. Los datos (76 m, 14,3 °C, 737 mm) corresponden, probablemente, a Girona. Identificación de OPÓgina.",
-        credito: "Imagen tomada del examen."
+        credito: "Redibujado por OPÓgina con los datos del examen."
       },
       {
         nombre: "Tablas",
@@ -4908,12 +4908,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Climograma",
-        imagen: "assets/practicas/cm-2021-geografia-1.jpg",
-        ancho: 331,
-        alto: 436,
+        imagen: "assets/practicas/cm-2021-geografia-1.svg",
+        ancho: 760,
+        alto: 472,
         alt: "Climograma con lluvias máximas de mayo a agosto y temperaturas mínimas en julio",
         solucion: "Climograma de Ciudad del Cabo (Sudáfrica).",
-        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
+        credito: "Redibujado por OPÓgina con los valores leídos en la imagen de la copia de un preparador; son aproximados."
       }
     ]
   },
