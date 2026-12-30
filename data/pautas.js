@@ -3109,6 +3109,330 @@ const pautas = {
     terminos: [["Frente del Norte", "zona republicana aislada del Cantábrico."], ["Consejo de Aragón", "gobierno de mayoría anarquista entre 1936 y 1937."], ["Retaguardia", "territorio lejos del combate que lo sostiene."]],
     error: "Hablar de independencia de Asturias. Fue una medida de guerra."
   },
+  "ce-2016-3a-arte": {
+    pista: "Acércate y son flores. Aléjate y es una persona. ¿Qué gana el cuadro con ese juego?",
+    pasos: [
+      "Identifica: manierismo de corte, milanés al servicio de los Habsburgo en Viena y Praga.",
+      "Analiza: óleo, perfil sobre fondo oscuro, dibujo de botánico y decenas de especies reconocibles.",
+      "Interpreta: alegoría de una estación. La serie halaga al emperador, que reina sobre la naturaleza y el tiempo.",
+      "Contextualiza: gabinetes de curiosidades, coleccionismo y ciencia natural de finales del XVI.",
+      "Relaciona: olvidado durante siglos, lo recuperan los surrealistas. Compara con las imágenes dobles de Dalí."
+    ],
+    terminos: [["Manierismo", "arte del siglo XVI que busca lo raro y lo elegante."], ["Alegoría", "idea representada por una figura."], ["Wunderkammer", "cámara donde se reunían objetos raros."]],
+    error: "Tratarlo como un chiste o como un surrealista adelantado."
+  },
+  "ce-2016-3b-arte": {
+    pista: "¿Cómo se conserva una puerta mil años? Alguien construyó otra muralla encima.",
+    pasos: [
+      "Identifica: arquitectura militar del califato de Córdoba, siglo X.",
+      "Analiza: arco de herradura, alfiz, sillares colocados a soga y tizón, y torres que la flanquean.",
+      "Contextualiza: Abderramán III ocupa Ceuta en 931 para frenar a los fatimíes; la muralla se completa con al-Hakam II.",
+      "Explica la función: controlar el paso y mostrar el poder de Córdoba al otro lado del Estrecho.",
+      "Relaciona: Medina Azahara y la mezquita de Córdoba. Las murallas portuguesas la taparon y las obras recientes la sacaron a la luz."
+    ],
+    terminos: [["Alfiz", "moldura rectangular que enmarca el arco."], ["Soga y tizón", "sillares colocados a lo largo y a lo ancho, alternados."], ["Califato", "Estado cuyo jefe es también autoridad religiosa."]],
+    error: "Datarla en época nazarí o almohade por el arco de herradura."
+  },
+  "ce-2016-3c-arte": {
+    pista: "Esto iba a ser una urbanización de lujo. Casi nadie compró una parcela.",
+    pasos: [
+      "Identifica: modernismo catalán. Encargo de Eusebi Güell, con Josep Maria Jujol en los revestimientos.",
+      "Analiza: escalinata doble, fuentes, dragón o salamandra y sala de columnas dóricas inclinadas que sostiene la plaza.",
+      "Observa la técnica: _trencadís_, cerámica rota, y formas que siguen el terreno en vez de allanarlo.",
+      "Interpreta: ciudad jardín inglesa, símbolos catalanes y clásicos, y agua de lluvia recogida bajo la plaza.",
+      "Cierra: fracaso inmobiliario, parque público desde los años veinte y patrimonio mundial en 1984. Hoy limita el número de visitas."
+    ],
+    terminos: [["Trencadís", "mosaico de trozos de cerámica."], ["Ciudad jardín", "barrio de baja densidad con mucho verde."], ["Obra total", "la que integra todas las artes."]],
+    error: "Hablar solo de fantasía. Cada forma resuelve un problema."
+  },
+  "ml-2016-1-historia": {
+    pista: "Lee la última frase. El rey deja una decisión en manos de Bismarck.",
+    pasos: [
+      "Clasifica: telegrama diplomático, fuente primaria. Lo redacta el consejero Abeken para Bismarck. Es la versión previa al recorte.",
+      "Resume: el embajador francés exige una renuncia perpetua, el rey la rechaza y no vuelve a recibirlo.",
+      "Contextualiza: trono español vacante desde 1868, candidatura de Leopoldo de Hohenzollern promovida por Prim y temor francés a quedar rodeado.",
+      "Explica la maniobra: Bismarck acorta el texto y lo publica. Parece un insulto por ambas partes, y Francia declara la guerra el 19 de julio.",
+      "Cierra: Sedán, caída del Segundo Imperio, Comuna de París e Imperio alemán proclamado en Versalles en enero de 1871. Alsacia y Lorena quedan como herida."
+    ],
+    terminos: [["Casus belli", "motivo que justifica una guerra."], ["Realpolitik", "política guiada por intereses y no por principios."], ["Confederación de Alemania del Norte", "unión dirigida por Prusia desde 1867."]],
+    error: "Decir que Bismarck falsificó el telegrama. Lo recortó con intención."
+  },
+  "ml-2016-2-geografia": {
+    pista: "Empieza por la primera letra: A, B, C, D, E. Lo demás son matices.",
+    pasos: [
+      "Clasifica: mapa corocromático mundial, con clases definidas por temperatura y lluvia.",
+      "Lee el código: A tropical, B seco, C templado, D continental y E polar. La segunda letra indica la lluvia y la tercera, el calor.",
+      "Describe la distribución: bandas simétricas desde el ecuador, rotas por océanos, montañas y corrientes. Casi no hay D en el hemisferio sur.",
+      "Explica: latitud, circulación general, continentalidad, altitud y corrientes marinas.",
+      "Valora: claro y comparable, pero de límites rígidos. Compara fechas para ver el avance de los climas cálidos. Impacto en cultivos y agua; medidas de adaptación."
+    ],
+    terminos: [["Circulación general atmosférica", "movimiento del aire que reparte el calor del planeta."], ["Isoyeta", "línea que une puntos con igual precipitación."], ["Continentalidad", "efecto de la lejanía del mar."]],
+    error: "Recorrer el mapa país por país."
+  },
+  "ml-2016-3-arte": {
+    pista: "Busca el frontón y las columnas. Están, pero son de acero.",
+    pasos: [
+      "Identifica: Behrens, asesor artístico de la AEG, con el ingeniero Karl Bernhard, 1908-1909.",
+      "Analiza: armazón de acero, lateral de vidrio y soportes con articulación visible. El frontón lleva el logotipo.",
+      "Señala la contradicción: las esquinas de hormigón parecen sostener y no sostienen.",
+      "Interpreta: la industria merece arquitectura con dignidad. Behrens diseñó también lámparas y carteles: nace la imagen de empresa.",
+      "Relaciona: Deutscher Werkbund (1907). En su estudio trabajaron Gropius, Mies y Le Corbusier. Compara con la fábrica Fagus."
+    ],
+    terminos: [["Deutscher Werkbund", "asociación de artistas e industriales alemanes."], ["Protorracionalismo", "arquitectura que anticipa el Movimiento Moderno."], ["Imagen corporativa", "diseño común a todo lo que hace una empresa."]],
+    error: "Incluirla en la Bauhaus. Es diez años anterior."
+  },
+  "cb-2016-a-historia": {
+    pista: "Son 29 países de Asia y África. ¿Qué tienen en común además de haber sido colonias?",
+    pasos: [
+      "Resume los objetivos: cooperación económica, fin del colonialismo, desarme nuclear y coexistencia pacífica.",
+      "Nombra a los líderes: Sukarno, Nehru, Nasser y Zhou Enlai.",
+      "Distingue posiciones: prooccidentales, comunistas y neutrales. La continuidad está en Belgrado (1961) y el Movimiento de Países No Alineados.",
+      "Explica «Tercer Mundo»: lo acuña Alfred Sauvy en 1952 por analogía con el tercer estado. Rasgos: pasado colonial, dependencia, pobreza y crecimiento demográfico.",
+      "Explica su final: desaparece el bloque soviético en 1991 y el grupo es ya muy desigual. Hoy se habla de Sur global, término también discutido."
+    ],
+    terminos: [["No alineamiento", "rechazo a integrarse en los bloques de la Guerra Fría."], ["Neocolonialismo", "dominio económico tras la independencia."], ["Sur global", "conjunto de países de menor renta o peso en el orden mundial."]],
+    error: "Decir que allí se fundó el Movimiento de Países No Alineados. Se funda en 1961."
+  },
+  "cb-2016-b-geografia": {
+    pista: "Un volcán de Indonesia dejó sin vino a los canónigos de Santander.",
+    pasos: [
+      "Define: los libros de tazmías anotaban los diezmos que pagaba cada vecino. Permiten calcular cosechas.",
+      "Explica 1816: el Tambora, en abril de 1815, lanzó aerosoles que taparon el sol; coincidió con baja actividad solar, el mínimo de Dalton.",
+      "Relaciona cultivos y clima: el maíz necesita calor y lluvia de verano; la vid de chacolí, sol para madurar. En la costa cantábrica están cerca de su límite.",
+      "Explica la economía: agricultura de subsistencia, maíz desde el siglo XVII, y una mala cosecha significa hambre.",
+      "Valora el método: fuentes indirectas para reconstruir el clima antes de los termómetros. Cuida el límite de 150 palabras."
+    ],
+    terminos: [["Proxy", "dato indirecto que permite conocer el clima pasado."], ["Diezmo", "décima parte de la cosecha que se pagaba a la Iglesia."], ["Pequeña Edad de Hielo", "periodo frío entre los siglos XIV y XIX."]],
+    error: "Culpar solo al volcán. La pregunta pide dos causas."
+  },
+  "cb-2016-c1-arte": {
+    pista: "Mira qué hacen sus uñas. Casi nadie había pintado algo tan pequeño.",
+    pasos: [
+      "Identifica: Georges de La Tour, pintor de Lorena, barroco, hacia 1638.",
+      "Analiza: una vela como única luz, volúmenes simples, gama de rojos y marrones, silencio y espacio vacío.",
+      "Interpreta: escena corriente o embarazo y penitencia. No hay acuerdo, y conviene decirlo.",
+      "Contextualiza: guerra de los Treinta Años, peste y pobreza en Lorena. Contrarreforma y tenebrismo de raíz caravaggista.",
+      "Valora: olvidado hasta el siglo XX, hoy gusta por su sencillez casi moderna. Compara con Caravaggio y con Honthorst."
+    ],
+    terminos: [["Tenebrismo", "contraste fuerte de luz y sombra."], ["Pintura de género", "escenas de la vida corriente."], ["Nocturno", "escena iluminada por una luz artificial."]],
+    error: "Copiar datos de Caravaggio y no mirar lo que aquí cambia: calma y geometría."
+  },
+  "cb-2016-c2-arte": {
+    pista: "Caminan hacia la muerte. ¿Lo hacen todos igual?",
+    pasos: [
+      "Identifica: grupo en bronce de Rodin, encargado por Calais en 1884 e inaugurado en 1895.",
+      "Analiza: seis figuras exentas, sin centro, con gestos distintos. Superficies rugosas, manos y pies grandes.",
+      "Relata el tema: en 1347, seis notables se ofrecen a Eduardo III para salvar la ciudad sitiada, según Froissart. Fueron perdonados.",
+      "Interpreta: héroes humanos, con miedo y duda. Rodin quería el grupo a ras de suelo, y el Ayuntamiento lo puso en alto.",
+      "Valora: rompe con el monumento de pedestal. Hay varias fundiciones. Compara con la escultura académica de su época."
+    ],
+    terminos: [["Exenta", "escultura que se puede rodear."], ["Cera perdida", "técnica en la que el metal ocupa el lugar de la cera."], ["Non finito", "aspecto inacabado buscado."]],
+    error: "Decir que murieron. La reina Felipa intercedió por ellos."
+  },
+  "cb-2016-d-historia": {
+    pista: "Es el rey visigodo que quiso unir la península con las armas.",
+    pasos: [
+      "Responde: la conquista visigoda de Cantabria. El rey es Leovigildo y el año, 574.",
+      "Nombra el género: hagiografía. La vida de san Millán la escribe Braulio de Zaragoza hacia 640, más de sesenta años después.",
+      "Critica la fuente: su fin es ejemplar. El castigo divino explica la derrota, pero deja ver un «senado» local.",
+      "Contrasta: la crónica de Juan de Bíclaro, contemporánea, habla de la toma de Amaya.",
+      "Contextualiza: campañas contra suevos, bizantinos y vascones, rebelión de Hermenegildo y conversión de Recaredo en 589."
+    ],
+    terminos: [["Hagiografía", "relato de la vida de un santo."], ["Regnum", "reino; aquí, el visigodo de Toledo."], ["Arrianismo", "doctrina que niega la igualdad del Hijo con el Padre."]],
+    error: "Situarlo en las guerras cántabras de Augusto."
+  },
+  "cb-2016-e-historia": {
+    pista: "Una de las respuestas está en otro bloque del mismo examen.",
+    pasos: [
+      "Empieza por las seguras. Bandung aparece en el bloque A, así que es un punto regalado.",
+      "Ordena después las diez en el tiempo: dos antiguas, dos medievales, tres modernas y tres contemporáneas.",
+      "Ayúdate de lo que rodea a cada hecho: Verdún reparte el Imperio de Carlomagno; la Mesta es de Alfonso X; Esquilache, de Carlos III.",
+      "Precisa si puedes: Sedán, 2 de septiembre; la URSS, 8 de agosto, dos días después de Hiroshima.",
+      "Escribe «a. C.» donde toca. Un año sin eso es un error."
+    ],
+    terminos: [["Mesta", "organización de los ganaderos trashumantes de Castilla."], ["Cuius regio, eius religio", "la religión del príncipe es la del territorio, principio de Augsburgo."], ["Terminus", "fecha límite para datar un hecho."]],
+    error: "Dejar casillas en blanco. Un siglo razonado es mejor que nada, si las bases no penalizan."
+  },
+  "cb-2016-f-geografia": {
+    pista: "El mes más cálido es julio. Con eso ya puedes tachar varias ciudades.",
+    pasos: [
+      "Lee: 1388 mm, 19,3 °C de media, 18 °C de amplitud, ningún mes seco y máximo de lluvia en junio y septiembre.",
+      "Clasifica: Cfa. C, porque el mes más frío está entre 0 y 18 °C; f, sin estación seca; a, verano de más de 22 °C.",
+      "Descarta por hemisferio: Melbourne, Buenos Aires, Sídney, Lima y Fiyi. Después, por calor constante, Singapur y Manila; por sequía, Las Vegas; por frío, Terranova.",
+      "Decide entre las que quedan: Tokio y Orlando son Cfa. Los datos no coinciden del todo con ninguna, así que argumenta: Tokio encaja mejor por su verano caluroso y su invierno fresco.",
+      "Aconseja: diciembre. Llueve casi lo mismo que en julio, pero hay 10 °C y no 28 °C con humedad. Añade el riesgo de tifones a final de verano."
+    ],
+    terminos: [["Clima subtropical húmedo", "el de las fachadas orientales de los continentes."], ["Monzón", "viento que cambia de sentido según la estación."], ["Bochorno", "calor con mucha humedad."]],
+    error: "Responder solo con el nombre de la ciudad. Cuenta el razonamiento."
+  },
+  "cn-2016-1-geografia": {
+    pista: "La salida no es el premio del final. Es donde se comprueba lo aprendido.",
+    pasos: [
+      "Sitúa: curso, criterio de evaluación y competencias del currículo canario. Una sola pregunta guía, como «¿por qué cambia tanto el paisaje en veinte kilómetros?».",
+      "Reparte las seis sesiones: reto e ideas previas, relieve volcánico, clima y mar de nubes, pisos de vegetación, impacto humano y preparación de la salida.",
+      "Diseña la salida: transecto de medianías a cumbre con cuaderno, mapa topográfico y toma de datos. Compara vertientes de barlovento y sotavento.",
+      "Atiende a la diversidad: tareas en pasos cortos, tiempos marcados, papeles en el grupo y apoyos visuales para el alumno con TDAH.",
+      "Evalúa con rúbrica un producto real: una cliserie comentada o una guía para las familias, y así las acercas al centro."
+    ],
+    terminos: [["Medianías", "franja de altitud media de las islas, tradicionalmente agrícola."], ["Laurisilva", "bosque húmedo de hoja perenne propio de la Macaronesia."], ["Transecto", "recorrido en línea para observar cambios."]],
+    error: "Llenar páginas de legislación y no contar qué hace el alumno en cada sesión."
+  },
+  "cn-2016-2-geografia": {
+    pista: "CLIL y RedECOS no están de adorno. Pide que los uses.",
+    pasos: [
+      "Elige un lugar real y justifica: La Laguna, Vegueta, La Orotava o Teguise. Relaciónalo con el espacio urbano de 3.º de ESO.",
+      "Parte de los contenidos: emplazamiento, situación, plano, fases de crecimiento, funciones y problemas.",
+      "Organiza antes, durante y después: plano con tareas, itinerario por parejas y puesta en común.",
+      "Integra: fichas breves en inglés por CLIL; movilidad, residuos y agua por RedECOS; y otras materias, como Lengua o Plástica.",
+      "Cierra con el proyecto: una audioguía o un mapa digital, con rúbrica, papeles para todos y conexión con la unidad siguiente."
+    ],
+    terminos: [["CLIL", "enseñanza de una materia en otro idioma."], ["Actividad complementaria", "la que se hace en horario lectivo fuera de lo habitual."], ["Aprendizaje significativo", "el que enlaza con lo que ya se sabe."]],
+    error: "Proponer una excursión con guía y sin tareas."
+  },
+  "cn-2016-3-historia": {
+    pista: "En el aula hay seis nacionalidades y el tema va de personas que llegan a unas islas.",
+    pasos: [
+      "Ordena el contenido: islas de señorío, como Lanzarote, Fuerteventura, La Gomera y El Hierro, y de realengo: Gran Canaria, La Palma y Tenerife, conquistadas entre 1478 y 1496.",
+      "Explica la sociedad: repartimientos de tierra y agua, ingenios de azúcar, castellanos, portugueses, genoveses, moriscos y esclavos africanos.",
+      "Trata con rigor a los aborígenes: muertes, esclavitud, bautismo, mestizaje y pervivencias. Usa fuentes de distinto punto de vista.",
+      "Reparte seis sesiones con un producto en cada fase: mapa, ficha de un poblador, debate y visita a un museo, un ingenio o un casco fundacional.",
+      "Atiende a la diversidad: glosario visual, parejas lingüísticas y textos adaptados. Conecta con las migraciones de hoy, sin señalar a nadie."
+    ],
+    terminos: [["Realengo", "territorio que depende directamente de la Corona."], ["Repartimiento", "entrega de tierras y aguas a los colonos."], ["Ingenio", "instalación para fabricar azúcar."]],
+    error: "Contar solo la conquista militar. Se pide la sociedad que nace después."
+  },
+  "md-2016-1-historia": {
+    pista: "¿Por qué castigar a una estatua? Fíjate en el orden en que le quitan las cosas.",
+    pasos: [
+      "Clasifica: crónica del siglo XV, fuente narrativa. Valera escribe después y es favorable a Isabel.",
+      "Analiza el rito: cada noble quita el símbolo de su cargo. Corona, justicia y mando. Al final, el infante Alfonso es aclamado.",
+      "Contextualiza: Enrique IV, Juana, a quien sus enemigos llaman la Beltraneja, el favor a Beltrán de la Cueva y nobles que quieren controlar la Corona.",
+      "Explica la idea política: un rey puede ser depuesto si es tirano. Es un argumento antiguo al servicio de un bando.",
+      "Cierra: guerra civil, muerte de Alfonso en 1468, Guisando e Isabel, reina en 1474. Critica los insultos: son propaganda."
+    ],
+    terminos: [["Cadahalso", "tablado para un acto solemne."], ["Tiranía", "gobierno injusto que justifica la resistencia."], ["Bando nobiliario", "alianza de linajes por el poder."]],
+    error: "Tomar por hechos las acusaciones contra el rey."
+  },
+  "md-2016-2-geografia": {
+    pista: "Primero el mapa de altura. Lo que pasa a 5500 metros explica lo de abajo.",
+    pasos: [
+      "Lee el de altura: las líneas unen puntos donde la presión de 500 hPa está a la misma altitud. Un mínimo cerrado es aire frío.",
+      "Lee el de superficie: anticiclón de 1036 hPa en las Azores y borrasca de 985 hPa hacia el noreste. Isobaras juntas, viento fuerte.",
+      "Explica: la corriente en chorro se ondula, y un embolsamiento frío puede quedar aislado. Encima de un mar cálido, el aire sube y descarga.",
+      "Predice: viento del norte, frío y nieve en montaña; cierzo y tramontana; lluvia y temporal en el noreste y Baleares; más tranquilo al suroeste. En Canarias, alisio.",
+      "Cierra con riesgos: inundaciones y mala mar. Medidas: avisos, cauces libres y planes de emergencia. Recuerda que estos dos mapas son de días distintos."
+    ],
+    terminos: [["DANA", "depresión aislada en niveles altos."], ["Corriente en chorro", "viento muy rápido en altura que separa masas de aire."], ["Vaguada", "ondulación de aire frío hacia el sur."]],
+    error: "Llamar gota fría a cualquier tormenta fuerte."
+  },
+  "md-2016-3-arte": {
+    pista: "No busques un desnudo. Busca un movimiento.",
+    pasos: [
+      "Identifica: Duchamp, 1912, entre el cubismo y el futurismo.",
+      "Analiza: planos ocres y marrones, figura repetida en diagonal, líneas de movimiento y título escrito en el lienzo.",
+      "Busca las fuentes: cronofotografía de Marey y Muybridge, y cine.",
+      "Cuenta la recepción: los cubistas le pidieron retirarlo del Salón de los Independientes, y en el Armory Show de Nueva York (1913) fue un escándalo.",
+      "Relaciona: después deja la pintura «de la retina» y llega al _ready-made_. Compara con Balla y con el _Desnudo_ clásico."
+    ],
+    terminos: [["Cronofotografía", "serie de fotos que descompone un movimiento."], ["Simultaneidad", "varios momentos en una misma imagen."], ["Armory Show", "exposición que llevó la vanguardia a Estados Unidos."]],
+    error: "Llamarlo dadaísta. Dadá nace en 1916."
+  },
+  "vc-2016-1-geografia": {
+    pista: "Cuenta las carreteras y las manchas rosas que rodean lo verde.",
+    pasos: [
+      "Clasifica: mapa topográfico y temático. Localiza al sur de Valencia, entre el Turia y el Júcar.",
+      "Explica la formación: restinga que cierra un antiguo golfo y laguna que se rellena con sedimentos de ríos y barrancos.",
+      "Describe los ambientes: dunas y pinar de la Devesa, laguna, marjal de arroz y monte. Aves acuáticas y pesca tradicional.",
+      "Relaciona usos: arrozal que inunda y desagua por golas, que ha ido ganando terreno a la laguna; puerto, autovías, industria y turismo.",
+      "Impacto: aguas eutrofizadas, falta de caudal, urbanización y barrancos que arrastran riadas, como en octubre de 2024. Medidas: caudal ecológico, depuración, filtros verdes y ordenar el suelo inundable. Parque natural desde 1986."
+    ],
+    terminos: [["Albufera", "laguna costera separada del mar por una barra de arena."], ["Gola", "canal que comunica la laguna con el mar."], ["Eutrofización", "exceso de nutrientes que agota el oxígeno del agua."]],
+    error: "Describir un paraíso natural. Es un paisaje muy trabajado por el ser humano."
+  },
+  "vc-2016-2-historia": {
+    pista: "Compara el artículo 2 y el 3. ¿Quién juzga cada delito?",
+    pasos: [
+      "Clasifica: texto legal, fuente primaria. Ley aprobada por las Cortes y sancionada por el rey.",
+      "Analiza: castiga las ofensas a la nación, a sus símbolos y al Ejército. Las del Ejército pasan a tribunales militares.",
+      "Contextualiza: derrota de 1898, militares ofendidos, auge del catalanismo y asalto a la revista satírica _¡Cu-Cut!_ en noviembre de 1905.",
+      "Explica las consecuencias: Gobierno Moret, cesión del poder civil y Solidaritat Catalana, que arrasa en 1907.",
+      "Sigue el hilo: Semana Trágica, Juntas de Defensa y golpe de Primo de Rivera. La República la derogó en abril de 1931."
+    ],
+    terminos: [["Militarismo", "influencia del Ejército en la política."], ["Fuero militar", "jurisdicción propia para los militares."], ["Restauración", "régimen de 1874 a 1923, basado en el turno de partidos."]],
+    error: "Dedicar el comentario a acertar el nombre. El enunciado dice que no interesa."
+  },
+  "vc-2016-3a-arte": {
+    pista: "El dueño había sido embajador en Roma. ¿Qué quiso traerse?",
+    pasos: [
+      "Identifica: patio renacentista del palacio de Jerónimo Vich, embajador de Fernando el Católico ante el papa.",
+      "Analiza: columnas y arcos de mármol de Carrara, capiteles corintios, arco central mayor y ventanas de tres huecos.",
+      "Explica el origen: piezas labradas en Génova y enviadas por mar. De los primeros ejemplos del Renacimiento «a la romana» en España.",
+      "Interpreta: gusto italiano como signo de rango. El patio es la fachada que ve la visita.",
+      "Cierra: el palacio se derribó en 1859. Las piezas se repartieron y el patio se volvió a montar en el museo."
+    ],
+    terminos: [["Serliana", "vano triple con arco central y dinteles a los lados."], ["Anastilosis", "reconstrucción con las piezas originales."], ["Mecenas", "quien protege y paga a los artistas."]],
+    error: "Describirlo como claustro. Es el patio de una casa noble."
+  },
+  "vc-2016-3b-arte": {
+    pista: "El coro no está en el suelo. Hay que subir a él.",
+    pasos: [
+      "Identifica: gótico final de la Corona de Aragón, arciprestal de Morella, siglo XV.",
+      "Analiza: escalera de caracol que abraza un pilar y relieves en banda ascendente, con figuras pequeñas y policromía.",
+      "Lee el tema: escenas sagradas que se siguen al subir. La forma marca el orden de lectura.",
+      "Explica lo raro: coro en alto en el centro de la nave, sobre una bóveda muy plana, para no cerrar la vista del altar.",
+      "Contextualiza: ciudad rica por la lana, vendida a Italia, y disputas del Cisma de Occidente, con Benedicto XIII y san Vicente Ferrer en Morella en 1414."
+    ],
+    terminos: [["Coro", "lugar donde el clero canta y reza."], ["Arciprestal", "iglesia principal de una zona."], ["Policromía", "pintura que cubre una escultura."]],
+    error: "Comentar solo la arquitectura. Cae como escultura."
+  },
+  "vc-2016-3c-arte": {
+    pista: "Alguien sale por la puerta del fondo. Y en el suelo hay un tizón.",
+    pasos: [
+      "Identifica: Velázquez, hacia 1632, tras su primer viaje a Italia.",
+      "Cuenta el tema: la familia de Tomás le manda una mujer para que deje los hábitos. Él la ahuyenta con un tizón, y dos ángeles le ciñen el cíngulo de castidad.",
+      "Analiza: composición en triángulo, perspectiva marcada por la puerta y la chimenea, y luz clara, ya sin tenebrismo.",
+      "Observa: rostros reales, libros y tintero en primer término, y ternura en vez de drama.",
+      "Compara: _La fragua de Vulcano_ y _La túnica de José_ por el espacio. Contextualiza con el encargo religioso para los dominicos de Orihuela."
+    ],
+    terminos: [["Cíngulo", "cordón que simboliza la castidad."], ["Naturaleza muerta", "conjunto de objetos sin figuras."], ["Atmósfera", "sensación de aire entre las figuras."]],
+    error: "Fijarse solo en los ángeles. La historia se entiende por la mujer y el tizón."
+  },
+  "pv-2016-1-historia": {
+    pista: "El primero aconseja en secreto. El segundo ordena en público. ¿Qué ha cambiado en 83 años?",
+    pasos: [
+      "Clasifica los dos: memorial político reservado y decreto real. Cambian el autor, el destinatario y la fuerza legal.",
+      "Encuentra el hilo común: extender las leyes de Castilla a los demás reinos.",
+      "Marca la diferencia: Olivares propone caminos y fracasa en 1640; Felipe V aplica el «derecho de conquista» tras Almansa.",
+      "Contextualiza: Monarquía compuesta de los Austrias, guerra de Sucesión y modelo borbónico francés.",
+      "Matiza: Aragón recuperó su derecho civil en 1711; Mallorca (1715) y Cataluña (1716) tuvieron decretos propios; Navarra y las provincias vascas conservaron sus fueros por su lealtad."
+    ],
+    terminos: [["Derecho de conquista", "el que alega el vencedor para imponer sus leyes."], ["Nueva Planta", "decretos de Felipe V que reorganizaron la Corona de Aragón."], ["Pactismo", "idea de que el rey gobierna por acuerdo con el reino."]],
+    error: "Comentarlos por separado. La nota está en la comparación."
+  },
+  "pv-2016-2-geografia": {
+    pista: "Son cuatro pisos. Empieza por abajo, donde está el roble.",
+    pasos: [
+      "Rotula de abajo arriba: piso colino, con roble, castaño y prados, hasta unos 500-600 m; montano, con haya y roble albar, hasta unos 1500-1600.",
+      "Sigue: subalpino, con enebro, brezo y arándano, y pinar natural solo en algunos puntos; y alpino, con pasto y roca, desde unos 2200.",
+      "Explica: la temperatura baja unos 0,6 °C cada cien metros, llueve más y la nieve acorta el verano.",
+      "Compara vertientes: la norte, húmeda; la sur, con rebollo y encina. En los Pirineos el subalpino lleva pino negro.",
+      "Relaciona usos: caseríos abajo y pastos de verano arriba. Impacto: eucalipto y pino de Monterrey, incendios y calentamiento, que empuja los pisos hacia arriba. Medidas: bosque propio, ganadería extensiva y espacios protegidos."
+    ],
+    terminos: [["Cliserie", "sucesión de la vegetación según la altitud."], ["Gradiente térmico", "descenso de la temperatura con la altura."], ["Solana y umbría", "ladera soleada y ladera en sombra."]],
+    error: "Poner pino negro en el Cantábrico. Es de los Pirineos."
+  },
+  "pv-2016-3-arte": {
+    pista: "Son las puertas de un retablo. Falta algo en el centro.",
+    pasos: [
+      "Identifica: Hugo van der Goes, pintor flamenco de Gante, óleo sobre tabla.",
+      "Describe: por un lado, la Trinidad y el clérigo Edward Bonkil con ángeles que tocan el órgano; por el otro, Jacobo III de Escocia con san Andrés y Margarita de Dinamarca con un santo guerrero.",
+      "Analiza: detalle minucioso, volumen escultórico y expresión contenida. Los rostros reales pudo añadirlos otra mano.",
+      "Interpreta: devoción, linaje y memoria. Escudos y música muestran quién paga y para qué capilla.",
+      "Contextualiza: comercio entre Flandes y Escocia. Compara con el _Tríptico Portinari_, del mismo pintor, y con Van Eyck."
+    ],
+    terminos: [["Trono de gracia", "Dios Padre que muestra al Hijo muerto."], ["Donante", "quien encarga la obra y aparece en ella."], ["Grisalla", "pintura en grises que imita la escultura."]],
+    error: "Suponer que está completo. Probablemente se perdió la parte central."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

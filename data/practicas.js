@@ -7070,6 +7070,596 @@ const practicas = [
     ]
   },
   {
+    id: "ce-2016-3a-arte",
+    examen: "ce-2016",
+    parte: "Ejercicio 3 de 3, primera obra",
+    disciplina: "Historia del Arte",
+    titulo: "Una cara hecha de flores",
+    apartados: [
+      "Comente las siguientes obras de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ce-2016-3a-arte-1.jpg",
+        ancho: 937,
+        alto: 1250,
+        alt: "Perfil de un busto humano formado por completo con flores y hojas",
+        solucion: "Giuseppe Arcimboldo, _La primavera_, 1573. Museo del Louvre, París.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ce-2016-3b-arte",
+    examen: "ce-2016",
+    parte: "Ejercicio 3 de 3, segunda obra",
+    disciplina: "Historia del Arte",
+    titulo: "La puerta escondida dentro de la muralla",
+    apartados: [
+      "Comente las siguientes obras de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        texto: "Es un arco de herradura con alfiz, de sillares de piedra, integrado en un lienzo de muralla que quedó oculto dentro de otra posterior. La fotografía es de autoría ajena: se describe y se enlaza.",
+        solucion: "Puerta califal de Ceuta, siglo X.",
+        enlaces: [["Ver la fotografía en la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=2895"]]
+      }
+    ]
+  },
+  {
+    id: "ce-2016-3c-arte",
+    examen: "ce-2016",
+    parte: "Ejercicio 3 de 3, tercera obra",
+    disciplina: "Historia del Arte",
+    titulo: "Un reptil guarda la escalera",
+    apartados: [
+      "Comente las siguientes obras de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ce-2016-3c-arte-1.jpg",
+        ancho: 1100,
+        alto: 733,
+        alt: "Doble escalinata con muros de cerámica blanca y de colores que sube hacia una sala de columnas",
+        solucion: "Antoni Gaudí, escalinata del dragón del parque Güell, Barcelona, 1900-1914.",
+        credito: "El mismo lugar que cayó: Canaan, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2016-1-historia",
+    examen: "ml-2016",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "El telegrama que empezó una guerra",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Al canciller federal, conde Bismarck.",
+          "Su Majestad el Rey me escribe:",
+          "«M. Benedetti me interceptó en el paseo a fin de exigirme, insistiendo en forma inoportuna, que yo le autorizara a telegrafiar de inmediato a París, que me comprometería, de ahora en adelante, a abstenerme de dar mi aprobación para que se renueve la candidatura de los Hohenzollern. Rehusé hacer esto, la última vez con cierta severidad, informándole que no sería posible ni correcto asumir tales obligaciones (para siempre jamás). Naturalmente, le informé que no había recibido ninguna noticia aún y, ya que él había sido informado antes que yo por la vía de París y Madrid, él podía fácilmente entender por qué mi gobierno estaba otra vez fuera de la discusión.",
+          "Desde entonces, Su Majestad ha recibido noticias del príncipe (padre del candidato Hohenzollern al trono español). Su Majestad ya había informado al conde Benedetti que estaba esperando este mensaje; mas, en vista de la exigencia arriba mencionada y en consonancia con el consejo del conde Eulenburg y mío, decidió no recibir de nuevo al enviado francés, sino informarle a través de un ayudante, que Su Majestad había recibido, ahora, confirmación de las noticias que Benedetti ya había recibido de París y que él no tenía nada más que decir al embajador.",
+          "Su Majestad deja a juicio de Su Excelencia comunicar o no, de manera inmediata, a nuestros embajadores y a la prensa, la nueva exigencia de Benedetti y el rechazo de la misma»."
+        ],
+        solucion: "Telegrama de Ems, 13 de julio de 1870."
+      }
+    ]
+  },
+  {
+    id: "ml-2016-2-geografia",
+    examen: "ml-2016",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Cinco letras para todo el planeta",
+    apartados: [
+      "Analice el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ml-2016-2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 729,
+        alt: "Mapa del mundo coloreado según las zonas climáticas, con una leyenda de letras",
+        solucion: "Climas del mundo según la clasificación de Köppen.",
+        credito: "Mapa equivalente, no el del examen: periodo 1991-2020, Beck y otros (2023), CC BY 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2016-3-arte",
+    examen: "ml-2016",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una fábrica con aire de templo",
+    apartados: [
+      "Comente la imagen de arte."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ml-2016-3-arte-1.jpg",
+        ancho: 1100,
+        alto: 808,
+        alt: "Gran nave industrial con frontón poligonal, ventanal enorme y pilares de acero a la vista en el lateral",
+        solucion: "Peter Behrens, fábrica de turbinas de la AEG, Berlín, 1909.",
+        credito: "Doris Antony, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cb-2016-a-historia",
+    examen: "cb-2016",
+    parte: "Bloque A, ejercicio 1",
+    disciplina: "Historia",
+    titulo: "Los que no querían elegir bando",
+    apartados: [
+      "A partir del análisis del texto, establezca: ¿cuáles fueron los objetivos de la Conferencia de Bandung?; identifique a los líderes de la iniciativa; ¿cuáles fueron las posiciones de los países participantes y su continuidad en conferencias posteriores?",
+      "A partir de sus conocimientos: explique la expresión «Tercer Mundo»; caracterice los rasgos comunes de esos países; señale cuándo y por qué pierde vigencia el término."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«La Conferencia Afroasiática ha examinado la situación de Asia y África y ha discutido los medios mediante los cuales los pueblos de los referidos continentes pueden realizar la más completa colaboración económica, cultural y política.",
+          "La Conferencia Afroasiática ha reconocido la urgencia de promover el desarrollo económico en los continentes asiático y africano. Se ha manifestado un deseo general de favorecer la cooperación económica entre los países participantes sobre la base del recíproco interés y del respeto por la soberanía nacional. […] La Conferencia Afroasiática ha discutido los problemas de los pueblos dependientes y del colonialismo y los males derivados del sometimiento de los pueblos a la sujeción del extranjero, a su dominio y a su explotación. La Conferencia está de acuerdo en declarar que el colonialismo en todas sus manifestaciones es un mal al que debe ponerse rápidamente fin…",
+          "[…] Todos los países deben cooperar particularmente por medio de las Naciones Unidas para lograr la reducción de los armamentos y la eliminación de las armas nucleares bajo control internacional eficaz. Es de esta manera como la paz internacional puede ser asegurada y la energía nuclear utilizada exclusivamente con fines pacíficos…",
+          "Todas las naciones deben tener el derecho de escoger sus propios sistemas político y económico y su propio medio de vida, de conformidad con los principios y los fines de las Naciones Unidas…",
+          "La Conferencia Afroasiática ha prestado seria atención al problema de la paz y la cooperación mundial. Libre de sospechas y de miedos y animados por la fe y la buena voluntad de una hacia otra, las naciones deberían de practicar la tolerancia y vivir juntos en paz de buenos vecinos…»"
+        ],
+        solucion: "Conferencia de Bandung, comunicado final, 24 de abril de 1955."
+      }
+    ]
+  },
+  {
+    id: "cb-2016-b-geografia",
+    examen: "cb-2016",
+    parte: "Bloque B, ejercicio 2",
+    disciplina: "Geografía",
+    titulo: "El verano que no llegó",
+    apartados: [
+      "¿Qué son los libros de tazmías?",
+      "¿A qué se denomina «el año sin verano»? ¿Qué dos causas directas influyeron en él?",
+      "Adecuación de los cultivos mencionados con el clima de las regiones que se indican y en la economía de Cantabria (máximo 150 palabras)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "La autora busca en Cantabria las huellas del año sin verano. Como faltan datos directos, usa fuentes indirectas: las actas del Cabildo de Santander de 1816, que recogen la pérdida de la cosecha de chacolí y la escasez de maíz, y los libros de tazmías de cuarenta localidades de 1815 a 1817. Concluye que en 1816 el verano fue frío, nublado y muy lluvioso, y que la cosecha fue mísera y se retrasó hasta noviembre. El texto tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Carmen Gonzalo de Andrés, _Revista del Aficionado a la Meteorología_, 5, noviembre de 2002. 1816: erupción del Tambora (1815) y mínimo de actividad solar.",
+        enlaces: [["Leer el fragmento en la copia, página 10", "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "cb-2016-c1-arte",
+    examen: "cb-2016",
+    parte: "Bloque C, ejercicio 3, documento A",
+    disciplina: "Historia del Arte",
+    titulo: "Una mujer, una vela y una pulga",
+    apartados: [
+      "Título, autor y cronología aproximada.",
+      "Breve análisis formal: tema, técnica, línea y color, composición, volumen, perspectiva, luz y sentimiento o expresión.",
+      "Contexto histórico, estilo y relevancia actual (en un máximo de 150 palabras)."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2016-c1-arte-1.jpg",
+        ancho: 947,
+        alto: 1250,
+        alt: "Mujer sentada a la luz de una vela, con la camisa abierta, que aprieta algo entre los dedos",
+        solucion: "Georges de La Tour, _La mujer de la pulga_, hacia 1638. Musée Lorrain, Nancy.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cb-2016-c2-arte",
+    examen: "cb-2016",
+    parte: "Bloque C, ejercicio 3, documento B",
+    disciplina: "Historia del Arte",
+    titulo: "Un héroe que no parece un héroe",
+    apartados: [
+      "Título, autor y cronología aproximada.",
+      "Análisis formal: tipo, tema, material, técnica, localización, composición, movimiento y fidelidad al objeto representado.",
+      "Contexto histórico, estilo y relevancia actual (en un máximo de 150 palabras)."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cb-2016-c2-arte-1.jpg",
+        ancho: 833,
+        alto: 1250,
+        alt: "Detalle de la cabeza y los hombros de una figura de bronce de expresión grave",
+        solucion: "Auguste Rodin, _Los burgueses de Calais_, 1884-1895.",
+        credito: "La misma obra, en otra fotografía de detalle: Nitot, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cb-2016-d-historia",
+    examen: "cb-2016",
+    parte: "Bloque D",
+    disciplina: "Historia",
+    titulo: "Un santo anuncia una derrota",
+    apartados: [
+      "¿Qué acontecimiento histórico se anuncia en el texto?",
+      "Indique la naturaleza del documento en función del género literario.",
+      "Establezca el nombre del monarca que falta en la línea de puntos.",
+      "Date el acontecimiento."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "En Cuaresma, a Emiliano se le revela la destrucción de Cantabria. Convoca al senado para el día de Pascua, reprocha a los presentes sus crímenes y los llama a la penitencia. Abundancio atribuye el aviso a los desvaríos de la vejez; Emiliano le anuncia que lo sufrirá en persona, y así ocurre, por la espada de un rey cuyo nombre se ha borrado del texto. La traducción es de autoría desconocida: se resume y se enlaza.",
+        solucion: "Braulio de Zaragoza, _Vita S. Emiliani_, 33. Conquista de Cantabria por Leovigildo, 574.",
+        enlaces: [["Leer el fragmento en la copia, página 16", "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "cb-2016-e-historia",
+    examen: "cb-2016",
+    parte: "Bloque E",
+    disciplina: "Historia",
+    titulo: "Diez fechas sin red",
+    apartados: [
+      "Asigne la cronología (año) correspondiente a los acontecimientos históricos."
+    ],
+    documentos: [
+      {
+        nombre: "Lista de acontecimientos",
+        tipo: "Texto",
+        texto: "Batalla de Sedán. Paz de Augsburgo. Fin de la guerra del Peloponeso. Tratado de Verdún. Conferencia de Bandung. Creación de la Mesta. Publicación de «El espíritu de las leyes», de Montesquieu. Llegada de los romanos a la península ibérica. La URSS declara la guerra a Japón en la Segunda Guerra Mundial. Motín de Esquilache.",
+        solucion: "Sedán, 1870. Augsburgo, 1555. Peloponeso, 404 a. C. Verdún, 843. Bandung, 1955. Mesta, 1273. _El espíritu de las leyes_, 1748. Romanos, 218 a. C. URSS contra Japón, 1945. Esquilache, 1766."
+      }
+    ]
+  },
+  {
+    id: "cb-2016-f-geografia",
+    examen: "cb-2016",
+    parte: "Bloque F",
+    disciplina: "Geografía",
+    titulo: "¿Cuándo le conviene viajar a Alicia?",
+    apartados: [
+      "Señale el tipo de clima según la clasificación de Köppen.",
+      "Señale a cuál de las siguientes ciudades puede pertenecer el climograma: Tokio, Hong Kong, Nueva Delhi, Melbourne, Terranova, Fiyi, Manila, Orlando, Lima, Singapur, Buenos Aires, Las Vegas, Florencia, Sídney.",
+      "Alicia es una profesora que suele irse de vacaciones en julio y en diciembre, y le gusta hacer senderismo. Según el climograma, ¿en qué mes le recomendaría viajar? Justifique su respuesta."
+    ],
+    documentos: [
+      {
+        nombre: "Climograma",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cb-2016-f-geografia-1.svg",
+        ancho: 760,
+        alto: 518,
+        alt: "Climograma con lluvia abundante todos los meses y veranos calurosos",
+        solucion: "Clima subtropical húmedo (Cfa).",
+        credito: "Gráfico rehecho por OPÓgina con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "cn-2016-1-geografia",
+    examen: "cn-2016",
+    parte: "Supuesto 1 de 3. Se elige uno",
+    disciplina: "Geografía",
+    titulo: "Las islas, de la costa a la cumbre",
+    apartados: [
+      "Diseñe un aprendizaje basado en proyectos, de seis sesiones de aula, con tareas que vinculen los elementos del medio natural canario, muestren los principales paisajes de las islas y ayuden a valorar el patrimonio natural y el medio ambiente.",
+      "El desarrollo debe aplicarse en una salida de campo por espacios naturales protegidos de medianías y cumbre, donde se evalúe lo trabajado en el aula."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Centro de medianías o del interior insular, con nivel cultural medio y económico medio-bajo, y poca participación de las familias. Grupo de 24 alumnos con ritmos de aprendizaje distintos; uno tiene diagnóstico de TDAH.",
+        solucion: "Supuesto didáctico: paisajes naturales de Canarias."
+      }
+    ]
+  },
+  {
+    id: "cn-2016-2-geografia",
+    examen: "cn-2016",
+    parte: "Supuesto 2 de 3. Se elige uno",
+    disciplina: "Geografía",
+    titulo: "Una mañana en el casco antiguo",
+    apartados: [
+      "Diseñe, planifique y desarrolle una actividad complementaria interdisciplinar, dentro del proyecto final de una unidad didáctica del segundo trimestre: la visita al casco histórico de una población con relevancia cultural y artística.",
+      "Mencione los contenidos de la unidad y explique el proyecto final y su potencial para unidades posteriores."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto de línea uno en las medianías del sur de la isla, con familias de nivel económico y cultural medio. Participa en el proyecto CLIL y en RedECOS. Grupo de 3.º de ESO con 28 alumnos: 16 chicos y 12 chicas, uno con TDAH, cinco repetidores y seis de distintas nacionalidades.",
+        solucion: "Supuesto didáctico: visita a un casco histórico."
+      }
+    ]
+  },
+  {
+    id: "cn-2016-3-historia",
+    examen: "cn-2016",
+    parte: "Supuesto 3 de 3. Se elige uno",
+    disciplina: "Historia",
+    titulo: "Los que llegaron y los que ya estaban",
+    apartados: [
+      "Programe seis sesiones sobre la colonización de Canarias: la nueva organización política según los distintos modelos, los nuevos pobladores, la situación de la población aborigen y la sociedad resultante.",
+      "Haga una propuesta didáctica con atención a la diversidad, interdisciplinariedad y transversalidad, y con varios productos, entre ellos una salida a un lugar con vestigios del periodo."
+    ],
+    documentos: [
+      {
+        nombre: "Contexto",
+        tipo: "Texto",
+        texto: "Instituto de un municipio turístico, con el éxito escolar y la lucha contra el abandono como prioridades. Grupo de 3.º de ESO con 29 alumnos; nueve son de seis nacionalidades y cuatro tienen dificultades con el idioma y asisten a clases de apoyo.",
+        solucion: "Supuesto didáctico: la colonización de Canarias, siglo XV."
+      }
+    ]
+  },
+  {
+    id: "md-2016-1-historia",
+    examen: "md-2016",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Un rey de madera pierde la corona",
+    apartados: [
+      "Comente el siguiente documento de carácter histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Los grandes del reino que en Ávila estaban con el príncipe don Alfonso determinaron deponer al rey don Enrique de la corona y el cetro real, y para lo poner en obra eran diversas opiniones, porque algunos decían que debía ser llamado e se debía hacer proceso contra él, otros decían que debía ser acusado ante el Santo Padre de herejía e de otros graves crímenes e delitos que se podrían ligeramente contra él probar […]",
+          "Ninguna cosa les parecía ser más conveniente, ni que más sabiamente se pudiese hacer que la privación del tirano, al cual fallecía vigor del corazón e prudencia e esfuerzo e todas las otras habilidades que a buen príncipe convienen. Ninguna otra cosa le quedaba, salvo nombre de rey, el cual quitado él era todo perdido, lo cual no era cosa nueva en los reinos de Castilla e de León, los nobles e pueblo de ellos elegir rey e deponello […] Para lo cual, en un llano que está cerca del muro de la ciudad de Ávila se hizo un gran cadahalso […] e allí se puso una silla real con todo el aparato acostumbrado de poner a los reyes, y en la silla una estatua, a la forma del rey don Enrique, con corona en la cabeza e cetro real en la mano, y en su presencia se leyeron muchas querellas que ante él fueron dadas de muy grandes excesos, crímenes e delitos […] e allí se leyeron todos los agravios por él hechos en el reino, e las causas de su deposición, aunque con gran pesar y mucho contra su voluntad. Las cuales cosas así leídas, el arzobispo de Toledo, don Alonso Carrillo, subió en el cadahalso y quitóle la corona de la cabeza, como primado de Castilla, y el Marqués de Villena, don Juan Pacheco, le quitó el cetro real de la mano […] y el conde de Plasencia, don Álvaro de Estúñiga, le quitó la espada, como Justicia Mayor de Castilla, y el Maestre de Alcántara, don Gome Solís […] y el conde de Benavente, don Rodrigo Pimentel, y el Conde de Paredes, don Rodrigo Manrique, le quitaron todos los otros ornamentos reales y con los pies le derribaron del cadahalso en tierra y dijeron: “¡A tierra, puto!”. Y a todo esto gemían y lloraban la gente que lo veían. E luego, incontinente el príncipe don Alfonso, subió en el mismo lugar, donde por todos los grandes que ende estaban le fue besada la mano por rey y señor natural de estos reinos.»"
+        ],
+        solucion: "Diego de Valera, _Memorial de diversas hazañas_, capítulo XXVIII. La Farsa de Ávila, 5 de junio de 1465: deposición simbólica de Enrique IV."
+      }
+    ]
+  },
+  {
+    id: "md-2016-2-geografia",
+    examen: "md-2016",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Una bolsa de aire frío sobre la península",
+    apartados: [
+      "Analice, identifique e interprete el mapa del tiempo (de altura y de superficie), aplicando las características de la circulación general atmosférica. Realice la previsión meteorológica en la península, Baleares y Canarias."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa de altura (500 hPa)",
+        tipo: "Mapa",
+        imagen: "assets/practicas/md-2016-2-geografia-1.jpg",
+        ancho: 600,
+        alto: 364,
+        alt: "Mapa de líneas de altura sobre el Atlántico y Europa, con un mínimo junto al golfo de Vizcaya",
+        solucion: "Situación de aire frío en altura. En el examen había una gota fría o DANA sobre la península.",
+        credito: "Mapa similar, no el del examen: © Instituto Nacional de Meteorología, hoy AEMET."
+      },
+      {
+        nombre: "Mapa de superficie",
+        tipo: "Mapa",
+        imagen: "assets/practicas/md-2016-2-geografia-2.jpg",
+        ancho: 700,
+        alto: 411,
+        alt: "Mapa de isobaras con un anticiclón en las Azores y una borrasca al este de la península",
+        solucion: "Anticiclón de las Azores y borrasca en el Mediterráneo occidental.",
+        credito: "Mapa similar, de otro día y no el del examen: © AEMET."
+      }
+    ]
+  },
+  {
+    id: "md-2016-3-arte",
+    examen: "md-2016",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Bajar una escalera en veinte cuerpos",
+    apartados: [
+      "Comente el siguiente documento de carácter artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/md-2016-3-arte-1.jpg",
+        ancho: 606,
+        alto: 1000,
+        alt: "Figura mecánica repetida en tonos ocres que parece descender en diagonal",
+        solucion: "Marcel Duchamp, _Desnudo bajando una escalera (n.º 2)_, 1912. Philadelphia Museum of Art.",
+        credito: "© Association Marcel Duchamp / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "vc-2016-1-geografia",
+    examen: "vc-2016",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Un lago separado del mar por una franja de arena",
+    apartados: [
+      "Interpretación y comentario de un mapa geográfico, de una gráfica o una estadística que suponga el manejo de diversas variables espaciales o temporales."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/vc-2016-1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 551,
+        alt: "Mapa físico de la costa al sur de Valencia con un espacio protegido marcado en verde y las carreteras en rojo",
+        solucion: "Parque Natural de l’Albufera, Valencia.",
+        credito: "El mismo espacio que cayó: Conselleria de Territori i Habitatge, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "vc-2016-2-historia",
+    examen: "vc-2016",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "Una ley contra las caricaturas",
+    apartados: [
+      "Interpretación y comentario de un texto histórico o historiográfico. No interesa el reconocimiento, sino su situación en el entorno de una época y una sociedad determinadas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Don Alfonso XIII, por la gracia de Dios y la Constitución Rey de España; a todos los que la presente vieren y entendieren, sabed: que las Cortes han decretado y Nos sancionado lo siguiente:",
+          "Artículo 1.º El español que tomara las armas contra la Patria bajo banderas enemigas o bajo las de quienes pugnaran por la independencia de una parte del territorio español, será castigado con la pena de cadena temporal en su grado máximo a muerte.",
+          "Art. 2.º Los que de palabra, por escrito, por medio de la imprenta, grabado, estampas, alegorías, caricaturas, signos, gritos o alusiones, ultrajaren a la Nación, a su bandera, himno nacional u otro emblema de su representación, serán castigados con la pena de prisión correccional. En la misma pena incurrirán los que cometan iguales delitos contra las regiones, provincias, ciudades y pueblos de España y sus banderas o escudos.",
+          "Art. 3.º Los que de palabra o por escrito, por medio de la imprenta, grabado u otro medio mecánico de publicación, en estampas, alegorías, caricaturas, emblemas o alusiones, injurien u ofendan clara o encubiertamente al Ejército o a la Armada o a instituciones, armas, clases o cuerpos determinados del mismo, serán castigados con la pena de prisión correccional. Y con la de arresto mayor en sus grados medio y máximo a prisión correccional en su grado mínimo, los que de palabra, por escrito, por la imprenta, el grabado u otro medio de publicación instigaren directamente a la insubordinación en institutos armados o a apartarse del cumplimiento de sus deberes militares a personas que sirvan o estén llamadas a servir en las fuerzas nacionales de tierra o de mar.",
+          "Art. 4.º La apología de los delitos comprendidos en esta ley, y la de los delincuentes, se castigarán con la pena de arresto mayor.",
+          "Art. 5.º Los tribunales ordinarios de derecho conocerán de las causas que se instruyan por cualquiera de los delitos a que se refieren los artículos 1.º, 2.º y 4.º de esta ley, siempre que los encausados no pertenezcan al ejército de mar o de tierra y no incurrieren por el acto ejecutado en delito militar. De las causas a que se refiere el art. 3.º conocerán los tribunales del fuero de Guerra y Marina»."
+        ],
+        solucion: "Ley de Jurisdicciones, 23 de marzo de 1906."
+      }
+    ]
+  },
+  {
+    id: "vc-2016-3a-arte",
+    examen: "vc-2016",
+    parte: "Ejercicio 3 de 3, primera imagen",
+    disciplina: "Historia del Arte",
+    titulo: "Un patio que llegó de Génova en barco",
+    apartados: [
+      "Análisis y comentario de una diapositiva o imagen en color de entre tres que deben identificarse, una de cada ámbito: arquitectura, escultura y pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/vc-2016-3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Patio con columnas de mármol, arcos de medio punto y paredes azules con ventanas de tres huecos",
+        solucion: "Patio del palacio del Embajador Vich, 1525-1527. Museo de Bellas Artes de Valencia.",
+        credito: "La misma obra, en otra fotografía: Carlos Teixidor Cadenas, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "vc-2016-3b-arte",
+    examen: "vc-2016",
+    parte: "Ejercicio 3 de 3, segunda imagen",
+    disciplina: "Historia del Arte",
+    titulo: "Una escalera que cuenta una historia",
+    apartados: [
+      "Análisis y comentario de una diapositiva o imagen en color de entre tres que deben identificarse, una de cada ámbito: arquitectura, escultura y pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        texto: "Es una fotografía del interior de una iglesia gótica: una escalera de caracol sube alrededor de un pilar hasta el coro. Su antepecho está cubierto de relieves con muchas figuras pequeñas, policromadas, en escenas seguidas. No se ha encontrado una imagen libre: se describe y se enlaza.",
+        solucion: "Escalera del coro de Santa María la Mayor, Morella (Castellón), siglo XV.",
+        enlaces: [["Ver la imagen en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2404"]]
+      }
+    ]
+  },
+  {
+    id: "vc-2016-3c-arte",
+    examen: "vc-2016",
+    parte: "Ejercicio 3 de 3, tercera imagen",
+    disciplina: "Historia del Arte",
+    titulo: "El santo se desmaya después de ganar",
+    apartados: [
+      "Análisis y comentario de una diapositiva o imagen en color de entre tres que deben identificarse, una de cada ámbito: arquitectura, escultura y pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/vc-2016-3c-arte-1.jpg",
+        ancho: 1045,
+        alto: 1250,
+        alt: "Un joven fraile desfallecido es sostenido por un ángel mientras otro le lleva una cinta blanca; al fondo, una mujer se aleja",
+        solucion: "Diego Velázquez, _La tentación de santo Tomás de Aquino_, 1632. Museo Diocesano, Orihuela.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "pv-2016-1-historia",
+    examen: "pv-2016",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Un plan de 1624 y un decreto de 1707",
+    apartados: [
+      "Comentario conjunto de dos textos."
+    ],
+    documentos: [
+      {
+        nombre: "Texto 1",
+        tipo: "Texto",
+        lectura: [
+          "«… Tenga V. M. por el negocio más importante de su Monarquía, el hacerse Rey de España; quiero decir, Señor, que no se contente V. M. con ser Rey de Portugal, de Aragón, de Valencia, Conde de Barcelona sino que trabaje y piense con consejo mudado y secreto, por reducir estos reinos de que se compone España, al estilo y leyes de Castilla sin ninguna diferencia, que si V. M. lo alcanza será el Príncipe más poderoso del mundo. (…)",
+          "… Conociendo que la división presente de leyes y fueros enflaquece su poder y le estorba conseguir fin tan justo y glorioso, y tan al servicio de nuestro Señor (extender la religión cristiana), y conociendo que los fueros y prerrogativas particulares que no tocan en el punto de la justicia (que ésa en todas partes es una y se ha de guardar) reciben alteración por la diversidad de los tiempos y por mayores conveniencias se alteran cada día y los mismos naturales lo pueden hacer en sus cortes, (…) se procure el remedio por los caminos que se pueda, honestando los pretextos por excusar el escándalo, aunque en negocio tan grande se pudiera atropellar por este inconveniente, asegurando el principal (…).",
+          "Tres son, Señor, los caminos que a V. M. le pueden ofrecer la ocasión (…) El primero, Señor, y el más dificultoso de conseguir (pero el mejor pudiendo ser) sería que V. M. favoreciese los de aquel reino, introduciéndolos en Castilla, casándolos en ella, y los de acá, allá y con beneficios y blandura, los viniese a facilitar de tal modo, que viéndose casi naturalizados acá con esta mezcla, por la admisión a los oficios y dignidades de Castilla, se olvidasen los corazones de manera de aquellos privilegios que, por entrar a gozar de los de este reino igualmente, se pudiese disponer con negociación esta unión tan conveniente y necesaria.",
+          "El segundo sería, si hallándose V. M. con alguna gruesa armada y gente desocupada, introdujese el tratar de estas materias por vía de negociación, dándose la mano aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere, disponiendo como sucedido acaso, lo que tocare a las armas y al poder.",
+          "El tercer camino, aunque no con medio tan justificado, pero el más eficaz, sería hallándose V. M. con esta fuerza que dije, ir en persona como a visitar aquel reino donde se hubiere de hacer el efecto, y hacer que se ocasione algún tumulto popular grande y con este pretexto meter la gente, y en ocasión de sosiego general y prevención de adelante, como por nueva conquista asentar y disponer las leyes en conformidad con las de Castilla y de esta misma manera irla ejecutando con los otros reinos. (…)",
+          "El mayor negocio de esta monarquía, a mi ver, es el que he representado a V. M. y en qué debe V. M. estar con suma atención, sin dar a entender el fin, procurando encaminar el suceso por los medios apuntados.»"
+        ],
+        solucion: "Conde-duque de Olivares, Gran memorial a Felipe IV, 1624."
+      },
+      {
+        nombre: "Texto 2",
+        tipo: "Texto",
+        lectura: [
+          "«Considerando haber perdido los reinos de Aragón y Valencia y todos sus habitantes por la rebelión que cometieron, faltando enteramente así al juramento de fidelidad que me hicieron como a su legítimo Rey y Señor, todos los fueros, privilegios, exenciones y libertades que gozaban y que con tan liberal mano se les habían concedido, así por mí como por los señores reyes mis predecesores, en esta monarquía se añade ahora la del derecho de conquista (…) y considerando también que uno de los principales tributos de la soberanía es la imposición y derogación de las leyes (…) He juzgado por conveniente, así por esto como por mi deseo de reducir todos mis reinos a la uniformidad de unas mismas leyes, usos, costumbres y tribunales, gobernándose igualmente por las leyes de Castilla, tan loables y plausibles en todo el universo, abolir y derogar enteramente (…) todos los referidos fueros y privilegios, prácticas y costumbres hasta aquí observadas en los referidos reinos de Aragón y Valencia, siendo mi voluntad que éstos se reduzcan a las leyes de Castilla (…)",
+          "Buen Retiro, a 29 de junio de 1707»"
+        ],
+        solucion: "Decreto de Nueva Planta de Aragón y Valencia, 29 de junio de 1707."
+      }
+    ]
+  },
+  {
+    id: "pv-2016-2-geografia",
+    examen: "pv-2016",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Una montaña en cuatro colores",
+    apartados: [
+      "Realice y comente la siguiente cliserie de la cornisa cantábrica."
+    ],
+    documentos: [
+      {
+        nombre: "Cliserie",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/pv-2016-2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 782,
+        alt: "Triángulo dividido en cuatro franjas de color por altitud, sin rótulos",
+        solucion: "Pisos de vegetación de la cornisa cantábrica.",
+        credito: "Dibujo rehecho por OPÓgina: en el examen también tenía los rótulos en blanco."
+      }
+    ]
+  },
+  {
+    id: "pv-2016-3-arte",
+    examen: "pv-2016",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Un rey, una reina y un órgano",
+    apartados: [
+      "Comentario de la siguiente obra artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/pv-2016-3-arte-1.jpg",
+        ancho: 1100,
+        alto: 559,
+        alt: "Cuatro tablas: Dios sostiene a Cristo muerto, un clérigo arrodillado ante un órgano, y un rey y una reina con sus santos",
+        solucion: "Hugo van der Goes, _Retablo de la Trinidad_, hacia 1478-1482. En depósito en la National Gallery of Scotland, Edimburgo.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

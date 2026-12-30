@@ -39,7 +39,7 @@ V=np.array([v.co[:] for v in d.data.vertices]); d.rotation_mode='QUATERNION'
 N=81   # 80 fotogramas a 60 por segundo
 def bote(t):
     for a,b_,h in((0,.40,1.55),(.40,.68,.65),(.68,.86,.22)):
-        if t<=b_: u=(t-a)/(b_-a); return h*4*u*(1-u)
+        if t<=b_: u=(t-a)/(b_-a); z=h*4*u*(1-u); return z if z<1.1 else 1.1+.3*math.tanh((z-1.1)/.45)   # el bote más alto cabe en el cuadro
     return 0
 def cuadro(n,f):
     t=f/(N-1); Rf=Matrix.Rotation(math.radians(40),3,'Z')@BASE[n].inverted()

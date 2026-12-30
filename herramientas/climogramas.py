@@ -97,6 +97,9 @@ climograma("cm-2021-geografia-1", "Climograma",
            [20.3, 20.3, 19, 16.8, 14.3, 12.4, 11.8, 12.4, 13.7, 15.6, 17.8, 19.4], [14, 16, 21, 41, 68, 93, 83, 77, 41, 31, 16, 17], 55, 5, lluvia_izquierda=True)
 climograma("an-2018-2b-geografia-1", "Climograma y tabla de datos mensuales",
            [12.5, 13.2, 14.7, 16.4, 19.1, 22.7, 25.7, 26.4, 24, 20, 16.2, 13.7], [23, 21, 15, 20, 14, 10, 1, 1, 12, 28, 28, 23], 40, 5, lluvia_izquierda=True, tabla=True)
+climograma("cb-2016-f-geografia-1", "Climograma",
+           [10, 12, 15, 20, 22, 25, 28, 28, 27, 20, 15, 10], [110, 90, 87, 90, 130, 150, 122, 110, 150, 110, 118, 121], 90, 10,
+           "Precipitación total: 1388 mm · Temperatura media: 19,3 °C", lluvia_izquierda=True)
 hidrograma("mc-2023-rios-1", "Luchena en Valdeinfierno", [1.26, .31, .48, 1.74, 1.10, 1.74, .15, .31, 3.48, .95, .15, .31], 4, 2, "1,05", "2,45", "429")
 hidrograma("mc-2023-rios-2", "Narcea en Corias", [1.69, 1.55, 1.49, 1.36, 1.09, .67, .38, .27, .29, .57, 1.06, 1.57], 2, 1, "15,3", "28,81", "531")
 hidrograma("mc-2023-rios-3", "Tormes en Puente Congosto", [1.46, 1.15, 1.53, 1.58, 1.22, .57, .10, .01, .10, 1.21, 1.40, 1.68], 2, 1, "26,92", "3,71", "7257")
