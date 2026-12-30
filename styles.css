@@ -461,3 +461,10 @@ input[type="search"] { padding-left: 42px !important; background-image: url("dat
 
 /* Botones de cerrar: un aspa dibujada delante del texto. */
 .with-x::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 9px; vertical-align: -1px; background: linear-gradient(45deg, transparent 44%, currentColor 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, currentColor 44% 56%, transparent 56%); }
+/* Cerrar va en el mismo rojo que la goma de borrar: relleno sobre las imágenes, con borde en el resto. */
+.with-x.with-x.with-x { border: 1px solid #c0392b; color: #a32a1e; }
+.with-x.with-x.with-x:hover { background: #a32a1e; color: #fff; }
+[data-theme="dark"] .with-x.with-x.with-x { border-color: #e58a7f; color: #f0a59b; }
+[data-theme="dark"] .with-x.with-x.with-x:hover { background: #e58a7f; color: #1b1110; }
+dialog:is(.image-viewer, .figure-viewer, .cover-viewer) .with-x.with-x.with-x, .tuto-close.tuto-close, .audio-row .audio-close.audio-close { border-color: #c0392b; background: #a32a1e; color: #fff; }
+dialog:is(.image-viewer, .figure-viewer, .cover-viewer) .with-x.with-x.with-x:hover, .tuto-close.tuto-close:hover, .audio-row .audio-close.audio-close:hover { background: #c0392b; color: #fff; }
