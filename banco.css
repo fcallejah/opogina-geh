@@ -91,3 +91,6 @@
 .image-viewer > div { flex: 1; min-height: 0; display: flex; overflow: auto; padding: 0 12px 12px; }
 .image-viewer img { width: 100%; height: 100%; margin: auto; object-fit: contain; cursor: zoom-in; }
 .image-viewer.is-zoomed img { flex: none; width: 200%; height: auto; margin: 0; cursor: zoom-out; }
+
+.practice-text-gist { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; line-height: 1.55; }
+.is-closed .practice-text-gist { display: none; }

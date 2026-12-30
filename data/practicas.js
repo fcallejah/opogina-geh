@@ -9096,10 +9096,18 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El autor explica el convenio del 12 de abril de 1235 por el que Guillem de Montgrí, el infante Pedro de Portugal y Nuño Sánchez, conde del Rosellón, acuerdan conquistar Ibiza y Formentera. Avisa de que solo se conserva una copia impresa del siglo XVII, con algún añadido posterior. Resume las cláusulas: fundar una parroquia, compensar los gastos con el botín, repartir castillo y villa en tres partes, con los otros dos como feudatarios de Montgrí, y dividir el resto, con las salinas, según los soldados que aporte cada uno. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Joan Marí Cardona, _La conquista catalana de 1235_, sobre el convenio de conquista de Ibiza y Formentera.",
-        enlaces: [["Leer el texto en el examen, página 2", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf#page=2"]]
+        lectura: [
+          "De nou mesos i vint-i-tres dies era el termini de què disposava Montgrí per preparar els seus soldats i l’estol que hauria de traslladar-los a les costes d’Eivissa. En aquests mesos quedava inclòs l’estiu, teòricament el temps millor per a la navegació, i el que va ser elegit.",
+          "1235, abril, 12. En aquesta data Guillem de Montgrí subscriu un contracte o conveni amb Pere, infant de Portugal, i Nunó Sanç, comte de Rosselló, per dur a terme la conquista d’Eivissa i Formentera.",
+          "Abans d’entrar en l’anàlisi del text d’aquest conveni, anotem que la seva escriptura ens ha arribat a través d’una còpia impresa del començ del segle XVII. Per bé que hem d’admetre que aquesta còpia conté substancialment tot allò que figurava en la seva redacció original, no hi pot passar inadvertida alguna interpolació posterior, com, per exemple, que Pere de Portugal i Nunó Sanç prometin fidelitat als arquebisbes de Tarragona com a successors de Montgrí, quan aquest no havia dit encara, ni podia dir-ho, quins havien de ser els seus successors. Recordi’s que Montgrí atorgà el seu testament el 1247 i que morí el 1273.",
+          "Les clàusules més remarcables del conveni són:",
+          "1a. Erecció i dotació d’una església parroquial a Eivissa, per a glòria de Jesucrist i de la seua Mare la Verge Maria.",
+          "2a. Cada un dels tres rescabalarà de les despeses que li hagi ocasionat l’expedició amb els béns que es prenguin en el saqueig.",
+          "3a. Es repartiran en parts iguals el Castell i la Vila d’Eivissa. Pere de Portugal i Nunó Sanç posseiran aquestes parts com a feudataris de Montgrí, a l’estil de Barcelona.",
+          "4a. Es repartirà en parts proporcionals al nombre de soldats que aporti cada u, tota la resta que hi hagi fora de la Vila, tant a la mar com a la terra, els estanys de la sal i altres qualssevol pertinences de les illes. Cada u posseirà aquestes porcions per dret propi."
+        ],
+        resumen: "El autor explica el convenio del 12 de abril de 1235 por el que Guillem de Montgrí, el infante Pedro de Portugal y Nuño Sánchez, conde del Rosellón, acuerdan conquistar Ibiza y Formentera. Avisa de que solo se conserva una copia impresa del siglo XVII, con algún añadido posterior. Resume las cláusulas: fundar una parroquia, compensar los gastos con el botín, repartir castillo y villa en tres partes, con los otros dos como feudatarios de Montgrí, y dividir el resto, con las salinas, según los soldados que aporte cada uno.",
+        solucion: "Joan Marí Cardona, _La conquista catalana de 1235_, Illes Pitiüses, I, 2.ª ed., Eivissa, Institut d’Estudis Eivissencs, 2007, pp. 25-26. Convenio para la conquista de Ibiza y Formentera."
       }
     ]
   },
@@ -9468,10 +9476,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El texto presenta un estudio etnográfico sobre sa Calatrava, barrio del centro histórico de Palma. Sostiene que la llegada de inversores no se debe solo al auge inmobiliario de comienzos de siglo, sino a un proceso largo en el que se mezclan políticas urbanísticas neoliberales, cambio del modelo turístico, promoción del patrimonio y pérdida de autonomía del movimiento vecinal nacido contra el franquismo. (Resumen de OPÓgina.)",
-        pagina: 3,
-        solucion: "Jaume Franquesa, _Sa Calatrava mon amour. Etnografia d’un barri atrapat en la geografia del capital_, 2010. Gentrificación.",
-        enlaces: [["Leer el texto en el examen, página 3", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-b-2.pdf#page=3"]]
+        lectura: [
+          "En els darrers anys, compradors i inversors s’han llençat sobre el centre històric de Palma atrets per la seva «calma i bellesa» i, sobretot, per les suculentes plusvàlues que en podien extreure. Més enllà de la financerització de l’habitatge i el boom immobiliari del primer quinquenni d’aquest segle, la incorporació d’aquesta zona urbana dins els circuits d’inversió de capital ha estat fruit d’un desenvolupament llarg i complex en què han intervingut decisivament processos aparentment diferents com la neoliberalització de les polítiques urbanístiques, la reestructuració del model turístic balear, la promoció del patrimoni cultural, o la progressiva rearticulació i pèrdua d’autonomia del moviment veïnal hereu de les lluites antifranquistes.",
+          "Aquest llibre estudia aquest desenvolupament i les seves profundes implicacions sobre les pràctiques socials dels habitants del centre històric a través de l’anàlisi etnogràfica del procés de regeneració urbanística i posterior gentrificació del barri de sa Calatrava."
+        ],
+        resumen: "El texto presenta un estudio etnográfico sobre sa Calatrava, barrio del centro histórico de Palma. Sostiene que la llegada de inversores no se debe solo al auge inmobiliario de comienzos de siglo, sino a un proceso largo en el que se mezclan políticas urbanísticas neoliberales, cambio del modelo turístico, promoción del patrimonio y pérdida de autonomía del movimiento vecinal nacido contra el franquismo.",
+        solucion: "Jaume Franquesa, _Sa Calatrava mon amour. Etnografia d’un barri atrapat en la geografia del capital_, 2010. Presentación del libro. Gentrificación."
       }
     ]
   },
@@ -9520,23 +9530,32 @@ const practicas = [
       {
         nombre: "Texto 1",
         tipo: "Texto",
-        texto: "Cuenta el ataque de la aviación republicana al acorazado alemán Deutschland ante el puerto de Ibiza, el 29 de mayo de 1937, y la represalia: el bombardeo de Almería dos días después. El episodio dejó en evidencia al Comité de No Intervención. Por lo demás, Ibiza y Formentera tuvieron un papel secundario en la guerra. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Artur Parron, _La guerra civil a Eivissa i Formentera_, 2000."
+        lectura: [
+          "El 29 de maig de 1937 el cuirassat alemany Deutschland, que es trobava davant el port de Vila, fou atacat per l’aviació republicana. Vaixells amb bandera republicana també feren un lleu bombardeig damunt la ciutat que causà un bon nombre de morts i ferits. Com a represàlia, l’armada nazi de la Mediterrània bombardejà durament la ciutat d’Almeria el dia 31, cosa que provocà un greu incident internacional, tot demostrant la inoperància del Comitè de No-Intervenció —creat pels estats europeus per evitar la ingerència internacional en la guerra espanyola—, però que en la pràctica contribuí a la victòria de Franco amb l’ajuda italoalemanya.",
+          "Fou l’únic incident bèl·lic d’importància que afectà les Pitiüses durant els mesos següents a l’ocupació franquista: Eivissa i Formentera seguiren desenvolupant un paper marginal en els esdeveniments militars posteriors. La seva participació es reduí a enviar alguns reemplaçaments al front peninsular i a servir de suport als bombardejos de la costa peninsular que es realitzaven des de Mallorca o com a port d’arribada per a vaixells nacionals i de l’esquadra alemanya, com demostra el cas del Deutschland. Tanmateix, la conquesta de les columnes republicanes de Bayo havia estat deguda a una expedició molt més ampla i important com la de Mallorca, i ara, un cop recuperades pels franquistes, les Pitiüses confirmaven el seu caràcter secundari en els esdeveniments de la Guerra Civil."
+        ],
+        resumen: "Cuenta el ataque de la aviación republicana al acorazado alemán Deutschland ante el puerto de Ibiza, el 29 de mayo de 1937, y la represalia: el bombardeo de Almería dos días después. El episodio dejó en evidencia al Comité de No Intervención. Por lo demás, Ibiza y Formentera tuvieron un papel secundario en la guerra.",
+        solucion: "Artur Parron, _La guerra civil a Eivissa i Formentera_, Palma, Documenta Balear, 2000, pp. 40-41."
       },
       {
         nombre: "Texto 2",
         tipo: "Texto",
-        texto: "El autor explica por qué no se ha tomado Menorca: las baterías de La Mola y San Felipe la hacen fuerte, y basta con sitiarla. Defiende el valor estratégico de las Baleares para la independencia de España y relaciona con ellas la actitud de Francia e Inglaterra. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "R. Gay de Montellà, _Atalayas de Mallorca. La guerra en el mar latino_, 1940. Escrito desde el bando vencedor."
+        lectura: [
+          "La gente se pregunta por qué no se ha tomado Mahón. ¿Por qué no se ha conquistado Menorca? Ha sido quizás lo más razonable hacer lo que se ha hecho, o sea sitiarla, procurar rendirla a la impotencia a pesar de las enormes baterías modernas que guarnecen los fuertes de La Mola y de San Felipe y de sus poderosos grupos antiaéreos que disparan a granel tan pronto la aviación se acerca a la isla.",
+          "(…) ¿Tan importante es esta isla que excite las codicias de las potencias? Sí. Tan importante es, que aparte de los trabajos técnicos de las más encopetadas autoridades de la estrategia naval que os hablan del valor de las posiciones claves, en oposición a la teoría de los puntos continentales, en funciones de ataque, y de otras muchas cosas inaccesibles a los profanos de geopolítica, conviene que España se dé cuenta del inmenso valor que para su independencia tienen las islas baleáricas y especialmente la de Menorca.",
+          "(…) Nos hemos extendido en estas curiosas notas históricas para quienes mediten sobre nuestra guerra, piensen que alrededor de estas posiciones estratégicas de tan alto valor como posee España, gira todo el nervio de la actitud que adoptan Francia e Inglaterra en relación a nuestra guerra."
+        ],
+        solucion: "R. Gay de Montellà, _Atalayas de Mallorca. La Guerra en el mar latino (julio 1936-abril 1939)_, Barcelona, Bosch, 1940, pp. 122-123. Escrito desde el bando vencedor."
       },
       {
         nombre: "Texto 3",
         tipo: "Texto",
-        texto: "Retrata al comandante militar de las Baleares, Benjumeda, amigo de Franco. Aceptaba la ayuda italiana, pero trataba con frialdad a Rossi, el jefe fascista enviado a Mallorca. Censuraba la prensa sin favorecer a los británicos, cuyo crucero en Palma vigilaba a los italianos. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Josep Massot i Muntaner, _El cònsol Alan Hillgarth i les Illes Balears_, 1995."
+        lectura: [
+          "Benjumeda, el comandant militar (Military Governor) de les Balears, era íntim amic de Franco i, aleshores que la por de l’annexió «roja» ja havia desaparegut (a partir d’aleshores, subratllat a l’original), adoptava el punt de vista de Franco a Mallorca. Havia hagut d’acceptar amb cortesia la influència italiana, perquè l’ajuda militar dels italians ja s’havia iniciat abans que ell accedís al càrrec. Veia les coses al marge de Rossi i a vegades es mostrava fred amb ell. Tot i que autoritzava la premsa a publicar articles pro-italians, ho criticava. No veia amb bons ulls els britànics i el fet que hi hagués un creuer britànic permanent a Palma no el contrariava. Sabia per què el creuer era a Mallorca —és a dir, per vigilar els italians— i tan aviat volia que s’hi quedés com que anés i vingués. S’adonava que un vaixell almenys duia bon diner a la ciutat. No li agradaven els rampells de Rossi.",
+          "(…) Benjumeda censurava la premsa, i encara que vigilava la propaganda pro-italiana i no la censurava, no es preocupava pel que es deia sobre els anglesos. No hi havia cap raó perquè es mostrés condescendent amb els anglesos, aleshores que la por d’una invasió havia desaparegut i sabent com sabia que els anglesos no l’ajudarien."
+        ],
+        resumen: "Retrata al comandante militar de las Baleares, Benjumeda, amigo de Franco. Aceptaba la ayuda italiana, pero trataba con frialdad a Rossi, el jefe fascista enviado a Mallorca. Censuraba la prensa sin favorecer a los británicos, cuyo crucero en Palma vigilaba a los italianos.",
+        solucion: "Josep Massot i Muntaner, _El cònsol Alan Hillgarth i les Illes Balears (1936-1939)_, Barcelona, Publicacions de l’Abadia de Montserrat, 1995, pp. 103-104."
       }
     ]
   },
@@ -9617,9 +9636,11 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Las autoras recuerdan que el Imperio español suele estudiarse en comparación con el británico. De ahí sale un relato clásico: España sería absolutista, centralista y ansiosa de impuestos; Inglaterra, parlamentaria, y habría dejado a sus colonias gobernarse. Con él se ha explicado por qué fueron tan distintas las naciones que nacieron de cada imperio. El título de su trabajo, «Absolutismo negociado», adelanta que lo discuten. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Alejandra Irigoin y Regina Grafe, «Absolutismo negociado: la trayectoria hispana en la formación del Estado y el Imperio», 2012."
+        lectura: [
+          "La historia de España y su imperio suele ser interpretada en directa comparación con la historia de Inglaterra y la de sus colonias en Norteamérica. Varios paralelos estimulan esta interpretación. Ambas metrópolis emergieron de la fase medieval más tardía de la formación y consolidación de los estados nación europeos. Ellas determinaron el desarrollo de remotas partes del mundo como «mother countries» de dos de los imperios más extensos del Occidente moderno. Las dos son reconocidas o criticadas por el legado institucional, político y social que caracteriza la formación del Estado en las nuevas naciones independientes que emergieron de esos imperios a finales del siglo XVIII y principios del siglo XIX. Sin embargo, las trayectorias institucionales que siguieron ambos imperios (y sus herederos), no podían ser más diferentes, tanto en lo político como en lo social y económico.",
+          "Esta particular diferencia en el desempeño y en la historia de ambas regiones en el Nuevo Mundo ha inspirado una reflexión sobre la naturaleza institucional de España e Hispanoamérica en el espejo del Imperio Británico. En ese proceso se han definido algunas de las grandes metanarrativas sobre el desarrollo del mundo atlántico a partir del siglo XVI. Las mismas se fundan en una interpretación de la citada divergencia entre España e Inglaterra que puede resumirse de la siguiente manera: España era absolutista, intervencionista, centralista, estatista, burocrática y constitucionalmente adversa a otorgarle a sus súbditos coloniales amplios márgenes de gobierno local, a la vez que realizaba grandes esfuerzos para extraer la mayor cantidad posible de recursos fiscales y económicos de sus posesiones. Inglaterra o Gran Bretaña, por el contrario, era parlamentaria, trataba a sus colonias con una benigna negligencia, a la vez que su constitución les confería a aquéllas mecanismos de autogobierno mucho más amplios, y la metrópoli raramente interfería en la vida interna, política o económica de sus súbditos."
+        ],
+        solucion: "Alejandra Irigoin y Regina Grafe, «Absolutismo negociado: la trayectoria hispana en la formación del Estado y el Imperio», en C. Marichal y J. von Grafenstein (coords.), _El secreto del Imperio español: los situados coloniales en el siglo XVIII_, México, El Colegio de México e Instituto Mora, 2012. El título adelanta que las autoras discuten ese relato clásico."
       }
     ]
   },
@@ -9637,9 +9658,13 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "La cuenca mediterránea soporta turismo, transporte, pesca y extracción de energía, y es uno de los puntos calientes del cambio climático. Se esperan veranos más secos, cambios en la lluvia de invierno, más episodios extremos y daños en cultivos y bosques. En el mar, los primeros indicios aparecieron en las aguas profundas, cuya temperatura sube unas milésimas de grado al año. (Resumen de OPÓgina.)",
-        pagina: 3,
-        solucion: "José Antonio Vives y Gabriel Jordà, «Escenaris de canvi climàtic regionalitzats per al mar Balear», _Revista de Menorca_, 98, 2019."
+        lectura: [
+          "La conca Mediterrània és una àrea econòmicament explotada pel turisme, les rutes comercials, la pesca, on s’utilitza la zona de costa com a àrea d’oci i activitats econòmiques i on hi ha diverses activitats en alta mar, incloses l’extracció de gas i petroli i l’explotació de fonts d’energia renovable. La conca està fortament afectada per la variabilitat climàtica i és especialment vulnerable a l’escalfament de la superfície causada per l’emissió de gasos d’efecte hivernacle (Von Schuckmann et al. 2014). De fet, el Mediterrani ha estat identificat com un dels punts calents (hot spots) en l’àmbit global en les projeccions del canvi climàtic futur (Giorgi 2006). Els models climàtics prediuen que la conca mediterrània serà una de les regions més afectades per l’augment de l’escalfament i per l’increment dels esdeveniments extrems (Lejeusne et al. 2009).",
+          "Això es traduirà en condicions més seques a l’estiu i en canvis en la precipitació a l’hivern (Leckebusch et al. 2014). A més, a conseqüència d’aquests canvis, hi pot haver alteracions importants en l’agricultura o sobre els boscs, on s’espera un increment de la vulnerabilitat, la pèrdua de l’àrea boscosa, canvis en la distribució de les espècies i una disminució de la biomassa (Zeydanli et al. 2014).",
+          "Pel que fa a la mar, el Mediterrani disposa d’una hidrologia específica, amb masses d’aigua ben identificades en cada subconca i a diferents profunditats. El primer indici de canvi anòmal de la temperatura s’ha trobat a les aigües profundes. A causa de fortes anomalies en els intercanvis de calor amb l’atmosfera i en el règim de precipitacions, s’ha produït un canvi en la hidrologia de les profunditats del Mediterrani (Roether et al. 2007). 4·10⁻³ °C per any"
+        ],
+        resumen: "La cuenca mediterránea soporta turismo, transporte, pesca y extracción de energía, y es uno de los puntos calientes del cambio climático. Se esperan veranos más secos, cambios en la lluvia de invierno, más episodios extremos y daños en cultivos y bosques. En el mar, los primeros indicios aparecieron en las aguas profundas, cuya temperatura sube unas milésimas de grado al año.",
+        solucion: "José Antonio Vives i Gabriel Jordà, «Escenaris de canvi climàtic regionalitzats per al mar Balear», _Revista de Menorca_, 98, 2019, pp. 179-217. IMEDEA (UIB-CSIC)."
       }
     ]
   },
@@ -9763,15 +9788,19 @@ const practicas = [
       {
         nombre: "El artículo",
         tipo: "Texto",
-        texto: "Artículo titulado «Manera de servir». La autora pide a las mujeres de la Sección Femenina abnegación y silencio, sin salir a la calle a que las vean. Las compara con una madre universal que educa a las que después educarán a sus hijos, y así influye en todos los hogares. Termina con un largo fragmento de un discurso de José Antonio. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Pilar Primo de Rivera, «Manera de servir», _Arriba_, 20 de noviembre de 1940."
+        lectura: [
+          "Cada uno tiene su manera de servir dentro de la Falange, y lo propio de la Sección Femenina es el servicio en silencio, la labor abnegada, sin prestancia exterior, pero profunda. Como es el temperamento de las mujeres: abnegación y silencio. Como es la Falange.",
+          "La madre va educando al niño calladamente en su casa, no se pone en medio de la calle para que todo el mundo la vea, y, sin embargo, aquellas primeras enseñanzas no se borran nunca de la mente ni del corazón del hijo y van influyendo en él durante todos los actos de su vida, actos que muchas veces influyen en la vida de la Patria.",
+          "Pues nosotras igual: como una madre universal, educando a las que luego han de educar a sus hijos, y así la influencia de la Sección Femenina en todos los hogares de España.",
+          "Pero ya lo sabéis: calladas, con verdadero espíritu de abnegación y sacrificio permanente, porque mientras más abnegadas, más falangistas y más femeninas seremos, y así nos haremos dignas de que hoy nos repita José Antonio aquello que les dijo en Don Benito a las mujeres extremeñas:"
+        ],
+        solucion: "Pilar Primo de Rivera, «Manera de servir», _Arriba_, Madrid, 20 de noviembre de 1940."
       },
       {
         nombre: "El discurso que cita",
         tipo: "Texto",
         lectura: [
-          "«La Falange también es así. Los que militamos en ella tenemos que renunciar a las comodidades, al descanso, incluso a amistades antiguas y a afectos muy hondos. Tenemos que tener nuestra carne dispuesta a la desgarradura de las heridas. Tenemos que contar con la muerte; bien nos lo enseñaron bastante nuestros mejores, como acto de servicio. (…) Por cada uno que cae, heroico; por cada uno que deserta, acobardado, surgen diez, cien, quinientos, para ocupar el sitio.",
+          "«La Falange también es así. Los que militamos en ella tenemos que renunciar a las comodidades, al descanso, incluso a amistades antiguas y a afectos muy hondos. Tenemos que tener nuestra carne dispuesta a la desgarradura de las heridas. Tenemos que contar con la muerte; bien nos lo enseñaron bastante nuestros mejores, como acto de servicio. Y, lo que es peor de todo: tenemos que ir de sitio en sitio desgañitándonos, en medio de la deformación, de la interpretación torcida, del egoísmo indiferente, de la hostilidad de quienes nos suponen servidores de miras ocultas o simuladores de inquietudes auténticas. Así es la Falange. Y como si se hubiera operado un milagro, cuanto menos puede esperar en ella el egoísmo, más crece y se multiplica. Por cada uno que cae, heroico; por cada uno que deserta, acobardado, surgen diez, cien, quinientos, para ocupar el sitio.",
           "Ved, mujeres, cómo hemos hecho virtud capital de una virtud, la abnegación, que es, sobre todo, vuestra. Ojalá lleguemos en ella a tanta altura; ojalá lleguemos a ser en esto tan femeninos que algún día podáis de veras considerarnos ¡hombres!»."
         ],
         solucion: "José Antonio Primo de Rivera, discurso a las mujeres en Don Benito (Badajoz), 1935."
@@ -10007,9 +10036,17 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Desde septiembre de 1521 domina en Mallorca el sector más radical, con Joanot Colom, y empieza el cerco de Alcúdia. Los agermanados, sobre todo menestrales, se enfrentan a los caballeros y quieren ocupar su lugar en las fortalezas y en el gobierno. Piden justicia, igualdad ante los impuestos, control de las cuentas públicas y «libertad», entendida como gobierno propio elegido por la comunidad. «Agermanarse» era ayudarse por encima de las rivalidades. La derrota por las armas trajo represión e indemnizaciones durante años. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Eulàlia Duran, «Aspectes ideològics de les Germanies», _Pedralbes_, 2, 1982."
+        lectura: [
+          "A Mallorca, des del mes de setembre del 1521, guanyaria la fracció revolucionària més radical, protagonitzada per la figura de Joanot Colom, i a la tardor s’iniciaren els primers combats armats amb el setge formal posat contra la vila d’Alcúdia. […]",
+          "Enfront dels agermanats hi havia primordialment els gentilhomes, és a dir, cavallers, donzells i generosos. Així ho afirmava el mercader mallorquí Miquel Mora que la Germania era «bàndol dels gentilhòmens ab los menestrals». […]",
+          "El mercader mallorquí Pere Cerdà havia precisat un nou pas a acomplir. No es tractava ja només de matar tots els gentilhomes sinó que el poble sobirà els havia de substituir com a senyors de les fortaleses i encara afegia que «los menestrals havien de senyoretjar». Senyoretjar, és a dir, fer els menestrals tot allò que fins aleshores feien cavallers i que els havia estat vedat.",
+          "Què reclamaven els agermanats? En primer lloc justícia, és a dir igualtat de tots els estaments davant la justícia i davant les càrregues fiscals. […] El 25 de febrer del 1521 una suplicació del poble mallorquí als jurats feia constar com «lonch temps ha no se administra justicia alguna en lo present regne... tot lo poble de Mallorca demana y crida continuament justícia, justícia, justícia!» […]",
+          "Per trencar el monopoli del govern municipal per les classes privilegiades i evitar les injustícies que això comportava, calia intervenir en aquest govern i fiscalitzar directament els comptes. Una paraula, llibertat, apareix amb insistència en les reclamacions dels menestrals, paraula que cal interpretar en aquell moment com a sinònim de participació àmplia en el govern i no haver de pagar ni obeir sinó d’acord amb la pròpia voluntat, és a dir, lliurement a través d’un govern propi elegit per la comunitat. […] Joan Crespí ho expressà així: «havem de viure tota la vida agraviats y sufrir los oprobis de los cavallers i hòmens d’honor? Privats de nostra comú llibertat i franquesa? O dur jou i áspera servitud? Mostrem-los com ja no porem sufrir majors tiranies, donem-los entendre que som hòmens que sabem defensar nostres drets y posar las vidas per nostres llibertats!»",
+          "Per la lluita contra gentilhomes i mascarats en general calia unir esforços, agermanar-se. D’aquí el nom […] que implicava ajuda mútua per sobre de qualsevol rivalitat particular. […]",
+          "... calia reduir els agermanats amb les armes, combatre’ls. I així fou... Després de la victòria armada vindria la repressió i els clams per aconseguir una indemnització pels danys soferts duraren anys. Així s’iniciava la darrera fase de la Germania."
+        ],
+        resumen: "Desde septiembre de 1521 domina en Mallorca el sector más radical, con Joanot Colom, y empieza el cerco de Alcúdia. Los agermanados, sobre todo menestrales, se enfrentan a los caballeros y quieren ocupar su lugar en las fortalezas y en el gobierno. Piden justicia, igualdad ante los impuestos, control de las cuentas públicas y «libertad», entendida como gobierno propio elegido por la comunidad. «Agermanarse» era ayudarse por encima de las rivalidades. La derrota por las armas trajo represión e indemnizaciones durante años.",
+        solucion: "Eulàlia Duran, «Aspectes ideològics de les Germanies», _Pedralbes. Revista d’Història Moderna_, 2, 1982, pp. 54-66."
       }
     ]
   },
@@ -10074,9 +10111,13 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Los autores discuten si el hambre de los años cuarenta fue un arma buscada por el régimen para someter a los vencidos, como sostiene Michael Richards. Creen que la autarquía y el racionamiento fueron decisiones voluntarias y que el control social era un objetivo, pero no la miseria en sí: las autoridades locales la vivían como un problema grave que les quitaba apoyo. La gente culpaba a la corrupción y al mercado negro. El malestar estalló en Barcelona en 1951, con el boicot a los tranvías y una huelga de unos 300 000 trabajadores. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Carme Molinero y Pere Ysàs, «El malestar popular por las condiciones de vida», _Ayer_, 52, 2003."
+        lectura: [
+          "Una de las tesis más polémicas de Michael Richards […] es que la miseria cotidiana característica de la década de los cuarenta había sido una opción voluntaria del régimen con el que pretendía remachar la sumisión social de los vencidos, sumisión conseguida a través de múltiples mecanismos, entre los que destaca la represión. Aunque de forma mucho más acotada, Francisco Alburquerque afirmaba hace veinte años que «el poder totalitario impuesto por las armas iba a utilizar todo un sistema de racionamiento de alimentos y productos básicos, fuertemente deficiente y deficitario en cuanto a la atención a las necesidades más elementales de la población civil, que acabó resultando un poderoso sistema de control político deliberadamente utilizado por el poder en tal sentido coactivo». La tesis que se sostiene en este texto es que ciertamente el sistema de racionamiento formaba parte de la política autárquica, una política voluntariamente adoptada por los dirigentes franquistas; por otro lado, el racionamiento era un sistema que se adecuaba perfectamente a la concepción orgánica del Nuevo Estado, y el control social era uno de los objetivos prioritarios del régimen franquista. Ello, sin embargo, no significa que la degradación de las condiciones de vida de buena parte de la población fuese un objetivo perseguido por el régimen. Contrariamente, las autoridades franquistas, especialmente a nivel local y provincial, vivieron la falta de abastecimientos como uno de los problemas más graves a los que tenía que enfrentarse el nuevo régimen, un problema que le reportaba el rechazo de buena parte de la población y que impedía dar verosimilitud a la retórica falangista de «ni un hogar sin lumbre, ni un español sin pan».",
+          "A lo largo de la década de los años cuarenta, los dirigentes franquistas percibían las difíciles condiciones de supervivencia como uno de los más graves retos a que tenía que hacer frente el Nuevo Estado. No escondían que la gente aguantaba las múltiples penurias por el miedo, pero por eso mismo consideraban que la situación era insostenible. (…)",
+          "La corrupción aparecía como la gran responsable de aquella situación. Los informes venían a confirmar la creencia extendida de que si la mayoría no podía comprar a precios de tasa era porque las autoridades permitían tanto el mercado negro como que los precios libres resultaran prohibitivos para la gente común. (…)",
+          "Al inicio de la década de los cincuenta el malestar acumulado por la persistencia de la escasez y todo tipo de restricciones explotó en Barcelona. El boicot a los tranvías de febrero-marzo de 1951 se convirtió en un acontecimiento colectivo de primera magnitud en el que participaron miles de personas que tenían en común su hartazgo de una situación insoportable y que fueron adquiriendo progresivamente conciencia de las consecuencias políticas de su acción. El boicot fue seguido el 12 de marzo de una huelga obrera que fue apoyada por unos 300.000 trabajadores, y que representó un nuevo desafío a las autoridades franquistas."
+        ],
+        solucion: "Carme Molinero y Pere Ysàs, «El malestar popular por las condiciones de vida. ¿Un problema político para el régimen franquista?», _Ayer_, 52, 2003, pp. 270-272 y 277."
       }
     ]
   },
@@ -10471,9 +10512,14 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "La autora opone dos modelos políticos del Renacimiento: una Italia brillante, pero dividida y con poderes extranjeros, y una Europa occidental que va formando Estados modernos, con Francia, España e Inglaterra. Las monarquías usaron también profecías sobre un rey universal que traería mil años de paz. Fernando el Católico supo aprovecharlas: pacificó sus reinos, impuso una sola fe, tomó Granada y luchó en África. Por habilidad, es decir, por «virtud», pasó de hijo segundo a uno de los reyes más importantes, y Maquiavelo lo tomó como modelo. (Resumen de OPÓgina.)",
-        pagina: 4,
-        solucion: "Eulàlia Duran, «Renaixement: l’inici de les nacionalitats», 1995."
+        lectura: [
+          "En primer lloc, Itàlia, seu del seu naixement i brillant desenvolupament destaca, precisament, per la seva precària situació política, fragmentada en múltiples estats i sota sobiranies foranes: el nord teòricament integrat a l’imperi germànic per relacions vassallàtiques feudals (llevat de les repúbliques de Venècia, Florència i Gènova); el centre sota el domini temporal de l’Església de Roma; al sud el regne de Nàpols, sota el domini de la Corona d’Aragó. […]",
+          "En segon lloc, l’Europa occidental, que, a diferència d’Itàlia, tendeix a configurar les fronteres estatals modernes: França, alliberada de la sobirania anglesa i havent incorporat la Provença el 1482; Espanya, amb la unió de les dues grans corones sota els mateixos reis, els Reis Catòlics, i amb la incorporació a la corona de Castella dels regnes de Granada i de Navarra; Anglaterra, afermada després de la guerra de les dues Roses, retirada a la seva situació insular. És veritat que l’imperi Germànic manté, per la seva banda, la seva estructura laxa per damunt d’una constel·lació d’estats i principats. Però una família, la dels Habsburg de Viena, que deté la corona imperial, ha format un territori propi al voltant dels ducats d’Àustria i d’Estíria. I dominarà aviat les corones hispàniques i els Països Baixos. […]",
+          "Finalment, cal no oblidar una altra arma política al servei de les monarquies europees, aquesta en el camp utòpic de l’imaginari. Es tracta de la nombrosa literatura político-profètica. Totes les monarquies se’n serviren per tal de legitimar i prestigiar la pròpia política expansionista. Aquests textos, destinats sobretot a l’opinió pública, mantenien viva l’expectativa de la imminència de la fi del món: abans que aquesta es produís, havia d’aparèixer un monarca universal que, amb l’ajuda d’un papa sant (el bon pastor), venceria el mal personificat en l’Anticrist i inauguraria un període de mil anys de pau i d’abundància, en el qual regnaria una sola religió, la catòlica. L’interès rau en la identificació del monarca universal amb un monarca concret per l’aurèola messiànica que això li comportava. […]",
+          "Al darrer terç del segle XV diversos sobirans aspiraren a aquesta candidatura: l’emperador, el rei de França, i el rei d’Aragó i de Castella. Tots ells tenien al seu darrera una tradició profètica forta. Ferran el Catòlic sabé jugar bé les seves cartes i la seva política pogué ser considerada fàcilment com un acompliment profètic: pacificació de Castella i de Catalunya després de les respectives guerres civils; implantació d’una sola fe gràcies a l’expulsió dels jueus i l’aniquilació del regne musulmà de Granada; lluita contra els musulmans a l’Àfrica. A la seva mort, sense haver acabat el programa anunciat, Carles V heretà la candidatura i aquesta passaria als reis successius. Amb armes reals i utòpiques, el fet és que Ferran II aconseguí superar, amb habilitat, és a dir, amb virtut, segons la terminologia de l’època, el seu destí de fill segon amb poques esperances de regnar, fins a esdevenir un dels reis més importants del moment. Per això fou vist per Maquiavel com un model de príncep renaixentista."
+        ],
+        resumen: "La autora opone dos modelos políticos del Renacimiento: una Italia brillante, pero dividida y con poderes extranjeros, y una Europa occidental que va formando Estados modernos, con Francia, España e Inglaterra. Las monarquías usaron también profecías sobre un rey universal que traería mil años de paz. Fernando el Católico supo aprovecharlas: pacificó sus reinos, impuso una sola fe, tomó Granada y luchó en África. Por habilidad, es decir, por «virtud», pasó de hijo segundo a uno de los reyes más importantes, y Maquiavelo lo tomó como modelo.",
+        solucion: "Eulàlia Duran, «Renaixement: l’inici de les nacionalitats», en _Els ideals de la Mediterrània dins la cultura europea_, 1995, pp. 245 y 249-251."
       }
     ]
   },
@@ -10555,9 +10601,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El autor observa que, desde 1945, la independencia de las colonias se asoció al antiimperialismo socialista. Por eso muchos países nuevos se llamaron socialistas, y hasta movimientos separatistas europeos, con raíces en la derecha, tomaron ese lenguaje. El nacionalismo de derechas había quedado manchado por el fascismo. Desde los años setenta vuelven otras formas: nacionalismos contra gobiernos comunistas en Europa e integrismo religioso en el Tercer Mundo. Visto así, el dominio de la izquierda pudo ser solo un paréntesis. (Resumen de OPÓgina.)",
-        pagina: 8,
-        solucion: "Eric Hobsbawm, _Naciones y nacionalismo desde 1780_, 1990. El examen escribe 1870 por error."
+        lectura: [
+          "A pesar de todo, el movimiento general hacia la independencia y la descolonización, en especial a partir de 1945, estuvo asociado de modo indiscutible con el antiimperialismo socialista/comunista, lo cual es quizá la razón de que tantos estados descolonizados y con la independencia recién adquirida, y no únicamente aquellos en que los socialistas y comunistas habían desempeñado un papel importante en las luchas por la liberación, se declararan «socialistas» en algún sentido. La liberación nacional se había convertido en una consigna de la izquierda. Paradójicamente, los nuevos movimientos étnicos y separatistas de la Europa occidental llegaron a adoptar la fraseología social-revolucionaria y marxista-leninista que tan mal encaja en sus orígenes ideológicos en la ultraderecha de antes de 1914, y el historial pro fascista e incluso, durante la guerra, colaboracionista de algunos de sus militantes de más edad. Que jóvenes intelectuales de la izquierda radical se apresurasen a ingresar en tales movimientos cuando 1968 no produjo el milenio esperado dio más ímpetu a esta transformación de la retórica nacionalista, mediante la cual pueblos ancestrales a los que se impedía ejercer su derecho natural a la autodeterminación fueron reclasificados como «colonias» que también se liberaban a sí mismas de la explotación imperialista.",
+          "Cabe argüir que desde el decenio de 1930 hasta el de 1970 el discurso dominante de la emancipación nacional se hizo eco de las teorías de la izquierda, y, en particular, de lo que ocurría en el marxismo del Komintern.",
+          "Que el idioma alternativo de la aspiración nacional se hubiera desacreditado tanto a causa de su asociación con el fascismo, hasta el punto de quedar virtualmente excluido del uso público durante una generación, meramente hacía que esta hegemonía del discurso izquierdista fuese más obvia. Hitler y la descolonización parecían haber restaurado la alianza del nacionalismo con la izquierda que tan natural parecía antes de 1848. Hasta el decenio de 1970 no volvieron a aparecer legitimaciones alternativas para el nacionalismo. En Occidente, las principales agitaciones nacionalistas del período, que iban dirigidas fundamentalmente contra regímenes comunistas, volvieron a adoptar formas más sencillas y más viscerales de afirmación nacional, incluso cuando, de hecho, no rechazaban ninguna ideología que emanase de partidos comunistas gobernantes. En el «Tercer Mundo» el auge del integrismo religioso, sobre todo bajo varias formas islámicas, pero también en otras variantes religiosas (por ejemplo, el budismo entre los ultras cingaleses de Sri Lanka), proporcionó los cimientos tanto para un nacionalismo revolucionario como para la represión nacional. Vista en retrospectiva, la hegemonía ideológica de la izquierda desde el decenio de 1930 puede aparecer como un ínterin o incluso una ilusión."
+        ],
+        solucion: "Eric J. Hobsbawm, _Naciones y nacionalismo desde 1780_, Barcelona, Crítica, 1991 (original de 1990). El examen escribe 1870 por error."
       }
     ]
   },
@@ -10680,9 +10729,16 @@ const practicas = [
       {
         nombre: "La noticia",
         tipo: "Texto",
-        texto: "Noticia del «Diario de Mallorca» de mayo de 2019. Cuatro empresas presentan una planta de hidrógeno verde en Lloseta para sustituir a la fábrica de cemento cerrada. Debía empezar en 2021, con 50 millones de inversión y hasta 10 MW, para dar energía a autobuses, hoteles y un polígono. El Gobierno balear la presenta como proyecto pionero para descarbonizar las islas y cambiar su economía. (Resumen de OPÓgina.)",
-        pagina: 6,
-        solucion: "«La planta de hidrógeno de Lloseta entrará en funcionamiento en 2021», _Diario de Mallorca_, 7 de mayo de 2019, adaptado en el examen."
+        lectura: [
+          "La planta de hidrógeno de Lloseta entrará en funcionamiento en 2021",
+          "Las empresas Cemex, Enagas, Acciona y Redexis explican el desarrollo del principal proyecto alternativo a la clausurada fábrica de cemento",
+          "La futura planta de producción de hidrógeno líquido de Lloseta entrará en funcionamiento en el año 2021. Así lo han asegurado hoy por la mañana la presidenta del Govern, Francina Armengol, y los representantes de las empresas promotoras del proyecto industrial, Cemex, Enagas, Acciona y Redexis, firma que se ha incorporado recientemente al plan de reindustrialización que tiene el objetivo de ofrecer una alternativa a la clausurada fábrica de cemento de Cemex.",
+          "La ejecución del proyecto permitirá disponer de una planta de producción de hidrógeno verde con el objetivo de proporcionar energía no contaminante a vehículos tanto de las flotas de transporte público (autobuses de la EMT) como al transporte privado. Las plantas hoteleras de las bahías de Alcúdia y Pollença y el polígono industrial de Inca también son clientes potenciales de la futura planta de hidrógeno. (…)",
+          "El presupuesto de la construcción del proyecto es de unos 50 millones de euros que aportarán a partes iguales las cuatro empresas privadas participantes. La planta permitirá generar hasta 10 MW de producción, según las necesidades. «Cuando esté operativa, la planta será capaz de evitar la producción diaria de hasta 16.000 toneladas anuales de CO₂ o, en equivalencia, salvar 3.300 ejemplares de encina balear», han explicado.",
+          "El Govern indica que la puesta en marcha de este ambicioso proyecto, pionero en el Estado español, persigue un doble objetivo: la descarbonización de las islas y la participación en la transformación de la economía balear hacia unas industrias más sostenibles."
+        ],
+        solucion: "Joan Frau, «La planta de hidrógeno de Lloseta entrará en funcionamiento en 2021», _Diario de Mallorca_, 7 de mayo de 2019. En el examen, los mismos párrafos, traducidos al catalán.",
+        enlaces: [["La noticia completa", "https://www.diariodemallorca.es/part-forana/2019/05/07/planta-hidrogeno-lloseta-entrara-funcionamiento-2878692.html"]]
       }
     ]
   },
@@ -10731,9 +10787,12 @@ const practicas = [
       {
         nombre: "El artículo",
         tipo: "Texto",
-        texto: "Artículo de prensa sobre la entrada en París del 24 de agosto de 1944. Los primeros blindados de la división de Leclerc llevaban pintados nombres como Madrid, Guadalajara, Guernica o Ebro, y dentro iban españoles. Eran los hombres de La Nueve, una compañía formada sobre todo por excombatientes republicanos que siguieron luchando contra el fascismo. (Resumen de OPÓgina.)",
-        pagina: 8,
-        solucion: "Artículo del diario _Ara_ sobre La Nueve, compañía de la 2.ª División Blindada francesa."
+        lectura: [
+          "La matinada del 24 d’agost del 1944, un grup de tancs de la segona divisió blindada del general Leclerc va irrompre a París. Eren les primeres forces aliades que entraven a la capital francesa després d’una llarga i humiliant ocupació nazi. Però al morro els tancs hi portaven pintats noms com Madrid, Guadalajara, Guernica o Ebre; i a dins no hi havia soldats francesos, sinó espanyols. Eren els homes de la Nueve, una companyia formada majoritàriament per excombatents republicans de la Guerra Civil que van continuar el seu combat contra el feixisme lluitant contra els nazis a les files de l’exèrcit aliat durant la Segona Guerra Mundial (…)."
+        ],
+        resumen: "Artículo de prensa sobre la entrada en París del 24 de agosto de 1944. Los primeros blindados de la división de Leclerc llevaban pintados nombres como Madrid, Guadalajara, Guernica o Ebro, y dentro iban españoles. Eran los hombres de La Nueve, una compañía formada sobre todo por excombatientes republicanos que siguieron luchando contra el fascismo.",
+        solucion: "Fragmento de un artículo del diario _Ara_ sobre La Nueve, compañía de la 2.ª División Blindada francesa.",
+        enlaces: [["El artículo en Ara", "https://www.ara.cat/cultura/nueve-soldats-que-alliberar-paris_1_1729669.html"]]
       },
       {
         nombre: "La fotografía",

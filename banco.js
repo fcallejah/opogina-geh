@@ -55,7 +55,7 @@ const fichas = practicas.map(practica => {
   const indice = normalizar([
     practica.titulo, practica.disciplina, practica.parte, lugar, examen.ano, examen.convocatoria,
     ...practica.apartados,
-    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion?.replaceAll("_", ""), ...(item.lectura || []), ...(item.comentario || [])])
+    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion?.replaceAll("_", ""), ...(item.lectura || []), item.resumen, ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
   return { ...practica, examen, lugar, documentos, indice };
 }).sort((a, b) => b.examen.ano - a.examen.ano);
@@ -136,6 +136,12 @@ function crearLectura(item, entera) {
       boton.setAttribute("aria-expanded", String(!cortado));
     });
     bloque.append(boton);
+  }
+  // Los textos en catalán, gallego o euskera llevan debajo de qué tratan, en español.
+  if (item.resumen) {
+    const nota = crear("p", "practice-text-gist", item.resumen);
+    nota.prepend(crear("strong", "", "En español, en resumen: "));
+    bloque.append(nota);
   }
   return bloque;
 }
