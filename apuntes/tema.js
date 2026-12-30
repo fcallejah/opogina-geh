@@ -97,7 +97,7 @@
   cerrar.addEventListener("click", () => visor.close());
   visor.addEventListener("click", evento => { if (evento.target === visor || evento.target === marco) visor.close(); });
 
-  // Índice del PDF: añade los subapartados, que en pantalla no se muestran.
+  // Índice completo: añade los subapartados de cada sección.
   for (const enlace of document.querySelectorAll('.topic-index a:not([href="#fuentes"])')) {
     const seccion = document.querySelector(enlace.getAttribute("href"));
     [...seccion?.querySelectorAll("h3") || []].reduce((anterior, titulo, i) => {

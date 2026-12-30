@@ -296,6 +296,7 @@ function mostrarPractica(ficha) {
   const volver = crear("a", "back-link", "← Volver al banco");
   volver.href = "banco.html";
   const titulo = document.querySelector("h1");
+  titulo.closest(".storage-hero").classList.remove("is-plain");
   titulo.before(volver);
   titulo.className = "practice-title";
   titulo.textContent = ficha ? ficha.titulo : "Práctica no encontrada";

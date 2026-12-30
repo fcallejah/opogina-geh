@@ -1,5 +1,7 @@
 .storage-hero { background: var(--cream); }
 .storage-hero-inner { max-width: 1200px; margin: auto; padding: 34px 24px 36px; }
+/* En las páginas del menú el título solo lo leen los lectores de pantalla. */
+.storage-hero.is-plain { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .back-link { display: inline-block; margin-bottom: 42px; color: var(--green); font-size: 12px; font-weight: 700; text-decoration: none; }
 .storage-hero h1 { max-width: none; }
 .storage-content { max-width: 1200px; margin: auto; padding: 28px 24px 70px; }
