@@ -6615,7 +6615,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El artículo cuenta cómo Donald Trump subió en 2018 los aranceles al acero (25 %) y al aluminio (10 %), y sitúa la medida en una ola proteccionista que viene de la crisis financiera y del fracaso de la ronda de Doha. Recoge la respuesta de la Unión Europea y de China, y explica que el acero pesa poco en la economía mundial, pero mucho como símbolo. La infografía trata de la producción mundial de acero y del peso de China. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "El artículo cuenta cómo Donald Trump subió en 2018 los aranceles al acero (25 %) y al aluminio (10 %), y sitúa la medida en una ola proteccionista que viene de la crisis financiera y del fracaso de la ronda de Doha. Recoge la respuesta de la Unión Europea y de China, y explica que el acero pesa poco en la economía mundial, pero mucho como símbolo. La infografía trata de la producción mundial de acero y del peso de China. El texto tiene derechos de autor: se resume y se enlaza.",
         solucion: "Thiago Ferrer Morini, «Tambores de acero para una guerra comercial», _El País_, Negocios, 17 de marzo de 2018.",
         enlaces: [["Leer el texto en la copia del preparador, páginas 8 a 10", "https://rafaelmontes.net/?descargar_pdf=2877"]]
       }
