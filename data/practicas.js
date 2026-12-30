@@ -4874,6 +4874,539 @@ const practicas = [
     ]
   },
   {
+    id: "ce-2021-a-historia",
+    examen: "ce-2021",
+    parte: "Ejercicio 1, texto A",
+    disciplina: "Historia",
+    titulo: "Todos los pueblos tienen derecho",
+    apartados: [
+      "Ejercicio 1. Elija uno de los dos textos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«La Asamblea General,",
+          "Teniendo presente que los pueblos del mundo han proclamado en la Carta de las Naciones Unidas que están resueltos a reafirmar la fe en los derechos fundamentales del hombre, en la dignidad y el valor de la persona humana, en la igualdad de derechos de hombres y mujeres y de las naciones grandes y pequeñas, y a promover el progreso social y a elevar el nivel de vida dentro de un concepto más amplio de la libertad.",
+          "Consciente de la necesidad de crear condiciones de estabilidad y bienestar y relaciones pacíficas y amistosas basadas en el respeto de los principios de la igualdad de derechos y de la libre determinación de todos los pueblos, y de asegurar el respeto universal de los derechos humanos y las libertades fundamentales para todos sin hacer distinción por motivos de raza, sexo, idioma o religión, y la efectividad de tales derechos y libertades.",
+          "Reconociendo el apasionado deseo de libertad que abrigan todos los pueblos dependientes y el papel decisivo de dichos pueblos en el logro de su independencia.",
+          "Consciente de los crecientes conflictos que origina el hecho de negar la libertad a esos pueblos o de impedirla, lo cual constituye una grave amenaza a la paz mundial.",
+          "Considerando el importante papel que corresponde a las Naciones Unidas como medio de favorecer el movimiento en pro de la independencia en los territorios en fideicomiso y en los territorios no autónomos.",
+          "Reconociendo que los pueblos del mundo desean ardientemente el fin del colonialismo en todas sus manifestaciones.",
+          "Convencida de que la continuación del colonialismo impide el desarrollo de la cooperación económica internacional, entorpece el desarrollo social, cultural y económico de los pueblos dependientes y milita en contra del ideal de paz universal de las Naciones Unidas.",
+          "Afirmando que los pueblos pueden, para sus propios fines, disponer libremente de sus riquezas y recursos naturales sin perjuicio de las obligaciones resultantes de la cooperación económica internacional, basada en el principio del provecho mutuo, y del derecho internacional.",
+          "Creyendo que el proceso de liberación es irresistible e irreversible y que, a fin de evitar crisis graves, es preciso poner fin al colonialismo y a todas las prácticas de segregación y discriminación que lo acompañan, Celebrando que en los últimos años muchos territorios dependientes hayan alcanzado la libertad y la independencia, y reconociendo las tendencias cada vez más poderosas hacia la libertad que se manifiestan en los territorios que no han obtenido aún la independencia.",
+          "Convencida de que todos los pueblos tienen un derecho inalienable a la libertad absoluta, al ejercicio de su soberanía y a la integridad de su territorio nacional.",
+          "Proclama solemnemente la necesidad de poner fin rápida e incondicionalmente al colonialismo en todas sus formas y manifestaciones.",
+          "Y a dicho efecto Declara que:",
+          "1. La sujeción de pueblos a una subyugación, dominación y explotación extranjeras constituye una denegación de los derechos humanos fundamentales, es contraria a la Carta de las Naciones Unidas y compromete la causa de la paz y de la cooperación mundiales.",
+          "2. Todos los pueblos tienen el derecho de libre determinación; en virtud de este derecho, determinan libremente su condición política y persiguen libremente su desarrollo económico, social y cultural.",
+          "3. La falta de reparación en el orden político, económico, social o educativo no deberá servir nunca de pretexto para retrasar la independencia.",
+          "4. A fin de que los pueblos dependientes puedan ejercer pacífica y libremente su derecho a la independencia completa, deberá cesar toda acción armada o toda medida represiva de cualquier índole dirigida contra ellos, y deberá respetarse la integridad de su territorio nacional.",
+          "5. En los territorios en fideicomiso y no autónomos y en todos los demás territorios que no han logrado aún su independencia deberán tomarse inmediatamente medidas para traspasar todos los poderes a los pueblos de esos territorios, sin condiciones ni reservas, en conformidad con su voluntad y sus deseos libremente expresados, y sin distinción de raza, credo ni color, para permitirles gozar de una libertad y una independencia absolutas.",
+          "6. Todo intento encaminado a quebrantar total o parcialmente la unidad nacional y la integridad territorial de un país es incompatible con los propósitos y principios de la Carta de las Naciones Unidas.",
+          "7. Todos los Estados deberán observar fiel y estrictamente las disposiciones de la Carta de las Naciones Unidas, de la Declaración Universal de Derechos Humanos y de la presente Declaración sobre la base de la igualdad, de la no intervención en los asuntos internos de los demás Estados y del respeto de los derechos soberanos de todos los pueblos y de su integridad territorial.»"
+        ],
+        solucion: "Resolución 1514 (XV) de la Asamblea General de la ONU, 14 de diciembre de 1960: Declaración sobre la concesión de la independencia a los países y pueblos coloniales."
+      }
+    ]
+  },
+  {
+    id: "ce-2021-b-historia",
+    examen: "ce-2021",
+    parte: "Ejercicio 1, texto B",
+    disciplina: "Historia",
+    titulo: "La cabeza y los miembros",
+    apartados: [
+      "Ejercicio 1. Elija uno de los dos textos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Vicarios de Dios son los reyes de cada uno en su reino, puestos sobre las gentes para mantenerlas en justicia y en verdad en cuanto a lo temporal, bien así como el emperador en su imperio. Y esto se muestra cumplidamente de dos maneras: la primera de ella es espiritual según lo mostraron los profetas y los santos, a quienes dio nuestro Señor gracia de saber las cosas ciertamente y de hacerlas entender; la otra es según naturaleza, así como mostraron los hombres sabios que fueron como conocedores de las cosas naturalmente. Y naturalmente dijeron los sabios que el rey es cabeza del reino, pues así como de la cabeza nacen los sentidos por los que se mandan todos los miembros del cuerpo, bien así por el mandamiento que nace del rey, y que es señor y cabeza de todos los del reino, se deben mandar y guiar y haber un acuerdo con él para obedecerle, y amparar y guardar y enderezar el reino de donde él es alma y cabeza, y ellos los miembros.»"
+        ],
+        solucion: "Alfonso X, _Las siete partidas_, partida II, título I, ley V, segunda mitad del siglo XIII."
+      }
+    ]
+  },
+  {
+    id: "ce-2021-a-geografia",
+    examen: "ce-2021",
+    parte: "Ejercicio 2, opción A",
+    disciplina: "Geografía",
+    titulo: "Una pila de losas de piedra",
+    apartados: [
+      "Ejercicio 2. Elija una de las dos opciones y realice el comentario geográfico que se proponga."
+    ],
+    documentos: [
+      {
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ce-2021-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 732,
+        alt: "Torres de roca gris en capas horizontales, con matorral al pie",
+        solucion: "Torcal de Antequera (Málaga): modelado kárstico.",
+        credito: "El mismo lugar que cayó, en otra fotografía: Jebulon, CC0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ce-2021-b-geografia",
+    examen: "ce-2021",
+    parte: "Ejercicio 2, opción B",
+    disciplina: "Geografía",
+    titulo: "Una pirámide con dos ensanches",
+    apartados: [
+      "Ejercicio 2. Elija una de las dos opciones y realice el comentario geográfico que se proponga."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ce-2021-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 819,
+        alt: "Pirámide de población con entrantes entre los 15 y los 34 años y ensanches en niños y en adultos",
+        solucion: "Pirámide de población de Ceuta: 84 202 habitantes, 42 542 hombres y 41 660 mujeres.",
+        credito: "Gráfico rehecho por OPÓgina con los valores leídos en la copia de un preparador, redondeados. Fuente original: INE."
+      }
+    ]
+  },
+  {
+    id: "ce-2021-arte",
+    examen: "ce-2021",
+    parte: "Ejercicio 3",
+    disciplina: "Historia del Arte",
+    titulo: "Seis obras, tres artes",
+    apartados: [
+      "Ejercicio 3. Elija una de las dos obras artísticas de arquitectura, escultura y pintura; después, realice el comentario artístico de cada una de ellas."
+    ],
+    documentos: [
+      {
+        nombre: "Arquitectura 1",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ce-2021-arte-1.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Pórtico de arcos entrecruzados muy decorados",
+        solucion: "Palacio de la Aljafería, Zaragoza, siglo XI.",
+        credito: "Escarlati, dominio público, Wikimedia Commons."
+      },
+      {
+        nombre: "Arquitectura 2",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ce-2021-arte-2.jpg",
+        ancho: 1100,
+        alto: 985,
+        alt: "Fachada urbana cubierta de azulejos con motivos florales",
+        solucion: "Otto Wagner, Majolikahaus, Viena, 1898.",
+        credito: "Thomas Ledl, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Escultura 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ce-2021-arte-3.jpg",
+        ancho: 770,
+        alto: 1250,
+        alt: "Figura masculina desnuda, recostada y dormida, de mármol",
+        solucion: "_Fauno Barberini_, hacia 220 a. C. Gliptoteca de Múnich.",
+        credito: "Dominio público, Wikimedia Commons."
+      },
+      {
+        nombre: "Escultura 2",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ce-2021-arte-4.jpg",
+        ancho: 591,
+        alto: 1000,
+        alt: "Figura abstracta de hierro, vertical, hecha con láminas y varillas soldadas",
+        solucion: "Julio González, _Mujer ante el espejo_, hacia 1936-1937. IVAM, Valencia.",
+        credito: "IVAM, Generalitat. Se incluye como cita, para su análisis y comentario con fines docentes. Vista desde otro lado."
+      },
+      {
+        nombre: "Pintura 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ce-2021-arte-5.jpg",
+        ancho: 1028,
+        alto: 1250,
+        alt: "Virgen de pie con manto muy bordado y fondo dorado",
+        solucion: "Jaume Huguet, _Anunciación_, retablo de Vallmoll, 1445-1450.",
+        credito: "Foto con licencia CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Pintura 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ce-2021-arte-6.jpg",
+        ancho: 1057,
+        alto: 1250,
+        alt: "Mujer sentada de noche ante un espejo y una calavera, con una sola vela",
+        solucion: "Georges de La Tour, _La Magdalena penitente_, hacia 1635-1640. National Gallery of Art, Washington.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2021-a-historia",
+    examen: "ml-2021",
+    parte: "Ejercicio 1, documento A",
+    disciplina: "Historia",
+    titulo: "Hacerse rey de España",
+    apartados: [
+      "Ejercicio 1. Elija uno de los dos documentos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«… Tenga V. M. por el negocio más importante de su Monarquía, el hacerse Rey de España; quiero decir, Señor, que no se contente V. M. con ser Rey de Portugal, de Aragón, de Valencia, Conde de Barcelona sino que trabaje y piense con consejo mudado y secreto, por reducir estos reinos de que se compone España, al estilo y leyes de Castilla sin ninguna diferencia, que si V. M. lo alcanza será el Príncipe más poderoso del mundo. (…)",
+          "… Conociendo que la división presente de leyes y fueros enflaquece su poder y le estorba conseguir fin tan justo y glorioso, y tan al servicio de nuestro Señor (extender la religión cristiana), y conociendo que los fueros y prerrogativas particulares que no tocan en el punto de la justicia (que ésa en todas partes es una y se ha de guardar) reciben alteración por la diversidad de los tiempos y por mayores conveniencias se alteran cada día y los mismos naturales lo pueden hacer en sus cortes, (…) se procure el remedio por los caminos que se pueda, honestando los pretextos por excusar el escándalo, aunque en negocio tan grande se pudiera atropellar por este inconveniente, asegurando el principal (…).",
+          "Tres son, Señor, los caminos que a V. M. le pueden ofrecer la ocasión (…) El primero, Señor, y el más dificultoso de conseguir (pero el mejor pudiendo ser) sería que V. M. favoreciese los de aquel reino, introduciéndolos en Castilla, casándolos en ella, y los de acá, allá y con beneficios y blandura, los viniese a facilitar de tal modo, que viéndose casi naturalizados acá con esta mezcla, por la admisión a los oficios y dignidades de Castilla, se olvidasen los corazones de manera de aquellos privilegios que, por entrar a gozar de los de este reino igualmente, se pudiese disponer con negociación esta unión tan conveniente y necesaria.",
+          "El segundo sería, si hallándose V. M. con alguna gruesa armada y gente desocupada, introdujese el tratar de estas materias por vía de negociación, dándose la mano aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere, disponiendo como sucedido acaso, lo que tocare a las armas y al poder.",
+          "El tercer camino, aunque no con medio tan justificado, pero el más eficaz, sería hallándose V. M. con esta fuerza que dije, ir en persona como a visitar aquel reino donde se hubiere de hacer el efecto, y hacer que se ocasione algún tumulto popular grande y con este pretexto meter la gente, y en ocasión de sosiego general y prevención de adelante, como por nueva conquista asentar y disponer las leyes en conformidad con las de Castilla y de esta misma manera irla ejecutando con los otros reinos. (…)»"
+        ],
+        solucion: "Conde-duque de Olivares, _Gran memorial_ a Felipe IV, 25 de diciembre de 1624."
+      }
+    ]
+  },
+  {
+    id: "ml-2021-b-historia",
+    examen: "ml-2021",
+    parte: "Ejercicio 1, documento B",
+    disciplina: "Historia",
+    titulo: "África, país por país",
+    apartados: [
+      "Ejercicio 1. Elija uno de los dos documentos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ml-2021-b-historia-1.jpg",
+        ancho: 1100,
+        alto: 1177,
+        alt: "Mapa de África con los países coloreados según el periodo de su independencia",
+        solucion: "La descolonización de África.",
+        credito: "Mapa equivalente, no el del examen, con las mismas fechas de independencia. Elaborado por OPÓgina con datos de Natural Earth."
+      }
+    ]
+  },
+  {
+    id: "ml-2021-a-geografia",
+    examen: "ml-2021",
+    parte: "Ejercicio 2, opción A",
+    disciplina: "Geografía",
+    titulo: "Ciudades grandes y regiones que crecen",
+    apartados: [
+      "Ejercicio 2. Elija una de las dos opciones y realice el comentario geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Mapa de la Unión Europea en 2006 sobre la jerarquía urbana y el crecimiento económico. El color de cada región muestra cuánto creció, y unos círculos de distinto tamaño y color clasifican las ciudades por su rango, de las metrópolis europeas a las áreas urbanas regionales. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "Jerarquía urbana y crecimiento económico en la Unión Europea, 2006.",
+        enlaces: [["Ver el mapa en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2909"]]
+      }
+    ]
+  },
+  {
+    id: "ml-2021-b-geografia",
+    examen: "ml-2021",
+    parte: "Ejercicio 2, opción B",
+    disciplina: "Geografía",
+    titulo: "Un continente de casi todos los climas",
+    apartados: [
+      "Ejercicio 2. Elija una de las dos opciones y realice el comentario geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ml-2021-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 997,
+        alt: "Mapa de América del Sur con manchas de color según la clasificación climática de Köppen",
+        solucion: "Climas de América del Sur, según Köppen.",
+        credito: "Mapa equivalente, no el del examen: Maulucioni, a partir de Beck y otros (2018), CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2021-a-arte",
+    examen: "ml-2021",
+    parte: "Ejercicio 3, opción A",
+    disciplina: "Historia del Arte",
+    titulo: "Dos diosas que salen del agua",
+    apartados: [
+      "Ejercicio 3. Elija una de las parejas de obras artísticas y realice el comentario comparativo de una pareja."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Relieve",
+        imagen: "assets/practicas/ml-2021-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 761,
+        alt: "Relieve de mármol: dos figuras ayudan a otra que emerge entre paños mojados",
+        solucion: "_Trono Ludovisi_, hacia 460 a. C. Museo Nacional Romano.",
+        credito: "Foto con licencia CC BY 2.5, Wikimedia Commons."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ml-2021-a-arte-2.jpg",
+        ancho: 1100,
+        alto: 691,
+        alt: "Mujer desnuda de pie sobre una concha, entre vientos y una figura con un manto",
+        solucion: "Sandro Botticelli, _El nacimiento de Venus_, hacia 1485. Galería de los Uffizi, Florencia.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2021-b-arte",
+    examen: "ml-2021",
+    parte: "Ejercicio 3, opción B",
+    disciplina: "Historia del Arte",
+    titulo: "Dos iglesias que no se parecen",
+    apartados: [
+      "Ejercicio 3. Elija una de las parejas de obras artísticas y realice el comentario comparativo de una pareja."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ml-2021-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 733,
+        alt: "Edificio con forma de templo clásico rodeado de columnas corintias",
+        solucion: "Pierre-Alexandre Vignon y Jean-Jacques-Marie Huvé, iglesia de la Madeleine, París, 1806-1842.",
+        credito: "Callaway Kosine – de Suzannet, CC BY 3.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ml-2021-b-arte-2.jpg",
+        ancho: 1000,
+        alto: 560,
+        alt: "Capilla blanca de muros curvos con una gran cubierta oscura de hormigón",
+        solucion: "Le Corbusier, Notre-Dame du Haut, Ronchamp, 1950-1955.",
+        credito: "© Fondation Le Corbusier, VEGAP. Fotografía: © AONDH, René Claudel. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "ga-2019-a-historia",
+    examen: "ga-2019",
+    parte: "Opción A, ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Un pacto escrito en bronce",
+    apartados: [
+      "Comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Inscripción",
+        lectura: [
+          "G(neo) IVLIO · SERVIO · AVGVRINO · G(neo) TREBIO · SERGIANO · CO(n)S(ulibus) · COELERNI · EX HISPANIA · CITERIORE · CONVENTVS · BRACARI · CVM · G(neo) · ANTONIO · AQVILO · NOVAVGVSTANO · PRAEF(ecto) · COH(ortis) · I · CELTIBERORVM · LIBERIS · POSTERISQVE · EIVS · HOSPITIVM · FECERVNT",
+          "G(neus) · ANTONIVS · AQVILVS · CVM · COELERNIS · LIBERIS · POSTERISQVE · EORVM · HOSPITIVM · FECIT · LEGATVS · EGIT · P(ublius) · CAMPANIVS · GEMINVS"
+        ],
+        solucion: "Pacto de hospitalidad de los coelernos con Gneo Antonio Aquilo, prefecto de la cohorte I de celtíberos. Tabla de bronce de Castromao (Celanova, Ourense), año 132."
+      }
+    ]
+  },
+  {
+    id: "ga-2019-a-geografia",
+    examen: "ga-2019",
+    parte: "Opción A, ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Un país fuera de su continente",
+    apartados: [
+      "Realice el comentario del siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Mapa temático de África. El color de cada país indica cuántos chinos viven en él, en cuatro clases: más de 50 000 en Sudáfrica y Nigeria; de 10 001 a 50 000 en Argelia, Sudán, Angola o Madagascar, entre otros; de 2 000 a 10 000; y menos de 2 000. Unos símbolos marcan las actividades: construcción, petróleo, minería, refinerías, bosques, textil, telecomunicaciones, comercio y agricultura. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "La presencia china en África.",
+        enlaces: [["Ver el mapa en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2977"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2019-a-arte",
+    examen: "ga-2019",
+    parte: "Opción A, ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Ocho voces y un libro",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ga-2019-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 785,
+        alt: "Grupo de jóvenes con diademas y capas ricas que cantan ante un atril tallado",
+        solucion: "Jan van Eyck, _Ángeles cantores_, políptico de Gante, 1432. Catedral de San Bavón, Gante.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ga-2019-b-historia",
+    examen: "ga-2019",
+    parte: "Opción B, ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Treinta años en un mapa",
+    apartados: [
+      "Mapa de Europa. Comentario de la situación geopolítica, social, religiosa y financiera del momento e identificar los principales hechos bélicos del periodo 1618-1648."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2019-b-historia-1.jpg",
+        ancho: 1100,
+        alto: 793,
+        alt: "Mapa político de Europa a mediados del siglo XVII, con el Imperio muy fragmentado",
+        solucion: "La guerra de los Treinta Años.",
+        credito: "Mapa equivalente, no el del examen: Europa en 1648, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ga-2019-b-geografia",
+    examen: "ga-2019",
+    parte: "Opción B, ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Un río encajado",
+    apartados: [
+      "Realice el comentario de los siguientes documentos geográficos."
+    ],
+    documentos: [
+      {
+        nombre: "Documento 1",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ga-2019-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 619,
+        alt: "Río ancho y tranquilo que rodea un espolón rocoso entre laderas muy altas",
+        solucion: "Cañón del Sil, en la Ribeira Sacra (Ourense y Lugo).",
+        credito: "El mismo paisaje, en otra fotografía: Fernando, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Documento 2",
+        tipo: "Mapa",
+        texto: "Mapa topográfico del mismo tramo del río, del Instituto Geográfico Nacional.",
+        enlaces: [["Verlo en Iberpix, el visor del IGN: buscar «cañón do Sil»", "https://www.ign.es/iberpix/visor/"]]
+      }
+    ]
+  },
+  {
+    id: "ga-2019-b-arte",
+    examen: "ga-2019",
+    parte: "Opción B, ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una torre de cilindros",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2019-b-arte-1.jpg",
+        ancho: 938,
+        alto: 1250,
+        alt: "Torre de hormigón formada por cilindros, con terrazas curvas escalonadas",
+        solucion: "Francisco Javier Sáenz de Oiza, Torres Blancas, Madrid, 1964-1969.",
+        credito: "Zarateman, CC0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "vc-2019-geografia",
+    examen: "vc-2019",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Quién invierte en saber",
+    apartados: [
+      "Interprete y haga un comentario del mapa geográfico, de la gráfica o de la estadística, manejando las diferentes variables espaciales y/o temporales."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/vc-2019-geografia-1.jpg",
+        ancho: 1100,
+        alto: 978,
+        alt: "Líneas con el gasto en investigación de varios países entre 1997 y 2015 y, debajo, barras con la distancia de España",
+        solucion: "Gasto en I+D sobre el PIB en países de la OCDE, 1997-2015.",
+        credito: "Gráfico rehecho por OPÓgina con los valores leídos en la copia, redondeados. Se omiten algunos países. Fuente original: OCDE, 2017.",
+        enlaces: [["Ver el gráfico completo en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2406"]]
+      }
+    ]
+  },
+  {
+    id: "vc-2019-historia",
+    examen: "vc-2019",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "Aprender para no depender",
+    apartados: [
+      "Haga una interpretación y comentario de texto histórico o historiográfico. Interesa su situación en el entorno de una época y una sociedad determinadas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«La instrucción pública es un deber de la sociedad para con los ciudadanos.",
+          "En vano se habría declarado que todos los hombres tienen los mismos derechos; en vano las leyes habrían respetado ese primer principio de la justicia eterna, si la desigualdad de las facultades morales impidiera a la mayoría gozar de esos derechos en toda su extensión.",
+          "El estado social disminuye necesariamente la desigualdad natural, porque hace que las fuerzas comunes contribuyan al bienestar de los individuos. Pero ese bienestar depende más, al mismo tiempo, de las relaciones de cada hombre con sus semejantes; y los efectos de la desigualdad crecerían en la misma proporción si no se volviera más débil y casi nula, en lo que toca a la felicidad y al ejercicio de los derechos comunes, la que nace de la diferencia de los espíritus.",
+          "Esta obligación consiste en no dejar que subsista ninguna desigualdad que lleve a la dependencia.",
+          "Es imposible que una instrucción, incluso igual, no aumente la superioridad de aquellos a quienes la naturaleza ha favorecido con una organización más feliz.",
+          "Pero para mantener la igualdad de derechos basta con que esa superioridad no traiga una dependencia real, y con que cada uno esté bastante instruido para ejercer por sí mismo, sin someterse a ciegas a la razón ajena, los derechos cuyo disfrute le garantiza la ley. Entonces la superioridad de algunos hombres, lejos de ser un mal para quienes no han recibido las mismas ventajas, contribuirá al bien de todos, y los talentos, como las luces, llegarán a ser el patrimonio común de la sociedad»."
+        ],
+        solucion: "Condorcet, _Cinco memorias sobre la instrucción pública_, 1791-1792.",
+        credito: "El mismo pasaje que cayó, en traducción propia del francés."
+      }
+    ]
+  },
+  {
+    id: "vc-2019-arte",
+    examen: "vc-2019",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Tres obras valencianas",
+    apartados: [
+      "Analice y comente una de las tres imágenes. Las tres han de identificarse."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/vc-2019-arte-1.jpg",
+        ancho: 938,
+        alto: 1250,
+        alt: "Interior de una iglesia de una sola nave con bóveda de crucería y rosetón",
+        solucion: "Iglesia arciprestal de Sant Mateu (Castelló), siglos XIV-XV: gótico.",
+        credito: "La misma obra, en otra fotografía: Columbusalbus, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Escultura",
+        texto: "Grupo de madera policromada, colocado en un retablo dorado: la Sagrada Familia, con otras dos figuras de santos a los lados. No se ha encontrado una imagen libre.",
+        solucion: "Francisco Salzillo, _Sagrada Familia_, hacia 1765. Iglesia de Santiago, Orihuela.",
+        enlaces: [["Ver la imagen en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2406"]]
+      },
+      {
+        nombre: "Imagen 3",
+        tipo: "Pintura",
+        imagen: "assets/practicas/vc-2019-arte-3.jpg",
+        ancho: 899,
+        alto: 1250,
+        alt: "La Virgen con el cuerpo de Cristo en el regazo, al pie de la cruz, con otras figuras y paisaje",
+        solucion: "Maestro de Artés, _Piedad al pie de la Cruz_. Museo de Bellas Artes de València.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

@@ -1987,6 +1987,239 @@ const pautas = {
     terminos: [["Talla directa", "trabajar la piedra sin copiar antes un modelo en barro o yeso."], ["Primitivismo", "interés moderno por artes ajenas a la tradición académica."], ["Bulto redondo", "escultura que puede verse desde todos los lados."]],
     error: "Decir que es tosca. La sencillez es buscada, no falta de oficio."
   },
+  "ce-2021-a-historia": {
+    pista: "Los apartados 2 y 6 parecen empujar en direcciones opuestas. ¿Cómo se concilian?",
+    pasos: [
+      "Clasifica: texto jurídico-político, fuente primaria, resolución de la Asamblea General de la ONU de 1960.",
+      "Ordena el contenido: los considerandos explican por qué; los siete puntos dicen qué se declara. Lo central es la libre determinación.",
+      "Contextualiza: 1960 es el año de África, con diecisiete independencias. Pesan Bandung, la guerra fría y la guerra de Argelia.",
+      "Valora: no obligaba como un tratado, pero deslegitimó el colonialismo. El respeto a las fronteras heredadas evitó unas guerras y dejó otras abiertas."
+    ],
+    terminos: [["Libre determinación", "derecho de un pueblo a decidir su condición política."], ["Territorio no autónomo", "el que aún no se gobierna plenamente a sí mismo, según la Carta de la ONU."], ["Fideicomiso", "territorio administrado por otro Estado bajo control de la ONU."]],
+    error: "Leer solo el derecho a la independencia y olvidar el punto 6, que protege la integridad de los Estados."
+  },
+  "ce-2021-b-historia": {
+    pista: "Hay dos argumentos: uno viene de los santos y otro, de los sabios. ¿Quiénes son esos sabios?",
+    pasos: [
+      "Clasifica: texto jurídico y doctrinal, fuente primaria, del siglo XIII, promovido por Alfonso X.",
+      "Analiza: dos justificaciones del poder, la religiosa (vicario de Dios) y la natural (la cabeza y el cuerpo).",
+      "Contextualiza: recepción del derecho romano y de Aristóteles, y un rey que quiere legislar para todo el reino y aspira al Imperio.",
+      "Valora: choca con los fueros y con la nobleza. Las Partidas no se aplican con fuerza hasta el Ordenamiento de Alcalá de 1348, como derecho supletorio."
+    ],
+    terminos: [["Vicario", "quien hace las veces de otro; aquí, de Dios en lo temporal."], ["Derecho común", "el formado sobre el derecho romano y el canónico."], ["Organicismo político", "idea de la sociedad como un cuerpo con funciones distintas."]],
+    error: "Llamarlo absolutismo. El rey debe mantener justicia, y su poder real estaba muy limitado."
+  },
+  "ce-2021-a-geografia": {
+    pista: "Las capas están casi horizontales y la roca se ha gastado de forma desigual. ¿Qué agente la disuelve?",
+    pasos: [
+      "Describe: torres de estratos horizontales, grietas, bloques caídos y matorral en los huecos con suelo.",
+      "Explica: caliza jurásica formada en un mar y elevada en la orogenia alpina. El agua con dióxido de carbono la disuelve por las grietas; el hielo la rompe.",
+      "Nombra las formas: callejones, lapiaces y dolinas. El suelo de arcilla queda en el fondo.",
+      "Relaciona: poco suelo, agua que se infiltra, uso ganadero, acuífero para los pueblos y turismo.",
+      "Cierra con el impacto y las medidas: senderos señalados, cupos en días punta y control del ganado. Es paraje natural."
+    ],
+    terminos: [["Karst", "relieve formado por la disolución de rocas solubles, sobre todo calizas."], ["Dolina", "depresión cerrada, de fondo arcilloso."], ["Gelifracción", "rotura de la roca por el agua que se hiela en sus grietas."]],
+    error: "Decir que lo ha tallado el viento. El agua y el hielo hacen casi todo el trabajo."
+  },
+  "ce-2021-b-geografia": {
+    pista: "Fíjate en los grupos de 15 a 34 años. ¿Por qué hay menos que niños y que padres?",
+    pasos: [
+      "Clasifica: pirámide de población, un doble histograma horizontal, en cifras absolutas.",
+      "Describe: base ancha para España, entrante entre 15 y 34 años, máximo entre 40 y 49 y cúspide estrecha.",
+      "Explica: natalidad más alta que la media, salida de jóvenes a estudiar y trabajar, y presencia de militares y funcionarios. El máximo adulto es del _baby boom_.",
+      "Compara con España: más joven y con menos mayores. Consecuencias: escuelas, empleo juvenil y densidad muy alta en unos 19 km²."
+    ],
+    terminos: [["Cohorte", "personas nacidas en un mismo periodo."], ["Razón de masculinidad", "hombres por cada cien mujeres."], ["Pirámide regresiva", "la que tiene la base más estrecha que el centro."]],
+    error: "Leer las barras como porcentajes: el eje está en número de personas."
+  },
+  "ce-2021-arte": {
+    pista: "Antes de elegir, piensa en cuál puedes hablar de forma, función y contexto sin repetirte.",
+    pasos: [
+      "Identifica las seis en dos minutos: arte taifa, Secesión vienesa, helenismo, hierro soldado de vanguardia, gótico y tenebrismo.",
+      "Elige una por arte. Conviene que sean de épocas distintas para mostrar amplitud.",
+      "Aplica el mismo orden a las tres: identificación, análisis formal, significado y función, contexto.",
+      "Cierra con un hilo común. Por ejemplo, la luz: decoración que la filtra, superficie que la refleja o vela que construye la escena."
+    ],
+    terminos: [["Taifa", "cada reino surgido al romperse el califato de Córdoba."], ["Secesión", "grupo vienés que rompió con el arte oficial en 1897."], ["Tenebrismo", "contraste fuerte de luz y sombra."]],
+    error: "Comentar las seis. Se piden tres, y el tiempo no da para más."
+  },
+  "ml-2021-a-historia": {
+    pista: "Propone tres caminos y dice cuál es mejor y cuál más eficaz. No son el mismo.",
+    pasos: [
+      "Clasifica: memorial secreto, texto político y fuente primaria. El valido se dirige al rey.",
+      "Analiza los tres caminos: mezclar a las élites, negociar con la fuerza a la vista y provocar un tumulto para imponer las leyes de Castilla.",
+      "Contextualiza: monarquía compuesta, tregua acabada con los holandeses, guerra de los Treinta Años y una Castilla agotada.",
+      "Relaciona con la Unión de Armas (1626) y con las rebeliones de Cataluña y Portugal en 1640. Compara con los decretos de Nueva Planta."
+    ],
+    terminos: [["Valido", "persona de confianza en quien el rey delega el gobierno."], ["Monarquía compuesta", "la que reúne territorios con leyes e instituciones propias."], ["Unión de Armas", "plan para que todos los reinos aportaran soldados."]],
+    error: "Presentarlo como un programa aplicado. Era un consejo reservado, y lo que se intentó fue la Unión de Armas."
+  },
+  "ml-2021-b-historia": {
+    pista: "Un color ocupa casi todo el mapa. ¿Qué pasó entre 1960 y 1962?",
+    pasos: [
+      "Clasifica: mapa histórico temático, por tramos de fecha de independencia. Fuente secundaria.",
+      "Describe las oleadas: norte en los cincuenta, gran mayoría hacia 1960, colonias portuguesas en 1974-1975 y sur más tarde.",
+      "Explica las causas: desgaste europeo tras 1945, nacionalismo africano, las dos superpotencias y la ONU.",
+      "Distingue vías: pactada, como en Ghana, y con guerra, como en Argelia o Angola. Señala el Sáhara Occidental, pendiente.",
+      "Cierra con las consecuencias: fronteras heredadas, Estados frágiles y neocolonialismo."
+    ],
+    terminos: [["Neocolonialismo", "dependencia económica o política tras la independencia formal."], ["Panafricanismo", "movimiento por la unidad de los pueblos africanos."], ["_Uti possidetis_", "respeto de los límites heredados de la colonia."]],
+    error: "Tratar la descolonización como un regalo de las metrópolis."
+  },
+  "ml-2021-a-geografia": {
+    pista: "Las regiones que más crecen no son las más ricas. ¿Dónde están?",
+    pasos: [
+      "Clasifica: mapa de coropletas para el crecimiento, con símbolos proporcionales para las ciudades.",
+      "Describe: grandes metrópolis en el eje de Londres a Milán, y crecimiento fuerte en el este y en la periferia.",
+      "Explica: los países recién incorporados partían de niveles bajos y recibían inversión y fondos. El centro crecía menos, pero concentraba el mando.",
+      "Matiza: es la situación anterior a la crisis de 2008. Relaciona con la cohesión territorial y el modelo policéntrico."
+    ],
+    terminos: [["Jerarquía urbana", "orden de las ciudades por tamaño y funciones."], ["Convergencia", "reducción de la distancia entre regiones ricas y pobres."], ["Policentrismo", "reparto de funciones entre varias ciudades."]],
+    error: "Confundir crecimiento con riqueza: el color mide una variación, no un nivel."
+  },
+  "ml-2021-b-geografia": {
+    pista: "Hay un desierto junto al mar más grande del mundo. ¿Por qué no llueve allí?",
+    pasos: [
+      "Clasifica: mapa corocromático, de manchas de color, con las claves de Köppen.",
+      "Describe por conjuntos: selva y sabana en el norte y el centro, templados húmedos en el sureste, desierto costero al oeste y frío en los Andes y el sur.",
+      "Explica los factores: latitud, altitud, barrera andina, anticiclón del Pacífico y corriente fría de Humboldt.",
+      "Pasa a las consecuencias: poca población en la Amazonia, ciudades de altura en los Andes y agricultura en la Pampa.",
+      "Añade impacto y medidas: deforestación, retroceso de glaciares y El Niño."
+    ],
+    terminos: [["Corriente de Humboldt", "corriente fría que recorre Perú y Chile."], ["Sombra de lluvia", "sequedad del lado de la montaña opuesto al viento húmedo."], ["El Niño", "calentamiento del Pacífico ecuatorial que altera las lluvias."]],
+    error: "Recitar las claves una por una. Agrúpalas y busca la causa."
+  },
+  "ml-2021-a-arte": {
+    pista: "El tema puede ser el mismo, pero entre las dos hay casi dos mil años. ¿Qué busca cada una?",
+    pasos: [
+      "Identifica: relieve griego del estilo severo y pintura del _Quattrocento_ florentino.",
+      "Compara la forma: paños mojados y simetría frente a línea ondulante, poca profundidad y una figura que apenas pesa.",
+      "Compara la función: probable uso religioso frente a un encargo privado y culto, cercano a los Médici.",
+      "Interpreta: en Botticelli, el mito se ha leído como la belleza que eleva el alma, según el neoplatonismo. Avisa de que la lectura se discute.",
+      "Concluye: el Renacimiento no copia lo antiguo, lo vuelve a usar."
+    ],
+    terminos: [["Estilo severo", "fase de la escultura griega entre el arcaísmo y el clasicismo."], ["Paños mojados", "tela pegada al cuerpo que deja ver la anatomía."], ["Neoplatonismo", "filosofía que une a Platón con el cristianismo."]],
+    error: "Comentar una y después la otra sin compararlas."
+  },
+  "ml-2021-b-arte": {
+    pista: "Una se proyectó primero como templo a la gloria del Ejército. ¿Cuál, y cómo se nota?",
+    pasos: [
+      "Identifica: templo neoclásico de época napoleónica y capilla del movimiento moderno.",
+      "Compara la forma: orden corintio, simetría y sillería frente a muros curvos, hormigón y planta libre.",
+      "Compara la luz: interior oscuro con cúpulas frente a huecos pequeños de vidrio de color repartidos por el muro.",
+      "Interpreta la función: la Madeleine nace como monumento y acaba en iglesia; Ronchamp se piensa para el recogimiento y la peregrinación.",
+      "Concluye con el cambio en Le Corbusier: del racionalismo de los años veinte a una arquitectura escultórica."
+    ],
+    terminos: [["Períptero", "templo rodeado de columnas."], ["Hormigón visto", "el que se deja sin revestir."], ["Neoclasicismo", "vuelta a las formas grecorromanas desde mediados del siglo XVIII."]],
+    error: "Juzgar cuál es más bonita. Se pide comparar cómo resuelve cada una un mismo uso."
+  },
+  "ga-2019-a-historia": {
+    pista: "La fecha está en las primeras palabras: se da con el nombre de dos personas.",
+    pasos: [
+      "Clasifica: inscripción latina en bronce, _tabula hospitalis_, fuente primaria. Se fecha por los cónsules del año 132, con Adriano.",
+      "Explica el contenido: una comunidad indígena y un militar romano, con sus descendientes, se comprometen a hospitalidad mutua.",
+      "Sitúa: Hispania Citerior, _conventus_ de Bracara; los coelernos vivían en castros del valle del Miño.",
+      "Interpreta la romanización: lengua, derecho y soporte romanos para un vínculo que ya existía entre los pueblos indígenas.",
+      "Concluye: integrarse no era dejar de ser coelerno, sino buscar un patrono."
+    ],
+    terminos: [["_Hospitium_", "pacto de amistad y protección mutua, que se hereda."], ["_Conventus_", "distrito judicial dentro de una provincia."], ["Cohorte", "unidad auxiliar de unos quinientos hombres."]],
+    error: "Reducirlo a traducir. Lo importante es quién pacta con quién y para qué."
+  },
+  "ga-2019-a-geografia": {
+    pista: "Mira qué símbolos se repiten donde hay más población china.",
+    pasos: [
+      "Clasifica: mapa de color por países, con símbolos de actividad. Avisa de que usa cifras absolutas, poco adecuadas para coropletas.",
+      "Describe: focos en Sudáfrica, Nigeria, Argelia, Sudán y Angola; petróleo, minas y obras.",
+      "Explica: China busca materias primas, mercados y apoyo diplomático; África, infraestructuras y crédito sin condiciones políticas.",
+      "Valora las dos caras: carreteras, puertos y empleo frente a deuda, impacto ambiental y poca transferencia de técnica.",
+      "Relaciona con la Nueva Ruta de la Seda y con el debate sobre el neocolonialismo."
+    ],
+    terminos: [["Nueva Ruta de la Seda", "plan chino de infraestructuras y comercio, anunciado en 2013."], ["Extractivismo", "economía basada en exportar recursos sin transformar."], ["Cooperación Sur-Sur", "la que se da entre países en desarrollo."]],
+    error: "Presentar a China como salvadora o como nueva colonizadora sin dar datos de ambos lados."
+  },
+  "ga-2019-a-arte": {
+    pista: "No tienen alas. ¿Cómo sabemos que son ángeles?",
+    pasos: [
+      "Identifica: tabla del políptico de Gante, de Hubert y Jan van Eyck, terminado en 1432. Primitivos flamencos.",
+      "Analiza: óleo en veladuras, detalle de joyas y brocados, y rostros distintos según la nota que cantan.",
+      "Sitúa la tabla en el conjunto: en el registro superior, junto a Dios, la Virgen, el Bautista y los ángeles músicos, sobre la _Adoración del Cordero místico_.",
+      "Contextualiza: encargo de Joos Vijd y Elisabeth Borluut, burgueses de Gante, para su capilla.",
+      "Valora: une devoción y observación del mundo real, y la técnica influirá en toda Europa."
+    ],
+    terminos: [["Políptico", "retablo de varias tablas articuladas."], ["Veladura", "capa transparente de óleo sobre otra ya seca."], ["Donante", "quien paga la obra y a veces aparece en ella."]],
+    error: "Decir que Van Eyck inventó el óleo. Ya existía; él lo llevó a otro nivel."
+  },
+  "ga-2019-b-historia": {
+    pista: "Empieza como guerra de religión en Bohemia. ¿Por qué acaba con la católica Francia al lado de los protestantes?",
+    pasos: [
+      "Clasifica el mapa y sitúa: Imperio dividido en centenares de territorios, los Habsburgo de Viena y Madrid, y Francia en medio.",
+      "Ordena las fases: bohemia (1618), danesa, sueca y francesa (desde 1635). Hechos: Montaña Blanca, Lützen, Nördlingen y Rocroi.",
+      "Responde a cada campo pedido: geopolítica, sociedad (hambre, peste y pérdida de población en el Imperio), religión y finanzas (deuda, quiebras de la Corona hispánica).",
+      "Cierra con Westfalia: soberanía de los príncipes, independencia de las Provincias Unidas y nuevo equilibrio europeo."
+    ],
+    terminos: [["Paz de Westfalia", "tratados de 1648 que cerraron la guerra."], ["_Cuius regio, eius religio_", "el príncipe fija la religión de su territorio."], ["Defenestración de Praga", "inicio de la rebelión de Bohemia, en 1618."]],
+    error: "Explicarla solo por la religión."
+  },
+  "ga-2019-b-geografia": {
+    pista: "El agua está quieta. ¿Es natural ese nivel?",
+    pasos: [
+      "Describe: valle estrecho, meandro encajado, laderas de roca y vegetación desigual según la orientación.",
+      "Explica: zócalo antiguo de granito y rocas metamórficas, levantado y fracturado en la orogenia alpina; el río se encajó en las fracturas.",
+      "Usa el mapa: curvas muy juntas en las laderas y separadas arriba, en la superficie llana. Calcula un desnivel.",
+      "Relaciona con lo humano: viñedo en bancales, monasterios, aldeas en la parte alta y embalses hidroeléctricos.",
+      "Valora impacto y medidas: energía y turismo frente a valles inundados y bancales abandonados; apoyo a la viticultura de montaña."
+    ],
+    terminos: [["Meandro encajado", "curva de un río que ha quedado hundida en la roca."], ["Bancal", "terraza construida para cultivar una ladera; en gallego, _socalco_."], ["Zócalo", "base de rocas muy antiguas y rígidas."]],
+    error: "Describir solo la foto y olvidar el mapa, que da las cifras."
+  },
+  "ga-2019-b-arte": {
+    pista: "Se llama Torres Blancas, pero es una sola y es gris.",
+    pasos: [
+      "Identifica: edificio de viviendas de Sáenz de Oiza, promovido por Juan Huarte. Madrid, años sesenta.",
+      "Analiza: estructura de muros y cilindros de hormigón armado visto, sin pilares; terrazas curvas y servicios en la corona.",
+      "Relaciona: organicismo de Wright, el Le Corbusier tardío y el brutalismo. La imagen del árbol explica el conjunto.",
+      "Contextualiza: desarrollismo, crecimiento de Madrid y promotores que apuestan por la arquitectura moderna.",
+      "Valora: un modelo de vivienda en altura distinto del bloque repetido, aunque caro y para pocos."
+    ],
+    terminos: [["Organicismo", "arquitectura que busca la unidad y las formas de la naturaleza."], ["Brutalismo", "corriente que deja a la vista el hormigón."], ["Hormigón armado", "el que lleva dentro barras de acero."]],
+    error: "Llamarlo racionalista por ser moderno."
+  },
+  "vc-2019-geografia": {
+    pista: "La línea de España tiene una cima. Busca el año y piensa en lo que pasó después.",
+    pasos: [
+      "Clasifica: gráfico combinado. Líneas para la evolución por países y barras agrupadas, bajo cero, para la distancia de España a la OCDE y a la UE.",
+      "Describe: Corea del Sur sube hasta superar el 4 %; Japón y Alemania, alrededor del 3 %; España pasa de cerca del 0,8 % a un máximo hacia 2010 y luego baja.",
+      "Explica: crisis, recortes, empresas pequeñas y peso de sectores con poca investigación.",
+      "Matiza: es un porcentaje del PIB, no una cantidad. Si el PIB cae, la tasa puede aguantar.",
+      "Cierra con las consecuencias y las medidas: productividad, salida de investigadores y colaboración entre universidad y empresa."
+    ],
+    terminos: [["I+D", "investigación y desarrollo."], ["OCDE", "organización que reúne sobre todo a economías desarrolladas."], ["Productividad", "producción obtenida por hora o por trabajador."]],
+    error: "Leer las barras de abajo como gasto negativo. Son una diferencia."
+  },
+  "vc-2019-historia": {
+    pista: "No promete que todos sabrán lo mismo. ¿Qué promete entonces?",
+    pasos: [
+      "Clasifica: ensayo político y pedagógico, fuente primaria, de la Revolución francesa en su fase moderada.",
+      "Resume la tesis: sin instrucción, la igualdad de derechos es papel mojado. El Estado debe evitar la desigualdad que crea dependencia.",
+      "Relaciona con la Ilustración: razón, progreso y ciudadanía. Condorcet defendió también los derechos de las mujeres.",
+      "Contextualiza: Constitución de 1791, plan de instrucción pública de 1792 y muerte del autor en prisión, en 1794.",
+      "Proyecta: escuela pública, laica y gratuita del siglo XIX, y el debate actual entre igualdad de derechos y de oportunidades."
+    ],
+    terminos: [["Instrucción pública", "enseñanza a cargo del Estado."], ["Ciudadano activo", "el que podía votar según la Constitución de 1791."], ["Igualdad de oportunidades", "mismas condiciones de partida para todos."]],
+    error: "Atribuirle la igualdad de resultados: acepta que unos sabrán más que otros."
+  },
+  "vc-2019-arte": {
+    pista: "Las tres se identifican, pero solo una se comenta. Reparte bien el tiempo.",
+    pasos: [
+      "Identifica las tres en pocas líneas: estilo, cronología y función. Si dudas del autor, da el círculo y la época.",
+      "Elige la que mejor domines y di por qué la eliges.",
+      "Si es la iglesia: nave única, capillas entre contrafuertes y muros sobrios, propios del gótico de la Corona de Aragón.",
+      "Si es Salzillo: madera policromada, gesto amable, paso del Barroco al rococó. Si es la _Piedad_: tabla de hacia 1500, entre lo flamenco y lo italiano.",
+      "Cierra con el valor patrimonial y su uso en el aula."
+    ],
+    terminos: [["Gótico mediterráneo", "variante de naves anchas y muros macizos."], ["Policromía", "capa de color sobre la talla."], ["_Piedad_", "la Virgen con Cristo muerto en brazos."]],
+    error: "Olvidar la identificación de las otras dos, que también puntúa."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

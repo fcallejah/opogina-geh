@@ -812,6 +812,7 @@ const examenes = [
     nota: "Página de un preparador; incluye referencias o comentarios para la solución. Según Rafael Montes, salieron los temas 3, 16, 34, 52 y 64."
   },
   {
+    id: "vc-2019",
     ccaa: "ES-VC", ano: 2019, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2019", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1Rar0R0hjFlxMFLVGok5JNGP6tm9FKPmJ/view",
@@ -842,6 +843,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=072_0590005A.PDF&convoc=21" }
   },
   {
+    id: "ga-2019",
     ccaa: "ES-GA", ano: 2019, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2019", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1BNCC1I12DYnQczjy0HOdzJjMUGqQFo2J/view",
@@ -1328,6 +1330,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
   },
   {
+    id: "ce-2021",
     ccaa: "ES-CE", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1Z4WqAoIgSuHTFBVcI2zoFvKqWvnvFsZR/view",
@@ -1337,6 +1340,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ml-2021",
     ccaa: "ES-ML", ano: 2021, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2021", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1VTP6OJlctS_KhPjtnlQzz0Da15x5EfkB/view",
