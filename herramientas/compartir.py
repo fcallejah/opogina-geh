@@ -24,20 +24,28 @@ def cuerpo(p):
         return '<div class="l">' + "".join(f"<p>{e(x)}</p>" for x in lectura) + "</div>"
     return '<ul class="d">' + "".join(f'<li><b>{e(d["tipo"])}.</b> {e(d["texto"])}</li>' for d in p["documentos"][:4]) + "</ul>"
 
-def miniatura(p, linea):
-    return f"""<!doctype html><meta charset="utf-8"><style>
-*{{box-sizing:border-box}}body{{margin:0;width:1200px;height:630px;padding:36px 44px 26px;display:flex;flex-direction:column;background:#fcfbf7;color:#162c26;font-family:Inter,Arial,sans-serif;border-top:12px solid {TONOS[p["disciplina"]]}}}
-h1{{margin:0 0 22px;font:400 46px/1.12 Georgia,"Liberation Serif",serif;letter-spacing:-.02em}}.c{{flex:1;min-height:0;position:relative}}
-.i{{height:100%;display:flex;gap:22px;justify-content:center}}.i img{{min-width:0;height:100%;max-width:100%;object-fit:contain;flex:0 1 auto}}
-.l{{height:100%;overflow:hidden;padding:0 26px;border-left:5px solid {TONOS[p["disciplina"]]};font:28px/1.5 Georgia,"Liberation Serif",serif;mask-image:linear-gradient(#000 65%,transparent)}}.l p{{margin:0 0 14px}}
-.d{{margin:0;padding-left:28px;font-size:27px;line-height:1.4}}.d li{{margin-bottom:14px}}
-footer{{display:flex;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:2px solid #d6dbd2;font-size:22px;color:#123d34}}</style>
-<h1>{e(p["titulo"])}</h1><div class="c">{cuerpo(p)}</div><footer><span>{e(linea)}</span><b>OPÓgina GEH</b></footer>"""
+def comienzo(p, tope=150):
+    """Primeras palabras del texto o, si es una imagen, lo que se ve, sin desvelar la respuesta."""
+    d = p["documentos"][0]
+    t = " ".join(d.get("lectura") or [d.get("alt") or d.get("texto") or ""]).replace("_", "")
+    if len(t) > tope: t = t[:tope].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
+    return t + ("»" if t.startswith("«") and "»" not in t else "")
 
-def pagina(p, linea):
+def miniatura(p, lugar):
+    return f"""<!doctype html><meta charset="utf-8"><style>
+*{{box-sizing:border-box}}body{{margin:0;width:1200px;height:630px;padding:30px 44px 26px;display:flex;flex-direction:column;background:#fcfbf7;color:#162c26;font-family:Inter,Arial,sans-serif;border-top:12px solid {TONOS[p["disciplina"]]}}}
+nav{{display:flex;gap:12px;align-items:center;margin-bottom:18px;font-size:30px;font-weight:700;line-height:1}}nav span{{padding:12px 18px;background:#123d34;color:#fff}}nav span+span{{background:{TONOS[p["disciplina"]]};color:#10201b}}nav b{{margin-left:auto;font-size:26px;color:#123d34}}
+h1{{margin:0 0 18px;font:400 50px/1.1 Georgia,"Liberation Serif",serif;letter-spacing:-.02em}}.c{{flex:1;min-height:0;position:relative}}
+.i{{height:100%;display:flex;gap:22px;justify-content:center}}.i img{{min-width:0;height:100%;max-width:100%;object-fit:contain;flex:0 1 auto}}
+.l{{height:100%;overflow:hidden;padding:0 26px;border-left:5px solid {TONOS[p["disciplina"]]};font:32px/1.42 Georgia,"Liberation Serif",serif;mask-image:linear-gradient(#000 65%,transparent)}}.l p{{margin:0 0 14px}}
+.d{{margin:0;padding-left:28px;font-size:30px;line-height:1.35}}.d li{{margin-bottom:14px}}
+</style>
+<nav><span>{e(lugar)}</span><span>{e(p["disciplina"])}</span><b>OPÓgina GEH</b></nav><h1>{e(p["titulo"])}</h1><div class="c">{cuerpo(p)}</div>"""
+
+def pagina(p, lugar):
     url, foto = f'{WEB}compartir/{p["id"]}.html', f'{WEB}assets/compartir/{p["id"]}.jpg'
     destino = f'../banco.html?practica={p["id"]}'
-    t = e(p["titulo"], quote=True); d = e(linea, quote=True)
+    t = e(f'{p["titulo"]} · {lugar}', quote=True); d = e(f'{p["disciplina"]}. {comienzo(p)}', quote=True)
     return f"""<!doctype html>
 <html lang="es">
 <head>
@@ -79,11 +87,11 @@ with sync_playwright() as pw:
     temporal = fotos / "_miniatura.html"
     for p in datos["p"]:
         examen = examenes[p["examen"]]
-        linea = f'{p["disciplina"]} · {lugares[examen["ccaa"]]} {examen["ano"]} · Práctica de oposición'
-        temporal.write_text(miniatura(p, linea), encoding="utf-8")
+        lugar = f'{lugares[examen["ccaa"]]} {examen["ano"]}'
+        temporal.write_text(miniatura(p, lugar), encoding="utf-8")
         hoja.goto(temporal.as_uri(), wait_until="load")
         hoja.screenshot(path=fotos / f'{p["id"]}.jpg', type="jpeg", quality=82)
-        (paginas / f'{p["id"]}.html').write_text(pagina(p, linea), encoding="utf-8")
+        (paginas / f'{p["id"]}.html').write_text(pagina(p, lugar), encoding="utf-8")
     temporal.unlink()
     navegador.close()
 print(len(datos["p"]), "prácticas")

@@ -166,7 +166,7 @@ function crearCompartir(ficha) {
   boton.setAttribute("aria-label", `Compartir: ${ficha.titulo}`);
   const aviso = crear("span", "share-status");
   aviso.setAttribute("role", "status");
-  const url = new URL(`compartir/${ficha.id}.html`, location.href).href;
+  const url = new URL(`compartir/${ficha.id}.html`, document.baseURI).href;
   boton.addEventListener("click", async () => {
     aviso.textContent = "";
     try {
@@ -366,7 +366,18 @@ formulario.addEventListener("reset", () => requestAnimationFrame(() => elegirDis
 const parametros = new URLSearchParams(location.search);
 if (parametros.has("sorteo") && !lista.hidden) location.replace(`simulacro.html?sorteo=${encodeURIComponent(parametros.get("sorteo"))}`); // Enlaces antiguos.
 if (parametros.has("practica")) {
-  mostrarPractica(fichas.find(ficha => ficha.id === parametros.get("practica")));
+  const ficha = fichas.find(({ id }) => id === parametros.get("practica"));
+  // La dirección pasa a ser la de compartir/, que lleva la miniatura: así sale también al compartir desde el navegador. Al recargarla, vuelve aquí.
+  if (ficha) {
+    const base = crear("base"), canonica = crear("link");
+    base.href = new URL(".", location.href).href;
+    document.head.prepend(base);
+    canonica.rel = "canonical";
+    canonica.href = `compartir/${ficha.id}.html`;
+    document.head.append(canonica);
+    history.replaceState(null, "", canonica.href);
+  }
+  mostrarPractica(ficha);
 } else {
   const pedida = parametros.get("disciplina");
   if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
