@@ -4915,7 +4915,7 @@ const pautas = {
     pista: "Cuenta las naves. Después busca dónde están los contrafuertes.",
     pasos: [
       "Identifica: gótico meridional o catalán, levantado desde 1300 sobre la mezquita mayor, por orden de Alfonso III.",
-      "Lee la planta: nave única de seis tramos con bóveda de crucería, cabecera poligonal y capillas entre contrafuertes.",
+      "Lee la planta: nave única de cinco tramos con bóveda de crucería, cabecera poligonal y capillas entre contrafuertes.",
       "Explica: la anchura se logra con contrafuertes interiores. Hay poca luz y mucho muro; es un espacio para predicar.",
       "Cuenta los cambios: daños del ataque turco de 1558, hundimiento parcial en 1626, capilla barroca de las Ánimas y fachada neoclásica de 1813.",
       "Relaciona: Santa Catalina y Santa María del Mar en Barcelona, Gerona y la catedral de Palma. Compárala con el gótico francés de tres naves y girola."

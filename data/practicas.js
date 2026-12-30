@@ -10491,11 +10491,11 @@ const practicas = [
         nombre: "El alzado",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ib-2019-m-b-arte-1.jpg",
-        ancho: 1100,
-        alto: 834,
+        ancho: 1024,
+        alto: 768,
         alt: "Fachada monumental curva, con columnas, nichos y un gran remate semicircular",
         solucion: "Catedral de Murcia, fachada principal, de Jaime Bort, 1737-1754.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "La misma foto que cayó, en color. Publicada en erasmusu.com, que no indica el autor."
       },
       {
         nombre: "La planta",
@@ -10585,11 +10585,11 @@ const practicas = [
         nombre: "Obra 2",
         tipo: "Pintura",
         imagen: "assets/practicas/ib-2019-e-a-arte-2.jpg",
-        ancho: 756,
-        alto: 1004,
+        ancho: 942,
+        alto: 1250,
         alt: "Cinco mujeres alargadas con sombreros de plumas sobre fondo amarillo verdoso",
         solucion: "Ernst Ludwig Kirchner, _Cinco mujeres en la calle_, 1913. Museo Ludwig, Colonia.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "La misma obra que cayó: Wikimedia Commons, dominio público."
       }
     ]
   },
@@ -10668,21 +10668,21 @@ const practicas = [
         nombre: "Obra 1",
         tipo: "Escultura",
         imagen: "assets/practicas/ib-2019-e-b-arte-1.jpg",
-        ancho: 731,
-        alto: 1202,
+        ancho: 758,
+        alto: 1250,
         alt: "Mujer con túnica que toca el pecho de un hombre desnudo con casco y manto",
         solucion: "Pareja imperial como Marte y Venus, siglo II. Museos Capitolinos, Roma. El examen la identifica con Marco Aurelio y Faustina.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "La misma foto que cayó: Wikimedia Commons, archivo «Marco aurelio e faustina minore come marte e venere, 187-189 ca.»."
       },
       {
         nombre: "Obra 2",
         tipo: "Escultura",
         imagen: "assets/practicas/ib-2019-e-b-arte-2.jpg",
-        ancho: 538,
-        alto: 1116,
+        ancho: 625,
+        alto: 1250,
         alt: "Hombre desnudo con casco y lanza, abrazado por una mujer semidesnuda",
-        solucion: "_Marte y Venus_, círculo de Antonio Canova, siglo XIX. Museo Nacional del Prado.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        solucion: "_Venus y Marte_, círculo de Antonio Canova, 1820-1830. Museo Nacional del Prado. Versión del grupo de Canova de 1816-1822 que está en el palacio de Buckingham.",
+        credito: "© Museo Nacional del Prado. La misma foto que cayó; se ha aclarado el fondo, que era negro, como en el examen."
       }
     ]
   },
@@ -10729,10 +10729,10 @@ const practicas = [
         tipo: "Pintura",
         imagen: "assets/practicas/ib-2019-n-a-arte-1.jpg",
         ancho: 1100,
-        alto: 645,
-        alt: "Bisontes pintados en el techo de una cueva, en una fotografía muy oscura",
+        alto: 640,
+        alt: "Bisontes rojos y negros pintados en el techo amarillento de una cueva",
         solucion: "Bisontes del techo de los polícromos, cueva de Altamira (Santillana del Mar, Cantabria), Magdaleniense, hacia 14 000 a. C.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "La misma foto que cayó, en color y con el mismo encuadre. Difundida por familiayturismo.com, que no indica el autor."
       }
     ]
   },
@@ -10801,12 +10801,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Planta",
-        imagen: "assets/practicas/ib-2019-n-b-arte-1.jpg",
-        ancho: 1100,
-        alto: 572,
+        imagen: "assets/practicas/ib-2019-n-b-arte-1.svg",
+        ancho: 1102,
+        alto: 586,
         alt: "Planta de una iglesia de una nave con capillas laterales y cabecera poligonal",
         solucion: "Planta de la catedral de Ciudadela (Menorca), siglos XIV y posteriores.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "Dibujo propio, calcado de la planta del examen, que se conserva fotocopiada. En gris, las partes que el original dibuja en ese tono."
       }
     ]
   },

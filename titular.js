@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
     mover(claro, [[0, lleno], ...destello(lleno, cristal), [4300, lleno], [TOTAL, lleno]]);
     if (!baldas) return;
     baldas.classList.add("is-shining");
-    const barrido = baldas.animate([{ "--barra": "-40%" }, { "--barra": "102%" }], { duration: 1500, delay: 2350, easing: "cubic-bezier(.45, .1, .6, 1)", fill: "both" });
+    const barrido = baldas.animate([{ "--barra": "-72%" }, { "--barra": "102%" }], { duration: 1700, delay: 2300, easing: "cubic-bezier(.45, .1, .6, 1)", fill: "both" });
     enMarcha.push(barrido);
     barrido.onfinish = () => { barrido.cancel(); baldas.classList.remove("is-shining"); };
   }
