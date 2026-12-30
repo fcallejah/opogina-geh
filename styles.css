@@ -138,19 +138,14 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) { [data-marca] svg { animation: none !important; } }
 @media print { .marks { display: none; } }
 
-/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y la luz que recorre las baldas. */
+/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y las baldas que parpadean con ella. */
 @property --tapa { syntax: "<number>"; inherits: true; initial-value: 0; }
 @property --filo { syntax: "<color>"; inherits: true; initial-value: transparent; }
-.hero { position: relative; }
 .word-opaque { position: relative; display: inline-block; margin-inline: .04em; padding: 0 .13em; background: #14211e; color: #f6f1e4; line-height: .98; }
 [data-theme="dark"] .word-opaque { background: #050b09; box-shadow: 0 0 0 1px #ffffff2e; }
 .word-opaque::after { content: ""; position: absolute; inset: 0; background: inherit; opacity: var(--tapa); pointer-events: none; }
 .word-clear { display: block; width: fit-content; -webkit-text-stroke: .02em var(--filo); }
-.word-dot { -webkit-text-stroke: 0; }
-.hero-light { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; filter: blur(3px); }
-.hero-light i { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle at var(--x) var(--y), #ffd23fe6 0, #ffd84f99 14%, #ffdc6652 42%, #ffdc6640 100%); }
-[data-theme="dark"] .hero-light i { background: radial-gradient(circle at var(--x) var(--y), #ffd23fcc 0, #ffd84f66 14%, #ffdc6636 42%, #ffdc662e 100%); }
-@media print { .hero-light { display: none; } .word-opaque { padding: 0; background: none; color: inherit; } }
+@media print { .word-opaque { padding: 0; background: none; color: inherit; } }
 .hero-art { position: relative; overflow: hidden; background-color: var(--base); background-image: var(--cover); }
 /* Estantería: cuatro baldas con las portadas de los 72 temas. La madera es la misma en todas las paletas. */
 :root .bookcase { display: flex; flex-direction: column; justify-content: center; gap: 13px; min-width: 0; margin-left: -110px; padding: 18px 0 22px 136px; background: #fbf6ee url("assets/madera.webp") 0 0 / 360px 450px; background-blend-mode: multiply; }
