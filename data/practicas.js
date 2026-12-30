@@ -10384,6 +10384,473 @@ const practicas = [
     ]
   },
   {
+    id: "ib-2019-m-a-arte",
+    examen: "ib-2019-m",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una ventana que tapa la ventana",
+    apartados: [
+      "Analice y comente la siguiente obra pictórica."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2019-m-a-arte-1.jpg",
+        ancho: 972,
+        alto: 1250,
+        alt: "Cuadro sobre un caballete delante de una ventana, que continúa el paisaje de fuera",
+        solucion: "René Magritte, _La condición humana_, 1933. National Gallery of Art, Washington.",
+        credito: "© René Magritte / ADAGP / VEGAP. Imagen tomada del examen, fotocopiado; se incluye como cita con fin docente."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-m-a-geografia",
+    examen: "ib-2019-m",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "La tierra que se cansa",
+    apartados: [
+      "Utilizando el siguiente mapa, indique las causas y las consecuencias de la desertificación y las dificultades para frenar el proceso."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2019-m-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 712,
+        alt: "Mapa del mundo con las zonas vulnerables a la desertificación en amarillo, naranja y rojo",
+        solucion: "Vulnerabilidad a la desertificación. Servicio de Conservación de Recursos Naturales de Estados Unidos (USDA), 1998.",
+        credito: "El mismo mapa que cayó, en color: USDA, dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-m-a-historia",
+    examen: "ib-2019-m",
+    parte: "Mallorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un segundón que llega a modelo de príncipe",
+    apartados: [
+      "Contextualización de los dos modelos que presenta la autora.",
+      "Mención detallada de las virtudes de Fernando II para convertirse en el prototipo de príncipe renacentista.",
+      "Tomando como referencia el texto, evolución del modelo autoritario de la monarquía hispánica."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "La autora opone dos modelos políticos del Renacimiento: una Italia brillante, pero dividida y con poderes extranjeros, y una Europa occidental que va formando Estados modernos, con Francia, España e Inglaterra. Las monarquías usaron también profecías sobre un rey universal que traería mil años de paz. Fernando el Católico supo aprovecharlas: pacificó sus reinos, impuso una sola fe, tomó Granada y luchó en África. Por habilidad, es decir, por «virtud», pasó de hijo segundo a uno de los reyes más importantes, y Maquiavelo lo tomó como modelo. (Resumen de OPÓgina.)",
+        pagina: 4,
+        solucion: "Eulàlia Duran, «Renaixement: l’inici de les nacionalitats», 1995."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-m-b-geografia",
+    examen: "ib-2019-m",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "La playa que se quedó detrás del puerto",
+    apartados: [
+      "Analice y compare las dos imágenes aéreas con referencias a la dinámica del litoral y a las actividades humanas."
+    ],
+    documentos: [
+      {
+        nombre: "Hacia 1980",
+        tipo: "Fotografía aérea",
+        imagen: "assets/practicas/ib-2019-m-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 764,
+        alt: "Vista aérea antigua de una costa con edificios altos, playa y un puerto pequeño",
+        solucion: "S’Arenal (Mallorca), postal de Edicions Bohigas, 1980.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      },
+      {
+        nombre: "En 2019",
+        tipo: "Fotografía aérea",
+        imagen: "assets/practicas/ib-2019-m-b-geografia-2.jpg",
+        ancho: 1100,
+        alto: 642,
+        alt: "Vista vertical de la misma costa con un puerto deportivo mayor",
+        solucion: "S’Arenal con el puerto ampliado. Imagen de Google con datos del Instituto Geográfico Nacional, 2019. El examen anota: club náutico de 1952, puerto de 1969 y ampliación de 1981.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-m-b-arte",
+    examen: "ib-2019-m",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una fachada que hace de retablo en la calle",
+    apartados: [
+      "Analice y comente la planta y el alzado de esta obra arquitectónica."
+    ],
+    documentos: [
+      {
+        nombre: "El alzado",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2019-m-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 834,
+        alt: "Fachada monumental curva, con columnas, nichos y un gran remate semicircular",
+        solucion: "Catedral de Murcia, fachada principal, de Jaime Bort, 1737-1754.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      },
+      {
+        nombre: "La planta",
+        tipo: "Planta",
+        imagen: "assets/practicas/ib-2019-m-b-arte-2.jpg",
+        ancho: 770,
+        alto: 869,
+        alt: "Planta de una catedral de tres naves con girola, capillas, claustro y torre",
+        solucion: "Planta de la catedral de Murcia, de 1394 en adelante.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-m-b-historia",
+    examen: "ib-2019-m",
+    parte: "Mallorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Cuando liberación nacional sonaba a izquierda",
+    apartados: [
+      "El proceso de descolonización de la segunda mitad del siglo XX y su contexto en relación con las consecuencias de la Segunda Guerra Mundial.",
+      "La influencia del pensamiento político y económico de los siglos XIX y XX en relación con el imperialismo y el proceso de descolonización.",
+      "Enmarque el texto en el debate de la historiografía del siglo XX."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El autor observa que, desde 1945, la independencia de las colonias se asoció al antiimperialismo socialista. Por eso muchos países nuevos se llamaron socialistas, y hasta movimientos separatistas europeos, con raíces en la derecha, tomaron ese lenguaje. El nacionalismo de derechas había quedado manchado por el fascismo. Desde los años setenta vuelven otras formas: nacionalismos contra gobiernos comunistas en Europa e integrismo religioso en el Tercer Mundo. Visto así, el dominio de la izquierda pudo ser solo un paréntesis. (Resumen de OPÓgina.)",
+        pagina: 8,
+        solucion: "Eric Hobsbawm, _Naciones y nacionalismo desde 1780_, 1990. El examen escribe 1870 por error."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-e-a-geografia",
+    examen: "ib-2019-e",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Mucha gente en agosto y ni una gota en julio",
+    apartados: [
+      "Comente y analice de forma comparada los siguientes documentos."
+    ],
+    documentos: [
+      {
+        nombre: "El clima",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2019-e-a-geografia-1.jpg",
+        ancho: 904,
+        alto: 677,
+        alt: "Climograma con lluvias máximas en octubre y casi nulas en julio",
+        solucion: "Climograma de Ibiza: 17,6 °C de media y 442 mm al año, según los datos del gráfico.",
+        credito: "Imagen tomada del examen. Fuente: Climate-Data.org."
+      },
+      {
+        nombre: "Los acuíferos",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2019-e-a-geografia-2.jpg",
+        ancho: 698,
+        alto: 989,
+        alt: "Mapa de Ibiza y Formentera con zonas en verde, amarillo y rojo",
+        solucion: "Vulnerabilidad de los acuíferos a la contaminación en Ibiza y Formentera.",
+        credito: "Imagen tomada del examen. Fuente: Plan Hidrológico de las Illes Balears, 2015-2021."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-e-a-arte",
+    examen: "ib-2019-e",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "El miedo deja herencia",
+    apartados: [
+      "Elabore un comentario y análisis comparado de estas obras y destaque la influencia de la primera en la corriente artística de la segunda."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2019-e-a-arte-1.jpg",
+        ancho: 681,
+        alto: 1250,
+        alt: "Un viejo desnudo de ojos muy abiertos devora un cuerpo",
+        solucion: "Francisco de Goya, _Saturno devorando a un hijo_, 1820-1823. Museo Nacional del Prado.",
+        credito: "La misma obra que cayó: Wikimedia Commons, dominio público."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2019-e-a-arte-2.jpg",
+        ancho: 756,
+        alto: 1004,
+        alt: "Cinco mujeres alargadas con sombreros de plumas sobre fondo amarillo verdoso",
+        solucion: "Ernst Ludwig Kirchner, _Cinco mujeres en la calle_, 1913. Museo Ludwig, Colonia.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-e-a-historia",
+    examen: "ib-2019-e",
+    parte: "Ibiza, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un mapa de la fe y una plaza llena",
+    apartados: [
+      "Realice un comentario y análisis comparado de estos documentos."
+    ],
+    documentos: [
+      {
+        nombre: "El mapa",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2019-e-a-historia-1.jpg",
+        ancho: 1100,
+        alto: 858,
+        alt: "Mapa de Europa con colores según la religión en el siglo XVI",
+        solucion: "División religiosa de Europa en el siglo XVI.",
+        credito: "Imagen tomada del examen. Fuente: _Geografia i Història_, 2.º de ESO, Santillana, 2016."
+      },
+      {
+        nombre: "El cuadro",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2019-e-a-historia-2.jpg",
+        ancho: 1100,
+        alto: 697,
+        alt: "Plaza con gradas llenas de gente y un estrado central",
+        solucion: "Francisco Rizi, _Auto de fe en la plaza Mayor de Madrid_, 1683. Museo Nacional del Prado.",
+        credito: "La misma obra que cayó: Wikimedia Commons, dominio público."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-e-b-geografia",
+    examen: "ib-2019-e",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Una fábrica que cierra y un hidrógeno que llega",
+    apartados: [
+      "Comente y analice de forma comparada los siguientes documentos."
+    ],
+    documentos: [
+      {
+        nombre: "Los datos",
+        tipo: "Tabla",
+        imagen: "assets/practicas/ib-2019-e-b-geografia-1.jpg",
+        ancho: 701,
+        alto: 1057,
+        alt: "Tabla de ocupados en la industria y la construcción de 2001 a 2010",
+        solucion: "Población ocupada en la industria y la construcción en las Illes Balears, 2001-2010.",
+        credito: "Imagen tomada del examen. Fuente: _Geografia_, 3.º de ESO, Santillana, 2011."
+      },
+      {
+        nombre: "La noticia",
+        tipo: "Texto",
+        texto: "Noticia del «Diario de Mallorca» de mayo de 2019. Cuatro empresas presentan una planta de hidrógeno verde en Lloseta para sustituir a la fábrica de cemento cerrada. Debía empezar en 2021, con 50 millones de inversión y hasta 10 MW, para dar energía a autobuses, hoteles y un polígono. El Gobierno balear la presenta como proyecto pionero para descarbonizar las islas y cambiar su economía. (Resumen de OPÓgina.)",
+        pagina: 6,
+        solucion: "«La planta de hidrógeno de Lloseta entrará en funcionamiento en 2021», _Diario de Mallorca_, 7 de mayo de 2019, adaptado en el examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-e-b-arte",
+    examen: "ib-2019-e",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Marte se deja abrazar dos veces",
+    apartados: [
+      "Elabore un comentario y análisis comparado de estas obras y destaque la influencia de la primera en la corriente artística de la segunda."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2019-e-b-arte-1.jpg",
+        ancho: 731,
+        alto: 1202,
+        alt: "Mujer con túnica que toca el pecho de un hombre desnudo con casco y manto",
+        solucion: "Pareja imperial como Marte y Venus, siglo II. Museos Capitolinos, Roma. El examen la identifica con Marco Aurelio y Faustina.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2019-e-b-arte-2.jpg",
+        ancho: 538,
+        alto: 1116,
+        alt: "Hombre desnudo con casco y lanza, abrazado por una mujer semidesnuda",
+        solucion: "_Marte y Venus_, círculo de Antonio Canova, siglo XIX. Museo Nacional del Prado.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-e-b-historia",
+    examen: "ib-2019-e",
+    parte: "Ibiza, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Españoles a los dos lados",
+    apartados: [
+      "Realice un comentario y análisis comparado de estos dos documentos."
+    ],
+    documentos: [
+      {
+        nombre: "El artículo",
+        tipo: "Texto",
+        texto: "Artículo de prensa sobre la entrada en París del 24 de agosto de 1944. Los primeros blindados de la división de Leclerc llevaban pintados nombres como Madrid, Guadalajara, Guernica o Ebro, y dentro iban españoles. Eran los hombres de La Nueve, una compañía formada sobre todo por excombatientes republicanos que siguieron luchando contra el fascismo. (Resumen de OPÓgina.)",
+        pagina: 8,
+        solucion: "Artículo del diario _Ara_ sobre La Nueve, compañía de la 2.ª División Blindada francesa."
+      },
+      {
+        nombre: "La fotografía",
+        tipo: "Fotografía",
+        imagen: "assets/practicas/ib-2019-e-b-historia-2.jpg",
+        ancho: 808,
+        alto: 872,
+        alt: "Soldados con uniforme alemán alrededor de una bandera con el yugo y las flechas",
+        solucion: "Voluntarios de la División Azul, con uniforme alemán y bandera con el yugo y las flechas.",
+        credito: "Imagen tomada del examen, que la recoge de historiavera.com."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-n-a-arte",
+    examen: "ib-2019-n",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "El techo también pinta",
+    apartados: [
+      "Analice y comente la siguiente imagen de las pinturas de la cueva de Altamira."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2019-n-a-arte-1.jpg",
+        ancho: 1100,
+        alto: 645,
+        alt: "Bisontes pintados en el techo de una cueva, en una fotografía muy oscura",
+        solucion: "Bisontes del techo de los polícromos, cueva de Altamira (Santillana del Mar, Cantabria), Magdaleniense, hacia 14 000 a. C.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-n-a-geografia",
+    examen: "ib-2019-n",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Dos islas, dos maneras de beber",
+    apartados: [
+      "Analice y comente los siguientes gráficos y relaciónelos entre sí."
+    ],
+    documentos: [
+      {
+        nombre: "Ibiza",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2019-n-a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 515,
+        alt: "Gráfico del agua urbana de Ibiza, con barras de agua subterránea y desalinizada y dos líneas que suben",
+        solucion: "Consumo urbano de agua en Ibiza, 2000-2015, en hectómetros cúbicos.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      },
+      {
+        nombre: "Menorca",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2019-n-a-geografia-2.jpg",
+        ancho: 1100,
+        alto: 522,
+        alt: "Gráfico del agua urbana de Menorca, con barras solo de agua subterránea y líneas que bajan",
+        solucion: "Consumo urbano de agua en Menorca, 2000-2015, en hectómetros cúbicos.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-n-a-historia",
+    examen: "ib-2019-n",
+    parte: "Menorca, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un reparto con regla y lápiz",
+    apartados: [
+      "Analice y comente el siguiente mapa histórico, titulado «Tratado de Sèvres»."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2019-n-a-historia-1.jpg",
+        ancho: 1100,
+        alto: 1047,
+        alt: "Mapa de Oriente Próximo con mandatos rayados y fechas de independencia de cada país",
+        solucion: "El Próximo Oriente tras la Primera Guerra Mundial: tratado de Sèvres, mandatos y fechas de independencia.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-n-b-arte",
+    examen: "ib-2019-n",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un solo espacio y muchas capillas",
+    apartados: [
+      "Analice y comente la siguiente imagen de la catedral de Menorca."
+    ],
+    documentos: [
+      {
+        tipo: "Planta",
+        imagen: "assets/practicas/ib-2019-n-b-arte-1.jpg",
+        ancho: 1100,
+        alto: 572,
+        alt: "Planta de una iglesia de una nave con capillas laterales y cabecera poligonal",
+        solucion: "Planta de la catedral de Ciudadela (Menorca), siglos XIV y posteriores.",
+        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-n-b-geografia",
+    examen: "ib-2019-n",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Más dinero, más años... hasta cierto punto",
+    apartados: [
+      "Analice y comente el gráfico «Health & Income of Nations in 2015» («Salud e ingresos de las naciones en 2015»). GDP: renta per cápita. Life expectancy: esperanza de vida."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2019-n-b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 771,
+        alt: "Gráfico de burbujas con la renta en horizontal y la esperanza de vida en vertical",
+        solucion: "Salud e ingresos de las naciones en 2015: renta por habitante, esperanza de vida y población.",
+        credito: "Imagen tomada del examen, puesta derecha. Fuente: Gapminder."
+      }
+    ]
+  },
+  {
+    id: "ib-2019-n-b-historia",
+    examen: "ib-2019-n",
+    parte: "Menorca, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "La libertad sin garbanzos",
+    apartados: [
+      "Analice y comente el siguiente texto histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Esa libertad no se cuidaron más que de escribirla en la “Gaceta” creyendo que a eso se reducía todo; porque no se cuidaron de afianzarla dándole cuerpo y raíz en el cerebro y en el estómago; en el cerebro mejorando y universalizando la instrucción; en el estómago promoviendo una transformación honda en la agricultura (…). Se contentaron con la sombra, olvidando la verdadera sustancia de la libertad y su verdadera garantía, que se hallan en la escuela y en la despensa; y el fracaso era inevitable. No vieron que la libertad sin garbanzos no es libertad. Ni vieron que por encima de todas las constituciones y de todos los derechos individuales y de todas las urnas electorales, el que tiene la llave del estómago tiene la llave de la conciencia, y, por tanto, el que tiene el estómago dependiente de ajenas despensas no puede ir a donde quiere, no puede hacer lo que quiere, no puede el día de las elecciones votar a quien quiere»."
+        ],
+        solucion: "Joaquín Costa, texto de 1902 recogido en _La tierra y la cuestión social_."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

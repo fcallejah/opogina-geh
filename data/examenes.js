@@ -843,6 +843,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ib-2019-m",
     ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
     convocatoria: "Convocatoria 2019 · Mallorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/18JtNHBq3zGCA_vSkdMmVBueW8Il1Dj6E/view",
@@ -850,6 +851,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=071_0590005A.PDF&convoc=21" }
   },
   {
+    id: "ib-2019-e",
     ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
     convocatoria: "Convocatoria 2019 · Eivissa", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1X2jxUPgvSTUO3cWVsMmTX7XkdCTR8VIa/view",
@@ -857,6 +859,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Govern de les Illes Balears", url: "https://www.caib.es/oposedu04front/portal/examens.do?action=pdfAxamen&opcio=A&id=073_0590005A.PDF&convoc=21" }
   },
   {
+    id: "ib-2019-n",
     ccaa: "ES-IB", ano: 2019, titulo: "Práctico",
     convocatoria: "Convocatoria 2019 · Menorca", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1DUpXSxxvyB5_pcb_AVO7eT3QfAR5HNkH/view",

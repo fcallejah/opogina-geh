@@ -4731,6 +4731,222 @@ const pautas = {
     terminos: [["Tenebrismo", "contraste fuerte de luz y sombra."], ["Naturalismo", "representación fiel de la realidad."], ["Libro deuterocanónico", "el que católicos y ortodoxos aceptan y los protestantes no."]],
     error: "Confundirla con Salomé. Judit empuña la espada."
   },
+  "ib-2019-m-a-arte": {
+    pista: "¿Hay de verdad un árbol detrás del lienzo?",
+    pasos: [
+      "Identifica: surrealismo belga, figurativo y de factura lisa.",
+      "Describe: habitación con cortinas, ventana y caballete; el lienzo encaja con el paisaje y solo lo delatan el borde y las patas.",
+      "Interpreta: vemos el mundo como una imagen que está a la vez dentro y fuera de nosotros. El propio pintor lo explicó así.",
+      "Relaciona: _La traición de las imágenes_ (1929), De Chirico y la pintura como ventana de Alberti, que aquí se vuelve trampa.",
+      "Distingue dentro del movimiento: el automatismo de Miró y Masson frente a la imagen precisa de Dalí y Magritte. Añade su huella en el arte conceptual y la publicidad."
+    ],
+    terminos: [["Trampantojo", "pintura que engaña al ojo."], ["Surrealismo", "movimiento que explora el sueño y lo irracional, desde 1924."], ["Metapintura", "pintura que trata de la propia pintura."]],
+    error: "Explicarlo como un sueño. Es una reflexión sobre la imagen."
+  },
+  "ib-2019-m-a-geografia": {
+    pista: "Los desiertos no son lo más rojo. ¿Por qué?",
+    pasos: [
+      "Clasifica: mapa temático mundial de vulnerabilidad, cualitativo. Indica riesgo, no terreno ya perdido.",
+      "Describe: orlas de los desiertos, Sahel, este y sur de África, interior de Asia, oeste de Estados Unidos, nordeste de Brasil, Australia y sur de Europa.",
+      "Explica las causas: clima seco y sequías; sobrepastoreo, tala, riego que saliniza y presión de la población.",
+      "Explica las consecuencias: menos suelo fértil, polvo, hambre, migraciones y conflictos por agua y pasto.",
+      "Discute las dificultades: pobreza, propiedad de la tierra, efectos lentos y falta de fondos. Medidas: Convención de 1994, Gran Muralla Verde, terrazas, riego eficiente. España: sureste peninsular."
+    ],
+    terminos: [["Desertificación", "degradación de tierras secas por el clima y el uso humano."], ["Desertización", "formación natural de un desierto."], ["Salinización", "acumulación de sales en el suelo."]],
+    error: "Usar desertificación y desierto como sinónimos."
+  },
+  "ib-2019-m-a-historia": {
+    pista: "«Virtud» no significa aquí ser bueno.",
+    pasos: [
+      "Contextualiza: Italia de las cinco potencias tras la Paz de Lodi (1454), y guerras desde 1494; al otro lado, Luis XI, los Tudor y los Reyes Católicos.",
+      "Explica la _virtù_: cálculo, disimulo, oportunidad y uso de la religión. Maquiavelo le dedica el capítulo XXI de _El príncipe_ (1513).",
+      "Da pruebas: sentencia de Guadalupe (1486), Granada (1492), Inquisición, Nápoles (1504), Navarra (1512), matrimonios de sus hijos y ejército del Gran Capitán.",
+      "Sigue la evolución: monarquía autoritaria con consejos y corregidores; Carlos V y la idea de imperio universal; Felipe II, burocracia y corte fija; Olivares y la uniformidad; Nueva Planta y absolutismo borbónico.",
+      "Matiza: unión de coronas, no de reinos. Aragón conserva cortes y fueros; el pactismo frena al rey."
+    ],
+    terminos: [["_Virtù_", "capacidad del gobernante para dominar los hechos."], ["Monarquía autoritaria", "la que refuerza al rey frente a nobles y ciudades."], ["Mesianismo", "creencia en un salvador enviado por Dios."]],
+    error: "Decir que los Reyes Católicos crearon un Estado unificado."
+  },
+  "ib-2019-m-b-geografia": {
+    pista: "Un dique para el agua, pero también la arena.",
+    pasos: [
+      "Describe: a la izquierda, playa y primera línea de hoteles; a la derecha, puerto deportivo ampliado y diques nuevos.",
+      "Explica la dinámica: oleaje y deriva litoral mueven la arena; el dique la retiene a un lado y la quita al otro. La posidonia frena el oleaje, y fondear o dragar la daña.",
+      "Explica lo humano: _boom_ turístico desde los años sesenta, urbanización sobre dunas y humedal del Prat, paseo y puerto.",
+      "Valora los impactos: regeneración artificial de arena, contaminación, suelo impermeable e inundaciones; también empleo y rentas.",
+      "Propón: no más puertos, boyas ecológicas, conservar restos de posidonia en la playa, reforma de hoteles con menos plazas y Ley de Costas. Cita la subida del mar."
+    ],
+    terminos: [["Deriva litoral", "transporte de arena paralelo a la costa."], ["Primera línea", "franja construida junto al mar."], ["Regeneración de playas", "aporte artificial de arena."]],
+    error: "Limitarse a decir que hay más edificios."
+  },
+  "ib-2019-m-b-arte": {
+    pista: "La planta y la fachada no se llevan bien en edad: hay más de tres siglos entre las dos.",
+    pasos: [
+      "Lee la planta: gótico levantino, tres naves, girola con capillas entre contrafuertes, claustro y torre lateral. Señala la capilla de los Vélez y la de Junterones.",
+      "Lee el alzado: dos cuerpos, columnas corintias, calle central cóncava y cascarón de remate. Entrantes y salientes que mueven la luz.",
+      "Explica: se rehace tras los daños de las riadas del Segura. Es un retablo de piedra para la plaza.",
+      "Clasifica: barroco español del siglo XVIII con sabor rococó. Compárala con Borromini, el Obradoiro de Santiago y el Transparente de Toledo.",
+      "Contextualiza: Murcia próspera por la seda y el cardenal Belluga; plaza proyectada para verla de frente. Edificio de muchas épocas."
+    ],
+    terminos: [["Girola", "pasillo que rodea el altar mayor."], ["Fachada retablo", "la que se organiza como un retablo."], ["Imafronte", "nombre de la fachada principal, muy usado en Murcia."]],
+    error: "Datar todo el templo por la fachada."
+  },
+  "ib-2019-m-b-historia": {
+    pista: "El libro se escribe entre 1989 y 1991. Piensa en qué estaba cayendo entonces.",
+    pasos: [
+      "Contextualiza: Europa arruinada, Carta del Atlántico, ONU, Unión Soviética y Estados Unidos contra los viejos imperios. India (1947), Dien Bien Phu (1954), Bandung (1955), África en 1960.",
+      "Explica las ideas: imperialismo según Hobson (1902) y Lenin (1916), derecho a decidir de Wilson, marxismo de la Komintern, Fanon y la negritud; teoría de la dependencia.",
+      "Analiza la tesis: el lenguaje cambia según la época; el nacionalismo no es siempre de izquierda ni de derecha.",
+      "Sitúa la historiografía: modernistas (Gellner, Anderson, Hobsbawm) frente a quienes ven raíces étnicas antiguas (Anthony Smith). Añade los estudios poscoloniales: Said y Spivak.",
+      "Valora: marxista británico que mira con recelo el nacionalismo. Yugoslavia y el integrismo le dieron actualidad."
+    ],
+    terminos: [["Komintern", "Internacional Comunista, de 1919 a 1943."], ["Tradición inventada", "la que parece antigua y se crea hace poco."], ["Neocolonialismo", "dominio económico sobre países ya independientes."]],
+    error: "Contar la descolonización por países y olvidar la tesis del texto."
+  },
+  "ib-2019-e-a-geografia": {
+    pista: "Une los dos: cuando menos llueve es cuando más agua se saca del subsuelo.",
+    pasos: [
+      "Lee el climograma: máximo de lluvia en octubre, mínimo en julio, verano por encima de 25 °C. Cuenta los meses secos con Gaussen.",
+      "Clasifica: mediterráneo seco; con el umbral de aridez de Köppen puede dar estepa (BS). Di qué criterio usas.",
+      "Lee el mapa: verde, baja; amarillo, moderada; rojo, alta. El rojo coincide con el llano de la ciudad, Sant Antoni y calizas permeables.",
+      "Relaciona: poca recarga, sin ríos permanentes y turismo de verano: sobreexplotación e intrusión marina.",
+      "Impacto y medidas: nitratos, fosas sépticas y sal. Desaladoras, depuración con nuevo uso, perímetros de protección, aljibes y tope de plazas."
+    ],
+    terminos: [["Acuífero", "roca que guarda agua y la deja pasar."], ["Intrusión marina", "entrada de agua salada en un acuífero."], ["Karst", "relieve de disolución en caliza, muy permeable."]],
+    error: "Comentar los dos por separado cuando se pide compararlos."
+  },
+  "ib-2019-e-a-arte": {
+    pista: "Ninguno de los dos pinta lo que se ve, sino lo que se siente.",
+    pasos: [
+      "Identifica: Pinturas negras, pasadas de la pared de la Quinta del Sordo a lienzo; y _Die Brücke_, etapa de Berlín.",
+      "Compara la forma: paleta reducida, deformación, espacio sin fondo y pincelada violenta. Goya usa negro y ocre; Kirchner, verde y amarillo ácido y figuras en punta.",
+      "Compara el tema: el tiempo, el poder o la vejez frente a la ciudad, la moda y la prostitución.",
+      "Explica la influencia: subjetividad, fealdad expresiva y crítica. Llega a través de los grabados y del gusto del siglo XIX; suma a Van Gogh, Munch y la escultura africana.",
+      "Contextualiza: España absolutista tras el Trienio; Alemania urbana en vísperas de 1914. Los nazis llamaron «degenerado» a Kirchner en 1937."
+    ],
+    terminos: [["Expresionismo", "corriente que deforma la realidad para mostrar emociones."], ["Pinturas negras", "catorce murales de Goya, de 1819-1823."], ["Arte degenerado", "nombre nazi para las vanguardias."]],
+    error: "Hablar de influencia como copia directa."
+  },
+  "ib-2019-e-a-historia": {
+    pista: "El mapa es del siglo XVI y el cuadro representa un acto de 1680. ¿Qué une los dos?",
+    pasos: [
+      "Clasifica: mapa histórico escolar, fuente secundaria; pintura encargada para dejar memoria del acto, fuente primaria.",
+      "Lee el mapa: católicos en el sur y Polonia, luteranos en el norte, calvinistas en Suiza, Escocia y Países Bajos, anglicanos, ortodoxos y musulmanes en los Balcanes.",
+      "Lee el cuadro: Carlos II, la reina y su madre en el balcón; inquisidores, reos con sambenito y público. Teatro del poder.",
+      "Explica el nexo: Reforma, Trento, _cuius regio, eius religio_ y unidad de fe como política de la monarquía. En España los reos eran sobre todo judeoconversos.",
+      "Matiza: el auto no era la ejecución, que se hacía fuera. En 1680 la monarquía está en crisis. La Inquisición se suprime de forma definitiva en 1834."
+    ],
+    terminos: [["Auto de fe", "lectura pública de sentencias de la Inquisición."], ["Sambenito", "prenda que marcaba al penitenciado."], ["Contrarreforma", "reacción católica desde Trento."]],
+    error: "Decir que en la plaza se está quemando a la gente."
+  },
+  "ib-2019-e-b-geografia": {
+    pista: "La tabla acaba en 2010 y la noticia es de 2019. ¿Qué pasó en medio?",
+    pasos: [
+      "Lee la tabla: industria, entre 38 000 y 49 000, con máximo en 2007; construcción, de 70 000 a 81 000 en 2007 y 52 000 en 2010.",
+      "Explica: burbuja inmobiliaria y turismo, y crisis de 2008. La construcción cae mucho más. Industria pequeña: alimentos, calzado de Inca, muebles y cemento.",
+      "Analiza la noticia: reconversión, hidrógeno verde hecho con renovables, dinero público y privado. Distingue promesa y resultado: la planta se retrasó varios años.",
+      "Relaciona: monocultivo turístico, insularidad energética y Ley balear de cambio climático de 2019.",
+      "Valora: pocos empleos frente a los perdidos, agua y suelo para placas; a favor, menos CO₂. Medidas: formación, compra pública y diversificación."
+    ],
+    terminos: [["Reindustrialización", "vuelta de la industria a una zona que la perdió."], ["Hidrógeno verde", "el que se obtiene con electricidad renovable."], ["Reconversión", "cambio de una industria en crisis."]],
+    error: "Dar por hecho lo que la noticia solo anuncia."
+  },
+  "ib-2019-e-b-arte": {
+    pista: "En la romana son dos retratos vestidos de dioses. En la otra, dos dioses sin nombre propio.",
+    pasos: [
+      "Identifica: escultura romana de época antonina y neoclasicismo italiano, las dos en mármol.",
+      "Compara la forma: cuerpos de tipo griego (el Ares Borghese y la Venus de Capua) con cabezas retrato; en la segunda, superficies pulidas y un solo contorno que une a los dos.",
+      "Compara el mensaje: concordia del matrimonio imperial y del Imperio; paz que calma a la guerra, tras Napoleón.",
+      "Explica la influencia: Winckelmann, Herculano (1738) y Pompeya (1748), el Grand Tour y las colecciones de Roma. Copiar lo antiguo es aprender.",
+      "Relaciona: Canova, _Eros y Psique_; Thorvaldsen; en España, José Álvarez Cubero, _La defensa de Zaragoza_."
+    ],
+    terminos: [["Neoclasicismo", "vuelta a los modelos grecorromanos desde mediados del siglo XVIII."], ["Retrato idealizado", "el que mejora los rasgos del modelo."], ["Contraposto", "peso del cuerpo sobre una pierna."]],
+    error: "Llamar griega a la primera."
+  },
+  "ib-2019-e-b-historia": {
+    pista: "El uniforme es alemán. Mira ahora el dibujo de la bandera.",
+    pasos: [
+      "Identifica: La Nueve, en la Francia Libre; y la División Azul, enviada por Franco contra la Unión Soviética.",
+      "Resume los datos: unos 150 españoles en la compañía del capitán Dronne, con Amado Granell; unos 45 000 divisionarios de 1941 a 1943, con unos 5000 muertos.",
+      "Contextualiza: exilio de 1939, campos franceses y norte de África; al otro lado, Serrano Suñer, «Rusia es culpable» y entrevista de Hendaya.",
+      "Compara los motivos: antifascismo y vuelta a España frente a anticomunismo, aventura, paga o limpiar el pasado familiar.",
+      "Cierra con la memoria: unos fueron olvidados en Francia y España hasta hace poco; los otros, silenciados o ensalzados según el momento. Añade a los republicanos de Mauthausen."
+    ],
+    terminos: [["No beligerancia", "posición española de 1940 a 1943, favorable al Eje."], ["Francia Libre", "fuerzas de De Gaulle contra la ocupación."], ["Divisionario", "miembro de la División Azul."]],
+    error: "Tomar a los de la foto por soldados alemanes sin fijarse en la bandera."
+  },
+  "ib-2019-n-a-arte": {
+    pista: "La roca no es plana. ¿Qué hizo el pintor con los bultos?",
+    pasos: [
+      "Identifica: arte parietal paleolítico, escuela francocantábrica.",
+      "Analiza la técnica: contorno grabado y en negro de carbón, rojo de óxido de hierro, raspado y uso del relieve natural para dar volumen.",
+      "Describe: bisontes parados, tumbados y revolcándose, una cierva y signos. No hay escena ni suelo.",
+      "Discute el sentido: magia de caza (Breuil), parejas de símbolos (Leroi-Gourhan) o chamanismo (Lewis-Williams). Nada es seguro.",
+      "Cuenta el hallazgo: Sautuola y su hija María en 1879, acusado de fraude; Cartailhac rectifica en 1902. Conservación: réplica de 2001 y visitas muy limitadas. Patrimonio Mundial desde 1985."
+    ],
+    terminos: [["Arte parietal", "el hecho en las paredes de una cueva."], ["Polícromo", "de varios colores."], ["Magdaleniense", "última gran cultura del Paleolítico superior."]],
+    error: "Dar una sola interpretación como verdadera."
+  },
+  "ib-2019-n-a-geografia": {
+    pista: "En uno faltan unas barras. Esa ausencia es la clave de la comparación.",
+    pasos: [
+      "Clasifica: gráficos combinados de barras y líneas, con la misma unidad y distinta escala. Avisa de ello.",
+      "Describe Ibiza: total de unos 15 a más de 19, con desalinizada en aumento.",
+      "Describe Menorca: solo agua subterránea, unos 12-13, con máximo hacia 2006 y descenso después.",
+      "Explica: más presión turística y menos lluvia en Ibiza; Menorca, Reserva de la Biosfera desde 1993, llueve algo más y crece menos. La desaladora de Ciudadela tardó años en funcionar.",
+      "Interpreta: la distancia entre suministro y consumo son pérdidas. Impacto: nitratos y sal. Medidas: arreglar redes, bajar extracciones, reutilizar el agua depurada y ajustar la demanda de verano."
+    ],
+    terminos: [["Recurso hídrico", "agua disponible para usarse."], ["Desaladora", "planta que quita la sal al agua del mar."], ["Estacionalidad", "concentración de la demanda en unos meses."]],
+    error: "Comparar las alturas de las barras sin mirar la escala."
+  },
+  "ib-2019-n-a-historia": {
+    pista: "El tratado casi no se aplicó, pero el mapa sigue dando titulares.",
+    pasos: [
+      "Clasifica: mapa histórico de varias fechas, del reparto de 1920 a las independencias. Ve más allá de su título.",
+      "Localiza: mandatos franceses en Siria y Líbano; británicos en Palestina, Transjordania e Irak; Arabia, unificada en 1932; Armenia y zonas de influencia en Anatolia.",
+      "Contextualiza: promesas cruzadas en guerra: cartas a Husein, Sykes-Picot (1916) y Declaración Balfour (1917).",
+      "Explica: Mustafá Kemal rechaza Sèvres; guerra con Grecia y Lausana (1923), que olvida a kurdos y armenios. Fin del califato en 1924.",
+      "Proyecta: petróleo, partición de Palestina en 1947 y guerra de 1948, Suez, Kurdistán y Siria. No atribuyas todos los conflictos solo a las fronteras."
+    ],
+    terminos: [["Mandato", "territorio confiado por la Sociedad de Naciones a una potencia."], ["Declaración Balfour", "apoyo británico a un hogar nacional judío en Palestina."], ["Acuerdo Sykes-Picot", "reparto secreto entre británicos y franceses."]],
+    error: "Dar Sèvres por vigente. Lo sustituyó Lausana."
+  },
+  "ib-2019-n-b-arte": {
+    pista: "Cuenta las naves. Después busca dónde están los contrafuertes.",
+    pasos: [
+      "Identifica: gótico meridional o catalán, levantado desde 1300 sobre la mezquita mayor, por orden de Alfonso III.",
+      "Lee la planta: nave única de seis tramos con bóveda de crucería, cabecera poligonal y capillas entre contrafuertes.",
+      "Explica: la anchura se logra con contrafuertes interiores. Hay poca luz y mucho muro; es un espacio para predicar.",
+      "Cuenta los cambios: daños del ataque turco de 1558, hundimiento parcial en 1626, capilla barroca de las Ánimas y fachada neoclásica de 1813.",
+      "Relaciona: Santa Catalina y Santa María del Mar en Barcelona, Gerona y la catedral de Palma. Compárala con el gótico francés de tres naves y girola."
+    ],
+    terminos: [["Contrafuerte", "refuerzo del muro que recibe el empuje de la bóveda."], ["Nave única", "iglesia sin divisiones a lo ancho."], ["Crucería", "bóveda con nervios que se cruzan."]],
+    error: "Llamar girola a las capillas de la cabecera."
+  },
+  "ib-2019-n-b-geografia": {
+    pista: "Mira los números de abajo: 1000, 2000, 4000, 8000. No van de igual en igual.",
+    pasos: [
+      "Clasifica: gráfico de burbujas con cuatro variables: renta, esperanza de vida, población (tamaño) y región (color, perdido en la fotocopia).",
+      "Lee la escala: horizontal logarítmica y en paridad de poder de compra. Cada salto dobla la renta.",
+      "Describe: nube que sube de izquierda a derecha. Abajo, África subsahariana y Afganistán; en medio, India, Indonesia y China; arriba, Japón y Europa.",
+      "Explica: comida, agua y vacunas alargan mucho la vida con poco dinero; después cada año cuesta más. Casos aparte: Sudáfrica por el sida; Cuba o Vietnam, con más años de los esperados.",
+      "Critica: son medias y esconden desigualdad interna. Usa los cuatro niveles de Rosling y no «desarrollados y en desarrollo». Medidas: sanidad básica, escuela de niñas y ayuda bien dirigida."
+    ],
+    terminos: [["Paridad de poder adquisitivo", "ajuste por el coste de la vida."], ["Escala logarítmica", "la que crece multiplicando."], ["Correlación", "relación entre dos variables, que no prueba causa."]],
+    error: "Decir que el dinero causa por sí solo una vida más larga."
+  },
+  "ib-2019-n-b-historia": {
+    pista: "¿Quiénes son «ellos», los que solo escribieron la libertad en la «Gaceta»?",
+    pasos: [
+      "Clasifica: ensayo político, fuente primaria. Costa es jurista, notario y regeneracionista aragonés.",
+      "Resume: los derechos en el papel no valen sin escuela y sin pan. El hambre compra el voto.",
+      "Contextualiza: desastre de 1898, Restauración, caciquismo y voto universal masculino desde 1890, falseado en el campo.",
+      "Relaciona su obra: _Oligarquía y caciquismo_ (1901), política hidráulica, colectivismo agrario y «escuela y despensa». Cámara Agrícola del Alto Aragón y Unión Nacional.",
+      "Valora: crítica certera al liberalismo del siglo XIX; su «cirujano de hierro» lo citó Primo de Rivera, y su reforma agraria, la Segunda República."
+    ],
+    terminos: [["Regeneracionismo", "movimiento que quería modernizar España a finales del siglo XIX."], ["Cacique", "persona que controla el voto y los favores de un lugar."], ["Política hidráulica", "plan de embalses y riegos a cargo del Estado."]],
+    error: "Leerlo como un ataque a la libertad. Pide que sea real."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [
