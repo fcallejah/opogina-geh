@@ -38,7 +38,7 @@ const temas = [
   ["El siglo XVIII", "Crecimiento económico, estructuras y mentalidades sociales en la Europa del siglo XVIII. Las transformaciones políticas en la España del siglo XVIII."],
   ["El debate sobre la Revolución francesa", "El debate historiográfico sobre la Revolución francesa."],
   ["La Revolución industrial", "Revolución industrial e industrialización."],
-  ["El Estado liberal en la España del XIX", "Construcción del Estado liberal e intentos democratizadores en la España del siglo XIX."],
+  ["El Estado liberal en la España del XIX", "La construcción del Estado liberal y primeros intentos democratizadores en la España del siglo XIX."],
   ["Agro e industria en la España del XIX", "Transformaciones agrarias y proceso de industrialización en la España del siglo XIX."],
   ["Nacionalismo y liberalismo", "Nacionalismo y liberalismo en la Europa del siglo XIX."],
   ["Imperialismo y expansión colonial", "Imperialismo y expansión colonial. Los conflictos internacionales antes de 1914."],
