@@ -2485,6 +2485,342 @@ const pautas = {
     terminos: [["Pintura de género", "la que muestra escenas de la vida diaria."], ["Bauhaus", "escuela alemana de arte y diseño, 1919-1933."], ["Funcionalismo", "idea de que la forma depende del uso."]],
     error: "Quedarse en la anécdota de la carta."
   },
+  "an-2018-1a-historia": {
+    pista: "El texto dice que el trono imperial estaba en manos de una mujer. ¿Quién era y por qué importa?",
+    pasos: [
+      "Clasifica: anales de un monasterio del Rin, en latín, casi contemporáneos y favorables a Carlos.",
+      "Resume los argumentos: el Imperio se considera vacante porque en Constantinopla gobierna Irene, Carlos domina las sedes de los césares y el pueblo cristiano lo pide.",
+      "Contextualiza: conquista del reino lombardo (774) y de Sajonia, y un papa, León III, atacado en Roma en 799 y necesitado de protección.",
+      "Explica las consecuencias: idea de un Imperio cristiano en Occidente, choque con Bizancio hasta el acuerdo de 812 y la duda de quién da la corona, el papa o Dios.",
+      "Critica la fuente: presenta como humildad lo que fue una decisión política. Compárala con Eginardo, que dice que Carlos no la esperaba."
+    ],
+    terminos: [["Anales", "relato breve de los hechos, año por año."], ["Renovatio imperii", "la idea de restaurar el Imperio romano."], ["Missi dominici", "enviados del emperador que vigilaban a los condes."]],
+    error: "Llamarlo Sacro Imperio Romano Germánico. Ese nace con Otón I, en 962."
+  },
+  "an-2018-1b-historia": {
+    pista: "Busca al país que no tiene ninguna línea. Esa es la clave.",
+    pasos: [
+      "Clasifica: esquema de relaciones internacionales, elaborado después de los hechos.",
+      "Lee las líneas por orden: Liga de los Tres Emperadores (1873), Doble Alianza (1879), Triple Alianza (1882) y Tratado de Reaseguro (1887).",
+      "Explica el objetivo: aislar a Francia, que quería recuperar Alsacia y Lorena, y evitar una guerra en dos frentes.",
+      "Señala el punto débil: Austria-Hungría y Rusia rivalizan en los Balcanes y no pueden ser aliadas mucho tiempo.",
+      "Cierra: Guillermo II aparta a Bismarck en 1890 y no renueva con Rusia. Francia firma con ella (1892-1894) y nace otro bloque."
+    ],
+    terminos: [["Realpolitik", "política guiada por intereses y no por principios."], ["Reaseguro", "pacto secreto de neutralidad entre Alemania y Rusia."], ["Paz armada", "rivalidad entre bloques antes de 1914."]],
+    error: "Dar por inevitable la guerra de 1914 desde 1873. El sistema de Bismarck buscaba evitarla."
+  },
+  "an-2018-2a-geografia": {
+    pista: "Sigue el saliente más ancho. ¿Dónde está en cada fecha?",
+    pasos: [
+      "Clasifica: tres pirámides superpuestas por grupos quinquenales, en tanto por diez mil. La primera describe; las otras dos proyectan.",
+      "Describe: en 2016 el saliente está entre los 35 y los 44 años; en 2031 sube quince años; en 2066 los lados son casi rectos y la cima, ancha y más femenina.",
+      "Explica: la generación del _baby boom_, la caída de la natalidad desde 1976, la inmigración y una vida más larga.",
+      "Impacto: más dependencia, presión sobre pensiones, sanidad y cuidados, y despoblación en el interior.",
+      "Medidas: conciliación, empleo estable, vivienda, acogida de inmigrantes y servicios rurales. Recuerda que una proyección no es una predicción."
+    ],
+    terminos: [["Proyección", "cálculo de lo que ocurriría si se cumplen unas hipótesis."], ["Índice de envejecimiento", "mayores de 64 años por cada cien menores de 16."], ["Reemplazo generacional", "unos 2,1 hijos por mujer."]],
+    error: "Tratar 2066 como un dato. Es una hipótesis, y la inmigración puede cambiarla."
+  },
+  "an-2018-2b-geografia": {
+    pista: "Cuenta los meses secos antes de poner nombre al clima.",
+    pasos: [
+      "Lee los datos: 18,7 °C de media, 13,9 °C de amplitud y 196 mm. Máximo en octubre y noviembre, casi nada en julio y agosto.",
+      "Aplica Gaussen: solo enero no llega a seco por poco o queda en el límite; compruébalo mes a mes con P menor o igual que 2T.",
+      "Clasifica: mediterráneo seco, BSh en Köppen. Localiza en el sureste peninsular, en Almería.",
+      "Explica: abrigo de las cordilleras Béticas, lejanía de las borrascas atlánticas, mar cálido y anticiclón en verano. Las lluvias de otoño pueden ser torrenciales.",
+      "Relaciona: matorral de esparto y palmito, ramblas y poblamiento concentrado junto al agua. Hoy, invernaderos, turismo y acuíferos agotados. Medidas: desalar, reutilizar, frenar la erosión y ordenar el regadío."
+    ],
+    terminos: [["Índice de Gaussen", "un mes es seco si la lluvia en milímetros no supera el doble de la temperatura."], ["Rambla", "cauce seco que solo lleva agua tras lluvias fuertes."], ["Sombra de lluvias", "falta de precipitación al abrigo de una montaña."]],
+    error: "Llamarlo desértico. Hay un desierto cercano, el de Tabernas, pero esta estación pasa por poco el umbral semiárido."
+  },
+  "an-2018-3a-arte": {
+    pista: "Compara la postura de Cristo con la de la mujer de azul.",
+    pasos: [
+      "Identifica: óleo sobre tabla flamenco de Rogier van der Weyden, anterior a 1443, para la capilla de los ballesteros de Lovaina.",
+      "Analiza la composición: friso de diez figuras en un espacio sin fondo, como un retablo esculpido. Los cuerpos de Cristo y de María repiten la misma curva.",
+      "Observa la técnica: veladuras de óleo, lágrimas, brocados y telas de pliegues quebrados.",
+      "Interpreta: María sufre con su hijo, idea propia de la _devotio moderna_. Las pequeñas ballestas recuerdan a quien pagó.",
+      "Relaciona: menos paisaje y más emoción que Van Eyck. La compró María de Hungría y pasó a Felipe II."
+    ],
+    terminos: [["Veladura", "capa de pintura transparente sobre otra ya seca."], ["Compassio Mariae", "la participación de María en el dolor de Cristo."], ["Devotio moderna", "piedad íntima y personal de los siglos XIV y XV."]],
+    error: "Decir que le falta perspectiva. El espacio estrecho es buscado."
+  },
+  "an-2018-3b-arte": {
+    pista: "¿Qué parte del cuerpo ha agrandado el pintor? ¿Por qué esa?",
+    pasos: [
+      "Identifica: Rafael Zabaleta, de Quesada (Jaén). Figuración renovada de posguerra.",
+      "Analiza: tres figuras de frente que llenan el cuadro, contornos gruesos, planos geométricos y luz dividida entre naranjas y verdes.",
+      "Busca las fuentes: cubismo de Picasso, color expresionista y arte popular.",
+      "Interpreta: las manos son el trabajo. Los personajes tienen la dignidad de un retrato oficial, sin folclore.",
+      "Contextualiza: campo andaluz de los años cincuenta, poco antes del éxodo rural. Compáralo con Ortega Muñoz o Benjamín Palencia."
+    ],
+    terminos: [["Escuela de Vallecas", "grupo que renovó el paisaje castellano desde 1927."], ["Hieratismo", "rigidez solemne de la figura."], ["Neocubismo", "uso de planos cubistas sin deshacer la figura."]],
+    error: "Presentarlo como pintura costumbrista. El tema es popular; el lenguaje, moderno."
+  },
+  "cb-2018-a1-historia": {
+    pista: "El autor se queja de que los artesanos están «despreciados». ¿Qué tiene eso que ver con el dinero?",
+    pasos: [
+      "Resume: España recibe metales, pero salen al extranjero y los precios suben. Remedio: honrar los oficios y fabricar aquí.",
+      "Identifica: Luis Ortiz, contador de Hacienda en Burgos. Su _Memorial_ se considera un antecedente del mercantilismo y del arbitrismo.",
+      "Contextualiza: comienzo del reinado de Felipe II, bancarrota de 1557, guerra con Francia y llegada de plata americana.",
+      "Explica la teoría: la riqueza se mide en metal, y se retiene con manufacturas propias y límites a la importación.",
+      "Contrasta con la Escuela de Salamanca: Martín de Azpilcueta relacionó en 1556 la abundancia de dinero con la subida de precios."
+    ],
+    terminos: [["Arbitrista", "autor de propuestas a la Corona para remediar sus males."], ["Revolución de los precios", "subida sostenida a lo largo del siglo XVI."], ["Oficios mecánicos", "trabajos manuales, mal vistos por la nobleza."]],
+    error: "Atribuirlo a un arbitrista del XVII. La fecha está en la primera línea."
+  },
+  "cb-2018-a2-geografia": {
+    pista: "La altura cuenta cuánto se gasta. Los colores cuentan otra historia: en qué.",
+    pasos: [
+      "Clasifica: barras apiladas, en miles de millones de euros corrientes, con las ampliaciones marcadas.",
+      "Lee los colores: dominan primero el mercado y las exportaciones, luego los pagos ligados a la producción y, desde 2005, los desligados y el desarrollo rural.",
+      "Relaciona cada cambio con su reforma: MacSharry (1992), Agenda 2000, Fischler (2003) y la de 2013.",
+      "Distingue: lo agrario es la actividad del campo; lo rural, todo el territorio, con sus servicios, industria y vecinos.",
+      "Aplica a España: modernización y ayudas desde 1986, pero cuotas, menos explotaciones, regadío intensivo y pagos concentrados en las grandes. Medidas: ecorregímenes, relevo generacional y apoyo a la explotación familiar."
+    ],
+    terminos: [["Pago desacoplado", "ayuda que no depende de lo que se produce."], ["Segundo pilar", "la parte de la PAC para el desarrollo rural."], ["Precios corrientes", "los que no descuentan la inflación."]],
+    error: "Concluir que el gasto no ha dejado de crecer. Son precios corrientes y hay más países."
+  },
+  "cb-2018-a3a-arte": {
+    pista: "¿Dónde están las paredes? ¿Y qué sostiene el techo?",
+    pasos: [
+      "Identifica: Mies van der Rohe, casa de fin de semana para la doctora Edith Farnsworth, 1945-1951.",
+      "Analiza: dos losas blancas, ocho pilares de acero y vidrio de suelo a techo. Un solo núcleo con baños y cocina ordena el interior.",
+      "Interpreta: espacio universal y «menos es más». La casa enmarca el paisaje y apenas toca el suelo.",
+      "Relaciona: Pabellón de Barcelona (1929), Bauhaus y Estilo Internacional. Compara con la Villa Saboya y la Casa de la Cascada.",
+      "Valora: coste, calor, falta de intimidad e inundaciones del río Fox. La clienta y el arquitecto acabaron en los tribunales."
+    ],
+    terminos: [["Planta libre", "la que no depende de muros de carga."], ["Estilo Internacional", "arquitectura de volúmenes simples y sin adorno."], ["Muro cortina", "cierre ligero que no sostiene el edificio."]],
+    error: "Elogiar la pureza y callar si se podía vivir en ella."
+  },
+  "cb-2018-a3b-arte": {
+    pista: "¿Camina con decisión o le pesan los pies?",
+    pasos: [
+      "Identifica: bronce de Alberto Giacometti, 1960, de tamaño casi natural.",
+      "Analiza: figura filiforme, pies enormes, zancada en compás y superficie que conserva las huellas de los dedos.",
+      "Interpreta: fragilidad y soledad del ser humano después de la guerra, pero en marcha. Sartre lo leyó desde el existencialismo.",
+      "Relaciona: etapa surrealista anterior, escultura etrusca, estatuaria egipcia y _El hombre que camina_ de Rodin.",
+      "Compara con otra figura de posguerra, como las de Henry Moore o Germaine Richier."
+    ],
+    terminos: [["Existencialismo", "filosofía centrada en la libertad y la angustia del individuo."], ["Vaciado en bronce", "copia en metal a partir de un molde."], ["Filiforme", "delgado como un hilo."]],
+    error: "Reducirlo a una rareza de estilo. Explica qué dice esa delgadez."
+  },
+  "cb-2018-b1-historia": {
+    pista: "Una pregunta no trata del terremoto. Busca en el texto una ciudad que empiece por A.",
+    pasos: [
+      "Presenta al autor por el texto: médico ilustrado que compara noticias y se interesa por la salud y la población. Fue un cristiano nuevo exiliado.",
+      "Explica las fuentes que usa: relaciones de sucesos, gacetas y diarios. Rápidas y muy leídas, pero exageran y se copian.",
+      "Sitúa el debate: Voltaire ataca el optimismo de Leibniz, Rousseau le responde y Kant busca causas naturales. Pombal reconstruye la ciudad con un plan racional.",
+      "Responde a la pregunta escondida: manifiesto de Abrantes, de Carlos María Isidro, 1 de octubre de 1833. Reclama el trono y abre la primera guerra carlista.",
+      "Ordena las fuentes de población: registros parroquiales, vecindarios y catastros como el de Ensenada, y primeros censos, de Suecia (1749) a Floridablanca (1787)."
+    ],
+    terminos: [["Relación de sucesos", "impreso breve que narraba un hecho extraordinario."], ["Teodicea", "intento de explicar el mal en un mundo creado por Dios."], ["Censo", "recuento de todos los habitantes en una fecha."]],
+    error: "Gastar el tiempo en las primeras preguntas. Son siete: mira cuánto vale cada una."
+  },
+  "cb-2018-b2-geografia": {
+    pista: "El nombre viene de unas montañas de Estados Unidos.",
+    pasos: [
+      "Identifica: relieve apalachense, por los Apalaches. Crestas de roca dura y valles de roca blanda, paralelos y de altura parecida.",
+      "Dibuja cuatro fases: plegamiento, arrasamiento, levantamiento y erosión diferencial.",
+      "Localiza: Montes de Toledo, Villuercas, Sierra Morena y parte del macizo asturiano. Cuarcitas en las crestas y pizarras en los valles.",
+      "Distingue estilos: jurásico, germánico, alpino y apalachense. Recorre las eras: orogenia hercínica, sedimentación, orogenia alpina, y glaciares y ríos.",
+      "Cierra con Cantabria: la cordillera retiene la humedad del mar. Bosque caducifolio y prados al norte, y transición mediterránea en Liébana y Campoo. Añade impactos y medidas: incendios, erosión y repoblaciones; prevención y pastoreo."
+    ],
+    terminos: [["Erosión diferencial", "la que desgasta más las rocas blandas."], ["Penillanura", "superficie casi plana tras una larga erosión."], ["Cluse", "paso estrecho que un río abre en una cresta."]],
+    error: "Confundirlo con el relieve jurásico, donde las formas siguen aún los pliegues."
+  },
+  "cb-2018-b3-arte": {
+    pista: "Los retratos infantiles de la época posaban muy derechos. Esta niña, no.",
+    pasos: [
+      "Identifica: óleo de Mary Cassatt, estadounidense instalada en París, 1878.",
+      "Analiza: punto de vista bajo, muebles cortados por el marco, suelo gris que sube y pincelada suelta. El azul lo invade todo.",
+      "Interpreta: una infancia real, con cansancio y sin pose. Cassatt pinta el interior, el espacio al que tenía acceso una mujer burguesa.",
+      "Nombra el estilo: impresionismo. Pincelada visible, luz y color por delante del dibujo, y escena cotidiana.",
+      "Relaciona: Degas, que intervino en el fondo; las estampas japonesas, y Berthe Morisot."
+    ],
+    terminos: [["Japonismo", "influencia de la estampa japonesa en el arte europeo."], ["Encuadre", "la parte de la escena que se decide mostrar."], ["Alla prima", "pintura hecha sin esperar a que se seque la capa anterior."]],
+    error: "Presentarla como discípula de Degas. Fueron colegas, y expuso con el grupo por derecho propio."
+  },
+  "ce-2018-1a-historia": {
+    pista: "Dos palabras resumen el programa: una está en el cerebro y otra en el estómago.",
+    pasos: [
+      "Clasifica: texto político y social, fuente primaria, de un intelectual que habla a la opinión pública.",
+      "Resume: la libertad escrita en la ley no basta. Sin instrucción y sin comida, el voto depende de quien da el pan.",
+      "Contextualiza: desastre de 1898, Restauración, caciquismo y campo andaluz y castellano en la miseria.",
+      "Explica el regeneracionismo: «escuela y despensa», política hidráulica y reparto de tierras. Cita _Oligarquía y caciquismo_.",
+      "Valora: denuncia certera y herencia en la Institución Libre de Enseñanza y la reforma agraria de 1932. Señala también su idea discutida del «cirujano de hierro»."
+    ],
+    terminos: [["Regeneracionismo", "corriente que buscaba remedios a la crisis de España tras 1898."], ["Cacique", "quien controla los votos de una comarca con favores y presiones."], ["Bracero", "jornalero sin tierra propia."]],
+    error: "Leerlo como un ataque a la democracia. Reprocha que sea solo de papel."
+  },
+  "ce-2018-1b-historia": {
+    pista: "Propone tres caminos. ¿Cuál cree mejor y cuál más eficaz?",
+    pasos: [
+      "Clasifica: memorial secreto de un valido a su rey, fuente primaria de tipo político.",
+      "Resume los tres caminos: matrimonios y cargos, negociar con un ejército cerca, o provocar un tumulto y ocupar.",
+      "Contextualiza: Monarquía compuesta de los Austrias, final de la tregua con Holanda (1621) y Castilla agotada.",
+      "Sigue el hilo: Unión de Armas (1626), rebeliones de Cataluña y Portugal (1640) y caída de Olivares (1643).",
+      "Relaciona y matiza: la uniformidad llegó con los decretos de Nueva Planta, un siglo después. Los historiadores discuten hasta dónde quiso llegar."
+    ],
+    terminos: [["Monarquía compuesta", "varios reinos con leyes propias y un mismo rey."], ["Valido", "hombre de confianza que gobierna en nombre del rey."], ["Fuero", "ley o privilegio propio de un territorio."]],
+    error: "Decir que creó el Estado centralizado. Lo propuso y fracasó."
+  },
+  "ce-2018-2a-geografia": {
+    pista: "Traza primero el ecuador y los dos trópicos. Te ordenan los climas.",
+    pasos: [
+      "Sitúa la costa: estrecho de Gibraltar, golfos de Guinea, Sirte y Adén, canal de Mozambique y cabos Blanco, Verde, Buena Esperanza, Agujas y Guardafui.",
+      "Coloca el relieve: Atlas al noroeste, Ahaggar y Tibesti en el Sáhara, macizo Etíope, Rift con el Kilimanjaro, cuencas del Chad, Congo y Kalahari, y Drakensberg.",
+      "Dibuja los ríos: Nilo, Níger, Congo, Zambeze, Orange y Senegal, y los lagos Victoria, Tanganica y Malaui.",
+      "Explica la simetría de climas desde el ecuador: ecuatorial, tropical, seco y mediterráneo en los dos extremos.",
+      "Relaciona con la vegetación y la fauna: selva, sabana, estepa, desierto y matorral. Impacto: desertificación, deforestación y caza furtiva. Medidas: áreas protegidas con la población local."
+    ],
+    terminos: [["Rift", "gran fractura por la que se separa la corteza."], ["Sahel", "franja semiárida al sur del Sáhara."], ["Zona de convergencia intertropical", "la de encuentro de los alisios, que reparte las lluvias."]],
+    error: "Hacer una lista de nombres. Agrúpalos por unidades y explica por qué están ahí."
+  },
+  "ce-2018-2b-geografia": {
+    pista: "La línea cruza varias veces el valor 1. ¿Qué significa pasar de ahí?",
+    pasos: [
+      "Clasifica: hidrograma de coeficientes de caudal. El 1 equivale al caudal medio anual, aquí 12,72 m³/s.",
+      "Describe: máximos en octubre, junio y febrero; mínimos en julio, enero y abril.",
+      "Explica: lluvias de otoño y primavera del Mediterráneo, y verano seco. La cabecera, en la sierra de Gúdar, y el karst suavizan el estiaje.",
+      "Clasifica el régimen: pluvial mediterráneo, irregular de un año a otro y con crecidas súbitas.",
+      "Relaciona: embalses de Arenós y Sichar, regadío de cítricos en la Plana e industria cerámica. Impacto: avenidas, acuíferos salinizados y contaminación. Medidas: no ocupar cauces, depurar y ajustar el riego."
+    ],
+    terminos: [["Coeficiente de caudal", "caudal de un mes dividido por el medio anual."], ["Estiaje", "nivel más bajo de un río."], ["Módulo", "caudal medio de un río en un año."]],
+    error: "Leer los coeficientes como metros cúbicos. Para obtenerlos, multiplica por el módulo."
+  },
+  "ce-2018-3a-arte": {
+    pista: "Estos muros no son altos y finos como los medievales. ¿Contra qué arma se hicieron?",
+    pasos: [
+      "Identifica: conjunto defensivo de Ceuta; las obras del siglo XVI se hicieron bajo dominio portugués.",
+      "Analiza: muros gruesos y en talud, baluartes en los extremos y un foso navegable que une los dos mares.",
+      "Explica la función: resistir la artillería y cubrir cada tramo con fuego cruzado.",
+      "Contextualiza: Ceuta es portuguesa desde 1415, sigue unida a la Monarquía Hispánica en 1640 y resiste el largo sitio de Muley Ismaíl.",
+      "Relaciona: fortificación italiana y ejemplos como Melilla, Ibiza o Cartagena. Cierra con su uso actual como espacio cultural."
+    ],
+    terminos: [["Baluarte", "saliente de la muralla desde el que se cubren los muros vecinos."], ["Talud", "inclinación del muro que desvía el impacto."], ["Traza italiana", "sistema de fortificación con baluartes en punta."]],
+    error: "Describirlas como un castillo. Es ingeniería para la pólvora."
+  },
+  "ce-2018-3b-arte": {
+    pista: "Mira los capiteles, piso por piso, y acuérdate del Coliseo.",
+    pasos: [
+      "Identifica: palacio urbano del Quattrocento, diseño de Alberti para Giovanni Rucellai.",
+      "Analiza: tres pisos separados por entablamentos, pilastras de orden distinto en cada uno, almohadillado suave y ventanas geminadas.",
+      "Observa la medida: una cuadrícula regular ordena toda la fachada. Las pilastras no sostienen, organizan.",
+      "Interpreta: el banquero se presenta como hombre culto. En los frisos están sus emblemas y un guiño a los Médici.",
+      "Compara: palacio Medici-Riccardi, más macizo. Relaciona con el tratado _De re aedificatoria_."
+    ],
+    terminos: [["Superposición de órdenes", "uno distinto en cada piso, como en el Coliseo."], ["Almohadillado", "sillares con las juntas marcadas."], ["Entablamento", "conjunto horizontal que descansa sobre las columnas o pilastras."]],
+    error: "Decir que las pilastras sujetan el edificio."
+  },
+  "ce-2018-3c-arte": {
+    pista: "Hay niños. En un altar del Estado romano eso era una novedad.",
+    pasos: [
+      "Identifica: friso sur del recinto del Ara Pacis, altar votado por el Senado en 13 a. C. y dedicado en 9 a. C.",
+      "Analiza: mármol, relieve alto delante y muy bajo al fondo, pliegues variados y retratos idealizados.",
+      "Reconoce: parientes de Augusto, con Agripa cubierto por el manto. No todas las identificaciones son seguras.",
+      "Interpreta: paz, abundancia y dinastía. Los niños recuerdan las leyes de Augusto a favor del matrimonio y la natalidad.",
+      "Compara con las Panateneas del Partenón: allí la ciudad es anónima; aquí son personas concretas."
+    ],
+    terminos: [["Relieve histórico", "el que narra un hecho real."], ["Pax Augusta", "el orden que Augusto decía haber traído."], ["Velado", "con la cabeza cubierta para un rito."]],
+    error: "Quedarse en el parecido griego. El mensaje es romano y político."
+  },
+  "ce-2018-3d-arte": {
+    pista: "¿Muere o reza? Bernini no quiere que lo tengas claro.",
+    pasos: [
+      "Identifica: Bernini, con más de setenta años, para la iglesia de San Francesco a Ripa, en Roma.",
+      "Analiza: cuerpo tendido, cabeza hacia atrás, manos en el pecho y vientre, y pliegues agitados. Paño de mármol de color debajo.",
+      "Observa la luz: entra por ventanas ocultas a los lados y toca la figura como en un teatro.",
+      "Interpreta: agonía y unión mística a la vez. Es arte de la Contrarreforma, que quiere mover los afectos.",
+      "Compara con el _Éxtasis de santa Teresa_: allí hay ángel, flecha y público; aquí, una mujer sola."
+    ],
+    terminos: [["Bel composto", "unión de arquitectura, escultura y pintura en una sola obra."], ["Contrarreforma", "reacción católica frente al protestantismo."], ["Éxtasis", "estado de unión con Dios que saca de los sentidos."]],
+    error: "Confundirla con santa Teresa."
+  },
+  "ce-2018-3e-arte": {
+    pista: "Dos mujeres se sientan en los escalones. Una tiene espada y la otra, un remo.",
+    pasos: [
+      "Identifica: Ingres, 1827, encargo para un techo del Louvre.",
+      "Analiza: simetría, templo jónico, dibujo nítido y colores planos. Homero, en el vértice, recibe la corona de la Victoria.",
+      "Reconoce: la _Ilíada_, con la espada, y la _Odisea_, con el remo; Fidias, Rafael, Dante, Poussin o Molière alrededor.",
+      "Interpreta: un manifiesto. El arte progresa si respeta a los clásicos.",
+      "Compara con Delacroix, que expone _La muerte de Sardanápalo_ el mismo invierno, y con _La escuela de Atenas_."
+    ],
+    terminos: [["Apoteosis", "elevación de un mortal a la categoría de dios."], ["Academicismo", "arte regido por las normas de la Academia."], ["Alegoría", "idea representada por una figura."]],
+    error: "Hacer una lista de famosos. Explica por qué están esos y en ese orden."
+  },
+  "ml-2018-1a-historia": {
+    pista: "Incendio, peste, cordón. ¿Con qué compara las ideas nuevas?",
+    pasos: [
+      "Clasifica: carta de un ministro, fuente primaria, de uso interno y no pensada para publicarse.",
+      "Analiza el lenguaje: la Revolución es fuego y enfermedad. La respuesta es militar y sanitaria: aislar la frontera.",
+      "Contextualiza: Floridablanca, ministro reformista de Carlos III, sigue con Carlos IV y cambia de rumbo desde 1789.",
+      "Explica las medidas: censura, cierre de periódicos, Inquisición y control de extranjeros. Cae en febrero de 1792.",
+      "Sigue el hilo: Aranda, Godoy, guerra de la Convención (1793-1795) y alianza con Francia en San Ildefonso (1796). Valora el fracaso: las ideas pasaron."
+    ],
+    terminos: [["Cordón sanitario", "tropas que cierran el paso para evitar un contagio."], ["Pacto de Familia", "alianza entre los Borbones de España y Francia."], ["Despotismo ilustrado", "reformas desde arriba, sin participación."]],
+    error: "Presentarlo como un reaccionario de siempre. Su giro es lo interesante."
+  },
+  "ml-2018-1b-historia": {
+    pista: "Busca los dos países que no tienen dueño europeo.",
+    pasos: [
+      "Clasifica: mapa político histórico. Di que muestra la situación de 1914, no la de 1885.",
+      "Describe: eje británico de El Cairo a El Cabo, eje francés de oeste a este, Congo belga, y Portugal, Alemania, Italia y España con menos.",
+      "Explica las causas: mercados y materias primas, prestigio, rivalidad y racismo disfrazado de misión.",
+      "Aclara Berlín: no repartió el mapa. Fijó normas, como la ocupación efectiva, que aceleraron la carrera. No hubo ningún africano.",
+      "Cierra: resistencias como Adua (1896) y el genocidio herero y nama; Fachoda y Marruecos; y fronteras que aún pesan."
+    ],
+    terminos: [["Ocupación efectiva", "presencia real exigida para reclamar un territorio."], ["Protectorado", "territorio con autoridad local sometida a una potencia."], ["Conferencia de Berlín", "reunión de 1884-1885 que reguló la expansión en África."]],
+    error: "Decir que en Berlín se trazaron todas las fronteras."
+  },
+  "ml-2018-2a-geografia": {
+    pista: "¿Por qué están ahí y no en el centro?",
+    pasos: [
+      "Clasifica: fotografía de paisaje urbano terciario. Localiza en el norte de Madrid, al final de la Castellana.",
+      "Describe: rascacielos de unos 230 a 250 metros, aislados, con oficinas y hotel, y viviendas más bajas alrededor.",
+      "Explica: recalificación de la antigua ciudad deportiva del Real Madrid, auge inmobiliario y buenos accesos por la M-30, el metro y Chamartín.",
+      "Impacto: nueva imagen de la ciudad, empleo cualificado, más tráfico y consumo de energía, y suelo más caro.",
+      "Medidas: transporte público, mezcla de usos, vivienda asequible y rehabilitación. Relaciónalo con la operación Madrid Nuevo Norte y con la ciudad global."
+    ],
+    terminos: [["CBD", "centro de negocios de una ciudad."], ["Recalificación", "cambio del uso permitido de un suelo."], ["Policentrismo", "varios centros en una misma área urbana."]],
+    error: "Describir los edificios y olvidar la ciudad."
+  },
+  "ml-2018-2b-geografia": {
+    pista: "Mira las fechas del eje. ¿Están a la misma distancia?",
+    pasos: [
+      "Clasifica: diagrama de barras con intervalos de tiempo desiguales. Los datos anteriores al siglo XVIII son estimaciones.",
+      "Describe tres fases: población baja y con caídas hasta 1700, aumento desde el XVIII y gran salto entre 1900 y 2012.",
+      "Explica con la transición demográfica: mortalidad que baja, tardía en España, natalidad que cae desde 1976 e inmigración desde los noventa.",
+      "Relaciona las caídas: crisis del final de Roma, peste de 1348, y pestes y guerras del XVII.",
+      "Cierra con el reparto: costa y Madrid llenas, interior vacío, envejecimiento. Medidas: servicios, empleo e integración."
+    ],
+    terminos: [["Régimen demográfico antiguo", "natalidad y mortalidad altas y crecimiento muy lento."], ["Mortalidad catastrófica", "la que se dispara por peste, hambre o guerra."], ["Saldo migratorio", "inmigrantes menos emigrantes."]],
+    error: "Comparar la altura de las barras como si pasara el mismo tiempo entre ellas."
+  },
+  "ml-2018-3a-arte": {
+    pista: "Sigue las dos manos levantadas: la de la mujer y la del bebé.",
+    pasos: [
+      "Identifica: óleo de Berthe Morisot, 1872. La mujer es su hermana Edma con su hija Blanche.",
+      "Analiza: dos diagonales unen a madre e hija, y el velo se hace con toques de blanco, rosa y azul.",
+      "Interpreta: ternura, pero también cansancio y distancia. Edma había dejado la pintura al casarse.",
+      "Contextualiza: se expuso en la primera muestra impresionista, en 1874. Morisot fue la única mujer.",
+      "Compara con Mary Cassatt y con Manet. Habla de los límites: ni desnudo ni cafés para una pintora burguesa."
+    ],
+    terminos: [["Esfera privada", "el ámbito doméstico que se asignaba a las mujeres."], ["Pincelada suelta", "la que se ve y no funde los colores."], ["Salón", "la exposición oficial de París."]],
+    error: "Reducirla a una escena de amor materno."
+  },
+  "ml-2018-3b-arte": {
+    pista: "Casi todo lo que conocemos de la escultura griega son copias. Esto, no.",
+    pasos: [
+      "Identifica: dos originales griegos en bronce del siglo V a. C., hallados en el mar de Riace en 1972.",
+      "Analiza: contraposto, anatomía firme, barbas y rizos cincelados. Labios de cobre, dientes de plata y ojos de otros materiales.",
+      "Explica la técnica: fundición hueca a la cera perdida, por partes y luego soldadas. Llevaban escudo y lanza.",
+      "Sitúa: paso del estilo severo al clasicismo pleno. Se han propuesto Fidias o Policleto, sin acuerdo.",
+      "Valora su importancia: muy pocos bronces se salvaron de la fundición. Compara con el _Doríforo_, que conocemos por copias."
+    ],
+    terminos: [["Contraposto", "reparto del peso en una pierna, que inclina caderas y hombros."], ["Cera perdida", "técnica en la que el metal ocupa el lugar de la cera."], ["Estilo severo", "el de transición entre lo arcaico y lo clásico."]],
+    error: "Atribuirlos con seguridad a un escultor."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

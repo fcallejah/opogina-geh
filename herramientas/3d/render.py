@@ -6,6 +6,8 @@ sc.cycles.samples=32
 #      f:   x    y    z    giro
 K={0:(0,0,5.3,.25),8:(0,0,3.4,.15),10:(0,0,3.05,.1),15:(.03,0,1.6,0),20:(.25,-.16,1.25,.35),25:(-.25,-.18,1.2,-.35),30:(.17,-.2,1.2,.3),34:(0,-.12,1.35,0),39:(0,-.16,2.15,0),43:(0,-.32,2.86,.06),46:(.02,-.35,2.93,.1),50:(0,-.35,2.85,.05)}
 ks=sorted(K); C=[Pc(ks,[K[k][i] for k in ks]) for i in range(4)]
+# anular y meñique, recogidos hacia el corazón para que no asomen por detrás del papel
+PINZA['ring']=(4,)+PINZA['ring'][1:]; PINZA['pinky']=(8,)+PINZA['pinky'][1:]
 CU=Vector((0,-.02,2.35))
 def cuadro(f,extra=0):
     x,y,z,g=(float(c(min(f,50))) for c in C)

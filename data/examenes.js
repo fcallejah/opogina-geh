@@ -297,6 +297,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "an-2018",
     ccaa: "ES-AN", ano: 2018, titulo: "Práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Práctico",
     drive: "https://drive.google.com/file/d/1wk5Kn9P6UQfBAxE2xIEtBFVX9vgQO8E9/view",
@@ -934,6 +935,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ce-2018",
     ccaa: "ES-CE", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1Pf_FKZGBGTlkvR9wGoDpJQX3rdiOTi91/view",
@@ -943,6 +945,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "ml-2018",
     ccaa: "ES-ML", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1yGFo3gIYiWbyuLXQOLwVUYE_o0uZHkXK/view",
@@ -961,6 +964,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
   },
   {
+    id: "cb-2018",
     ccaa: "ES-CB", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/18NleRKzgiFrZyeFvtC9f6rh0kpn7nJlO/view",

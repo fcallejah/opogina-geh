@@ -5936,6 +5936,633 @@ const practicas = [
     ]
   },
   {
+    id: "an-2018-1a-historia",
+    examen: "an-2018",
+    parte: "Ejercicio práctico, 1A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Navidad del año 800",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Y como entonces faltaba ya entre los griegos el nombre de emperador, y tenían el imperio en manos de una mujer, pareció al propio papa León, a todos los santos padres reunidos en aquel concilio y al resto del pueblo cristiano que debían llamar emperador a Carlos, rey de los francos. Él tenía la misma Roma, donde siempre habían acostumbrado a residir los césares, y las demás sedes que poseía en Italia, en la Galia y en Germania.",
+          "Puesto que Dios omnipotente había puesto todas esas sedes bajo su poder, les parecía justo que, con la ayuda de Dios y a petición de todo el pueblo cristiano, llevara también ese nombre. El rey Carlos no quiso negarse a su petición. Sometido a Dios con toda humildad, y a ruego de los sacerdotes y de todo el pueblo cristiano, el mismo día de la Natividad de nuestro Señor Jesucristo recibió el nombre de emperador, con la consagración del señor papa León»."
+        ],
+        solucion: "_Annales Laureshamenses_, coronación imperial de Carlomagno, Navidad de 800.",
+        credito: "Traducción propia del latín."
+      }
+    ]
+  },
+  {
+    id: "an-2018-1b-historia",
+    examen: "an-2018",
+    parte: "Ejercicio práctico, 1B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Francia, sola en una esquina",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Esquema de alianzas",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/an-2018-1b-historia-1.jpg",
+        ancho: 1100,
+        alto: 612,
+        alt: "Esquema con los nombres de seis países unidos por líneas; Francia aparece sin ninguna",
+        solucion: "Los sistemas de alianzas de Bismarck, 1873-1890.",
+        credito: "El mismo asunto en otro esquema: Friederike Leetz y CozWho, CC0, Wikimedia Commons.",
+        enlaces: [["Ver el mapa del examen, página 3", "https://rafaelmontes.net/?descargar_pdf=2353"]]
+      }
+    ]
+  },
+  {
+    id: "an-2018-2a-geografia",
+    examen: "an-2018",
+    parte: "Ejercicio práctico, 2A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Tres Españas superpuestas",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        nombre: "Pirámide de población superpuesta",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/an-2018-2a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 782,
+        alt: "Tres pirámides de población superpuestas, de 2016, 2031 y 2066; el tramo más ancho sube con los años",
+        solucion: "Pirámides de España de 2016, 2031 y 2066, según las proyecciones del INE.",
+        credito: "Gráfico rehecho por OPÓgina con los valores leídos en la copia, redondeados."
+      }
+    ]
+  },
+  {
+    id: "an-2018-2b-geografia",
+    examen: "an-2018",
+    parte: "Ejercicio práctico, 2B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "196 milímetros en todo un año",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        nombre: "Climograma",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/an-2018-2b-geografia-1.svg",
+        ancho: 760,
+        alto: 774,
+        alt: "Climograma con lluvias muy escasas y veranos calurosos, y tabla con los datos de cada mes",
+        solucion: "Climograma de Almería. Clima mediterráneo seco o semiárido.",
+        credito: "Gráfico rehecho por OPÓgina con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "an-2018-3a-arte",
+    examen: "an-2018",
+    parte: "Ejercicio práctico, 3A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Diez figuras en una caja dorada",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/an-2018-3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 853,
+        alt: "Varias figuras bajan de la cruz el cuerpo de Cristo mientras una mujer vestida de azul se desmaya",
+        solucion: "Rogier van der Weyden, _El Descendimiento_, antes de 1443. Museo del Prado, Madrid.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2018-3b-arte",
+    examen: "an-2018",
+    parte: "Ejercicio práctico, 3B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Manos grandes, mirada al frente",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/an-2018-3b-arte-1.jpg",
+        ancho: 800,
+        alto: 649,
+        alt: "Dos mujeres y un hombre sentados de frente, con las manos muy grandes y contornos marcados",
+        solucion: "Rafael Zabaleta (1907-1960), _Familia de campesinos_.",
+        credito: "© Herederos de Rafael Zabaleta. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "cb-2018-a1-historia",
+    examen: "cb-2018",
+    parte: "Opción A, ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Que no salga el dinero de España",
+    apartados: [
+      "Señale las ideas principales del texto.",
+      "Identifique al autor y justifique la relevancia de su obra.",
+      "Comentario: contexto histórico, con sus aspectos económicos y políticos; perspectiva teórica desde la que se analiza el fenómeno y contraste con otras teorías contemporáneas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Valladolid, 1 de marzo de 1558",
+          "«En el nombre de la Santísima Trinidad (…) la orden que da (…) para que no salgan los dineros de estos Reinos de España, antes vengan de otros a ellos, y para que bajen las cosas de los excesivos precios en que al presente están (…)",
+          "Lo primero que se deroguen las leyes del Reino por las cuales están los oficiales manuales aniquilados y despreciados y se promulguen y hagan otras a favor de ellos, dándoles honra y trabajo (…)",
+          "Lo primero se ha de considerar que la principal fuente del dinero del mundo es España, así por lo que en ella nace como por lo que viene de Indias. Y si se conservase en estos Reinos no podría ser menos sino que el poderosísimo Rey y señor nuestro allanase y sujetase con ello la mayor parte del universo que es de infieles, e hiciese que los otros Príncipes cristianos, no teniendo con qué le hacer la guerra, tuviesen por bien de hacer una paz perpetua con su Majestad, lo que redundaría en gran ensalzamiento de nuestra santa fe católica (…)»."
+        ],
+        solucion: "Luis Ortiz, _Memorial_ a Felipe II, 1558."
+      }
+    ]
+  },
+  {
+    id: "cb-2018-a2-geografia",
+    examen: "cb-2018",
+    parte: "Opción A, ejercicio 2 de 4",
+    disciplina: "Geografía",
+    titulo: "Cuarenta años de dinero para el campo",
+    apartados: [
+      "Identifique este documento y explique su contenido.",
+      "Exponga los aspectos básicos de la política europea a que hace referencia, con sus objetivos y principios rectores.",
+      "Diferencie los conceptos de «agrario» y «rural» y relaciónelos con el documento.",
+      "Indique cómo ha influido en el sector primario español la incorporación de nuestro país a la Comunidad Europea.",
+      "A partir del mapa de tipos de regiones, señale cinco de los países más beneficiados, justifique su elección e indique su año de incorporación."
+    ],
+    documentos: [
+      {
+        nombre: "Barras apiladas",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/cb-2018-a2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 656,
+        alt: "Barras apiladas por años, de 1980 a 2020, en las que cambian los colores dominantes",
+        solucion: "Gasto de la Política Agrícola Común, 1980-2020.",
+        credito: "Gráfico rehecho por OPÓgina con los valores leídos en la copia, redondeados. El mapa de Eurostat del examen se enlaza.",
+        enlaces: [["Ver el mapa del examen, página 5", "https://rafaelmontes.net/?descargar_pdf=2998"]]
+      }
+    ]
+  },
+  {
+    id: "cb-2018-a3a-arte",
+    examen: "cb-2018",
+    parte: "Opción A, ejercicio 3, documento A, de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Una casa que flota sobre un prado",
+    apartados: [
+      "Identificación y cronología.",
+      "Análisis de la obra.",
+      "Relación con otros artistas y estilos."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/cb-2018-a3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 733,
+        alt: "Casa de una planta con paredes de vidrio, elevada sobre pilares blancos de acero en un prado",
+        solucion: "Ludwig Mies van der Rohe, casa Farnsworth, Plano (Illinois), 1945-1951.",
+        credito: "Victor Grigas, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cb-2018-a3b-arte",
+    examen: "cb-2018",
+    parte: "Opción A, ejercicio 3, documento B, de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Un hombre reducido a su paso",
+    apartados: [
+      "Identificación y cronología.",
+      "Análisis de la obra.",
+      "Relación con otros artistas y estilos."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cb-2018-a3b-arte-1.jpg",
+        ancho: 631,
+        alto: 1000,
+        alt: "Figura humana muy alargada y delgada, de superficie rugosa, en actitud de caminar",
+        solucion: "Alberto Giacometti, _Hombre que camina I_, 1960.",
+        credito: "© Alberto Giacometti Estate / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "cb-2018-b1-historia",
+    examen: "cb-2018",
+    parte: "Opción B, ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "El día en que tembló Lisboa",
+    apartados: [
+      "¿Cuál es el tema del texto? ¿Quién es su autor? Hable todo lo que pueda de él a partir del documento.",
+      "¿Qué son las «relaciones» de las que se habla en la primera línea? ¿Qué otros géneros protoperiodísticos existían? Valórelos como fuente histórica.",
+      "¿Qué rasgos de la sociedad lisboeta se pueden deducir a partir del texto?",
+      "¿Cómo influyó este acontecimiento en el desarrollo del pensamiento ilustrado europeo?",
+      "¿A qué lugares afectó el fenómeno? ¿Qué explicaría que se citen tantos lugares y tan distantes?",
+      "¿Qué importante manifiesto para la historia contemporánea de España se publicó en una de las ciudades portuguesas que se citan? ¿Quién fue su autor, qué decía y a qué dio lugar?",
+      "¿De qué fuentes disponemos para conocer la población europea del siglo XVIII? Clasifíquelas y defínalas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Según las relaciones impresas en Cádiz, Puerto de Santa María, en los Diarios extranjero, económico y en las Gacetas de París y Holanda, el día 1 de noviembre de 1755, entre nueve y diez de la mañana, estando el cielo claro y sereno y la atmósfera más caliente de lo que correspondía a la estación, empezó el terremoto en Lisboa con tanta violencia que en siete minutos derribó o abatió la mayor parte de los majestuosos edificios que eran el ornamento de aquella capital. Por ser día de Todos los Santos, la mayor parte de sus vecinos estaban en las iglesias, que padecieron más que los otros edificios, quedando con esta ocasión sepultadas muchísimas personas de ambos sexos. Además de la pérdida de tantas vidas, causada por la ruina de las casas, la de los bienes fue inmensa, porque, fuese por casualidad u obra de algún malvado, a eso de las doce del día apareció toda la ciudad en llamas, cuya violencia duró cuatro días. Las aguas del Tajo que bañan la ciudad se retiraron de la playa con ímpetu, y como en la parte más angosta tiene allí su madre una legua de ancho, al volver las aguas se echaron con tal violencia en la parte baja de la ciudad que lo anegaron y destruyeron todo hasta donde llegaron. Hasta las diez de la noche se sintieron sacudidas en la tierra, bien que menos violentas, habiéndose retirado ya todas las personas al campo, donde muchas viven todavía.",
+          "En el mismo día y a la misma hora muchas villas y ciudades de Portugal padecieron mucho de este terremoto, y principalmente las de la provincia de Extremadura y del Algarbe. Santarén y muchos pueblos hasta Abrantes padecieron muchísimo, pero Setúbal más que todos, porque además del terremoto salieron de su terreno chorros de agua de extraordinaria corpulencia, tan horrendos y con tanta furia que le inundó a la altura de muchas varas. Al mismo tiempo el mar se retiró rapidísimamente de la playa, adonde habían ido a buscar amparo los vecinos atribulados con tan extraño suceso; volvió después el mar con portentosa violencia y anegó y cegó aquel riquísimo puerto con los habitantes que se habían refugiado a la playa, no habiendo edificio alguno, ni público ni privado, que resistiese a tan extraordinario ímpetu […].",
+          "En las playas de Irlanda se vieron aquel mismo día muy agitadas las aguas del mar y algunos pueblos de aquella isla sintieron violentas sacudidas de tierra.",
+          "En Cádiz, Puerto de Santa María, Sanlúcar, Jerez, Puerto Real, Algeciras, Ayamonte, Sevilla, Córdoba, hasta Granada y Alicante se sintió el mismo terremoto el mismo día y hora. En Sevilla hizo bastante estrago en los edificios más considerables y mató algunas personas; en muchos lugares de aquella costa quedaron sepultados muchos vivientes debajo de las olas del mar agitado con violencia […].",
+          "Pero lo que es digno de reparo y causa de admiración es que se sintiesen patentemente en Suecia y Pomerania los efectos de este terremoto […]. En Pomerania las lagunas de Netzo, Mukgast, Reddelin, Libesé, distantes doce leguas de Berlín, salieron de madre con espantoso ruido entre once y doce de la mañana inundando los campos de alrededor, restituyéndose al cabo de seis horas con flujos y reflujos a sus antiguos límites»"
+        ],
+        solucion: "Antonio Nunes Ribeiro Sanches, sobre el terremoto de Lisboa del 1 de noviembre de 1755. Original de 1756; edición de Madrid, 1781."
+      }
+    ]
+  },
+  {
+    id: "cb-2018-b2-geografia",
+    examen: "cb-2018",
+    parte: "Opción B, ejercicio 2 de 4",
+    disciplina: "Geografía",
+    titulo: "Crestas alineadas y valles paralelos",
+    apartados: [
+      "¿Qué tipo de relieve aparece en la imagen? ¿De dónde toma su nombre? ¿Cuáles son sus características?",
+      "Explique, con dibujos, su proceso de formación.",
+      "Indique en qué unidades de la península ibérica lo encontramos y qué litología predomina.",
+      "¿Cuáles son los estilos tectónicos del relieve? Defínalos e indique cuál corresponde al de la imagen.",
+      "¿Cuáles son los procesos predominantes en cada una de las eras que han dado lugar al relieve actual?",
+      "¿Cómo influye el relieve en el clima y la vegetación de Cantabria?"
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/cb-2018-b2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 745,
+        alt: "Sierra boscosa de cimas alargadas con un valle en primer término",
+        solucion: "Relieve apalachense.",
+        credito: "Imagen equivalente, no la del examen: sierra de Guadalupe. Soul landin, dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cb-2018-b3-arte",
+    examen: "cb-2018",
+    parte: "Opción B, ejercicio 3, documento A, de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Una niña aburrida en un sillón azul",
+    apartados: [
+      "Título, artista y cronología aproximada.",
+      "Breve análisis formal: tema, técnica, línea y color, composición, volumen, perspectiva, luz y sentimiento o expresión.",
+      "Estilo al que pertenece, con tres características.",
+      "Influencia o relación artística con otros pintores contemporáneos."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cb-2018-b3-arte-1.jpg",
+        ancho: 1100,
+        alto: 736,
+        alt: "Niña recostada con desgana en un sillón azul estampado, junto a un perro pequeño dormido en otro sillón",
+        solucion: "Mary Cassatt, _Niña en un sillón azul_, 1878. National Gallery of Art, Washington.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-1a-historia",
+    examen: "ce-2018",
+    parte: "Ejercicio 1, texto A, de 3",
+    disciplina: "Historia",
+    titulo: "La libertad sin garbanzos",
+    apartados: [
+      "Elija uno de los dos textos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«El pueblo gime en la misma servidumbre que antes, la libertad no ha penetrado en su hogar, su mísera suerte no ha cambiado en lo más mínimo, como no sea para empeorar, (…) el régimen liberal ha hecho bancarrota. ¿Y sabéis por qué? Porque esa libertad no se cuidaron más que de escribirla en la «Gaceta», creyendo que a eso se reducía todo; porque no se cuidaron de afianzarla dándole cuerpo y raíz en el cerebro y en el estómago; en el cerebro, mejorando y universalizando la instrucción, en el estómago, promoviendo una transformación honda de la agricultura, que la haga producir doble que al presente y disminuya el precio de las subsistencias, y, mediante la difusión de la propiedad territorial, elevando a los braceros a la condición de terratenientes.",
+          "Se contentaron con la sombra, olvidando la verdadera sustancia de la libertad y su verdadera garantía, que se hallan en la escuela y en la despensa; y el fracaso era inevitable. No vieron que la libertad sin garbanzos no es libertad. No vieron que por encima de todas las Constituciones y de todos los derechos individuales y de todas las urnas electorales, el que tiene la llave del estómago tiene la llave de la conciencia, y, por tanto, que el que tiene el estómago dependiente de ajenas despensas no puede ir a donde quiere, no puede hacer lo que quiere, no puede pensar como quiere; no puede el día de las elecciones votar a quien quiere; no reflexionaron que el que no sabe es como el que no ve, y que el que no ve tiene que ir conducido por un lazarillo a donde el lazarillo quiere llevarle, que raras veces es a donde el ciego le conviene, que casi siempre es donde le conviene al lazarillo (…). Esto lo vieron claramente los hombres de Estado de 1873, preocupándose tanto como de la reforma política, de la reforma social cuando todavía podía ser razón de que fructificase pacífica y evolutivamente, sin los grandes trastornos y conmoción que ahora nos amenazan y que empiezan a alarmar a todos los partidos (…)»"
+        ],
+        solucion: "Joaquín Costa, _La cuestión social y la tierra_, 1902."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-1b-historia",
+    examen: "ce-2018",
+    parte: "Ejercicio 1, texto B, de 3",
+    disciplina: "Historia",
+    titulo: "Hacerse rey de España",
+    apartados: [
+      "Elija uno de los dos textos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«… Tenga V. M. por el negocio más importante de su Monarquía, el hacerse Rey de España; quiero decir, Señor, que no se contente V. M. con ser Rey de Portugal, de Aragón, de Valencia, Conde de Barcelona sino que trabaje y piense con consejo mudado y secreto, por reducir estos reinos de que se compone España, al estilo y leyes de Castilla sin ninguna diferencia, que si V. M. lo alcanza será el Príncipe más poderoso del mundo. (…)",
+          "… Conociendo que la división presente de leyes y fueros enflaquece su poder y le estorba conseguir fin tan justo y glorioso, y tan al servicio de nuestro Señor (extender la religión cristiana), y conociendo que los fueros y prerrogativas particulares que no tocan en el punto de la justicia (que ésa en todas partes es una y se ha de guardar) reciben alteración por la diversidad de los tiempos y por mayores conveniencias se alteran cada día y los mismos naturales lo pueden hacer en sus cortes, (…) se procure el remedio por los caminos que se pueda, honestando los pretextos por excusar el escándalo, aunque en negocio tan grande se pudiera atropellar por este inconveniente, asegurando el principal (…).",
+          "Tres son, Señor, los caminos que a V. M. le pueden ofrecer la ocasión (…) El primero, Señor, y el más dificultoso de conseguir (pero el mejor pudiendo ser) sería que V. M. favoreciese los de aquel reino, introduciéndolos en Castilla, casándolos en ella, y los de acá, allá y con beneficios y blandura, los viniese a facilitar de tal modo, que viéndose casi naturalizados acá con esta mezcla, por la admisión a los oficios y dignidades de Castilla, se olvidasen los corazones de manera de aquellos privilegios que, por entrar a gozar de los de este reino igualmente, se pudiese disponer con negociación esta unión tan conveniente y necesaria.",
+          "El segundo sería, si hallándose V. M. con alguna gruesa armada y gente desocupada, introdujese el tratar de estas materias por vía de negociación, dándose la mano aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere, disponiendo como sucedido acaso, lo que tocare a las armas y al poder.",
+          "El tercer camino, aunque no con medio tan justificado, pero el más eficaz, sería hallándose V. M. con esta fuerza que dije, ir en persona como a visitar aquel reino donde se hubiere de hacer el efecto, y hacer que se ocasione algún tumulto popular grande y con este pretexto meter la gente, y en ocasión de sosiego general y prevención de adelante, como por nueva conquista asentar y disponer las leyes en conformidad con las de Castilla y de esta misma manera irla ejecutando con los otros reinos. (…)",
+          "El mayor negocio de esta monarquía, a mi ver, es el que he representado a V. M. y en qué debe V. M. estar con suma atención, sin dar a entender el fin, procurando encaminar el suceso por los medios apuntados.»"
+        ],
+        solucion: "Conde-duque de Olivares, Gran memorial a Felipe IV, 1624."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-2a-geografia",
+    examen: "ce-2018",
+    parte: "Ejercicio 2, opción A, de 3",
+    disciplina: "Geografía",
+    titulo: "África, sin un solo nombre",
+    apartados: [
+      "Localice en el siguiente mapa mudo de África los principales ríos y el relieve más representativo (incluidos cabos, golfos, etc.) del continente africano.",
+      "También se ha de comentar la diversidad climática y la biodiversidad existente."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa mudo",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ce-2018-2a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 1189,
+        alt: "Contorno del continente africano y Madagascar, sin rótulos",
+        solucion: "África física.",
+        credito: "Mapa equivalente, no el del examen, que llevaba los colores del relieve. Dibujado por OPÓgina con datos de Natural Earth, dominio público."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-2b-geografia",
+    examen: "ce-2018",
+    parte: "Ejercicio 2, opción B, de 3",
+    disciplina: "Geografía",
+    titulo: "Un río con dos crecidas",
+    apartados: [
+      "Comente el siguiente hidrograma."
+    ],
+    documentos: [
+      {
+        nombre: "Hidrograma",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ce-2018-2b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 633,
+        alt: "Gráfico de línea con los coeficientes mensuales de caudal del río Mijares en Villarreal",
+        solucion: "Río Mijares en Villarreal (Castellón). Régimen pluvial mediterráneo.",
+        credito: "Gráfico rehecho por OPÓgina con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-3a-arte",
+    examen: "ce-2018",
+    parte: "Ejercicio 3, arquitectura, primera obra, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Muros entre dos mares",
+    apartados: [
+      "Elija una de las dos obras de cada arte y realice su comentario artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ce-2018-3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 596,
+        alt: "Patio de una fortaleza rodeado de altos muros de piedra, con un crucero en el centro",
+        solucion: "Murallas Reales de Ceuta, baluarte de la Bandera, siglo XVI.",
+        credito: "El mismo monumento, en otra fotografía: Diego Delso, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-3b-arte",
+    examen: "ce-2018",
+    parte: "Ejercicio 3, arquitectura, segunda obra, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una fachada con tres órdenes",
+    apartados: [
+      "Elija una de las dos obras de cada arte y realice su comentario artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ce-2018-3b-arte-1.jpg",
+        ancho: 1100,
+        alto: 1182,
+        alt: "Fachada de tres pisos con sillares marcados, pilastras y ventanas de doble arco",
+        solucion: "Leon Battista Alberti, palacio Rucellai, Florencia, hacia 1446-1451.",
+        credito: "Francesco Bini, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-3c-arte",
+    examen: "ce-2018",
+    parte: "Ejercicio 3, escultura, primera obra, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una familia en procesión",
+    apartados: [
+      "Elija una de las dos obras de cada arte y realice su comentario artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ce-2018-3c-arte-1.jpg",
+        ancho: 1100,
+        alto: 636,
+        alt: "Relieve de mármol con hombres, mujeres y niños togados que caminan en fila",
+        solucion: "Ara Pacis, Roma, 13-9 a. C.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-3d-arte",
+    examen: "ce-2018",
+    parte: "Ejercicio 3, escultura, segunda obra, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Mármol que respira",
+    apartados: [
+      "Elija una de las dos obras de cada arte y realice su comentario artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ce-2018-3d-arte-1.jpg",
+        ancho: 921,
+        alto: 700,
+        alt: "Figura femenina de mármol blanco tendida sobre un lecho, con la mano en el pecho",
+        solucion: "Gian Lorenzo Bernini, _La beata Ludovica Albertoni_, 1671-1674. San Francesco a Ripa, Roma.",
+        credito: "CC BY-SA 2.0, Wikimedia Commons, recortada."
+      }
+    ]
+  },
+  {
+    id: "ce-2018-3e-arte",
+    examen: "ce-2018",
+    parte: "Ejercicio 3, pintura, primera obra, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "El poeta y sus herederos",
+    apartados: [
+      "Elija una de las dos obras de cada arte y realice su comentario artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ce-2018-3e-arte-1.jpg",
+        ancho: 1100,
+        alto: 819,
+        alt: "Un anciano sentado en un trono ante un templo recibe una corona, rodeado de decenas de personajes",
+        solucion: "Jean-Auguste-Dominique Ingres, _La apoteosis de Homero_, 1827. Museo del Louvre, París.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2018-1a-historia",
+    examen: "ml-2018",
+    parte: "Ejercicio 1, documento A, de 3",
+    disciplina: "Historia",
+    titulo: "Un cordón contra las ideas",
+    apartados: [
+      "Elija uno de los dos documentos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«El incendio de Francia va creciendo, y puede propagarse como la peste, hallando dispuesta la materia en los pueblos de la frontera. El Obispo de Urgel me escribe con temores grandes de los muchos franceses que reintroducen por aquella parte sembrando máximas de libertad que agradan a todos los hombres. De Bilbao y parte de Navarra tengo iguales noticias. La necesidad de formar un cordón contra esta peste estrecha más y más cada día, y es preciso arrimar puntos de la Raya todas las tropas disponibles. Si no hubiese bastante infantería se podrá hacer pasar la Caballería y Dragones; y en caso de necesidad se deberá echar mano de los Granaderos y Cazadores de Milicias.»"
+        ],
+        solucion: "Conde de Floridablanca, sobre el «cordón sanitario» frente a la Revolución francesa, 1791."
+      }
+    ]
+  },
+  {
+    id: "ml-2018-1b-historia",
+    examen: "ml-2018",
+    parte: "Ejercicio 1, documento B, de 3",
+    disciplina: "Historia",
+    titulo: "Un continente partido con regla",
+    apartados: [
+      "Elija uno de los dos documentos y realice su comentario histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa histórico",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ml-2018-1b-historia-1.jpg",
+        ancho: 1100,
+        alto: 1039,
+        alt: "Mapa de África dividido en colores según la potencia que dominaba cada territorio",
+        solucion: "El reparto de África tras la Conferencia de Berlín (1884-1885).",
+        credito: "Mapa equivalente, no el del examen: África en 1914. CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2018-2a-geografia",
+    examen: "ml-2018",
+    parte: "Ejercicio 2, opción A, de 3",
+    disciplina: "Geografía",
+    titulo: "Cuatro torres al final del paseo",
+    apartados: [
+      "Elija una de las dos opciones y realice el comentario geográfico."
+    ],
+    documentos: [
+      {
+        nombre: "Paisaje urbano",
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ml-2018-2a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 703,
+        alt: "Cuatro rascacielos muy altos que sobresalen por encima de una ciudad",
+        solucion: "Cuatro Torres Business Area, Madrid.",
+        credito: "El mismo lugar: no se conoce la fotografía exacta del examen. Eurostarshoteles, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2018-2b-geografia",
+    examen: "ml-2018",
+    parte: "Ejercicio 2, opción B, de 3",
+    disciplina: "Geografía",
+    titulo: "Dos mil años en unas barras",
+    apartados: [
+      "Elija una de las dos opciones y realice el comentario geográfico."
+    ],
+    documentos: [
+      {
+        nombre: "Diagrama de barras",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ml-2018-2b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 528,
+        alt: "Diagrama de barras de la población española, casi plano durante siglos y muy creciente desde 1857",
+        solucion: "Población de España, del siglo I a 2018.",
+        credito: "Gráfico equivalente, hecho por OPÓgina con los datos de la copia. El del examen era también un diagrama de barras."
+      }
+    ]
+  },
+  {
+    id: "ml-2018-3a-arte",
+    examen: "ml-2018",
+    parte: "Ejercicio 3, opción A, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una madre mira y piensa",
+    apartados: [
+      "Elija una de las dos obras artísticas y realice su comentario."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ml-2018-3a-arte-1.jpg",
+        ancho: 971,
+        alto: 1250,
+        alt: "Una mujer apoya la cabeza en la mano y mira a un bebé dormido tras un velo blanco",
+        solucion: "Berthe Morisot, _La cuna_, 1872. Museo de Orsay, París.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2018-3b-arte",
+    examen: "ml-2018",
+    parte: "Ejercicio 3, opción B, de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Dos guerreros salidos del mar",
+    apartados: [
+      "Elija una de las dos obras artísticas y realice su comentario."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ml-2018-3b-arte-1.jpg",
+        ancho: 603,
+        alto: 1250,
+        alt: "Dos estatuas de bronce de hombres desnudos y barbados, de pie, con una pierna adelantada",
+        solucion: "Bronces de Riace, hacia 460-430 a. C. Museo Archeologico Nazionale, Regio de Calabria.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

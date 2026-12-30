@@ -138,32 +138,19 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) { [data-marca] svg { animation: none !important; } }
 @media print { .marks { display: none; } }
 
-/* Linterna del titular (linterna.js). «opaco» es un bloque macizo que corta la luz; «transparente» la deja pasar. */
-@property --torch-alcance { syntax: "<length>"; inherits: true; initial-value: 0px; }
-@property --torch-giro { syntax: "<angle>"; inherits: true; initial-value: 180deg; }
-.torch-scene { --torch-giro: var(--torch-hasta, 180deg); --torch-alcance: var(--torch-largo, 0px); position: relative; max-width: 650px; }
-.torch-title, .hero-copy > :is(.eyebrow, .hero-description, .primary-button) { position: relative; z-index: 1; }
-.torch-scene { z-index: 0; }
-.word-opaque, .word-clear { position: relative; display: inline-block; }
-.word-clear { display: block; width: fit-content; }
-.word-opaque { margin-inline: .04em; padding: 0 .13em; background: #14211e; color: #f6f1e4; line-height: .98; }
+/* Titular animado (titular.js): el bloque opaco, la palabra de cristal y la luz que recorre las baldas. */
+@property --tapa { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --filo { syntax: "<color>"; inherits: true; initial-value: transparent; }
+.hero { position: relative; }
+.word-opaque { position: relative; display: inline-block; margin-inline: .04em; padding: 0 .13em; background: #14211e; color: #f6f1e4; line-height: .98; }
 [data-theme="dark"] .word-opaque { background: #050b09; box-shadow: 0 0 0 1px #ffffff2e; }
-.word-opaque::after { content: ""; position: absolute; inset: 0; background: inherit; transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; }
-.torch-scene .word-clear { filter: drop-shadow(0 0 .16em #ffd95a99); }
-.torch { position: absolute; z-index: 2; left: var(--torch-x); top: var(--torch-y); width: clamp(50px, 5vw, 66px); height: 44px; margin: -22px 0 0 -10px; padding: 0; border: 0; background: none; cursor: pointer; transform-origin: 10px 50%; transform: rotate(var(--torch-giro)); }
-.torch svg { display: block; width: 100%; filter: drop-shadow(0 2px 2px #0005); }
-.torch-beam { position: absolute; z-index: 0; left: var(--torch-x); top: var(--torch-y); width: var(--torch-alcance); height: calc(var(--torch-alcance) * .72); margin-top: calc(var(--torch-alcance) * -.36); transform-origin: 0 50%; transform: rotate(var(--torch-giro)); background: linear-gradient(90deg, #ffd23fd9 12%, #ffe07a99 55%, #ffe99a00 98%); clip-path: polygon(38px 46%, 38px 54%, 100% 100%, 100% 0); filter: blur(5px); pointer-events: none; }
-[data-theme="dark"] .torch-beam { opacity: .42; }
-.is-playing { animation: torch-giro 3.8s ease-in-out both; }
-.is-playing .word-opaque::after { animation: torch-tapa 3.8s ease-in-out both; }
-.is-playing .word-clear { animation: torch-luz 3.8s ease-in-out both; }
-.is-playing .torch-beam { animation: torch-encendido 3.8s linear both; }
-@keyframes torch-giro { 0%, 42% { --torch-giro: var(--torch-desde); --torch-alcance: var(--torch-corto); } 72%, 100% { --torch-giro: var(--torch-hasta); --torch-alcance: var(--torch-largo); } }
-@keyframes torch-tapa { 0%, 16% { transform: none; } 34%, 100% { transform: scaleX(0); } }
-@keyframes torch-luz { 0%, 50% { opacity: .22; filter: none; } 74% { opacity: 1; filter: drop-shadow(0 0 .3em #ffc928); } }
-@keyframes torch-encendido { 0%, 8% { opacity: 0; } 10% { opacity: .9; } 12% { opacity: .25; } 15% { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .is-playing, .is-playing * , .is-playing .word-opaque::after { animation: none; } .torch { pointer-events: none; } }
-@media print { .torch, .torch-beam, .word-opaque::after { display: none; } .word-opaque { padding: 0; background: none; color: inherit; } }
+.word-opaque::after { content: ""; position: absolute; inset: 0; background: inherit; opacity: var(--tapa); pointer-events: none; }
+.word-clear { display: block; width: fit-content; -webkit-text-stroke: .02em var(--filo); }
+.word-dot { -webkit-text-stroke: 0; }
+.hero-light { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; filter: blur(3px); }
+.hero-light i { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle at var(--x) var(--y), #ffd23fe6 0, #ffd84f99 14%, #ffdc6652 42%, #ffdc6640 100%); }
+[data-theme="dark"] .hero-light i { background: radial-gradient(circle at var(--x) var(--y), #ffd23fcc 0, #ffd84f66 14%, #ffdc6636 42%, #ffdc662e 100%); }
+@media print { .hero-light { display: none; } .word-opaque { padding: 0; background: none; color: inherit; } }
 .hero-art { position: relative; overflow: hidden; background-color: var(--base); background-image: var(--cover); }
 /* Estantería: cuatro baldas con las portadas de los 72 temas. La madera es la misma en todas las paletas. */
 :root .bookcase { display: flex; flex-direction: column; justify-content: center; gap: 13px; min-width: 0; margin-left: -110px; padding: 18px 0 22px 136px; background: #fbf6ee url("assets/madera.webp") 0 0 / 360px 450px; background-blend-mode: multiply; }

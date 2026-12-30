@@ -34,9 +34,9 @@ w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; w.node_tree.nodes['Bac
 cam=bpy.data.cameras.new('c'); cam.lens=86; co=bpy.data.objects.new('c',cam); sc.collection.objects.link(co); sc.camera=co; co.location=(0,-11.5,8.2); co.rotation_euler=(Vector((0,0,1.6))-co.location).to_track_quat('-Z','Y').to_euler()
 r=sc.render; r.film_transparent=True; r.resolution_x=r.resolution_y=440; r.image_settings.color_mode='RGBA'; r.use_persistent_data=True
 sc.view_settings.view_transform='AgX'; sc.view_settings.look='AgX - Medium High Contrast'; sc.view_settings.exposure=.25
-sc.cycles.samples=24; sc.cycles.use_denoising=True; sc.cycles.denoiser='OPENIMAGEDENOISE'; sc.cycles.max_bounces=5
+sc.cycles.samples=16; sc.cycles.use_denoising=True; sc.cycles.denoiser='OPENIMAGEDENOISE'; sc.cycles.max_bounces=5
 V=np.array([v.co[:] for v in d.data.vertices]); d.rotation_mode='QUATERNION'
-N=27
+N=81   # 80 fotogramas a 60 por segundo
 def bote(t):
     for a,b_,h in((0,.40,1.55),(.40,.68,.65),(.68,.86,.22)):
         if t<=b_: u=(t-a)/(b_-a); return h*4*u*(1-u)
