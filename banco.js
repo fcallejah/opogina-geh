@@ -192,8 +192,8 @@ function crearCompartir(ficha) {
 
 function crearSolucion(item) {
   const linea = crear("p");
-  linea.append(crear("strong", "", `${item.nombre}. `), ...conCursivas(item.solucion), ...(item.credito ? [` ${item.credito}`] : []));
-  for (const [texto, url] of item.enlaces || []) linea.append(" ", crearEnlace(texto, url));
+  linea.append(crear("strong", "", `${item.nombre}. `), ...conCursivas(item.solucion), ...(item.credito ? [" ", ...(item.credito.split("_").length % 2 ? conCursivas(item.credito) : [item.credito])] : []));
+  if (item.imagen || item.lectura) for (const [texto, url] of item.enlaces || []) linea.append(" ", crearEnlace(texto, url));
   return linea;
 }
 
@@ -237,7 +237,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   tarjeta.append(etiquetas);
   if (!individual) {
     const enlace = crear("a", "", ficha.titulo);
-    enlace.href = `banco.html?practica=${ficha.id}`;
+    enlace.href = `compartir/${ficha.id}.html`;
     const titulo = crear("h3");
     titulo.append(enlace);
     tarjeta.append(titulo);
@@ -256,6 +256,11 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
       const linea = crear("li");
       linea.append(crear("strong", "", `${item.nombre} · ${item.tipo}. `), item.texto);
       if (item.pagina && examen.drive) linea.append(...crearOriginal(item, examen));
+      else for (const [texto, url] of item.enlaces || []) {
+        const enlace = crearEnlace(texto, url);
+        enlace.classList.add("original-button");
+        linea.append(enlace);
+      }
       relacion.append(linea);
     }
     tarjeta.append(relacion);

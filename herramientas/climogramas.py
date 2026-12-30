@@ -105,3 +105,27 @@ climograma("mc-2015-1-geografia-1", "Climograma y tabla de datos mensuales",
 hidrograma("mc-2023-rios-1", "Luchena en Valdeinfierno", [1.26, .31, .48, 1.74, 1.10, 1.74, .15, .31, 3.48, .95, .15, .31], 4, 2, "1,05", "2,45", "429")
 hidrograma("mc-2023-rios-2", "Narcea en Corias", [1.69, 1.55, 1.49, 1.36, 1.09, .67, .38, .27, .29, .57, 1.06, 1.57], 2, 1, "15,3", "28,81", "531")
 hidrograma("mc-2023-rios-3", "Tormes en Puente Congosto", [1.46, 1.15, 1.53, 1.58, 1.22, .57, .10, .01, .10, 1.21, 1.40, 1.68], 2, 1, "26,92", "3,71", "7257")
+
+
+def tabla_hidrica(nombre, titulo, columnas, datos, total):
+    """Tabla mensual del balance hídrico: un mes por fila, para que se lea en el móvil."""
+    xs, f, y = (330, 480, 610, 745), 42, 20
+    o = [f'<rect x="10" y="{y}" width="740" height="62" fill="#e6eee9"/>']
+    for x, (a, b) in zip(xs, columnas):
+        o += [texto(x, y + 26, a, 19, "end", peso=700), texto(x, y + 50, b, 19, "end", peso=700)]
+    y += 62
+    for mes, fila in [*zip(NOMBRE, datos), ("Total", total)]:
+        peso = 700 if mes == "Total" else 400
+        o.append(texto(20, y + 28, mes, 21, "start", peso=peso))
+        o += [texto(x, y + 28, "–" if v is None else f"{v:.2f}".replace(".", ","), 21, "end", peso=peso) for x, v in zip(xs, fila)]
+        o.append(linea(10, y + f, 750, y + f))
+        y += f
+    guarda(nombre, titulo, y + 20, o)
+
+
+tabla_hidrica("ri-2015-1a-geografia-2", "Balance hídrico mensual, en milímetros",
+              (("Precipitación", "efectiva (mm)"), ("Evapotransp.", "(mm)"), ("Exceso", "(mm)"), ("Deficiencia", "(mm)")),
+              ((1.72, 114.75, None, 113.03), (1.27, 142.80, None, 141.53), (4.85, 145.35, None, 140.50), (30.47, 147.90, None, 117.43),
+               (83.28, 119.85, None, 36.57), (178.42, 96.90, 81.52, None), (100.96, 104.55, None, 3.57), (120.76, 99.45, 21.31, None),
+               (144.15, 102.00, 42.15, None), (83.60, 96.90, None, 13.30), (16.57, 89.25, None, 72.58), (2.00, 86.70, None, 84.70)),
+              (768.14, 1345.40, 144.97, 723.24))

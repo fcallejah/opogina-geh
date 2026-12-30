@@ -49,7 +49,7 @@
 .practice-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; }
 .practice-toggle { min-height: 44px; padding: 9px 20px; border: 1px solid var(--green); background: var(--surface); color: var(--green); font-size: 14px; font-weight: 700; cursor: pointer; }
 .practice-toggle:hover { background: var(--green); color: var(--on-green); }
-.original-button { display: block; min-height: 44px; margin-top: 12px; padding: 9px 18px; border: 1px solid var(--green); background: var(--surface); color: var(--green); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.original-button { display: block; width: fit-content; text-decoration: none; min-height: 44px; margin-top: 12px; padding: 9px 18px; border: 1px solid var(--green); background: var(--surface); color: var(--green); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .original-view p { margin: 12px 0 8px; font-weight: 700; }
 .original-view iframe { display: block; width: 100%; height: min(75vh, 760px); border: 1px solid var(--edge); background: #fff; }
 /* Ficha cerrada: solo disciplina, lugar, título, imágenes y las primeras líneas del texto. */

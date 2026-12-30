@@ -1537,7 +1537,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Síntesis historiográfica sobre la presencia portuguesa en Mozambique, la guerra colonial y la independencia de 1975. El texto completo está en el PDF.",
+        texto: "Síntesis historiográfica sobre la presencia portuguesa en Mozambique, la guerra colonial y la independencia de 1975. (Resumen de OPÓgina.)",
         pagina: 1,
         solucion: "Fuente secundaria reciente; el examen no indica el autor."
       }
@@ -2618,7 +2618,7 @@ const practicas = [
           "Los ríos de agua dulce y sana para beber se conocen vulgarmente por estos nombres: el Pisuerga, que pasa por el puente de Itero; el Carrión, que pasa por Carrión; el Cea, por Sahagún; el Esla, por Mansilla; el Porma, por un enorme puente entre Mansilla y León; el Torío, que pasa por León [...]; el Bernesga, en la misma ciudad, pero por la otra parte, es decir, en dirección a Astorga [...]"
         ],
         nombre: "Texto",
-        credito: "Aquí se muestra solo el comienzo, porque la traducción (Moralejo, Torres y Feo, Xunta de Galicia, 2014) tiene derechos. El texto completo está en el PDF."
+        credito: "Aquí se muestra solo el comienzo, porque la traducción (Moralejo, Torres y Feo, Xunta de Galicia, 2014) tiene derechos. (Resumen de OPÓgina.)"
       },
       {
         tipo: "Plano",
@@ -3208,7 +3208,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Texto sobre la presión aliada a Franco en 1942 y 1943: los servicios secretos perciben su cambio de postura, la guerrilla ataca las minas de Casaio (Ourense) y Hoare le exige en Meirás que deje de apoyar al Eje. El fragmento completo está en el examen original.",
+        texto: "Texto sobre la presión aliada a Franco en 1942 y 1943: los servicios secretos perciben su cambio de postura, la guerrilla ataca las minas de Casaio (Ourense) y Hoare le exige en Meirás que deje de apoyar al Eje. (Resumen de OPÓgina.)",
         pagina: 2,
         solucion: "Emilio Grandío Seoane, _No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la segunda Guerra Mundial_."
       }
@@ -3766,7 +3766,7 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre la rivalidad por la capitalidad de Canarias: no hubo capital única hasta el siglo XIX, el pleito nace con la provincia creada tras la Constitución de 1812 y se aplaza con la división de 1927. El fragmento completo está en el examen original.",
+        texto: "Texto sobre la rivalidad por la capitalidad de Canarias: no hubo capital única hasta el siglo XIX, el pleito nace con la provincia creada tras la Constitución de 1812 y se aplaza con la división de 1927. (Resumen de OPÓgina.)",
         pagina: 2,
         solucion: "Marcos Guimerá Peraza, _El pleito insular_ (1989)."
       }
@@ -3848,7 +3848,7 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre la economía canaria del siglo XIX: caen el vino, la barrilla y la orchilla, crece la cochinilla y los puertos francos de 1852 animan el comercio. El fragmento completo está en el examen original.",
+        texto: "Texto sobre la economía canaria del siglo XIX: caen el vino, la barrilla y la orchilla, crece la cochinilla y los puertos francos de 1852 animan el comercio. (Resumen de OPÓgina.)",
         pagina: 6,
         solucion: "Informe consular británico, recogido por Francisco Quintana Navarro, _Informes consulares británicos sobre Canarias (1856-1914)_, 1992."
       }
@@ -3944,7 +3944,7 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre la arquitectura canaria de los siglos XV y XVI: la levantan maestros llegados de fuera, con pocos medios, y se consolida con el Renacimiento. El fragmento completo está en el examen original.",
+        texto: "Texto sobre la arquitectura canaria de los siglos XV y XVI: la levantan maestros llegados de fuera, con pocos medios, y se consolida con el Renacimiento. (Resumen de OPÓgina.)",
         pagina: 4,
         solucion: "Juan S. López García, _Historia del Arte en Canarias_, 1982."
       }
@@ -3972,7 +3972,7 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre los grandes incendios forestales de Canarias: dependen de pocos episodios con sequía, tiempo del sur y relieve difícil, aunque los de 2007 no siguieron ese patrón. El fragmento completo está en el examen original.",
+        texto: "Texto sobre los grandes incendios forestales de Canarias: dependen de pocos episodios con sequía, tiempo del sur y relieve difícil, aunque los de 2007 no siguieron ese patrón. (Resumen de OPÓgina.)",
         pagina: 6,
         solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, _Tiempo, clima y grandes incendios forestales en las islas Canarias_."
       }
@@ -5100,7 +5100,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Mapa de la Unión Europea en 2006 sobre la jerarquía urbana y el crecimiento económico. El color de cada región muestra cuánto creció, y unos círculos de distinto tamaño y color clasifican las ciudades por su rango, de las metrópolis europeas a las áreas urbanas regionales. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Mapa de la Unión Europea en 2006 sobre la jerarquía urbana y el crecimiento económico. El color de cada región muestra cuánto creció, y unos círculos de distinto tamaño y color clasifican las ciudades por su rango, de las metrópolis europeas a las áreas urbanas regionales. (Descripción de OPÓgina.)",
         solucion: "Jerarquía urbana y crecimiento económico en la Unión Europea, 2006.",
         enlaces: [["Ver el mapa en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2909"]]
       }
@@ -5223,7 +5223,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Mapa temático de África. El color de cada país indica cuántos chinos viven en él, en cuatro clases: más de 50 000 en Sudáfrica y Nigeria; de 10 001 a 50 000 en Argelia, Sudán, Angola o Madagascar, entre otros; de 2 000 a 10 000; y menos de 2 000. Unos símbolos marcan las actividades: construcción, petróleo, minería, refinerías, bosques, textil, telecomunicaciones, comercio y agricultura. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Mapa temático de África. El color de cada país indica cuántos chinos viven en él, en cuatro clases: más de 50 000 en Sudáfrica y Nigeria; de 10 001 a 50 000 en Argelia, Sudán, Angola o Madagascar, entre otros; de 2 000 a 10 000; y menos de 2 000. Unos símbolos marcan las actividades: construcción, petróleo, minería, refinerías, bosques, textil, telecomunicaciones, comercio y agricultura. (Descripción de OPÓgina.)",
         solucion: "La presencia china en África.",
         enlaces: [["Ver el mapa en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2977"]]
       }
@@ -5480,7 +5480,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Un reportaje de 2012 cuenta el viaje de tres mil ultras del Estrella Roja de Belgrado a Zagreb, el 13 de mayo de 1990, para el partido contra el Dinamo. Una semana antes, las primeras elecciones habían dado la victoria en Croacia al nacionalista Franjo Tudjman. En el estadio Maksimir los esperaban los Bad Blue Boys. Aquel choque se considera a menudo un anuncio de la guerra. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "Un reportaje de 2012 cuenta el viaje de tres mil ultras del Estrella Roja de Belgrado a Zagreb, el 13 de mayo de 1990, para el partido contra el Dinamo. Una semana antes, las primeras elecciones habían dado la victoria en Croacia al nacionalista Franjo Tudjman. En el estadio Maksimir los esperaban los Bad Blue Boys. Aquel choque se considera a menudo un anuncio de la guerra. (Resumen de OPÓgina.)",
         solucion: "Nacho Carretero, «Yugoslavia, de la grada a la trinchera», _Jot Down_, 2012. El final de Yugoslavia.",
         enlaces: [["Leer el artículo en Jot Down", "https://www.jotdown.es/2012/07/yugoslavia-de-la-grada-a-la-trinchera/"]]
       }
@@ -5702,7 +5702,7 @@ const practicas = [
       {
         nombre: "Mapas 1 y 2",
         tipo: "Mapa",
-        texto: "Dos mapas de España, los dos sin leyenda. En el primero, dos círculos con centro verde marcan Madrid y Barcelona, y otro blanco, Bilbao; unas bandas siguen el valle del Ebro, la costa mediterránea, la cantábrica y el litoral atlántico andaluz; dos flechas salen de Madrid hacia el noreste y el sur, y hay puntos, rombos y triángulos repartidos. El segundo lleva el título «Paisajes agrarios de España»: un gris cubre la franja cantábrica y Galicia; otro más oscuro, las montañas; unas rayas, el interior; y otras, el litoral mediterráneo y el valle del Guadalquivir. Son de autoría ajena: se describen y se enlazan.",
+        texto: "Dos mapas de España, los dos sin leyenda. En el primero, dos círculos con centro verde marcan Madrid y Barcelona, y otro blanco, Bilbao; unas bandas siguen el valle del Ebro, la costa mediterránea, la cantábrica y el litoral atlántico andaluz; dos flechas salen de Madrid hacia el noreste y el sur, y hay puntos, rombos y triángulos repartidos. El segundo lleva el título «Paisajes agrarios de España»: un gris cubre la franja cantábrica y Galicia; otro más oscuro, las montañas; unas rayas, el interior; y otras, el litoral mediterráneo y el valle del Guadalquivir. (Descripción de OPÓgina.)",
         solucion: "Espacios industriales y paisajes agrarios de España.",
         enlaces: [["Ver los mapas en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2391"]]
       }
@@ -5721,7 +5721,7 @@ const practicas = [
       {
         nombre: "Serie de mapas",
         tipo: "Mapa",
-        texto: "Serie de mapas de Israel y Palestina: el plan de partición de la ONU de 1947; Israel desde 1949 y lo ocupado en junio de 1967; la etapa de 1967 a 1995, con la anexión del Golán en 1981; los acuerdos de Oslo, con las áreas A, B y C de Cisjordania; y la situación de 2011, con Gaza bajo Hamás. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Serie de mapas de Israel y Palestina: el plan de partición de la ONU de 1947; Israel desde 1949 y lo ocupado en junio de 1967; la etapa de 1967 a 1995, con la anexión del Golán en 1981; los acuerdos de Oslo, con las áreas A, B y C de Cisjordania; y la situación de 2011, con Gaza bajo Hamás. (Descripción de OPÓgina.)",
         solucion: "El conflicto entre israelíes y palestinos, de 1947 a 2011.",
         enlaces: [["Ver la serie en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2391"]]
       },
@@ -5929,7 +5929,7 @@ const practicas = [
       {
         nombre: "Texto",
         tipo: "Texto",
-        texto: "Un arquitecto alemán defiende dos ideas: el hombre moderno viste ropa de su tiempo y necesita también una casa y unos objetos de su tiempo; y un objeto se define por su función, así que hay que estudiarla antes de diseñarlo, para que sea útil, duradero, económico y bello. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "Un arquitecto alemán defiende dos ideas: el hombre moderno viste ropa de su tiempo y necesita también una casa y unos objetos de su tiempo; y un objeto se define por su función, así que hay que estudiarla antes de diseñarlo, para que sea útil, duradero, económico y bello. (Resumen de OPÓgina.)",
         solucion: "Walter Gropius, «Principios de la producción de la Bauhaus», 1926.",
         enlaces: [["Leer el fragmento en la copia del preparador, página 9", "https://rafaelmontes.net/?descargar_pdf=2963"]]
       }
@@ -6575,7 +6575,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El artículo parte de «El cuento de la criada», de Margaret Atwood, para repasar las utopías y distopías escritas por mujeres: Christine de Pizan (1405), Margaret Cavendish (1666) y Mary E. Bradley Lane (1880). Frente a la tradición masculina de Moro, Campanella y Bacon, propone una genealogía propia: las ginotopías, mundos gobernados por mujeres que critican la sociedad de su tiempo. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "El artículo parte de «El cuento de la criada», de Margaret Atwood, para repasar las utopías y distopías escritas por mujeres: Christine de Pizan (1405), Margaret Cavendish (1666) y Mary E. Bradley Lane (1880). Frente a la tradición masculina de Moro, Campanella y Bacon, propone una genealogía propia: las ginotopías, mundos gobernados por mujeres que critican la sociedad de su tiempo. (Resumen de OPÓgina.)",
         solucion: "Teresa López-Pellisa, «Dones, entre l’ideal i l’indesitjable», _El País_, edición de Cataluña, 14 de marzo de 2018.",
         enlaces: [["Leer el texto en la copia del preparador, páginas 3 y 4", "https://rafaelmontes.net/?descargar_pdf=2877"]]
       }
@@ -6615,7 +6615,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El artículo cuenta cómo Donald Trump subió en 2018 los aranceles al acero (25 %) y al aluminio (10 %), y sitúa la medida en una ola proteccionista que viene de la crisis financiera y del fracaso de la ronda de Doha. Recoge la respuesta de la Unión Europea y de China, y explica que el acero pesa poco en la economía mundial, pero mucho como símbolo. La infografía trata de la producción mundial de acero y del peso de China. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "El artículo cuenta cómo Donald Trump subió en 2018 los aranceles al acero (25 %) y al aluminio (10 %), y sitúa la medida en una ola proteccionista que viene de la crisis financiera y del fracaso de la ronda de Doha. Recoge la respuesta de la Unión Europea y de China, y explica que el acero pesa poco en la economía mundial, pero mucho como símbolo. La infografía trata de la producción mundial de acero y del peso de China. (Resumen de OPÓgina.)",
         solucion: "Thiago Ferrer Morini, «Tambores de acero para una guerra comercial», _El País_, Negocios, 17 de marzo de 2018.",
         enlaces: [["Leer el texto en la copia del preparador, páginas 8 a 10", "https://rafaelmontes.net/?descargar_pdf=2877"]]
       }
@@ -6659,6 +6659,55 @@ const practicas = [
           "Parece que no canto dos cigarros que antes se facían nesta fábrica, están agora ensaiando a construción doutros de diferente feitura e (…) crearon un taller de pitos cunha máquina para picar o tabaco. Como ambas operacións son novas, non se prestan nin acomodan a elas as cigarreiras, porque non saben facelos, tardando tanto en elaboralos que a penas sacan a terceira parte do xornal que adoitaban (…). Alporizáronse aquelas catro mil mulleres, arremetendo contra os xefes e empregados do establecemento, destruíndo todo o tabaco (…), racharon e fixeron anacos as máquinas novas (…), tirándoas ao mar, o mesmo que os mobles, papeis, libros de caixa e efectos que atoparon nas habitacións do director»."
         ],
         solucion: "Motín de las cigarreras de A Coruña, 7 de diciembre de 1857. _El País. Diario de Pontevedra_, 13 de diciembre de 1857."
+      }
+    ]
+  },
+  {
+    id: "ga-2017-a2-historia",
+    examen: "ga-2017",
+    parte: "Apartado a, texto 2",
+    disciplina: "Historia",
+    titulo: "Un día para pensarlo",
+    apartados: [
+      "Análisis y comentario de los siguientes documentos históricos."
+    ],
+    documentos: [
+      {
+        nombre: "17 de abril de 1521",
+        tipo: "Texto",
+        texto: "Narración de un historiador actual. Un religioso robusto y de gesto expresivo comparece ante el joven emperador. Le muestran unos libros y le hacen dos preguntas: si son suyos y si se retracta. A la primera responde que sí, y que faltan otros. Para la segunda pide tiempo, y se le concede un día. (Resumen. El preparador avisa de que este no es el texto exacto que cayó, solo uno similar.)",
+        solucion: "Primera comparecencia de Martín Lutero ante Carlos V en la Dieta de Worms, 17 de abril de 1521.",
+        enlaces: [
+          [
+            "Leer el texto en la copia del preparador, página 3",
+            "https://rafaelmontes.net/?descargar_pdf=2973"
+          ]
+        ]
+      },
+      {
+        nombre: "18 de abril de 1521",
+        tipo: "Texto",
+        lectura: [
+          "«Si no me convencen con testimonios de las Escrituras o con una razón evidente (pues no creo ni al papa ni a los concilios por sí solos, ya que consta que han errado a menudo y se han contradicho), quedo vencido por las Escrituras que he aducido y mi conciencia está cautiva de la palabra de Dios. No puedo ni quiero retractarme de nada, porque obrar contra la conciencia no es seguro ni honrado»."
+        ],
+        solucion: "Respuesta de Lutero en la Dieta de Worms, 18 de abril de 1521.",
+        credito: "Documento añadido por OPÓgina para completar el comentario; no consta que cayera. Traducción propia del latín."
+      },
+      {
+        nombre: "19 de abril de 1521",
+        tipo: "Texto",
+        lectura: [
+          "«Sabéis que desciendo de los emperadores cristianísimos de la noble nación alemana, de los Reyes Católicos de España, de los archiduques de Austria y de los duques de Borgoña, que fueron todos hasta la muerte hijos fieles de la Iglesia romana (…). Estoy decidido a mantener lo que ellos y yo mismo hemos mantenido hasta ahora, porque es seguro que un solo fraile yerra cuando su opinión va contra la de toda la cristiandad desde hace más de mil años.",
+          "Por eso he resuelto emplear en ello mis reinos y señoríos, mis amigos, mi cuerpo y mi sangre, mi vida y mi alma (…). Oída la respuesta obstinada que dio ayer, os declaro que lamento haber tardado tanto en proceder contra él y su falsa doctrina. No quiero oírlo más; que vuelva con el salvoconducto que se le dio, sin predicar ni enseñar su mala doctrina al pueblo, y procederé contra él como contra un hereje notorio»."
+        ],
+        solucion: "Declaración de Carlos V ante los príncipes alemanes, 19 de abril de 1521.",
+        credito: "Documento añadido por OPÓgina para completar el comentario; no consta que cayera. Versión propia, abreviada; se conserva en francés y circuló pronto en alemán.",
+        enlaces: [
+          [
+            "Leer los dos discursos completos, en alemán",
+            "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/luther-und-kaiser-karl-v-auf-dem-reichstag-zu-worms-1521"
+          ]
+        ]
       }
     ]
   },
@@ -6900,7 +6949,7 @@ const practicas = [
       {
         nombre: "Mapa histórico",
         tipo: "Mapa",
-        texto: "El mapa muestra el Imperio romano dividido en diócesis y en cuatro grandes zonas, con sus capitales, tras las reformas de Diocleciano. No consta su autoría: se describe y se enlaza.",
+        texto: "El mapa muestra el Imperio romano dividido en diócesis y en cuatro grandes zonas, con sus capitales, tras las reformas de Diocleciano. (Descripción de OPÓgina.)",
         solucion: "El Imperio romano tras la reforma administrativa de Diocleciano (284-305).",
         enlaces: [["Ver el mapa en la copia del preparador", "https://rafaelmontes.net/?descargar_pdf=2351"]]
       }
@@ -7027,7 +7076,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Es un mapa temático de la demanda total de agua en España en 2001. El color de cada cuenca indica qué parte del total nacional consume; la del Ebro es la que más. Unos círculos proporcionales reparten la demanda por usos: regadío, urbano, industrial y refrigeración. El círculo del total nacional muestra que el regadío es, con mucho, el uso principal. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Es un mapa temático de la demanda total de agua en España en 2001. El color de cada cuenca indica qué parte del total nacional consume; la del Ebro es la que más. Unos círculos proporcionales reparten la demanda por usos: regadío, urbano, industrial y refrigeración. El círculo del total nacional muestra que el regadío es, con mucho, el uso principal. (Descripción de OPÓgina.)",
         solucion: "Demanda de agua en España, 2001.",
         enlaces: [["Ver el mapa en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2987"]]
       }
@@ -7045,7 +7094,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        texto: "Es una pintura mural románica en el frente de un arco. A la izquierda, un personaje con nimbo y manto da vida a un hombre desnudo; a la derecha, un hombre y una mujer desnudos, junto a un árbol con una serpiente enroscada, se tapan con las manos. La fotografía es de autoría ajena: se describe y se enlaza.",
+        texto: "Es una pintura mural románica en el frente de un arco. A la izquierda, un personaje con nimbo y manto da vida a un hombre desnudo; a la derecha, un hombre y una mujer desnudos, junto a un árbol con una serpiente enroscada, se tapan con las manos. (Descripción de OPÓgina.)",
         solucion: "Pinturas de la ermita de la Vera Cruz de Maderuelo (Segovia), siglo XII: creación de Adán y pecado original. Museo del Prado, Madrid.",
         enlaces: [["Ver la imagen en la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=2987"]]
       }
@@ -7063,7 +7112,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Fotografía",
-        texto: "Es una fotografía en blanco y negro. Unos diez hombres posan en un salón, casi todos sentados en semicírculo y dos de pie. Visten chaquetas, cazadoras y abrigos oscuros; detrás hay un cortinaje y un reloj de pared. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Es una fotografía en blanco y negro. Unos diez hombres posan en un salón, casi todos sentados en semicírculo y dos de pie. Visten chaquetas, cazadoras y abrigos oscuros; detrás hay un cortinaje y un reloj de pared. (Descripción de OPÓgina.)",
         solucion: "Consejo Soberano de Asturias y León, 1937.",
         enlaces: [["Ver la fotografía en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2987"]]
       }
@@ -7102,7 +7151,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Es un arco de herradura con alfiz, de sillares de piedra, integrado en un lienzo de muralla que quedó oculto dentro de otra posterior. La fotografía es de autoría ajena: se describe y se enlaza.",
+        texto: "Es un arco de herradura con alfiz, de sillares de piedra, integrado en un lienzo de muralla que quedó oculto dentro de otra posterior. (Descripción de OPÓgina.)",
         solucion: "Puerta califal de Ceuta, siglo X.",
         enlaces: [["Ver la fotografía en la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=2895"]]
       }
@@ -7232,7 +7281,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "La autora busca en Cantabria las huellas del año sin verano. Como faltan datos directos, usa fuentes indirectas: las actas del Cabildo de Santander de 1816, que recogen la pérdida de la cosecha de chacolí y la escasez de maíz, y los libros de tazmías de cuarenta localidades de 1815 a 1817. Concluye que en 1816 el verano fue frío, nublado y muy lluvioso, y que la cosecha fue mísera y se retrasó hasta noviembre. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "La autora busca en Cantabria las huellas del año sin verano. Como faltan datos directos, usa fuentes indirectas: las actas del Cabildo de Santander de 1816, que recogen la pérdida de la cosecha de chacolí y la escasez de maíz, y los libros de tazmías de cuarenta localidades de 1815 a 1817. Concluye que en 1816 el verano fue frío, nublado y muy lluvioso, y que la cosecha fue mísera y se retrasó hasta noviembre. (Resumen de OPÓgina.)",
         solucion: "Carmen Gonzalo de Andrés, _Revista del Aficionado a la Meteorología_, 5, noviembre de 2002. 1816: erupción del Tambora (1815) y mínimo de actividad solar.",
         enlaces: [["Leer el fragmento en la copia, página 10", "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf"]]
       }
@@ -7299,8 +7348,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "En Cuaresma, a Emiliano se le revela la destrucción de Cantabria. Convoca al senado para el día de Pascua, reprocha a los presentes sus crímenes y los llama a la penitencia. Abundancio atribuye el aviso a los desvaríos de la vejez; Emiliano le anuncia que lo sufrirá en persona, y así ocurre, por la espada de un rey cuyo nombre se ha borrado del texto. La traducción es de autoría desconocida: se resume y se enlaza.",
+        lectura: [
+          "«Aquel mismo año, en los días de Cuaresma, se le reveló también la destrucción de Cantabria. Por eso envió un mensajero y mandó que el senado estuviera reunido para el día de Pascua. Acudieron en la fecha fijada. Él contó lo que había visto y les echó en cara sus crímenes: muertes, robos, incestos, violencias y los demás vicios, y los llamó a hacer penitencia por todo ello.",
+          "Todos lo escuchaban con respeto, porque lo veneraban como a uno de los discípulos de nuestro Señor Jesucristo. Pero uno, llamado Abundancio, dijo que desvariaba por la vejez. Él le anunció que lo comprobaría en su propia persona, y así lo demostró después lo ocurrido, pues murió por la espada vengadora de …………… A los demás, como no se apartaban de sus malas obras y la ira de Dios pesaba sobre ellos, los atacó también con perjurio y engaño, y se cebó en su sangre»."
+        ],
         solucion: "Braulio de Zaragoza, _Vita S. Emiliani_, 33. Conquista de Cantabria por Leovigildo, 574.",
+        credito: "El mismo pasaje que cayó, en traducción propia del latín.",
         enlaces: [["Leer el fragmento en la copia, página 16", "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf"]]
       }
     ]
@@ -7555,7 +7608,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Escultura",
-        texto: "Es una fotografía del interior de una iglesia gótica: una escalera de caracol sube alrededor de un pilar hasta el coro. Su antepecho está cubierto de relieves con muchas figuras pequeñas, policromadas, en escenas seguidas. No se ha encontrado una imagen libre: se describe y se enlaza.",
+        texto: "Es una fotografía del interior de una iglesia gótica: una escalera de caracol sube alrededor de un pilar hasta el coro. Su antepecho está cubierto de relieves con muchas figuras pequeñas, policromadas, en escenas seguidas. (Descripción de OPÓgina.)",
         solucion: "Escalera del coro de Santa María la Mayor, Morella (Castellón), siglo XV.",
         enlaces: [["Ver la imagen en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2404"]]
       }
@@ -7896,7 +7949,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Es un mapa de la Comunitat Valenciana con el relieve en gris y los principales núcleos marcados con puntos de tres colores y dos tamaños. En rojo, el sistema metropolitano: Castellón, Valencia y su entorno, Alicante y Elche. En verde, las ciudades medias, sobre todo en el litoral, el sur de Valencia, las comarcas de Alcoy y Elda, y la Vega Baja. En azul, el sistema rural, en el interior y el norte. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Es un mapa de la Comunitat Valenciana con el relieve en gris y los principales núcleos marcados con puntos de tres colores y dos tamaños. En rojo, el sistema metropolitano: Castellón, Valencia y su entorno, Alicante y Elche. En verde, las ciudades medias, sobre todo en el litoral, el sur de Valencia, las comarcas de Alcoy y Elda, y la Vega Baja. En azul, el sistema rural, en el interior y el norte. (Descripción de OPÓgina.)",
         solucion: "El sistema de ciudades de la Comunitat Valenciana.",
         enlaces: [["Ver el mapa en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2402"]]
       }
@@ -8071,10 +8124,14 @@ const practicas = [
         credito: "El mismo relieve, en otra fotografía: Rowanwindwhistler, CC BY-SA 3.0, Wikimedia Commons."
       },
       {
-        nombre: "Datos anuales",
+        nombre: "Datos climatológicos",
         tipo: "Tabla",
-        texto: "Precipitación efectiva: 768,14 mm, con máximos de junio a septiembre. Evapotranspiración potencial: 1345,40 mm; de junio a agosto suma 300,90 mm. Exceso de agua: 289,95 mm en total. Deficiencia de agua: 723,23 mm.",
-        solucion: "La copia da DwA’a’. Con la fórmula ponderada de Thornthwaite de 1948 sale C₁."
+        imagen: "assets/practicas/ri-2015-1a-geografia-2.svg",
+        ancho: 760,
+        alto: 648,
+        alt: "Tabla mensual de precipitación efectiva, evapotranspiración, exceso y deficiencia de agua",
+        solucion: "DwA’a’: semiárido, con un exceso moderado de agua en verano, megatérmico y con poca concentración estival de la evapotranspiración.",
+        credito: "Tabla rehecha por OPÓgina con los datos del examen."
       }
     ]
   },
@@ -8092,7 +8149,7 @@ const practicas = [
       {
         nombre: "Bloque diagrama",
         tipo: "Gráfico",
-        texto: "Es un bloque diagrama geológico, de una sierra a un valle. De izquierda a derecha: un zócalo de granito y gneis, levantado y fallado; una cobertera de cretácico plegada encima; y una cuenca rellena de materiales detríticos del Mioceno, evaporitas, arcillas y margas, coronada por la caliza del páramo. Un río ha excavado el relleno y ha depositado aluviones. Es de autoría ajena: se describe y se enlaza.",
+        texto: "Es un bloque diagrama geológico, de una sierra a un valle. De izquierda a derecha: un zócalo de granito y gneis, levantado y fallado; una cobertera de cretácico plegada encima; y una cuenca rellena de materiales detríticos del Mioceno, evaporitas, arcillas y margas, coronada por la caliza del páramo. Un río ha excavado el relleno y ha depositado aluviones. (Descripción de OPÓgina.)",
         solucion: "Sierra de zócalo y cobertera, y cuenca sedimentaria de la Meseta. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
         enlaces: [["Ver el documento en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=3023"]]
       }
@@ -8213,7 +8270,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Es un texto adaptado del Instituto de Estudios Estratégicos sobre la acción exterior de las Fuerzas Armadas. Parte del artículo 8.1 de la Constitución, explica cómo la ONU pasó a autorizar a grupos de Estados desde la guerra del Golfo de 1991 y repasa la participación de España: Angola, Bosnia, Albania y Afganistán. Tiene derechos de autor: se resume y se enlaza.",
+        texto: "Es un texto adaptado del Instituto de Estudios Estratégicos sobre la acción exterior de las Fuerzas Armadas. Parte del artículo 8.1 de la Constitución, explica cómo la ONU pasó a autorizar a grupos de Estados desde la guerra del Golfo de 1991 y repasa la participación de España: Angola, Bosnia, Albania y Afganistán. (Resumen de OPÓgina.)",
         solucion: "Las operaciones de paz de las Fuerzas Armadas españolas, 1988-2002.",
         enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
       }
@@ -8231,7 +8288,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Es un ensayo sobre el método de la geografía. Rechaza que sea una «ciencia integradora» única y defiende que debe buscar las leyes que rigen la distribución espacial de los fenómenos, no quedarse en describirlos. Tiene derechos de autor: se resume y se enlaza.",
+        texto: "Es un ensayo sobre el método de la geografía. Rechaza que sea una «ciencia integradora» única y defiende que debe buscar las leyes que rigen la distribución espacial de los fenómenos, no quedarse en describirlos. (Resumen de OPÓgina.)",
         solucion: "Por las ideas, Fred K. Schaefer, «Excepcionalismo en geografía», 1953.",
         enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
       }
@@ -8495,7 +8552,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El autor sostiene que la guerra a los indios es injusta, porque no han hecho ninguna injuria a los cristianos; inicua, porque daña la fe y aleja de la conversión; y tiránica, porque es cruel y busca el provecho particular antes que el bien común. Concluye que el dominio ganado así es injusto, malo y tiránico. La traducción tiene derechos de autor: se resume y se enlaza.",
+        texto: "El autor sostiene que la guerra a los indios es injusta, porque no han hecho ninguna injuria a los cristianos; inicua, porque daña la fe y aleja de la conversión; y tiránica, porque es cruel y busca el provecho particular antes que el bien común. Concluye que el dominio ganado así es injusto, malo y tiránico. (Resumen de OPÓgina.)",
         solucion: "Bartolomé de las Casas, _De unico vocationis modo_, 1536-1537.",
         enlaces: [["Leer el texto en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2961"]]
       }
@@ -8513,8 +8570,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El texto narra la ejecución en Zaragoza de dos acusados del asesinato del inquisidor Pedro Arbués: a Juan de Esperandeo lo arrastran, le cortan las manos ante la Seo y lo descuartizan; a su criado Vidal Durango lo ahogan antes, por haber confesado. Los restos se exponen en los caminos y en la puerta de la Diputación. Tiene derechos de autor: se resume y se enlaza.",
-        solucion: "José Ángel Sesma Muñoz, sobre el establecimiento de la Inquisición en la Corona de Aragón. Asesinato de Pedro Arbués, 1485.",
+        lectura: [
+          "«(…) lo arrastraron vivo, y delante de la puerta mayor de la Seo le cortaron las dos manos, y de allí lo llevaron arrastrando al mercado, y en la horca le cortaron la cabeza y le hicieron cuartos, y las manos las enclavaron en la puerta pequeña de la Diputación, y los cuartos por los caminos.",
+          "(…) por esto fue Vidau arrastrado por la ciudad, y vuelto a la plaza de la Seo lo ahogaron y cortaron las manos, y esto se hizo por no darle tanta pena como al otro, porque dijo toda la verdad; y después de muerto lo arrastraron hasta el mercado y le hicieron allí cuartos, que los pusieron por los caminos, y las manos en la puerta de la Diputación»."
+        ],
+        solucion: "Relación de los autos de fe de Zaragoza: ejecución, el 30 de junio de 1486, de Juan de Esperandeu y de su criado Vidau Durango por el asesinato del inquisidor Pedro Arbués (1485). En el examen, citada por José Ángel Sesma Muñoz en su estudio sobre la Inquisición en la Corona de Aragón.",
+        credito: "El mismo pasaje que cayó, tomado de la _Memoria de diversos autos_, que publicó Henry Charles Lea en _A History of the Inquisition of Spain_ (1906), con la grafía modernizada.",
         enlaces: [["Leer el texto en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2961"]]
       }
     ]
@@ -8738,8 +8799,14 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Es el prólogo de una crónica latina del siglo XIII. Un arzobispo de Toledo la dedica al rey Fernando III y explica por qué hace falta escribir la historia: sin las letras, el olvido borraría las ciencias y los hechos de los príncipes. Después enumera sus fuentes y anuncia un relato que va de los primeros pobladores de España hasta su rey. La traducción es moderna y tiene derechos: se resume y se enlaza.",
+        lectura: [
+          "«Al muy noble y bienaventurado rey don Fernando, por la gracia de Dios rey de Castilla, de Toledo, de León y de Galicia, de Córdoba y de Murcia, don Rodrigo, por esa misma gracia arzobispo de Toledo, os envía esta pequeña escritura.",
+          "La leal antigüedad y la antigua lealtad de los primeros fue siempre creadora y maestra de los que vinieron después. Como sabían que habían de morir y no podían durar siempre, trabajaron para que lo que habían aprendido con su estudio, su esfuerzo y su memoria lo supieran quienes vendrían detrás. Pero el olvido, que siempre fue enemigo de la memoria, se acompañó de la negligencia y encubrió lo que halló el estudio de los sabios. Y para que la pereza, enemiga del saber, no cerrase los caminos del estudio, los sabios inventaron las letras; con las letras formaron sílabas, y con las sílabas, palabras. Como los tejedores que traman y tejen una gran tela, así hicieron ellos una tela de muchas razones, para que los venideros conocieran las cosas pasadas como si fueran nuevas (…).",
+          "Escribieron también los hechos de los príncipes: unos fueron viles por su maldad; otros, nobles por su franqueza y su justicia, para que se vea cuánta diferencia hay de los buenos a los malos, y se aprenda el ejemplo de los unos y se huya del camino de los otros (…).",
+          "También se olvidó, por el largo tiempo y por falta de escritura, cuánto trabajo pasó España con tantos príncipes, y cómo cambió su linaje, de modo que apenas se sabe qué gente la pobló primero ni de dónde vino. Y porque plugo a vuestra majestad pedir a mi poco saber que os contase las antigüedades de España, qué gentes la quebrantaron, de dónde vinieron sus reyes y qué grandezas hicieron, no pude dejar de cumplir vuestro mandato. Es cosa muy grave de hacer, porque cuando los árabes entraron en la tierra y la destruyeron, se perdieron con ella los libros, salvo unos pocos que guardaron algunos hombres buenos. Así que recogí los dichos de san Isidoro y de san Ildefonso, de Hidacio, obispo de Galicia, de los concilios de Toledo, de Jordanes, de Tolomeo y de Pompeyo Trogo, y los ordené desde el tiempo de Jafet, hijo de Noé, hasta este en que vos, señor rey don Fernando, reináis (…)»."
+        ],
         solucion: "Rodrigo Jiménez de Rada, _Historia de los hechos de España_ (_De rebus Hispaniae_), prólogo, 1243.",
+        credito: "El mismo prólogo que cayó, abreviado. Versión propia en castellano actual a partir de la antigua traducción castellana publicada en 1893 (_Colección de documentos inéditos para la historia de España_, tomo 105).",
         enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf"]]
       }
     ]
@@ -8798,7 +8865,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Artículo titulado «¿Democracia?», firmado por Jakim Boor en el diario «Arriba» el 5 de enero de 1947. Ataca a la ONU por el «caso de España»: dice que actuó sin jurisdicción, contra sus estatutos y con un comité parcial. Después pregunta dónde está la democracia de quienes juzgan, y cita a la Unión Soviética, Ucrania, Bielorrusia, Polonia, Checoslovaquia, Bulgaria, Rumanía y Yugoslavia. El texto tiene derechos de autor: se resume y se enlaza.",
+        lectura: [
+          "¿Democracia?",
+          "«El espectáculo lamentable que la Organización de las Naciones Unidas ha dado recientemente al mundo con el que ha dado en llamarse el “caso de España”, si monstruoso resulta para el observador desde el exterior, cuando se conoce en su interior revela el caso de inmoralidad mayor que registra la Historia. Dejando a un lado los hechos, a todas luces ilegales, reconocidos una y otra vez por los propios actores, de falta de jurisdicción, de quebrantamiento de los propios Estatutos de la Organización, de falta a los deberes más elementales por el secretario y presidente de la Organización, de incompatibilidad de muchos de los componentes del Comité y Asamblea y de ausencia absoluta de juridicidad en todos los actos realizados, que quitan todo valor y anulan los acuerdos, que más temprano o más tarde habrá que revisar, existen otros hechos en torno a lo ocurrido, merecedores de nuestra atención.",
+          "El espectáculo se ha enunciado bajo la invocación de la democracia, y lo primero es preguntar: ¿Dónde está la democracia? ¿Existe, por acaso, en Rusia, bajo el imperio de la dictadura soviética, durante más de un cuarto de siglo; en la Ucrania o en la Rusia Blanca, tan artificialmente representadas y donde está universalmente reconocido no se disfrutan los menores derechos de la personalidad humana? ¿Existe en Polonia, Checoslovaquia, Bulgaria, Rumania, Yugoslavia y tantos otros pueblos bajo la tiranía de los agentes comunistas? ¿Se practica en las otras naciones, también representadas, de Gobiernos elevados al poder por la revuelta o bajo dictaduras mejor o peor disfrazadas?»",
+          "Jakim Boor (diario «Arriba», Madrid, 5 de enero de 1947)."
+        ],
         solucion: "Francisco Franco, con el seudónimo de Jakim Boor, _Arriba_, 5 de enero de 1947.",
         enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-a.pdf"]]
       }
@@ -8992,9 +9064,10 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El autor explica el convenio del 12 de abril de 1235 por el que Guillem de Montgrí, el infante Pedro de Portugal y Nuño Sánchez, conde del Rosellón, acuerdan conquistar Ibiza y Formentera. Avisa de que solo se conserva una copia impresa del siglo XVII, con algún añadido posterior. Resume las cláusulas: fundar una parroquia, compensar los gastos con el botín, repartir castillo y villa en tres partes, con los otros dos como feudatarios de Montgrí, y dividir el resto, con las salinas, según los soldados que aporte cada uno. El texto tiene derechos de autor: se resume y se enlaza.",
+        texto: "El autor explica el convenio del 12 de abril de 1235 por el que Guillem de Montgrí, el infante Pedro de Portugal y Nuño Sánchez, conde del Rosellón, acuerdan conquistar Ibiza y Formentera. Avisa de que solo se conserva una copia impresa del siglo XVII, con algún añadido posterior. Resume las cláusulas: fundar una parroquia, compensar los gastos con el botín, repartir castillo y villa en tres partes, con los otros dos como feudatarios de Montgrí, y dividir el resto, con las salinas, según los soldados que aporte cada uno. (Resumen de OPÓgina.)",
+        pagina: 2,
         solucion: "Joan Marí Cardona, _La conquista catalana de 1235_, sobre el convenio de conquista de Ibiza y Formentera.",
-        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf"]]
+        enlaces: [["Leer el texto en el examen, página 2", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf#page=2"]]
       }
     ]
   },
@@ -9021,7 +9094,7 @@ const practicas = [
       },
       {
         tipo: "Fotografía",
-        texto: "Una mujer cocina en una olla sobre el fuego, delante de una choza de ramas y paja. Hay niños sentados alrededor, tierra desnuda, un termitero y monte bajo al fondo. La fotografía, de Charlie Hamilton James para National Geographic, tiene derechos: se describe y se enlaza.",
+        texto: "Una mujer cocina en una olla sobre el fuego, delante de una choza de ramas y paja. Hay niños sentados alrededor, tierra desnuda, un termitero y monte bajo al fondo. La fotografía, de Charlie Hamilton James para National Geographic, está en el enlace.",
         solucion: "Vida cotidiana cerca del Parque Nacional de Gorongosa.",
         enlaces: [["Ver la fotografía en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf"]]
       }
@@ -9363,9 +9436,10 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "El texto presenta un estudio etnográfico sobre sa Calatrava, barrio del centro histórico de Palma. Sostiene que la llegada de inversores no se debe solo al auge inmobiliario de comienzos de siglo, sino a un proceso largo en el que se mezclan políticas urbanísticas neoliberales, cambio del modelo turístico, promoción del patrimonio y pérdida de autonomía del movimiento vecinal nacido contra el franquismo. Tiene derechos de autor: se resume y se enlaza.",
+        texto: "El texto presenta un estudio etnográfico sobre sa Calatrava, barrio del centro histórico de Palma. Sostiene que la llegada de inversores no se debe solo al auge inmobiliario de comienzos de siglo, sino a un proceso largo en el que se mezclan políticas urbanísticas neoliberales, cambio del modelo turístico, promoción del patrimonio y pérdida de autonomía del movimiento vecinal nacido contra el franquismo. (Resumen de OPÓgina.)",
+        pagina: 3,
         solucion: "Jaume Franquesa, _Sa Calatrava mon amour. Etnografia d’un barri atrapat en la geografia del capital_, 2010. Gentrificación.",
-        enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-b-2.pdf"]]
+        enlaces: [["Leer el texto en el examen, página 3", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-b-2.pdf#page=3"]]
       }
     ]
   },
@@ -9499,7 +9573,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Un historiador de la economía presenta a Japón como una excepción en el siglo XIX, distinta del resto del Tercer Mundo. A mediados de siglo ya era una sociedad con base técnica, consciente de la distancia que la separaba de Europa, y nada impedía que adoptara la nueva tecnología. El texto tiene derechos de autor: aquí se resume.",
+        texto: "Un historiador de la economía presenta a Japón como una excepción en el siglo XIX, distinta del resto del Tercer Mundo. A mediados de siglo ya era una sociedad con base técnica, consciente de la distancia que la separaba de Europa, y nada impedía que adoptara la nueva tecnología. (Resumen de OPÓgina.)",
         solucion: "Paul Bairoch, _La agricultura y la revolución industrial, 1700-1914_, sobre la industrialización de Japón.",
         enlaces: [["Leer el texto en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2929"]]
       }
@@ -9665,7 +9739,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Fragmento de un estudio del siglo XX sobre un grupo de eclesiásticos e intelectuales españoles del siglo XVIII: su regalismo, su crítica histórica, su rigor moral, su oposición a los jesuitas y su defensa de los obispos. No se copia por derechos de autor; puedes leerlo en «Ver fuente original».",
+        texto: "Fragmento de un estudio del siglo XX sobre un grupo de eclesiásticos e intelectuales españoles del siglo XVIII: su regalismo, su crítica histórica, su rigor moral, su oposición a los jesuitas y su defensa de los obispos. (Resumen. El texto completo está en «Ver fuente original».)",
         solucion: "Antonio Mestre, «El jansenismo español en el siglo XVIII. Estado actual de investigación», 1975."
       }
     ]

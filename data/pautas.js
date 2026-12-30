@@ -2883,6 +2883,18 @@ const pautas = {
     terminos: [["Ludismo", "protesta que destruye máquinas para defender el empleo o el salario."], ["Destajo", "pago por pieza hecha."], ["Estanco", "monopolio del Estado sobre un producto, como el tabaco."]],
     error: "Presentarlas como enemigas del progreso. Defienden su jornal."
   },
+  "ga-2017-a2-historia": {
+    pista: "Fíjate en qué autoridad invoca cada uno: la conciencia y la Escritura, o los antepasados y la Iglesia.",
+    pasos: [
+      "Clasifica: el texto de la copia es historiográfico y narrativo; los otros dos son discursos políticos y religiosos, fuentes primarias.",
+      "Resume: reconocer los libros es fácil; retractarse, no. Lutero pide un día y después se niega. El emperador decide por la tradición.",
+      "Contextualiza: 95 tesis (1517), bula _Exsurge Domine_ (1520) y excomunión (enero de 1521). Carlos, elegido en 1519, tiene 21 años y afronta a la vez las Comunidades de Castilla.",
+      "Explica las consecuencias: Edicto de Worms, protección de Federico el Sabio en Wartburg, Biblia en alemán, protesta de Espira (1529), Confesión de Augsburgo (1530) y Mühlberg (1547).",
+      "Cierra: Paz de Augsburgo (1555), _cuius regio, eius religio_. Fracasa la idea de una cristiandad unida bajo el emperador."
+    ],
+    terminos: [["Dieta", "asamblea de los príncipes, prelados y ciudades del Imperio."], ["Salvoconducto", "garantía de ir y volver sin ser detenido."], ["Edicto de Worms", "norma que declaró proscrito a Lutero y prohibió sus escritos."]],
+    error: "Dar por segura la frase «Aquí estoy, no puedo hacer otra cosa». No consta en las primeras actas."
+  },
   "ga-2017-b1-geografia": {
     pista: "La barra verde es la resta de las otras dos. ¿En qué año toca fondo?",
     pasos: [
@@ -3608,9 +3620,9 @@ const pautas = {
     pasos: [
       "Describe: cima en forma de barco, estratos que se hunden hacia el centro, paredes calizas y laderas blandas con bosque.",
       "Explica: sinclinal colgado. La erosión vacía los anticlinales vecinos, y lo que era fondo queda arriba. Relieve invertido y modelado glaciar.",
-      "Calcula los índices: humedad, 100 × 289,95 / 1345,40 = 21,6; aridez, 100 × 723,23 / 1345,40 = 53,8.",
-      "Clasifica: con Im = 21,6 − 0,6 × 53,8 sale −10,7, subhúmedo seco, C₁. Si se restan sin ponderar sale −32,2, y de ahí el D de la copia. Di qué fórmula usas. A’, megatérmico, por pasar de 1140 mm; a’, porque el verano reúne solo el 22 %.",
-      "Remata: exceso en verano, w. Esos datos son de un lugar tropical y no de la foto. Impacto y medidas en la montaña: abandono de pastos, turismo y protección del Parque Natural de los Valles Occidentales."
+      "Calcula los índices: humedad, 100 × 144,97 / 1345,40 = 10,8; aridez, 100 × 723,24 / 1345,40 = 53,8.",
+      "Clasifica letra a letra. D, semiárido: el índice hídrico, 10,8 − 0,6 × 53,8, da −21,5, y ese tipo va de −20 a −40. w: exceso moderado en verano, con un índice de humedad entre 10 y 20. A’, megatérmico: la evapotranspiración pasa de 1140 mm. a’: el verano reúne solo el 22 %, menos del 48 %.",
+      "Remata: DwA’a’. Esos datos son de un lugar tropical y no de la foto. Impacto y medidas en la montaña: abandono de pastos, turismo y protección del Parque Natural de los Valles Occidentales."
     ],
     terminos: [["Sinclinal colgado", "fondo de pliegue que queda en alto por la erosión."], ["Evapotranspiración potencial", "agua que se perdería si no faltara."], ["Índice hídrico", "relación entre exceso y falta de agua."]],
     error: "Asignar el clima de la tabla al Pirineo sin mirar los números."
@@ -3846,7 +3858,7 @@ const pautas = {
   "ar-2014-a2-historia": {
     pista: "¿Por qué dejan los restos justo en la puerta de la Diputación?",
     pasos: [
-      "Clasifica: fuente secundaria, de un medievalista que trabaja con documentos de la época.",
+      "Clasifica: relación de un auto de fe, fuente primaria, que en el examen llega citada en el estudio de un medievalista.",
       "Resume: castigo público y calculado, con diferencias según la confesión.",
       "Contextualiza: Fernando el Católico implanta la nueva Inquisición en Aragón en 1484, y las instituciones protestan por los fueros.",
       "Explica el efecto: el asesinato en la Seo en septiembre de 1485 vuelve a la opinión contra los conversos y hunde la resistencia.",
@@ -4363,7 +4375,7 @@ const pautas = {
     ],
     terminos: [["Regalismo", "defensa de los derechos del rey sobre la Iglesia."], ["Conciliarismo", "idea de que el concilio está por encima del papa."], ["Probabilismo", "doctrina moral que permite seguir una opinión probable aunque otra lo sea más."]],
     error: "Presentarlos como enemigos de la religión. Eran católicos que querían reformar la Iglesia.",
-    nota: "El texto no se copia por derechos de autor: está enlazado en la fuente original."
+    nota: "Aquí se resume; el texto completo está en la fuente original."
   },
   "vc-2021-geografia": {
     pista: "Suma la columna de población antes de comentar. ¿Te sale la población de España?",
