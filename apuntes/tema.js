@@ -30,9 +30,9 @@
     lienzo.append(ampliada);
     lupa.append(lienzo, pie, salir);
     document.body.append(lupa);
-    const acercar = si => {
+    const acercar = (si, [x, y] = [.5, .5]) => {
       lupa.classList.toggle("is-zoomed", si);
-      if (si) lienzo.scrollTo((lienzo.scrollWidth - lienzo.clientWidth) / 2, (lienzo.scrollHeight - lienzo.clientHeight) / 2);
+      if (si) lienzo.scrollTo(ampliada.offsetWidth * x - lienzo.clientWidth / 2, ampliada.offsetHeight * y - lienzo.clientHeight / 2);
     };
     for (const imagen of figuras) {
       const ver = () => {
@@ -48,9 +48,14 @@
       imagen.addEventListener("click", ver);
       imagen.addEventListener("keydown", evento => { if (evento.key === "Enter" || evento.key === " ") { evento.preventDefault(); ver(); } });
     }
-    ampliada.addEventListener("click", () => acercar(!lupa.classList.contains("is-zoomed")));
+    // Tocar la imagen la acerca a ese punto o la aleja; tocar fuera cierra.
+    ampliada.addEventListener("click", evento => {
+      const punto = puntoEnImagen(evento);
+      if (punto) acercar(!lupa.classList.contains("is-zoomed"), punto);
+      else lupa.close();
+    });
     salir.addEventListener("click", () => lupa.close());
-    lienzo.addEventListener("click", evento => { if (evento.target === lienzo) lupa.close(); });
+    lupa.addEventListener("click", evento => { if (evento.target === lupa || evento.target === lienzo) lupa.close(); });
   }
 
   if (!portada) return;

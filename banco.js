@@ -73,8 +73,13 @@ function verGrande(item) {
     const cerrar = crear("button", "", "Cerrar");
     cerrar.type = "button";
     const imagen = crear("img");
-    imagen.addEventListener("click", () => visor.classList.toggle("is-zoomed"));
     const marco = crear("div");
+    // Tocar la imagen la acerca a ese punto o la aleja; tocar fuera cierra.
+    imagen.addEventListener("click", evento => {
+      const punto = puntoEnImagen(evento);
+      if (!punto) return visor.close();
+      if (visor.classList.toggle("is-zoomed")) marco.scrollTo(imagen.offsetWidth * punto[0] - marco.clientWidth / 2, imagen.offsetHeight * punto[1] - marco.clientHeight / 2);
+    });
     marco.append(imagen);
     visor.append(cerrar, marco);
     cerrar.addEventListener("click", () => visor.close());

@@ -9,6 +9,15 @@
   const raiz = document.documentElement;
 
 
+  // Para los visores de imágenes: dónde cae el toque dentro de la imagen, de 0 a 1, o null si cae en el margen oscuro que la rodea.
+  window.puntoEnImagen = ({ clientX, clientY, currentTarget: imagen }) => {
+    const caja = imagen.getBoundingClientRect();
+    const escala = Math.min(caja.width / imagen.naturalWidth, caja.height / imagen.naturalHeight) || 1;
+    const [ancho, alto] = [imagen.naturalWidth * escala, imagen.naturalHeight * escala];
+    const x = (clientX - caja.left - (caja.width - ancho) / 2) / ancho, y = (clientY - caja.top - (caja.height - alto) / 2) / alto;
+    return x >= 0 && x <= 1 && y >= 0 && y <= 1 ? [x, y] : null;
+  };
+
   function leerPreferencias() {
     try {
       const valor = localStorage.getItem(clave);
