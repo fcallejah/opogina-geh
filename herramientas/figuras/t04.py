@@ -44,24 +44,29 @@ def circulacion():
         y=cy-r*m.sin(m.radians(la)); x=r*m.cos(m.radians(la)); b+=linea([(cx-x,y),(cx+x,y)],'#6f8791',1.4,' stroke-dasharray="7 5"')
     b+=f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#45606b" stroke-width="2"/>'
     ys=lambda la:cy-r*m.sin(m.radians(la))
-    for dx in(-130,-30,70):   # vientos en superficie (con Coriolis)
-        b+=fl(cx+dx+46,ys(27),cx+dx-8,ys(5),'#b3541e')+fl(cx+dx+46,ys(-27),cx+dx-8,ys(-5),'#b3541e')
-        b+=fl(cx+dx-18,ys(33),cx+dx+44,ys(54),'#2b67a3')+fl(cx+dx-18,ys(-33),cx+dx+44,ys(-54),'#2b67a3')
-    for dx in(-52,24): b+=fl(cx+dx+34,ys(79),cx+dx-6,ys(64),'#5b6b73')+fl(cx+dx+34,ys(-79),cx+dx-6,ys(-64),'#5b6b73')
-    # células en altura, a la derecha del globo
-    def cel(a,c_,s,co,n):
-        R1,R2=r+10,r+62; p1,p2=P(s*(a+3),R1),P(s*(c_-3),R1); q1,q2=P(s*(a+3),R2),P(s*(c_-3),R2); w1=1 if s==1 else 0
-        ar=lambda A_,B_,rr,sw:f'<path d="M{A_[0]:.1f} {A_[1]:.1f}A{rr} {rr} 0 0 {sw} {B_[0]:.1f} {B_[1]:.1f}" fill="none" stroke="{co}" stroke-width="4" marker-end="url(#f)"/>'
-        sube=n!='Ferrel'   # en Hadley y polar el aire sube en el lado de latitud baja
-        if sube: return ar(p1,q1,900,0)+ar(q1,q2,R2,1-w1)+ar(q2,p2,900,0)+ar(p2,p1,R1,w1)
-        return ar(q1,p1,900,0)+ar(p1,p2,R1,1-w1)+ar(p2,q2,900,0)+ar(q2,q1,R2,w1)
-    for s in(1,-1): b+=cel(0,30,s,'#b3541e','Hadley')+cel(30,60,s,'#2b67a3','Ferrel')+cel(60,90,s,'#5b6b73','Polar')
+    # vientos en superficie: salen hacia el norte o el sur y el giro de la Tierra los va curvando
+    vi=lambda x,l1,lc,l2,d,c,s:f'<path d="M{x:.1f} {ys(s*l1):.1f}Q{x-d*.04:.1f} {ys(s*lc):.1f} {x+d:.1f} {ys(s*l2):.1f}" fill="none" stroke="{c}" stroke-width="4" marker-end="url(#f)"/>'
+    for s in(1,-1):
+        for dx in(-105,0,105): b+=vi(cx+dx+38,28,9,5,-72,'#b3541e',s)
+        for dx in(-88,0,88): b+=vi(cx+dx-32,33,51,55,66,'#2b67a3',s)
+        for dx in(-34,34): b+=vi(cx+dx+22,79,66,64.5,-46,'#5b6b73',s)
+    # células: óvalos cerrados que siguen la curva del globo
+    def cel(a,c_,s,co,giro):
+        q=[]; N=120
+        for i in range(N+1):
+            t=2*m.pi*i/N*giro; u=lambda v,e:m.copysign(abs(v)**e,v); q.append(P(s*((a+c_)/2+(c_-a)/2*.86*u(m.cos(t),.88)),r+38+26*u(m.sin(t),.88)))
+        k=[(q[i],q[i+4]) for i in(29,59,89,116)]; o=linea(q,co,4)
+        for (x0,y0),(x1,y1) in k:
+            g=m.degrees(m.atan2(y1-y0,x1-x0)); o+=f'<path d="M-8 -8L9 0L-8 8z" fill="{co}" transform="translate({x0:.1f} {y0:.1f}) rotate({g:.0f})"/>'
+        return o
+    # en Hadley y polar el aire sube en el lado de latitud baja; en Ferrel, al revés
+    for s in(1,-1): b+=cel(0,30,s,'#b3541e',-1)+cel(30,60,s,'#2b67a3',1)+cel(60,90,s,'#5b6b73',-1)
     # rótulos
     for la,t1,t2,c in((0,'0° Baja presión ecuatorial','Aire que sube: lluvia todo el año','#24703a'),(30,'30° Altas subtropicales','Aire que baja: grandes desiertos','#b3541e'),(60,'60° Bajas subpolares','Frente polar: borrascas','#2b67a3'),(88,'90° Alta polar','Aire frío y pesado: poca nieve','#5b6b73')):
         x,y=P(la,r+66); y={0:cy,30:ys(30)+4,60:ys(60)+6,88:46}[la]; b+=linea([(x+4 if la!=88 else cx+30,y),(652,y)],'#8fa6b0',1.4)+tx(660,y-3,t1,24,c,w=700)+tx(660,y+25,t2,21)
     b+=tx(660,430,'Vientos en superficie',24,V,w=700)
     for i,(c,t) in enumerate((('#b3541e','Alisios'),('#2b67a3','Vientos del oeste'),('#5b6b73','Levantes polares'))): b+=fl(664,461+i*36,706,461+i*36,c)+tx(722,468+i*36,t,22)
-    b+=tx(660,590,'Las flechas del borde son las células:',19)+tx(660,614,'Hadley, Ferrel y polar.',19)
+    b+=tx(660,590,'Los óvalos del borde son las células:',19)+tx(660,614,'Hadley, Ferrel y polar.',19)
     guarda('4-circulacion',1000,650,b,'Circulación general de la atmósfera')
 def anomalia():
     A_=[]
