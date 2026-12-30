@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   let enMarcha = [];
-  const TOTAL = 6200;
+  const TOTAL = 5600;
   function animar() {
     if (document.querySelector("dialog[open]")) return;
     enMarcha.forEach(animacion => animacion.cancel());
@@ -49,25 +49,25 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1. El bloque parpadea y deja leer «opaco».
     const tapa = v => ({ "--tapa": v });
     mover(opaco, [[0, tapa(1)], [420, tapa(1)], [470, tapa(.35)], [560, tapa(1)], [760, tapa(1)], [810, tapa(.2)], [900, tapa(1)], [1000, tapa(1)], [1350, tapa(0)], [TOTAL, tapa(0)]]);
-    // 2. «transparente» se queda en el contorno, como un cristal.
+    // 2. «transparente» parpadea hasta quedarse en el contorno, como un cristal, mientras sale la luz.
     const color = getComputedStyle(claro).color;
     const lleno = { color, "--filo": "transparent" }, vidrio = { color: "transparent", "--filo": color };
-    mover(claro, [[0, lleno], [1500, { ...lleno, easing: suave }], [2200, vidrio], [3000, { ...vidrio, easing: suave }], [4000, lleno], [TOTAL, lleno]]);
+    mover(claro, [[0, lleno], [1400, lleno], [1520, vidrio], [1680, vidrio], [1780, lleno], [1920, lleno], [2040, vidrio], [3700, { ...vidrio, easing: suave }], [4500, lleno], [TOTAL, lleno]]);
     // 3. Se enciende el punto y la luz baja balda a balda.
-    const inicio = 2300, porBalda = 520, final = inicio + 450 + porBalda * cada.length;
+    const inicio = 1650, porBalda = 520, final = inicio + 450 + porBalda * cada.length;
     const p = (v, sombra) => ({ color: v, textShadow: sombra });
     const apagado = p(color, "0 0 0 #ffd23f00"), encendido = p("#ffc928", "0 0 .3em #ffc928");
-    mover(punto, [[0, apagado], [1900, apagado], [inicio, encendido], [final + 500, encendido], [final + 1000, apagado], [TOTAL, apagado]]);
+    mover(punto, [[0, apagado], [1400, apagado], [inicio, encendido], [final + 500, encendido], [final + 1000, apagado], [TOTAL, apagado]]);
     mover(luz.firstChild, [
       [0, { clipPath: cerrado, opacity: 0 }], [inicio, { clipPath: cerrado, opacity: 1, easing: "ease-out" }],
       ...cada.flatMap((haz, i) => [[inicio + 450 + porBalda * i, { clipPath: haz, opacity: 1 }], [inicio + 450 + porBalda * (i + .45), { clipPath: haz, opacity: 1, easing: suave }]]),
       [final + 250, { clipPath: todas, opacity: 1 }], [final + 450, { clipPath: todas, opacity: 1, easing: suave }], [final + 1000, { clipPath: todas, opacity: 0 }], [TOTAL, { clipPath: todas, opacity: 0 }],
     ]);
-    // Las baldas esperan en penumbra y cada una se aclara cuando le llega la luz.
+    // Las baldas esperan en penumbra y cada una se enciende con un parpadeo, como un fluorescente, cuando le llega la luz.
     baldas.forEach((balda, i) => {
       const llega = inicio + 300 + porBalda * i;
       const brillo = v => ({ filter: `brightness(${v})` });
-      mover(balda, [[0, brillo(1)], [1500, brillo(1)], [2200, brillo(.66)], [llega, brillo(.66)], [llega + 250, brillo(1.14)], [final + 450, brillo(1.14)], [final + 1000, brillo(1)], [TOTAL, brillo(1)]]);
+      mover(balda, [[0, brillo(1)], [900, brillo(1)], [1500, brillo(.62)], [llega, brillo(.62)], [llega + 70, brillo(1.2)], [llega + 170, brillo(.74)], [llega + 270, brillo(1.14)], [final + 450, brillo(1.14)], [final + 1000, brillo(1)], [TOTAL, brillo(1)]]);
     });
   }
 
