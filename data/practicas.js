@@ -7660,6 +7660,1133 @@ const practicas = [
     ]
   },
   {
+    id: "cl-2015-1-historia",
+    examen: "cl-2015",
+    parte: "Ejercicio 1 de 6",
+    disciplina: "Historia",
+    titulo: "El mismo rincón de Europa, tres veces",
+    apartados: [
+      "Comentario comparativo de estos tres mapas."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2015-1-historia-1.jpg",
+        ancho: 1100,
+        alto: 690,
+        alt: "Mapa del Imperio otomano hacia 1900, con los Balcanes, Anatolia y Oriente Próximo",
+        solucion: "El Imperio otomano hacia 1900.",
+        credito: "Mapa equivalente, no el del examen: Juris Tiltins, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2015-1-historia-2.jpg",
+        ancho: 1100,
+        alto: 777,
+        alt: "Mapa físico y político de Yugoslavia con sus repúblicas",
+        solucion: "República Federal Socialista de Yugoslavia, 1945-1991.",
+        credito: "Mapa equivalente: Gap, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2015-1-historia-3.jpg",
+        ancho: 1100,
+        alto: 1184,
+        alt: "Mapa de Serbia y Montenegro con las principales ciudades",
+        solucion: "Serbia y Montenegro, 2003-2006.",
+        credito: "Mapa equivalente: CIA World Factbook, dominio público."
+      }
+    ]
+  },
+  {
+    id: "cl-2015-2-historia",
+    examen: "cl-2015",
+    parte: "Ejercicio 2 de 6",
+    disciplina: "Historia",
+    titulo: "Un pacto grabado en bronce",
+    apartados: [
+      "Comentario de texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Siendo cónsules Cayo César, hijo de Augusto, y Lucio Emilio Paulo, la ciudad de los lougeios, del pueblo de los ástures y del convento de Ara Augusta, hizo un pacto de hospitalidad con Cayo Asinio Galo, con sus hijos y sus descendientes. Lo eligieron a él, a sus hijos y a sus descendientes como patrono para sí, para sus hijos y para sus descendientes, y él los recibió bajo su protección y en su clientela y la de los suyos. Actuaron como legados Silvano, hijo de Clouto, y Nopio, hijo de Andamo»."
+        ],
+        solucion: "Tabla de hospitalidad de O Caurel (Lugo), año 1 d. C.",
+        credito: "Traducción propia del latín."
+      }
+    ]
+  },
+  {
+    id: "cl-2015-3-geografia",
+    examen: "cl-2015",
+    parte: "Ejercicio 3 de 6",
+    disciplina: "Geografía",
+    titulo: "Cuatro paisajes con árboles",
+    apartados: [
+      "Comentario comparativo de los factores físicos y humanos que condicionan los siguientes paisajes geográficos."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/cl-2015-3-geografia-1.jpg",
+        ancho: 1100,
+        alto: 819,
+        alt: "Bosque denso de pinos",
+        solucion: "Pinar de pino resinero.",
+        credito: "Imagen equivalente: CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/cl-2015-3-geografia-2.jpg",
+        ancho: 1100,
+        alto: 618,
+        alt: "Limonero con frutos",
+        solucion: "Limonero, cultivo mediterráneo de regadío.",
+        credito: "Imagen equivalente: Vicenç Salvador Torres Guerola, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/cl-2015-3-geografia-3.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Valle de montaña con laderas cultivadas",
+        solucion: "Valle del Jerte (Cáceres).",
+        credito: "Imagen equivalente: Frobles, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/cl-2015-3-geografia-4.jpg",
+        ancho: 1100,
+        alto: 619,
+        alt: "Pradera con encinas separadas",
+        solucion: "Dehesa de encinas (Badajoz).",
+        credito: "Imagen equivalente: José Luis Filpo Cabana, CC BY 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cl-2015-4-geografia",
+    examen: "cl-2015",
+    parte: "Ejercicio 4 de 6",
+    disciplina: "Geografía",
+    titulo: "Tres mapas del mismo desequilibrio",
+    apartados: [
+      "Comentario comparativo de los siguientes mapas."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2015-4-geografia-1.jpg",
+        ancho: 1100,
+        alto: 587,
+        alt: "Mapa del mundo con las emisiones de dióxido de carbono por países",
+        solucion: "Emisiones de CO₂ por países, 2010.",
+        credito: "Mapa equivalente, hecho por OPÓgina con datos de Global Carbon Project, vía Our World in Data, CC BY."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2015-4-geografia-2.jpg",
+        ancho: 1100,
+        alto: 426,
+        alt: "Mapa nocturno del mundo con las zonas de más luz artificial",
+        solucion: "Contaminación lumínica en el mundo.",
+        credito: "Mapa equivalente: David Lorenz, con datos de la NASA y la NOAA, Wikimedia Commons."
+      },
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cl-2015-4-geografia-3.jpg",
+        ancho: 1100,
+        alto: 587,
+        alt: "Mapa del mundo por índice de desarrollo humano",
+        solucion: "Índice de desarrollo humano, 2011.",
+        credito: "Hecho por OPÓgina con datos del PNUD, vía Our World in Data, CC BY."
+      }
+    ]
+  },
+  {
+    id: "cl-2015-5-arte",
+    examen: "cl-2015",
+    parte: "Ejercicio 5 de 6",
+    disciplina: "Historia del Arte",
+    titulo: "Una familia a la luz de una vela y una villa sin fachada principal",
+    apartados: [
+      "Comentario de las siguientes imágenes artísticas."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cl-2015-5-arte-1.jpg",
+        ancho: 1100,
+        alto: 822,
+        alt: "Grupo de catorce personas alrededor de una mesa con una vela, y un pintor sentado a la izquierda",
+        solucion: "Francisco de Goya, _La familia del infante don Luis_, 1784. Fundación Magnani-Rocca, Traversetolo (Parma).",
+        credito: "Dominio público, Wikimedia Commons."
+      },
+      {
+        nombre: "Planta y alzado",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/cl-2015-5-arte-2.jpg",
+        ancho: 1100,
+        alto: 1156,
+        alt: "Planta y alzado de una villa cuadrada con cuatro pórticos y una sala circular",
+        solucion: "Andrea Palladio, Villa Rotonda, Vicenza, hacia 1566-1570.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cl-2015-6-arte",
+    examen: "cl-2015",
+    parte: "Ejercicio 6 de 6",
+    disciplina: "Historia del Arte",
+    titulo: "Cuatro maneras de parecer invencible",
+    apartados: [
+      "Relacione iconológicamente las siguientes imágenes artísticas."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2015-6-arte-1.jpg",
+        ancho: 833,
+        alto: 1250,
+        alt: "Cuatro hombres de pórfido abrazados de dos en dos, con la mano en la espada",
+        solucion: "_Los tetrarcas_, hacia 300. San Marcos, Venecia.",
+        credito: "Nino Barbieri, CC BY 2.5, Wikimedia Commons."
+      },
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2015-6-arte-2.jpg",
+        ancho: 846,
+        alto: 1250,
+        alt: "Pequeña estatua de un rey coronado a caballo",
+        solucion: "Estatuilla ecuestre de Carlomagno, siglo IX. Museo del Louvre, París.",
+        credito: "Fotografía de Charles Marville, dominio público, Wikimedia Commons."
+      },
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2015-6-arte-3.jpg",
+        ancho: 576,
+        alto: 1250,
+        alt: "Hombre con armadura de pie sobre una figura encadenada",
+        solucion: "Leone y Pompeo Leoni, _Carlos V y el Furor_, 1551-1555. Museo del Prado, Madrid.",
+        credito: "Dominio público, Wikimedia Commons."
+      },
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cl-2015-6-arte-4.jpg",
+        ancho: 833,
+        alto: 1250,
+        alt: "Estatua colosal de un hombre desnudo con una pequeña victoria en la mano",
+        solucion: "Antonio Canova, _Napoleón como Marte pacificador_, 1802-1806. Apsley House, Londres.",
+        credito: "Jörg Bittner Unna, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "vc-2015-1-geografia",
+    examen: "vc-2015",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Un territorio volcado en la costa",
+    apartados: [
+      "Interpretación y comentario de un mapa geográfico, de una gráfica o una estadística que suponga el manejo de diversas variables espaciales o temporales."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        texto: "Es un mapa de la Comunitat Valenciana con el relieve en gris y los principales núcleos marcados con puntos de tres colores y dos tamaños. En rojo, el sistema metropolitano: Castellón, Valencia y su entorno, Alicante y Elche. En verde, las ciudades medias, sobre todo en el litoral, el sur de Valencia, las comarcas de Alcoy y Elda, y la Vega Baja. En azul, el sistema rural, en el interior y el norte. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "El sistema de ciudades de la Comunitat Valenciana.",
+        enlaces: [["Ver el mapa en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2402"]]
+      }
+    ]
+  },
+  {
+    id: "vc-2015-2-historia",
+    examen: "vc-2015",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "«Si Austria no existiera, habría que crearla»",
+    apartados: [
+      "Interpretación y comentario de un texto histórico o historiográfico. No interesa el reconocimiento, sino su situación en el entorno de una época y una sociedad determinadas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Al oriente de Europa se alza un imperio temible y casi inaccesible, al que un impulso natural empuja hacia el oeste y hacia el sur. Cada nuevo paso suyo por ese camino lo acercaría a una monarquía universal. No soy enemigo de los rusos ni de los alemanes. Me opongo a cualquier dominación universal, porque sería una desgracia para todos.",
+          "En el sureste de Europa, a lo largo de la frontera rusa, viven pueblos muy distintos por su origen, su lengua, su historia y sus costumbres: eslavos, rumanos, magiares, y también griegos, turcos y albaneses. Ninguno es bastante fuerte para resistir solo a un vecino tan poderoso. Solo podrán hacerlo si un lazo firme los une. El Danubio es la arteria de esa unión, y el Estado que los reúne no debe alejarse de él. En verdad, si el Imperio austriaco no existiera desde hace tiempo, habría que apresurarse a crearlo en interés de Europa y de la propia humanidad. Pensad en una Austria deshecha en una multitud de repúblicas: ¡qué base tan oportuna para la monarquía universal rusa!",
+          "¿Por qué vemos hoy débil y sin rumbo a este Estado? Porque olvidó el fundamento moral de su existencia: la plena igualdad de derechos de todas las naciones reunidas bajo su corona. La naturaleza no conoce pueblos señores ni pueblos siervos. Aún no es tarde para volver a esa regla de justicia. Cuando miro más allá de las fronteras de Bohemia, motivos naturales e históricos me hacen volver los ojos hacia Viena, y no hacia Fráncfort. Allí busco el centro capaz de asegurar la paz, la libertad y los derechos de mi pueblo»."
+        ],
+        solucion: "František Palacký, carta al Comité de los Cincuenta, 11 de abril de 1848.",
+        credito: "Los mismos pasajes que cayeron, en versión propia y abreviada.",
+        enlaces: [["Leer el texto del examen, página 4", "https://rafaelmontes.net/?descargar_pdf=2402"]]
+      }
+    ]
+  },
+  {
+    id: "vc-2015-3a-arte",
+    examen: "vc-2015",
+    parte: "Ejercicio 3 de 3, primera imagen",
+    disciplina: "Historia del Arte",
+    titulo: "Una tumba redonda para una princesa",
+    apartados: [
+      "Análisis y comentario de una diapositiva o imagen en color de entre tres que deben identificarse, una de cada ámbito: arquitectura, escultura y pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/vc-2015-3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 784,
+        alt: "Interior circular con columnas pareadas, arcos y cúpula iluminada por ventanas altas",
+        solucion: "Mausoleo de Santa Constanza, Roma, siglo IV.",
+        credito: "La misma obra, en otra fotografía: Grosseto2, CC BY 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "vc-2015-3b-arte",
+    examen: "vc-2015",
+    parte: "Ejercicio 3 de 3, segunda imagen",
+    disciplina: "Historia del Arte",
+    titulo: "Monjes que lloran bajo la tumba",
+    apartados: [
+      "Análisis y comentario de una diapositiva o imagen en color de entre tres que deben identificarse, una de cada ámbito: arquitectura, escultura y pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/vc-2015-3b-arte-1.jpg",
+        ancho: 1100,
+        alto: 733,
+        alt: "Sepulcro con un yacente, ángeles y una fila de pequeñas figuras encapuchadas bajo arcos",
+        solucion: "Claus Sluter y Claus de Werve, sepulcro de Felipe el Atrevido, terminado hacia 1410. Museo de Bellas Artes, Dijon.",
+        credito: "La misma obra, en otra fotografía: Benjamin Smith, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "vc-2015-3c-arte",
+    examen: "vc-2015",
+    parte: "Ejercicio 3 de 3, tercera imagen",
+    disciplina: "Historia del Arte",
+    titulo: "Una Virgen entre cuatro escenas",
+    apartados: [
+      "Análisis y comentario de una diapositiva o imagen en color de entre tres que deben identificarse, una de cada ámbito: arquitectura, escultura y pintura."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/vc-2015-3c-arte-1.jpg",
+        ancho: 1100,
+        alto: 679,
+        alt: "Tabla dividida en compartimentos rojos y azules, con una Virgen con el Niño en el centro",
+        solucion: "Frontal de Avià, hacia 1200. MNAC, Barcelona.",
+        credito: "Dominio público; fotografía, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ex-2015-h-historia",
+    examen: "ex-2015",
+    parte: "Ejercicio práctico",
+    disciplina: "Historia",
+    titulo: "Una reina de trece años para salir del paso",
+    apartados: [
+      "Comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Durante la gobernación del general Espartero, no se sabe qué Gobierno ha habido en España. Se llamaba Monarquía constitucional y no hubo rastro ni de una Constitución ni de una Monarquía. Se llamaba Monarquía católica, y la potestad gubernativa era atea. Se llamaba Monarquía representativa, y el símbolo de la potestad no era un cetro, que era un sable. Se llamaba Gobierno de discusión y no discutió sino un partido. (Se acercaron otra vez al oído del Sr. Donoso algunos de sus amigos, y le dijeron algunas palabras). Este fue el Gobierno del general Espartero; no quiero decir más; aunque mucho pudiera añadir, esto basta. Ahora bien, señores, a vista de estos escándalos, que no exceden, pero igualan a los que ha habido en otras ocasiones, ¿no será ya tiempo de aplicar el remedio ya probado en nuestra historia? Y aquí, señores, vuelvo el pensamiento hacia un agüero felicísimo para España y para Doña Isabel II. Por una casualidad muy singular, cuasi todos los Reyes que han empezado a reinar antes de la edad que la ley tenía señalada, han dejado un surco luminoso en la historia […]. A vista de estos ejemplos, aceptemos los agüeros que la historia nos ofrece y declaremos la mayor edad de Doña Isabel II; que sea este el símbolo de una unión proclamada en nombre de la Reina y de la Patria, de esos dos nombres los más bellos en todos los idiomas después del de Dios y el de la virtud. Declarémosla, y así habremos cumplido como buenos ciudadanos, como buenos repúblicos y como buenos patricios.»"
+        ],
+        solucion: "Juan Donoso Cortés, discurso en el Congreso sobre la mayoría de edad de Isabel II, 1843."
+      }
+    ]
+  },
+  {
+    id: "ex-2015-g-geografia",
+    examen: "ex-2015",
+    parte: "Ejercicio práctico",
+    disciplina: "Geografía",
+    titulo: "Un pueblo dibujado con regla",
+    apartados: [
+      "Describa los elementos visibles de este espacio geográfico y analice los factores físicos y humanos que han influido en él.",
+      "Ubíquelo espacialmente, asócielo con una tipología agraria y valore sus potenciales y problemas desde una perspectiva económica, especialmente desde la entrada en la Unión Europea."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ex-2015-g-geografia-1.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Vista aérea de un pueblo blanco de calles rectas, rodeado de campos llanos y con silos junto a la carretera",
+        solucion: "Guadiana, antes Guadiana del Caudillo (Badajoz), en las Vegas del Guadiana. Pueblo de colonización del Plan Badajoz.",
+        credito: "© Ayuntamiento de Guadiana. Se incluye como cita, con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "ex-2015-a-arte",
+    examen: "ex-2015",
+    parte: "Ejercicio práctico",
+    disciplina: "Historia del Arte",
+    titulo: "Un cuerpo que pesa",
+    apartados: [
+      "Analice y comente la siguiente lámina."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ex-2015-a-arte-1.jpg",
+        ancho: 900,
+        alto: 705,
+        alt: "Hombres que trasladan el cuerpo de Cristo en un lienzo, con mujeres que lloran detrás",
+        solucion: "Luis de Morales, detalle de una tabla del retablo mayor de la Asunción, Arroyo de la Luz (Cáceres), hacia 1560-1567.",
+        credito: "Imagen de la copia del preparador; la obra está en dominio público."
+      }
+    ]
+  },
+  {
+    id: "ri-2015-1a-geografia",
+    examen: "ri-2015",
+    parte: "Supuesto de Geografía, opción 1.A",
+    disciplina: "Geografía",
+    titulo: "Una montaña al revés y un clima con letras",
+    apartados: [
+      "Análisis y comentario de la imagen y resolución de la cuestión planteada.",
+      "Determine la clasificación climática de este lugar según la clasificación de Thornthwaite, con base en los datos climatológicos siguientes."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ri-2015-1a-geografia-1.jpg",
+        ancho: 938,
+        alto: 1250,
+        alt: "Montaña de cima plana y paredes de roca clara sobre un bosque de pinos",
+        solucion: "Castillo de Acher, Pirineo aragonés (Huesca): sinclinal colgado.",
+        credito: "El mismo relieve, en otra fotografía: Rowanwindwhistler, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        nombre: "Datos anuales",
+        tipo: "Tabla",
+        texto: "Precipitación efectiva: 768,14 mm, con máximos de junio a septiembre. Evapotranspiración potencial: 1345,40 mm; de junio a agosto suma 300,90 mm. Exceso de agua: 289,95 mm en total. Deficiencia de agua: 723,23 mm.",
+        solucion: "La copia da DwA’a’. Con la fórmula ponderada de Thornthwaite de 1948 sale C₁."
+      }
+    ]
+  },
+  {
+    id: "ri-2015-1b-geografia",
+    examen: "ri-2015",
+    parte: "Supuesto de Geografía, opción 1.B",
+    disciplina: "Geografía",
+    titulo: "De la sierra al páramo en un solo corte",
+    apartados: [
+      "Análisis y comentario de la imagen y resolución de la cuestión planteada.",
+      "Indique las características climáticas de una zona que, de acuerdo con la clasificación climática de Thornthwaite, se identifica como B₄rA’a’."
+    ],
+    documentos: [
+      {
+        nombre: "Bloque diagrama",
+        tipo: "Gráfico",
+        texto: "Es un bloque diagrama geológico, de una sierra a un valle. De izquierda a derecha: un zócalo de granito y gneis, levantado y fallado; una cobertera de cretácico plegada encima; y una cuenca rellena de materiales detríticos del Mioceno, evaporitas, arcillas y margas, coronada por la caliza del páramo. Un río ha excavado el relleno y ha depositado aluviones. Es de autoría ajena: se describe y se enlaza.",
+        solucion: "Sierra de zócalo y cobertera, y cuenca sedimentaria de la Meseta. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
+        enlaces: [["Ver el documento en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=3023"]]
+      }
+    ]
+  },
+  {
+    id: "ri-2015-2a-historia",
+    examen: "ri-2015",
+    parte: "Supuesto de Historia, opción 2.A",
+    disciplina: "Historia",
+    titulo: "Mezclar para que nadie mande",
+    apartados: [
+      "Análisis y comentario de documentos históricos, a elegir entre las dos propuestas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«Entonces Clístenes, puesto al frente del pueblo en el cuarto año tras la caída de los tiranos, siendo arconte Iságoras, distribuyó primero a todos en diez tribus en lugar de las cuatro, porque quería mezclarlos, para que participaran más en el gobierno. De ahí viene el dicho de “no andar distinguiendo tribus” contra quienes quieren averiguar los linajes. Después hizo el Consejo de quinientos miembros en lugar de cuatrocientos, cincuenta de cada tribu; antes eran cien. No los repartió en doce tribus para no tener que dividir según las tritías que ya existían, pues de las cuatro tribus había doce tritías, y así la multitud no se habría mezclado.",
+          "Repartió también el país por demos en treinta partes: diez de los alrededores de la ciudad, diez de la costa y diez del interior. A estas partes las llamó tritías y asignó por sorteo tres a cada tribu, para que cada una participara de todas las comarcas. Hizo compañeros de demo a los que vivían en cada uno de los demos, para que no se delataran los nuevos ciudadanos al llamarse por el nombre del padre, sino que se nombraran por los demos; por eso los atenienses se llaman a sí mismos por los demos.",
+          "Estableció también demarcos, con el mismo cometido que los antiguos naucraros, pues puso los demos en lugar de las naucrarías. A unos demos les dio nombre por los lugares y a otros por sus fundadores, porque no todos se correspondían ya con los lugares. En cuanto a los linajes, las fratrías y los sacerdocios, dejó que cada cual los conservara según la tradición. A las tribus les puso como epónimos los diez héroes que la Pitia designó entre cien fundadores elegidos de antemano»."
+        ],
+        solucion: "Aristóteles, _Constitución de los atenienses_, 21: las reformas de Clístenes, 508-507 a. C.",
+        credito: "El mismo pasaje que cayó, en traducción propia del griego."
+      }
+    ]
+  },
+  {
+    id: "ri-2015-2b-historia",
+    examen: "ri-2015",
+    parte: "Supuesto de Historia, opción 2.B",
+    disciplina: "Historia",
+    titulo: "Un pacto en el que el rey no firma",
+    apartados: [
+      "Análisis y comentario de documentos históricos, a elegir entre las dos propuestas."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«En segundo lugar, como el derecho de representar la persona de todos se da a quien hacen soberano solo por un pacto de unos con otros, y no de él con ninguno de ellos, no puede haber quebrantamiento del pacto por parte del soberano; y, en consecuencia, ninguno de sus súbditos puede librarse de su sujeción con el pretexto de una infracción. Que quien es hecho soberano no hace pacto alguno con sus súbditos de antemano es manifiesto, porque o bien debe hacerlo con toda la multitud, como una parte del pacto, o bien debe hacer un pacto particular con cada hombre. Con el conjunto, como una parte, es imposible, porque aún no son una persona; y si hace tantos pactos particulares como hombres hay, esos pactos son nulos una vez que tiene la soberanía. […]",
+          "La opinión de que un monarca recibe su poder por un pacto, es decir, bajo condición, procede de no entender esta sencilla verdad: que los pactos, al no ser más que palabras y aliento, no tienen fuerza para obligar, contener, constreñir o proteger a ningún hombre, salvo la que reciben de la espada pública; es decir, de las manos libres de aquel hombre o asamblea de hombres que tiene la soberanía, y cuyas acciones son respaldadas por todos y ejecutadas con la fuerza de todos, unidos en él. Pero cuando se hace soberana a una asamblea de hombres, nadie imagina que en la institución haya habido un pacto semejante, pues ningún hombre es tan torpe como para decir, por ejemplo, que el pueblo de Roma hizo un pacto con los romanos para tener la soberanía bajo tales o cuales condiciones que, de no cumplirse, permitieran a los romanos deponer legalmente al pueblo romano. Que los hombres no vean que la razón es la misma en una monarquía y en un gobierno popular procede de la ambición de algunos, más favorables al gobierno de una asamblea, en la que pueden esperar participar, que al de la monarquía, de la que desesperan gozar»."
+        ],
+        solucion: "Thomas Hobbes, _Leviatán_, 1651, capítulo XVIII.",
+        credito: "El mismo pasaje que cayó, en traducción propia del inglés; se abrevia el centro."
+      }
+    ]
+  },
+  {
+    id: "ri-2015-3a-arte",
+    examen: "ri-2015",
+    parte: "Supuesto de Historia del Arte, opción 3.A",
+    disciplina: "Historia del Arte",
+    titulo: "Una sala alrededor de la orquesta y un retrato con basura",
+    apartados: [
+      "Análisis y comentario de documentos relacionados con la historia del arte, a elegir entre las dos propuestas."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ri-2015-3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 550,
+        alt: "Edificio amarillo de cubierta ondulada como una carpa",
+        solucion: "Hans Scharoun, Filarmónica de Berlín, 1960-1963.",
+        credito: "El mismo edificio: en el examen eran la planta y el alzado. A.Savin, Licencia Arte Libre, Wikimedia Commons."
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ri-2015-3a-arte-2.jpg",
+        ancho: 805,
+        alto: 1000,
+        alt: "Perfil humano hecho con objetos pegados: discos, madera, metal y papel",
+        solucion: "Kurt Schwitters, _Merzbild 1A (El psiquiatra)_, 1919. Museo Nacional Thyssen-Bornemisza, Madrid.",
+        credito: "Se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "ri-2015-3b-arte",
+    examen: "ri-2015",
+    parte: "Supuesto de Historia del Arte, opción 3.B",
+    disciplina: "Historia del Arte",
+    titulo: "Cápsulas de quita y pon y una piedra para el bosque",
+    apartados: [
+      "Análisis y comentario de documentos relacionados con la historia del arte, a elegir entre las dos propuestas."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ri-2015-3b-arte-1.jpg",
+        ancho: 835,
+        alto: 1250,
+        alt: "Torre formada por cubos grises con una ventana redonda cada uno",
+        solucion: "Kisho Kurokawa, torre de cápsulas Nakagin, Tokio, 1972.",
+        credito: "Jordy Meow, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ri-2015-3b-arte-2.jpg",
+        ancho: 1000,
+        alto: 721,
+        alt: "Tres formas redondeadas y pulidas de bronce apoyadas unas en otras",
+        solucion: "Jean Arp, _Escultura para perderse en el bosque_, 1932. Colección Peggy Guggenheim, Venecia.",
+        credito: "© VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "md-2015-1-historia",
+    examen: "md-2015",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Soldados lejos de casa",
+    apartados: [
+      "Comente el siguiente documento de carácter histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Es un texto adaptado del Instituto de Estudios Estratégicos sobre la acción exterior de las Fuerzas Armadas. Parte del artículo 8.1 de la Constitución, explica cómo la ONU pasó a autorizar a grupos de Estados desde la guerra del Golfo de 1991 y repasa la participación de España: Angola, Bosnia, Albania y Afganistán. Tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Las operaciones de paz de las Fuerzas Armadas españolas, 1988-2002.",
+        enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "md-2015-2-geografia",
+    examen: "md-2015",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "¿Describir lugares o buscar leyes?",
+    apartados: [
+      "Comente el siguiente documento de carácter geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Es un ensayo sobre el método de la geografía. Rechaza que sea una «ciencia integradora» única y defiende que debe buscar las leyes que rigen la distribución espacial de los fenómenos, no quedarse en describirlos. Tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Por las ideas, Fred K. Schaefer, «Excepcionalismo en geografía», 1953.",
+        enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "md-2015-3-arte",
+    examen: "md-2015",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Toledo con tormenta",
+    apartados: [
+      "Comente el siguiente documento de carácter artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/md-2015-3-arte-1.jpg",
+        ancho: 1100,
+        alto: 848,
+        alt: "Ciudad sobre una colina rocosa bajo un cielo oscuro, con un río y casas en primer término",
+        solucion: "Ignacio Zuloaga, _Vista de Toledo_, hacia 1911-1920. Real Academia de Bellas Artes de San Fernando, Madrid.",
+        credito: "Dominio público. Fotografía: Real Academia de Bellas Artes de San Fernando, sin el marco."
+      }
+    ]
+  },
+  {
+    id: "mc-2015-1-geografia",
+    examen: "mc-2015",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Todo el año llueve en tres meses",
+    apartados: [
+      "Comente el climograma en todos sus aspectos posibles y deduzca el tipo de clima al que pertenece. Realice un comentario sobre dicho clima, incluyendo la vegetación que le corresponde; sitúelo en el espacio del planeta."
+    ],
+    documentos: [
+      {
+        nombre: "Climograma",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/mc-2015-1-geografia-1.svg",
+        ancho: 760,
+        alto: 774,
+        alt: "Climograma con lluvias concentradas en julio, agosto y septiembre, y tabla con los datos de cada mes",
+        solucion: "Climograma de Nueva Delhi. Clima monzónico, con invierno seco; Cwa según la copia.",
+        credito: "Gráfico rehecho por OPÓgina con los datos del examen."
+      }
+    ]
+  },
+  {
+    id: "mc-2015-2-historia",
+    examen: "mc-2015",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "Lo que el Estado no puede tocar",
+    apartados: [
+      "Comente el fragmento del documento. Sitúelo en su contexto histórico, político y cronológico.",
+      "Desarrolle sus ideas principales, indique la obra de la que procede y la trascendencia e influencia posterior que tuvo."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "«… apelo a la conciencia de quienes persiguen, atormentan, destruyen y matan a otros hombres con el pretexto de la religión, y les pregunto si lo hacen por amistad y bondad hacia ellos o no. (…).",
+          "Considero necesario, por encima de todo, distinguir con exactitud los asuntos del gobierno civil de los de la religión, y fijar los justos límites que hay entre unos y otros. (…).",
+          "El Estado me parece una sociedad de hombres constituida solo para procurar, conservar y promover sus propios intereses civiles. Llamo intereses civiles a la vida, la libertad, la salud y el bienestar del cuerpo, y a la posesión de cosas externas, como dinero, tierras, casas, muebles y otras semejantes. El deber del magistrado civil es asegurar, mediante la ejecución imparcial de leyes iguales, a todo el pueblo en general y a cada uno de sus súbditos en particular, la justa posesión de estas cosas que pertenecen a la vida presente. (…).",
+          "Nadie, en fin, ni las personas particulares, ni las Iglesias, ni siquiera los Estados, tiene título justo para invadir los derechos civiles y los bienes terrenales de otro con el pretexto de la religión»."
+        ],
+        solucion: "John Locke, _Carta sobre la tolerancia_, 1689.",
+        credito: "El mismo pasaje que cayó, en traducción propia del inglés."
+      }
+    ]
+  },
+  {
+    id: "mc-2015-3a-arte",
+    examen: "mc-2015",
+    parte: "Ejercicio 3 de 3, primera obra",
+    disciplina: "Historia del Arte",
+    titulo: "Un instante antes de ser árbol",
+    apartados: [
+      "Comente en su contexto histórico y cronológico estas obras de arte. Indique autor, título y la etapa artística a la que pertenece. Establezca las influencias."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/mc-2015-3a-arte-1.jpg",
+        ancho: 809,
+        alto: 1250,
+        alt: "Joven que alcanza a una mujer cuyos dedos se convierten en ramas y hojas",
+        solucion: "Gian Lorenzo Bernini, _Apolo y Dafne_, 1622-1625. Galería Borghese, Roma.",
+        credito: "La misma obra, en otra fotografía: Architas, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "mc-2015-3b-arte",
+    examen: "mc-2015",
+    parte: "Ejercicio 3 de 3, segunda obra",
+    disciplina: "Historia del Arte",
+    titulo: "Animales pintados unos sobre otros",
+    apartados: [
+      "Comente en su contexto histórico y cronológico estas obras de arte. Indique autor, título y la etapa artística a la que pertenece. Establezca las influencias."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/mc-2015-3b-arte-1.jpg",
+        ancho: 1100,
+        alto: 748,
+        alt: "Panel con el calco de figuras de animales y signos superpuestos",
+        solucion: "Pinturas rupestres de Cantos de la Visera, Yecla (Murcia): arte levantino y esquemático.",
+        credito: "El mismo abrigo, en fotografía: Clemens Schmillen, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/mc-2015-3b-arte-2.jpg",
+        ancho: 1100,
+        alto: 741,
+        alt: "Pared de roca rojiza con manchas de pintura muy gastadas",
+        solucion: "Detalle de la pared con las pinturas.",
+        credito: "Clemens Schmillen, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2014-1a-historia",
+    examen: "an-2014",
+    parte: "Ejercicio práctico, 1A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Tres provincias para Augusto",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa histórico",
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2014-1a-historia-1.jpg",
+        ancho: 1100,
+        alto: 842,
+        alt: "Mapa de la península ibérica dividida en tres provincias romanas",
+        solucion: "División provincial de Hispania con Augusto: Tarraconense, Bética y Lusitania.",
+        credito: "El mismo asunto en otro mapa: Lucash, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2014-1b-historia",
+    examen: "an-2014",
+    parte: "Ejercicio práctico, 1B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "La península en veinte pedazos",
+    apartados: [
+      "Analice y comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa histórico",
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2014-1b-historia-1.jpg",
+        ancho: 1100,
+        alto: 858,
+        alt: "Mapa de la península en 1080 con reinos cristianos al norte y numerosas taifas al sur",
+        solucion: "La península ibérica en 1080: reinos cristianos y taifas.",
+        credito: "El mismo asunto en otro mapa: Tyk, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2014-2a-geografia",
+    examen: "an-2014",
+    parte: "Ejercicio práctico, 2A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Cárcavas, cine y muy poca lluvia",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/an-2014-2a-geografia-1.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Colinas desnudas surcadas por barrancos bajo un cielo claro",
+        solucion: "Desierto de Tabernas (Almería).",
+        credito: "El mismo paisaje, en otra fotografía: Pablo, CC BY 2.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2014-2b-geografia",
+    examen: "an-2014",
+    parte: "Ejercicio práctico, 2B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Un lago donde hubo hielo",
+    apartados: [
+      "Analice y comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/an-2014-2b-geografia-1.jpg",
+        ancho: 1100,
+        alto: 733,
+        alt: "Lago entre prados verdes y peñas calizas",
+        solucion: "Lago Enol, Covadonga (Asturias).",
+        credito: "El mismo paisaje, en otra fotografía: Xandra Gixela, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2014-3a-arte",
+    examen: "an-2014",
+    parte: "Ejercicio práctico, 3A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un sol de columnas retorcidas",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/an-2014-3a-arte-1.jpg",
+        ancho: 1100,
+        alto: 736,
+        alt: "Fachada barroca de ladrillo y piedra con dos torres y una gran cúpula detrás",
+        solucion: "Leonardo de Figueroa, iglesia de San Luis de los Franceses, Sevilla, 1699-1731.",
+        credito: "La misma obra, en otra fotografía: Cocolisa, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "an-2014-3b-arte",
+    examen: "an-2014",
+    parte: "Ejercicio práctico, 3B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Una puerta gótica en la ciudad del Renacimiento",
+    apartados: [
+      "Analice y comente la siguiente representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/an-2014-3b-arte-1.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Fachada lateral de una iglesia de piedra con portada gótica de arcos apuntados y mixtilíneos",
+        solucion: "Iglesia de San Pablo, Úbeda (Jaén), con portada del gótico final.",
+        credito: "El mismo edificio, en otra fotografía: JnCrlsMG, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ar-2014-a1-historia",
+    examen: "ar-2014",
+    parte: "Apartado a, texto 1",
+    disciplina: "Historia",
+    titulo: "Injusta, inicua y tiránica",
+    apartados: [
+      "Análisis y comentario de uno de los siguientes documentos históricos."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El autor sostiene que la guerra a los indios es injusta, porque no han hecho ninguna injuria a los cristianos; inicua, porque daña la fe y aleja de la conversión; y tiránica, porque es cruel y busca el provecho particular antes que el bien común. Concluye que el dominio ganado así es injusto, malo y tiránico. La traducción tiene derechos de autor: se resume y se enlaza.",
+        solucion: "Bartolomé de las Casas, _De unico vocationis modo_, 1536-1537.",
+        enlaces: [["Leer el texto en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2961"]]
+      }
+    ]
+  },
+  {
+    id: "ar-2014-a2-historia",
+    examen: "ar-2014",
+    parte: "Apartado a, texto 2",
+    disciplina: "Historia",
+    titulo: "Castigo en las calles de Zaragoza",
+    apartados: [
+      "Análisis y comentario de uno de los siguientes documentos históricos."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "El texto narra la ejecución en Zaragoza de dos acusados del asesinato del inquisidor Pedro Arbués: a Juan de Esperandeo lo arrastran, le cortan las manos ante la Seo y lo descuartizan; a su criado Vidal Durango lo ahogan antes, por haber confesado. Los restos se exponen en los caminos y en la puerta de la Diputación. Tiene derechos de autor: se resume y se enlaza.",
+        solucion: "José Ángel Sesma Muñoz, sobre el establecimiento de la Inquisición en la Corona de Aragón. Asesinato de Pedro Arbués, 1485.",
+        enlaces: [["Leer el texto en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2961"]]
+      }
+    ]
+  },
+  {
+    id: "ar-2014-b1-geografia",
+    examen: "ar-2014",
+    parte: "Apartado b, propuesta 1",
+    disciplina: "Geografía",
+    titulo: "Crestas paralelas y el sol de diciembre",
+    apartados: [
+      "Análisis y comentario de la imagen.",
+      "Calcule la inclinación máxima de los rayos solares en Madrid, latitud 40° 24’, el día 22 de diciembre. Razone el proceso.",
+      "El día del equinoccio de otoño el Sol pasa por el meridiano de un pueblo situado en el hemisferio sur, a una altura de 67° 14’. ¿Cuál es su latitud? Razone el proceso."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ar-2014-b1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 745,
+        alt: "Sierra boscosa de cimas alargadas con un valle en primer término",
+        solucion: "Relieve apalachense. Madrid: 26° 10’. Pueblo: 22° 46’ sur.",
+        credito: "Imagen equivalente, del mismo relieve: Soul landin, dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ar-2014-b2-geografia",
+    examen: "ar-2014",
+    parte: "Apartado b, propuesta 2",
+    disciplina: "Geografía",
+    titulo: "Un órgano de piedra frente al mar",
+    apartados: [
+      "Análisis y comentario de la imagen.",
+      "Calcule la inclinación máxima de los rayos solares en la isla de Gough, latitud 40° 00’ S, el día 22 de diciembre. Razone el proceso.",
+      "Calcule entre qué valores máximo y mínimo oscila el ángulo con que inciden los rayos solares en Madrid, latitud 40° 24’ N, a mediodía, a lo largo del año. Razone el proceso."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ar-2014-b2-geografia-1.jpg",
+        ancho: 938,
+        alto: 1250,
+        alt: "Acantilado formado por columnas de roca verticales sobre el mar",
+        solucion: "Los Órganos, La Gomera: disyunción columnar en una roca volcánica. Gough: 73° 26’. Madrid: entre 26° 10’ y 73° 02’.",
+        credito: "El mismo lugar que cayó: CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ar-2014-c1-arte",
+    examen: "ar-2014",
+    parte: "Apartado c, propuesta 1",
+    disciplina: "Historia del Arte",
+    titulo: "Una novia de cristal que nunca se casa",
+    apartados: [
+      "Análisis de la obra atendiendo a su contexto histórico y artístico; análisis, materiales, interpretación; importancia del autor en el mundo del arte, influencias y relaciones. Enumeración de otras obras del autor o su entorno."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ar-2014-c1-arte-1.jpg",
+        ancho: 749,
+        alto: 1000,
+        alt: "Dos grandes paneles de vidrio con figuras mecánicas y una red de grietas",
+        solucion: "Marcel Duchamp, _La novia desnudada por sus solteros, incluso_ o _El gran vidrio_, 1915-1923. Philadelphia Museum of Art.",
+        credito: "© Association Marcel Duchamp / VEGAP. Obra con derechos de autor: se incluye como cita, a baja resolución y con fin docente."
+      }
+    ]
+  },
+  {
+    id: "ar-2014-c2-arte",
+    examen: "ar-2014",
+    parte: "Apartado c, propuesta 2",
+    disciplina: "Historia del Arte",
+    titulo: "Una torre que quería ser árbol",
+    apartados: [
+      "Análisis de la obra atendiendo a su contexto histórico y artístico; análisis, materiales, interpretación; importancia del autor en el mundo del arte, influencias y relaciones. Enumeración de otras obras del autor o su entorno."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ar-2014-c2-arte-1.jpg",
+        ancho: 1100,
+        alto: 825,
+        alt: "Torre de hormigón gris con balcones curvos y grandes discos en lo alto",
+        solucion: "Francisco Javier Sáenz de Oiza, Torres Blancas, Madrid, 1964-1969.",
+        credito: "El mismo edificio: en el examen era la planta. Metro Centric, CC BY 2.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ga-2014-a1-historia",
+    examen: "ga-2014",
+    parte: "Ejercicio práctico, a.1",
+    disciplina: "Historia",
+    titulo: "El contador que vio salir la plata",
+    apartados: [
+      "Análisis y comentario del siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Valladolid, 1 de marzo de 1558",
+          "«En el nombre de la Santísima Trinidad (…) la orden que da Luis Ortiz, Contador de Castilla de S. M. y vecino de la ciudad de Burgos, para que no salgan los dineros de estos Reinos de España, antes vengan de otros a ellos, y para que bajen las cosas de los excesivos precios en que al presente están (…)",
+          "Lo primero que se deroguen las leyes del Reino por las cuales están los oficiales manuales aniquilados y despreciados y se promulguen y hagan otras a favor de ellos, dándoles honra y trabajo (…)",
+          "Lo primero se ha de considerar que la principal fuente del dinero del mundo es España, así por lo que en ella nace como por lo que viene de Indias. Y si se conservase en estos Reinos no podría ser menos sino que el poderosísimo Rey y señor nuestro allanase y sujetase con ello la mayor parte del universo que es de infieles, e hiciese que los otros Príncipes cristianos, no teniendo con qué le hacer la guerra, tuviesen por bien de hacer una paz perpetua con su Majestad, lo que redundaría en gran ensalzamiento de nuestra santa fe católica (…)»."
+        ],
+        solucion: "Luis Ortiz, _Memorial_ al rey para que no salgan dineros de España, 1558."
+      }
+    ]
+  },
+  {
+    id: "ga-2014-a2-historia",
+    examen: "ga-2014",
+    parte: "Ejercicio práctico, a.2",
+    disciplina: "Historia",
+    titulo: "Europa se llena de raíles",
+    apartados: [
+      "Análisis y comentario del siguiente mapa."
+    ],
+    documentos: [
+      {
+        nombre: "Mapa histórico",
+        tipo: "Mapa",
+        imagen: "assets/practicas/ga-2014-a2-historia-1.jpg",
+        ancho: 1100,
+        alto: 913,
+        alt: "Mapa antiguo de Europa con la red de ferrocarriles, muy densa en el centro",
+        solucion: "La red ferroviaria europea en el siglo XIX.",
+        credito: "Mapa equivalente, de 1896: en el examen cayeron dos juntos, de 1840 y 1880. Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ga-2014-b1-geografia",
+    examen: "ga-2014",
+    parte: "Ejercicio práctico, b.1",
+    disciplina: "Geografía",
+    titulo: "Dos líneas que tardaron en juntarse",
+    apartados: [
+      "Análisis y comentario de la gráfica."
+    ],
+    documentos: [
+      {
+        nombre: "Gráfico de líneas",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2014-b1-geografia-1.jpg",
+        ancho: 1100,
+        alto: 660,
+        alt: "Dos curvas, de natalidad y mortalidad en España, que descienden desde el siglo XIX",
+        solucion: "Transición demográfica en España, 1858-2007.",
+        credito: "Gráfico equivalente, hecho por OPÓgina con datos de Human Mortality Database y otras fuentes, vía Our World in Data, CC BY. El del examen empezaba en 1858."
+      }
+    ]
+  },
+  {
+    id: "ga-2014-b2-geografia",
+    examen: "ga-2014",
+    parte: "Ejercicio práctico, b.2",
+    disciplina: "Geografía",
+    titulo: "Pliegues con nombre francés",
+    apartados: [
+      "Análisis y comentario de la imagen, identificando las principales formas de relieve."
+    ],
+    documentos: [
+      {
+        nombre: "Bloque diagrama",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2014-b2-geografia-1.jpg",
+        ancho: 1100,
+        alto: 851,
+        alt: "Bloque diagrama de un relieve plegado con números del 1 al 9",
+        solucion: "Relieve jurásico: 1, comba; 2, cluse; 3, mont; 4, ruz; 5, val; 6, crestas; 7, anticlinal; 8, sinclinal; 9, mont derivado.",
+        credito: "Bloque diagrama equivalente: Ggbb, CC BY-SA 3.0, Wikimedia Commons; nombres cambiados por números."
+      }
+    ]
+  },
+  {
+    id: "ga-2014-c-arte",
+    examen: "ga-2014",
+    parte: "Ejercicio práctico, c",
+    disciplina: "Historia del Arte",
+    titulo: "Dos espirales que cuentan una victoria",
+    apartados: [
+      "Compare, identifique y comente estas dos láminas de arte."
+    ],
+    documentos: [
+      {
+        nombre: "Maqueta",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ga-2014-c-arte-1.jpg",
+        ancho: 935,
+        alto: 1250,
+        alt: "Maqueta de una torre inclinada formada por dos espirales de listones",
+        solucion: "Vladímir Tatlin, _Monumento a la Tercera Internacional_, 1919-1920.",
+        credito: "La misma obra: en el examen era un dibujo del proyecto. Dominio público, según Wikimedia Commons."
+      },
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ga-2014-c-arte-2.jpg",
+        ancho: 833,
+        alto: 1250,
+        alt: "Columna romana cubierta por una banda de relieves en espiral",
+        solucion: "Columna de Marco Aurelio, Roma, 176-192.",
+        credito: "Diego Delso, CC BY-SA 4.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "md-2014-1-historia",
+    examen: "md-2014",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Escribir para que no se olvide",
+    apartados: [
+      "Comente el siguiente documento de carácter histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Es el prólogo de una crónica latina del siglo XIII. Un arzobispo de Toledo la dedica al rey Fernando III y explica por qué hace falta escribir la historia: sin las letras, el olvido borraría las ciencias y los hechos de los príncipes. Después enumera sus fuentes y anuncia un relato que va de los primeros pobladores de España hasta su rey. La traducción es moderna y tiene derechos: se resume y se enlaza.",
+        solucion: "Rodrigo Jiménez de Rada, _Historia de los hechos de España_ (_De rebus Hispaniae_), prólogo, 1243.",
+        enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf"]]
+      }
+    ]
+  },
+  {
+    id: "md-2014-2-geografia",
+    examen: "md-2014",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Un mapa que tumba el cilindro",
+    apartados: [
+      "Comente el siguiente documento de carácter geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/md-2014-2-geografia-1.jpg",
+        ancho: 667,
+        alto: 1046,
+        alt: "Mapa del mundo con una red de meridianos curvos y las masas de tierra muy deformadas",
+        solucion: "Proyección de Mercator transversa, con meridiano central en 90° O.",
+        credito: "Mapa rehecho por OPÓgina con la misma proyección; datos de Natural Earth, dominio público."
+      }
+    ]
+  },
+  {
+    id: "md-2014-3-arte",
+    examen: "md-2014",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Un Cristo a punto de caerse",
+    apartados: [
+      "Comente el siguiente documento de carácter artístico."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/md-2014-3-arte-1.jpg",
+        ancho: 580,
+        alto: 1250,
+        alt: "Escultura de madera policromada de un hombre delgado con manto dorado y corona de espinas",
+        solucion: "Alonso Berruguete, _Ecce Homo_, hacia 1525. Museo Nacional de Escultura, Valladolid.",
+        credito: "Rodelar, CC BY-SA 3.0, Wikimedia Commons, recortada."
+      }
+    ]
+  },
+  {
     id: "cm-2021-historia",
     examen: "cm-2021",
     parte: "Práctico de Historia",

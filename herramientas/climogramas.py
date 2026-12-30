@@ -57,7 +57,7 @@ def climograma(nombre, titulo, t, p, tmax, paso, cabecera=None, lluvia_izquierda
             for i in range(6):
                 k, yy = c * 6 + i, y + f * (i + 1)
                 o += [texto(x + 12, yy + 26, NOMBRE[k], 21, "start"), texto(x + 210, yy + 26, num(t[k]), 21, "end"),
-                      texto(x + 332, yy + 26, p[k], 21, "end"), linea(x, yy + f, x + 348, yy + f)]
+                      texto(x + 332, yy + 26, num(p[k]), 21, "end"), linea(x, yy + f, x + 348, yy + f)]
         alto = y + f * 7 + 20
     guarda(nombre, titulo, alto, o)
 
@@ -100,6 +100,8 @@ climograma("an-2018-2b-geografia-1", "Climograma y tabla de datos mensuales",
 climograma("cb-2016-f-geografia-1", "Climograma",
            [10, 12, 15, 20, 22, 25, 28, 28, 27, 20, 15, 10], [110, 90, 87, 90, 130, 150, 122, 110, 150, 110, 118, 121], 90, 10,
            "Precipitación total: 1388 mm · Temperatura media: 19,3 °C", lluvia_izquierda=True)
+climograma("mc-2015-1-geografia-1", "Climograma y tabla de datos mensuales",
+           [14.1, 16.9, 22.4, 28.6, 32.9, 33.8, 31, 29.8, 29.2, 26, 20.3, 15.4], [22.7, 20.1, 14.5, 10.1, 15, 67.9, 200.4, 200.3, 122.5, 18.5, 3, 10], 110, 10, lluvia_izquierda=True, tabla=True)
 hidrograma("mc-2023-rios-1", "Luchena en Valdeinfierno", [1.26, .31, .48, 1.74, 1.10, 1.74, .15, .31, 3.48, .95, .15, .31], 4, 2, "1,05", "2,45", "429")
 hidrograma("mc-2023-rios-2", "Narcea en Corias", [1.69, 1.55, 1.49, 1.36, 1.09, .67, .38, .27, .29, .57, 1.06, 1.57], 2, 1, "15,3", "28,81", "531")
 hidrograma("mc-2023-rios-3", "Tormes en Puente Congosto", [1.46, 1.15, 1.53, 1.58, 1.22, .57, .10, .01, .10, 1.21, 1.40, 1.68], 2, 1, "26,92", "3,71", "7257")

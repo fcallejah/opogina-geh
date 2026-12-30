@@ -3435,6 +3435,570 @@ const pautas = {
     terminos: [["Trono de gracia", "Dios Padre que muestra al Hijo muerto."], ["Donante", "quien encarga la obra y aparece en ella."], ["Grisalla", "pintura en grises que imita la escultura."]],
     error: "Suponer que está completo. Probablemente se perdió la parte central."
   },
+  "cl-2015-1-historia": {
+    pista: "Busca Belgrado en los tres. ¿De qué país es capital cada vez?",
+    pasos: [
+      "Clasifica: tres mapas políticos de fechas distintas. El asunto es el cambio de fronteras en los Balcanes.",
+      "Explica el primero: imperio multinacional en retroceso. Congreso de Berlín (1878) y guerras balcánicas (1912-1913).",
+      "Explica el segundo: el reino de 1918 y la federación de Tito, con seis repúblicas, dos provincias autónomas y un equilibrio delicado.",
+      "Explica el tercero: guerras de 1991 a 1999, unión de Serbia y Montenegro, separada en 2006. Kosovo se declara independiente en 2008, sin reconocimiento de todos.",
+      "Compara: imperio, federación y Estados nacionales. Ninguna frontera coincide con los pueblos que viven dentro."
+    ],
+    terminos: [["Cuestión de Oriente", "disputa por la herencia del Imperio otomano."], ["Balcanización", "división de un Estado en otros enfrentados."], ["Millet", "comunidad religiosa con autonomía en el Imperio otomano."]],
+    error: "Comentar cada mapa por separado, sin decir qué cambia."
+  },
+  "cl-2015-2-historia": {
+    pista: "Una de las partes tiene nombre romano y la otra, nombres de aquí.",
+    pasos: [
+      "Clasifica: texto jurídico y epigráfico en bronce, fuente primaria. La fecha sale de los cónsules: año 1 d. C.",
+      "Explica el contenido: una comunidad de los ástures elige patrono a Cayo Asinio Galo; él los recibe como clientes. El pacto se hereda.",
+      "Contextualiza: veinte años después de las guerras cántabras y con minas de oro cerca. Roma ordena el noroeste.",
+      "Relaciona: _hospitium_ y clientela unen una costumbre indígena con una institución romana. Es romanización pactada.",
+      "Valora: muestra nombres, comunidades y convento jurídico. El «convento de Ara Augusta» que cita aún se discute."
+    ],
+    terminos: [["Patronato", "protección de un poderoso a cambio de lealtad."], ["Convento jurídico", "división para administrar justicia."], ["Epigrafía", "estudio de las inscripciones."]],
+    error: "Hablar de igualdad entre las partes. Es un pacto desigual."
+  },
+  "cl-2015-3-geografia": {
+    pista: "Los cuatro tienen árboles. ¿En cuáles los ha puesto o colocado alguien?",
+    pasos: [
+      "Ordena por grado de intervención: pinar, muchas veces repoblado; dehesa, bosque aclarado; ladera en terrazas y huerto de limoneros.",
+      "Compara el medio: suelo arenoso y frío del interior; litoral sin heladas; montaña húmeda; penillanura silícea.",
+      "Compara lo humano: resina y madera, regadío y exportación, cerezo y minifundio, ganadería extensiva y gran propiedad.",
+      "Sitúa: Tierra de Pinares, huerta murciana, norte de Cáceres y suroeste peninsular.",
+      "Impacto y medidas: incendios y abandono, falta de agua, erosión de terrazas y seca de la encina. Gestión forestal, riego eficiente, turismo medido y relevo generacional."
+    ],
+    terminos: [["Agrosistema", "ecosistema transformado para producir alimentos."], ["Abancalamiento", "terrazas para cultivar en pendiente."], ["Extensivo", "con poca inversión por hectárea."]],
+    error: "Describir plantas. Se piden los factores que explican el paisaje."
+  },
+  "cl-2015-4-geografia": {
+    pista: "Uno da totales por país y otro, un índice. No se comparan igual.",
+    pasos: [
+      "Clasifica: dos mapas de coropletas y una imagen elaborada con satélites.",
+      "Describe: Estados Unidos y China lideran las emisiones; luz en Europa, Norteamérica, Japón e India; IDH bajo en el África subsahariana.",
+      "Busca lo que coincide: más desarrollo, más energía y más luz. Y las excepciones: la India emite mucho por población, y Australia tiene IDH muy alto y poca luz.",
+      "Critica los datos: las emisiones totales esconden las de cada persona y las importadas. El IDH es una media nacional.",
+      "Impacto y medidas: calentamiento, noche perdida y desigualdad. Acuerdos climáticos, eficiencia, renovables y financiación para los países pobres."
+    ],
+    terminos: [["IDH", "índice con esperanza de vida, educación y renta."], ["Huella de carbono", "gases emitidos por una persona, producto o país."], ["Justicia climática", "reparto justo de los costes del cambio climático."]],
+    error: "Culpar a los países por el total sin mirar su población."
+  },
+  "cl-2015-5-arte": {
+    pista: "En el cuadro, busca al pintor. En la villa, busca la puerta principal.",
+    pasos: [
+      "Goya: retrato de grupo en Arenas de San Pedro. Don Luis, apartado de la corte por su matrimonio desigual, juega a las cartas.",
+      "Analiza: la peinadora y la esposa en el centro, luz de vela, criados y nobles juntos y autorretrato que recuerda a Velázquez.",
+      "Palladio: planta centralizada, cuatro pórticos iguales, sala circular con cúpula y proporciones exactas.",
+      "Interpreta la villa: mirador en una colina y templo aplicado a una casa. Humanismo veneciano y lectura de Vitruvio.",
+      "Cierra: Goya prepara _La familia de Carlos IV_; Palladio llega a Inglaterra y a Estados Unidos con el palladianismo."
+    ],
+    terminos: [["Planta centralizada", "la que se organiza alrededor de un punto."], ["Pórtico", "espacio con columnas ante una entrada."], ["Matrimonio morganático", "unión con alguien de rango inferior, sin derechos plenos."]],
+    error: "Buscar una relación forzada entre las dos. Son comentarios distintos."
+  },
+  "cl-2015-6-arte": {
+    pista: "Todos miran a Roma. ¿Qué toma prestado cada uno?",
+    pasos: [
+      "Encuentra el tema común: la imagen del poder y su herencia imperial romana.",
+      "Tetrarcas: cuatro figuras iguales, abrazo y espada. Importa el cargo, no el rostro.",
+      "Carlomagno: jinete con globo, eco de Marco Aurelio. Legitima el Imperio renovado.",
+      "Carlos V: vence a la Furia, idea tomada de Virgilio. La armadura se quita y queda el héroe desnudo.",
+      "Napoleón: cuerpo de dios clásico para un general vivo. No le gustó. Compara los medios: pórfido, bronce y mármol; concordia, caballo, virtud y divinidad."
+    ],
+    terminos: [["Iconología", "interpretación del significado profundo de una imagen."], ["Pórfido", "piedra rojiza reservada a los emperadores."], ["Concordia", "unión entre gobernantes."]],
+    error: "Describir cuatro estatuas y no contestar a «relacione»."
+  },
+  "vc-2015-1-geografia": {
+    pista: "Mira dónde acaban los puntos rojos y empiezan los azules.",
+    pasos: [
+      "Clasifica: mapa temático de jerarquía urbana, con símbolos de color y tamaño.",
+      "Describe: eje litoral casi continuo, dos áreas fuertes en Valencia y en Alicante-Elche, y ciudades medias industriales en el interior sur.",
+      "Explica: llanura costera, regadío, puertos, autopista y ferrocarril, industria del calzado, textil y cerámica, y turismo.",
+      "Señala el desequilibrio: comarcas de interior con pueblos muy pequeños y envejecidos.",
+      "Impacto y medidas: litoral urbanizado, riesgo de inundación y despoblación. Corredor mediterráneo, transporte comarcal, servicios en cabeceras y suelo protegido."
+    ],
+    terminos: [["Jerarquía urbana", "orden de las ciudades según su tamaño y funciones."], ["Ciudad media", "la que enlaza su comarca con las grandes ciudades."], ["Conurbación", "unión física de ciudades que crecen."]],
+    error: "Hablar solo del tamaño. Cuentan las funciones y el área de influencia."
+  },
+  "vc-2015-2-historia": {
+    pista: "Es un nacionalista checo que defiende un imperio. ¿Qué teme más?",
+    pasos: [
+      "Clasifica: carta política pública. Palacký, historiador checo, rechaza la invitación al Parlamento de Fráncfort.",
+      "Resume: Rusia amenaza, los pueblos pequeños solos no resisten y Austria los protege, siempre que los trate por igual.",
+      "Contextualiza: revoluciones de 1848, dudas sobre incluir Austria en Alemania y Congreso Eslavo de Praga.",
+      "Explica la postura: austroeslavismo, un federalismo de naciones dentro del Imperio. No pide un Estado checo.",
+      "Sigue el hilo: compromiso de 1867, que solo favorece a los húngaros, y desaparición del Imperio en 1918. Con lo que vino después, la frase se relee con interés."
+    ],
+    terminos: [["Austroeslavismo", "idea de unir a los eslavos dentro de una Austria federal."], ["Pequeña Alemania", "unificación alemana sin Austria."], ["Paneslavismo", "movimiento que busca la unión de los eslavos, a menudo bajo Rusia."]],
+    error: "Suponer que todo nacionalismo pide la independencia."
+  },
+  "vc-2015-3a-arte": {
+    pista: "En los mosaicos hay uvas. ¿Son de Baco o de Cristo?",
+    pasos: [
+      "Identifica: mausoleo de una hija de Constantino, hacia 340-350. Arte paleocristiano.",
+      "Analiza: planta circular, doce pares de columnas, cúpula sobre tambor con ventanas y deambulatorio con bóveda de mosaico.",
+      "Observa la luz: centro claro y anillo en penumbra.",
+      "Interpreta: la vendimia es un tema pagano que se lee como eucaristía. Un mundo que cambia sin romper.",
+      "Relaciona: mausoleos romanos y Panteón; después, baptisterios, San Vital y la Rotonda del Santo Sepulcro."
+    ],
+    terminos: [["Deambulatorio", "pasillo que rodea el espacio central."], ["Tambor", "cuerpo que eleva la cúpula."], ["Sincretismo", "mezcla de creencias o símbolos."]],
+    error: "Llamarla basílica. La planta es central."
+  },
+  "vc-2015-3b-arte": {
+    pista: "Agáchate. Lo mejor está debajo del duque.",
+    pasos: [
+      "Identifica: escultura gótica borgoñona. Lo empieza Jean de Marville, lo sigue Sluter y lo acaba su sobrino Werve.",
+      "Analiza: yacente policromado, losa negra y unas cuarenta figuras de alabastro bajo arcos, cada una distinta.",
+      "Observa: mantos pesados, rostros tapados y gestos de dolor contenido. Volumen muy real.",
+      "Interpreta: el cortejo fúnebre queda para siempre. La cartuja de Champmol era el panteón de la dinastía.",
+      "Relaciona: _Pozo de Moisés_, tumba de Philippe Pot y sepulcros castellanos, como los de Miraflores. Anticipa a los flamencos."
+    ],
+    terminos: [["Plorante", "figura que llora en un sepulcro."], ["Yacente", "estatua tumbada del difunto."], ["Alabastro", "piedra blanda y translúcida."]],
+    error: "Fijarse solo en el yacente, muy restaurado tras la Revolución."
+  },
+  "vc-2015-3c-arte": {
+    pista: "El Niño no mira al frente ni bendice sin más. Se acerca a su madre.",
+    pasos: [
+      "Identifica: frontal de altar, temple sobre tabla, románico catalán hacia 1200.",
+      "Lee las escenas: Anunciación y Visitación, Nacimiento, Reyes y Presentación en el templo. María, en el centro.",
+      "Analiza: fondos planos de color, contorno negro, pliegues que ya dan volumen y gestos más humanos.",
+      "Interpreta: el frontal hace visible el altar y sustituye a piezas de orfebrería. Auge del culto a María.",
+      "Relaciona: influencia bizantina hacia 1200. Compara con el frontal de la Seu d’Urgell, más rígido."
+    ],
+    terminos: [["Frontal o antipendio", "tabla que cubre la parte delantera del altar."], ["Temple", "pintura con huevo como aglutinante."], ["Kyriotissa", "Virgen como trono de Dios."]],
+    error: "Describir «rigidez románica» sin ver que aquí empieza a romperse."
+  },
+  "ex-2015-h-historia": {
+    pista: "¿Qué es el «sable» que dice que gobernaba en lugar del cetro?",
+    pasos: [
+      "Clasifica: discurso parlamentario de un político moderado, fuente primaria y de parte.",
+      "Resume: ataque a Espartero como dictador ateo y partidista, y propuesta de adelantar la mayoría de edad.",
+      "Contextualiza: regencia de Espartero (1840-1843), bombardeo de Barcelona, pronunciamiento de Narváez y Prim, y fallo de los progresistas.",
+      "Explica el recurso: la ley pedía catorce años; Isabel jura en noviembre de 1843, con trece. La historia se usa como «agüero».",
+      "Cierra: década moderada, Constitución de 1845 y evolución de Donoso hacia el pensamiento autoritario del discurso de 1849."
+    ],
+    terminos: [["Regencia", "gobierno en nombre de un rey menor."], ["Moderados", "liberales conservadores, partidarios de reforzar a la Corona."], ["Ayacuchos", "militares cercanos a Espartero."]],
+    error: "Creer a la letra el retrato de Espartero. Lo hace su adversario."
+  },
+  "ex-2015-g-geografia": {
+    pista: "Las calles son rectas, las casas se parecen y hay agua cerca. Alguien lo planeó.",
+    pasos: [
+      "Describe: plano regular, casas bajas, silos, carretera, parcelas geométricas de regadío y llanura.",
+      "Explica lo físico: vega del Guadiana, suelo aluvial, clima mediterráneo continental con verano seco y largo.",
+      "Explica lo humano: Instituto Nacional de Colonización, Plan Badajoz (1952), pantanos de Cíjara y Orellana, y colonos con lote y casa.",
+      "Tipología: agricultura de regadío del interior. Maíz, arroz, tomate para industria y frutales, junto a cooperativas.",
+      "Valora: exportación, ayudas de la PAC e industria del tomate; frente a precios bajos, dependencia del agua, envejecimiento y nitratos. Medidas: riego por goteo, transformación local, relevo generacional y buen uso de los fondos europeos."
+    ],
+    terminos: [["Pueblo de colonización", "núcleo creado por el Estado para poblar nuevos regadíos."], ["Lote", "tierra que recibía cada colono."], ["Agroindustria", "industria que transforma productos del campo."]],
+    error: "Alabar o condenar el Plan Badajoz sin más. Mejoró el riego y tocó poco la gran propiedad."
+  },
+  "ex-2015-a-arte": {
+    pista: "Cuenta las figuras y mira lo juntas que están. No hay paisaje donde descansar.",
+    pasos: [
+      "Identifica: Luis de Morales, el Divino, activo en Badajoz. Tabla de retablo sobre el Entierro de Cristo.",
+      "Analiza: figuras en primer plano, espacio estrecho, colores fríos con algún acento, cuerpos alargados y piel casi de esmalte.",
+      "Busca las fuentes: detalle flamenco, difuminado leonardesco y manierismo italiano a través de grabados.",
+      "Interpreta: piedad íntima de la Contrarreforma, pensada para conmover. Clientela de obispos y conventos, como Juan de Ribera.",
+      "Valora: es de los pocos retablos suyos que siguen en su iglesia. Compara con su _Piedad_ y con El Greco."
+    ],
+    terminos: [["Sfumato", "paso suave de la luz a la sombra."], ["Devoción privada", "oración personal ante una imagen."], ["Manierismo", "arte del siglo XVI que alarga y tensa las formas."]],
+    error: "Hablar solo de las Vírgenes con Niño. El detalle es de otro tema."
+  },
+  "ri-2015-1a-geografia": {
+    pista: "Los estratos de la cima forman una cuna. Eso era un valle, no una montaña.",
+    pasos: [
+      "Describe: cima en forma de barco, estratos que se hunden hacia el centro, paredes calizas y laderas blandas con bosque.",
+      "Explica: sinclinal colgado. La erosión vacía los anticlinales vecinos, y lo que era fondo queda arriba. Relieve invertido y modelado glaciar.",
+      "Calcula los índices: humedad, 100 × 289,95 / 1345,40 = 21,6; aridez, 100 × 723,23 / 1345,40 = 53,8.",
+      "Clasifica: con Im = 21,6 − 0,6 × 53,8 sale −10,7, subhúmedo seco, C₁. Si se restan sin ponderar sale −32,2, y de ahí el D de la copia. Di qué fórmula usas. A’, megatérmico, por pasar de 1140 mm; a’, porque el verano reúne solo el 22 %.",
+      "Remata: exceso en verano, w. Esos datos son de un lugar tropical y no de la foto. Impacto y medidas en la montaña: abandono de pastos, turismo y protección del Parque Natural de los Valles Occidentales."
+    ],
+    terminos: [["Sinclinal colgado", "fondo de pliegue que queda en alto por la erosión."], ["Evapotranspiración potencial", "agua que se perdería si no faltara."], ["Índice hídrico", "relación entre exceso y falta de agua."]],
+    error: "Asignar el clima de la tabla al Pirineo sin mirar los números."
+  },
+  "ri-2015-1b-geografia": {
+    pista: "Lo más joven está arriba en la cuenca y lo más viejo, arriba en la sierra.",
+    pasos: [
+      "Ordena en el tiempo: zócalo hercínico, mares del Mesozoico, orogenia alpina, relleno de la cuenca en el Mioceno y ríos del Cuaternario.",
+      "Describe las formas: sierra en bloque con fallas, cuestas en el borde, páramo, laderas y campiña, y terrazas con vega.",
+      "Explica: rocas duras arriba y blandas debajo dan relieve en mesas. La caliza protege.",
+      "Resuelve B₄rA’a’: índice hídrico entre 80 y 100, muy húmedo; sin falta de agua; calor todo el año; verano con menos del 48 % de la eficacia térmica. Es un clima ecuatorial o tropical lluvioso.",
+      "Relaciona usos: pastos en la sierra, cereal en páramo y campiña, regadío en la vega. Impacto: yeseras, erosión y acuíferos. Medidas: restaurar canteras y conservar suelos."
+    ],
+    terminos: [["Cobertera", "capas de sedimentos sobre el zócalo."], ["Evaporitas", "rocas formadas al secarse agua salada, como el yeso."], ["Páramo", "superficie alta y llana coronada por caliza."]],
+    error: "Leer cada letra sin decir dónde se da ese clima."
+  },
+  "ri-2015-2a-historia": {
+    pista: "¿Por qué se cambian los apellidos? No es un detalle.",
+    pasos: [
+      "Clasifica: obra de la escuela de Aristóteles, del siglo IV a. C., casi dos siglos después de los hechos. El papiro se conoció en 1890.",
+      "Resume: diez tribus en vez de cuatro, treinta tritías de tres zonas, demos y Consejo de quinientos.",
+      "Explica el fin: romper las redes de las grandes familias. Cada tribu junta gente de la ciudad, la costa y el interior.",
+      "Contextualiza: caída de los tiranos en 510, rivalidad con Iságoras y apoyo de Esparta a este. Antes, Solón; después, Efialtes y Pericles.",
+      "Valora: se habla de isonomía, igualdad ante la ley, antes que de democracia. Mujeres, metecos y esclavos quedan fuera."
+    ],
+    terminos: [["Demo", "aldea o barrio, base de la ciudadanía."], ["Tritía", "tercio de una tribu."], ["Isonomía", "igualdad ante la ley."]],
+    error: "Atribuirle el ostracismo como dato seguro de este texto. Aquí no aparece."
+  },
+  "ri-2015-2b-historia": {
+    pista: "¿Quién pacta con quién? El soberano no está en la lista.",
+    pasos: [
+      "Clasifica: tratado de filosofía política, publicado en Londres en 1651.",
+      "Resume: los súbditos pactan entre sí; el soberano no promete nada y no puede incumplir. Los pactos sin espada son palabras.",
+      "Contextualiza: guerra civil inglesa, ejecución de Carlos I en 1649 y exilio del autor en París.",
+      "Explica la novedad: el poder absoluto no viene de Dios, sino de los hombres, por miedo a la guerra de todos contra todos. Sirve también para una asamblea.",
+      "Compara: Bodino y Bossuet antes y después; Locke, para quien el gobierno sí puede perder el poder, y Rousseau."
+    ],
+    terminos: [["Contrato social", "acuerdo imaginado que funda el Estado."], ["Estado de naturaleza", "situación sin gobierno."], ["Soberanía", "poder supremo sobre un territorio."]],
+    error: "Meterlo entre los defensores del derecho divino."
+  },
+  "ri-2015-3a-arte": {
+    pista: "En la primera, piensa desde dentro hacia fuera. En la segunda, busca una nariz.",
+    pasos: [
+      "Scharoun: arquitectura orgánica. La sala manda y el exterior es su consecuencia. Público en terrazas alrededor de la orquesta.",
+      "Contextualiza: Berlín occidental, junto al Muro, levantado en 1961. Imagen de una sociedad abierta.",
+      "Schwitters: dadaísmo de Hannover. Óleo y objetos encontrados sobre lienzo, con un perfil reconocible.",
+      "Interpreta: restos de una sociedad rota tras la guerra. «Merz» sale de un trozo de la palabra Kommerz.",
+      "Relaciona: Häring y Aalto; Picasso, Duchamp y el arte pobre. Ambas dan valor a lo irregular."
+    ],
+    terminos: [["Arquitectura orgánica", "la que adapta la forma a la vida y al lugar."], ["Ensamblaje", "obra hecha con objetos unidos."], ["Merz", "nombre que Schwitters dio a su arte."]],
+    error: "Llamar cubista al segundo porque lleva cosas pegadas."
+  },
+  "ri-2015-3b-arte": {
+    pista: "La primera se pensó para cambiar piezas. Nunca se cambió ninguna.",
+    pasos: [
+      "Kurokawa: metabolismo japonés. Dos torres de hormigón y 140 cápsulas prefabricadas y atornilladas, para vivir una persona.",
+      "Explica la idea: la ciudad como ser vivo que renueva sus células. Cuenta el final: demolición en 2022 y cápsulas llevadas a museos.",
+      "Arp: dadaísta y surrealista. Formas biomorfas, sin base fija, que cada uno puede colocar.",
+      "Interpreta: naturaleza sin copia, azar y tacto. Quería dejarla en el bosque, como una piedra más.",
+      "Relaciona: Archigram y la vivienda mínima; Miró, Moore y Brancusi. Lo vivo inspira a los dos por caminos opuestos."
+    ],
+    terminos: [["Metabolismo", "grupo japonés que pensaba la ciudad como organismo."], ["Biomorfismo", "formas que recuerdan a seres vivos."], ["Prefabricación", "construcción por piezas hechas en fábrica."]],
+    error: "Comentar solo una. La opción incluye las dos."
+  },
+  "md-2015-1-historia": {
+    pista: "¿Quién firma el texto? Una institución habla bien de sí misma.",
+    pasos: [
+      "Clasifica: texto divulgativo e institucional, reciente, de fuente interesada.",
+      "Resume: base constitucional, cambio en las misiones de la ONU y lista de intervenciones.",
+      "Contextualiza: final de la Guerra Fría, ingreso en la OTAN (1982) y referéndum de 1986, y primera misión en Angola en 1988-1989.",
+      "Explica la función política: normalizar el Ejército tras la dictadura y dar peso internacional. Fin del servicio militar en 2001.",
+      "Matiza: bajas, debate sobre Irak (2003) y autorización de las Cortes desde la Ley Orgánica 5/2005. Actualiza con el Líbano y el Báltico."
+    ],
+    terminos: [["Cascos azules", "fuerzas de los Estados bajo mando de la ONU."], ["Injerencia humanitaria", "intervención en un Estado para proteger a su población."], ["OTAN", "alianza militar occidental fundada en 1949."]],
+    error: "Repetir la lista de misiones. Hay que explicar el cambio."
+  },
+  "md-2015-2-geografia": {
+    pista: "El autor discute con otro geógrafo muy famoso, aunque aquí no lo nombre.",
+    pasos: [
+      "Clasifica: texto teórico, de debate académico.",
+      "Resume: la geografía no es un caso aparte. Debe explicar con leyes, como las demás ciencias.",
+      "Identifica la polémica: contra Hartshorne y la geografía regional, que estudia lo único de cada lugar.",
+      "Contextualiza: positivismo lógico, auge de la estadística y de los ordenadores. Vienen Bunge, Haggett y Christaller recuperado.",
+      "Valora: ganó rigor y perdió a las personas. Respuesta desde la geografía humanista y la crítica, con Tuan y el Harvey de 1973."
+    ],
+    terminos: [["Excepcionalismo", "idea de que una ciencia tiene un método propio y distinto."], ["Nomotético", "que busca leyes generales."], ["Idiográfico", "que estudia lo singular."]],
+    error: "Presentar el debate como cerrado. Los dos enfoques siguen vivos."
+  },
+  "md-2015-3-arte": {
+    pista: "El cielo recuerda a otro pintor que vivió allí tres siglos antes.",
+    pasos: [
+      "Identifica: Ignacio Zuloaga, óleo de hacia 1911-1920.",
+      "Analiza: vista alta, caserío apretado, pincelada gruesa, ocres y grises, y nubes que aplastan la ciudad.",
+      "Relaciona con El Greco: Zuloaga lo coleccionó y ayudó a recuperarlo. Es un homenaje a su _Vista de Toledo_.",
+      "Contextualiza: generación del 98, Castilla como alma de España y éxito del pintor en París y Nueva York.",
+      "Matiza: la «España negra» gustó fuera y molestó dentro. Contrasta con la luz de Sorolla."
+    ],
+    terminos: [["España negra", "visión sombría y tradicional del país."], ["Regeneracionismo", "corriente que buscaba remedios a la crisis tras 1898."], ["Veduta", "vista de una ciudad."]],
+    error: "Atribuirlo a El Greco. La pincelada y las casas son de otra época."
+  },
+  "mc-2015-1-geografia": {
+    pista: "Mira qué pasa con la temperatura cuando llega la lluvia: baja.",
+    pasos: [
+      "Lee: 705 mm, 25 °C de media, máximo de 33,8 °C en junio, antes de las lluvias, y amplitud de 19,7 °C.",
+      "Describe la lluvia: tres cuartas partes entre julio y septiembre; ocho meses secos según Gaussen.",
+      "Clasifica: Cwa, por el mes más frío de 14,1 °C y el invierno seco. Con el umbral de aridez de Köppen actual queda en BSh, estepa cálida; dilo si lo sabes.",
+      "Explica: monzón de verano del Índico y viento seco de tierra en invierno. Lejanía del mar y barrera del Himalaya.",
+      "Sitúa y relaciona: norte de la India; bosque caduco en la estación seca, monte bajo y espinos. Trigo en invierno y arroz con riego. Impacto: olas de calor, humo y acuíferos agotados. Medidas: cosechar agua, cambiar cultivos y controlar emisiones."
+    ],
+    terminos: [["Monzón", "viento que cambia de sentido según la estación."], ["Bosque monzónico", "el que pierde la hoja en la estación seca."], ["Amplitud térmica", "diferencia entre el mes más cálido y el más frío."]],
+    error: "Confundirlo con un clima tropical de sabana. El invierno es fresco."
+  },
+  "mc-2015-2-historia": {
+    pista: "Haz dos columnas: cosas del Estado y cosas de la fe.",
+    pasos: [
+      "Clasifica: ensayo político en forma de carta, escrito en latín en Holanda y publicado en 1689.",
+      "Resume: el Estado protege vida, libertad y bienes; la fe no se impone por la fuerza; las Iglesias son asociaciones libres.",
+      "Contextualiza: guerras de religión, revocación del Edicto de Nantes en 1685 y Revolución Gloriosa de 1688.",
+      "Señala los límites: excluye a los ateos y a quien obedezca a un príncipe extranjero, en alusión a los católicos.",
+      "Explica su huella: Ley de Tolerancia inglesa, Voltaire, Declaración de Virginia y primera enmienda de Estados Unidos. Relaciona con sus _Dos tratados_."
+    ],
+    terminos: [["Tolerancia", "aceptar la existencia de otras creencias."], ["Intereses civiles", "vida, libertad, salud y bienes."], ["Secularización", "separación progresiva de religión y vida pública."]],
+    error: "Citarlo como defensor de la libertad religiosa para todos."
+  },
+  "mc-2015-3a-arte": {
+    pista: "Mira los dedos de ella y los pies. Ya no son del todo humanos.",
+    pasos: [
+      "Identifica: Bernini, con poco más de veinte años, para el cardenal Scipione Borghese.",
+      "Cuenta el mito: Ovidio. Dafne huye de Apolo y pide ayuda a su padre, que la convierte en laurel.",
+      "Analiza: diagonal, cuerpos en el aire, mármol que imita piel, pelo, corteza y hojas. El instante de más tensión.",
+      "Interpreta: un tema pagano con aviso moral en la base: quien persigue el placer acaba con hojas en la mano.",
+      "Influencias: Apolo de Belvedere, Giambologna y el clasicismo de los Carracci. Compara con _El rapto de Proserpina_ y con Canova."
+    ],
+    terminos: [["Metamorfosis", "cambio de una forma en otra."], ["Punto de vista único", "lugar desde el que la obra se entiende mejor."], ["Bozzetto", "boceto en barro."]],
+    error: "Hablar de amor correspondido. Es una huida."
+  },
+  "mc-2015-3b-arte": {
+    pista: "No todo se pintó a la vez. ¿Qué está encima de qué?",
+    pasos: [
+      "Identifica: abrigos al aire libre del Monte Arabí, sin autor ni título. Arte levantino y arte esquemático.",
+      "Describe: toros, caballos, ciervos, un ave zancuda y signos en rojo, con repintes.",
+      "Distingue los estilos: levantino, naturalista y narrativo; esquemático, reducido a signos, de gentes ya productoras.",
+      "Fecha con prudencia: entre los últimos cazadores y el Neolítico o Calcolítico. La cronología del levantino se discute.",
+      "Contextualiza: patrimonio mundial desde 1998 con el arte rupestre del arco mediterráneo. Compara con Altamira, en cueva y más antiguo."
+    ],
+    terminos: [["Abrigo", "hueco poco profundo en la roca."], ["Calco", "copia del dibujo sobre papel o plástico."], ["Superposición", "pintura colocada encima de otra anterior."]],
+    error: "Meterlo en el Paleolítico junto a Altamira."
+  },
+  "an-2014-1a-historia": {
+    pista: "Una de las tres no tiene ejército. ¿Cuál y por qué?",
+    pasos: [
+      "Clasifica: mapa histórico administrativo, obra moderna.",
+      "Describe: antes, Citerior y Ulterior (197 a. C.); con Augusto, tres provincias con capital en Tarraco, Corduba y Emerita Augusta.",
+      "Explica el criterio: Bética, pacificada y rica, queda para el Senado; las otras dos, con legiones, para el emperador.",
+      "Contextualiza: fin de las guerras cántabras en 19 a. C., fundación de colonias, vías y conventos jurídicos.",
+      "Cierra: ciudadanía latina con Vespasiano y nuevas divisiones con Diocleciano, a finales del siglo III."
+    ],
+    terminos: [["Provincia senatorial", "la que gobierna un procónsul nombrado por el Senado."], ["Legado", "representante del emperador."], ["Municipio", "ciudad con estatuto romano."]],
+    error: "Decir que son las antecesoras directas de regiones o países actuales."
+  },
+  "an-2014-1b-historia": {
+    pista: "Cinco años después cae Toledo. Busca dónde está.",
+    pasos: [
+      "Clasifica: mapa político histórico. Da la fecha y mira el antes y el después.",
+      "Describe: Alfonso VI reúne León, Castilla y Galicia; Sancho Ramírez, Aragón y Pamplona; condados catalanes; y taifas como Sevilla, Badajoz, Toledo, Zaragoza o Valencia.",
+      "Explica: fin del califato en 1031, reinos rivales y ricos que compran la paz con parias.",
+      "Relaciona: el oro financia reinos, iglesias y a Cluny. El Cid sirve a la taifa de Zaragoza por estos años.",
+      "Cierra: toma de Toledo en 1085, llegada de los almorávides y derrota cristiana en Sagrajas en 1086."
+    ],
+    terminos: [["Taifa", "reino surgido al romperse el califato de Córdoba."], ["Parias", "tributo pagado a cambio de paz o protección."], ["Almorávides", "movimiento religioso y militar del norte de África."]],
+    error: "Explicarlo como dos bloques enfrentados por la religión."
+  },
+  "an-2014-2a-geografia": {
+    pista: "Llueve poco, pero el agua es la que ha tallado todo esto.",
+    pasos: [
+      "Describe: lomas sin vegetación, cárcavas, ramblas secas y matas sueltas.",
+      "Explica el relieve: margas y areniscas de un antiguo mar, levantadas; lluvias raras y violentas que excavan. Es un mal país o _badlands_.",
+      "Explica el clima: menos de 250 mm, sombra de las sierras Béticas y evaporación muy alta.",
+      "Relaciona: poblamiento escaso y junto a los pozos, esparto, rodajes de los años sesenta, energía solar y olivar de regadío nuevo.",
+      "Impacto: acuífero sobreexplotado, motos y visitas. Medidas: paraje natural desde 1989, control del riego y turismo guiado."
+    ],
+    terminos: [["Cárcava", "surco profundo abierto por el agua."], ["Escorrentía", "agua que corre por la superficie."], ["Desertificación", "degradación de tierras secas por el clima y el uso humano."]],
+    error: "Buscar dunas. La mayoría de los desiertos son de roca y tierra."
+  },
+  "an-2014-2b-geografia": {
+    pista: "El agua está en un hueco. ¿Quién lo cavó y qué lo cierra?",
+    pasos: [
+      "Describe: lago redondeado, praderas, matorral, hayas sueltas y montañas calizas.",
+      "Explica el origen: cubeta excavada por un glaciar del Cuaternario y cerrada por una morrena. Alrededor, relieve kárstico.",
+      "Explica el clima y la vegetación: oceánico de montaña, lluvia y nieve; piso montano y subalpino con pastos hechos por el ganado.",
+      "Relaciona usos: majadas, pastores y queso Gamonéu; santuario de Covadonga y turismo.",
+      "Impacto: coches, pisoteo y abandono del pastoreo. Medidas: autobuses en temporada, apoyo a los pastores y parque nacional, declarado en 1918 como el primero de España."
+    ],
+    terminos: [["Morrena", "materiales que arrastra y deja un glaciar."], ["Majada", "lugar de verano de pastores y rebaños."], ["Karst", "relieve formado al disolverse la caliza."]],
+    error: "Llamarlo naturaleza virgen. Los prados son obra del pastoreo."
+  },
+  "an-2014-3a-arte": {
+    pista: "La planta no es una nave larga. Entras y ya estás bajo la cúpula.",
+    pasos: [
+      "Identifica: iglesia del noviciado jesuita de Sevilla, barroco pleno.",
+      "Analiza: planta de cruz griega casi circular, cúpula enorme, columnas salomónicas y fachada de ladrillo y piedra.",
+      "Observa el interior: pintura, retablos de Duque Cornejo y espejos en una sola obra total.",
+      "Interpreta: exaltación de la Compañía y del rey santo de Francia, en una Sevilla con comercio de Indias.",
+      "Relaciona: Sant’Agnese de Roma y el _Transparente_ de Toledo. Expulsados los jesuitas en 1767, cambió de uso muchas veces."
+    ],
+    terminos: [["Columna salomónica", "la de fuste retorcido."], ["Cruz griega", "planta con los cuatro brazos iguales."], ["Noviciado", "casa donde se forman los futuros religiosos."]],
+    error: "Confundirlo con el Hospital de los Venerables o con El Salvador."
+  },
+  "an-2014-3b-arte": {
+    pista: "En este edificio se leen tres siglos. Empieza por la puerta.",
+    pasos: [
+      "Identifica: iglesia medieval levantada tras la conquista de Úbeda en 1234, con añadidos hasta el siglo XVI.",
+      "Analiza la portada sur: arcos abocinados, arco conopial, relieves y decoración menuda, de hacia 1511.",
+      "Distingue fases: restos del siglo XIII, naves góticas, y torre y capillas renacentistas.",
+      "Explica: la plaza era también concejo y mercado. La galería servía para actos públicos.",
+      "Relaciona: estilo hispanoflamenco de los Reyes Católicos y El Salvador de Vandelvira, a pocos minutos. Conjunto patrimonio mundial desde 2003."
+    ],
+    terminos: [["Arco conopial", "el que acaba en punta con doble curva."], ["Arquivolta", "cada arco de una portada abocinada."], ["Hispanoflamenco", "gótico final con influencia del norte de Europa."]],
+    error: "Fecharlo entero en un solo siglo."
+  },
+  "ar-2014-a1-historia": {
+    pista: "Los tres adjetivos no son sinónimos. Cada uno responde a una razón.",
+    pasos: [
+      "Clasifica: tratado teológico y jurídico en latín, escrito en Guatemala.",
+      "Resume: el único modo de llevar la fe es la persuasión pacífica. La guerra no da derecho a dominar.",
+      "Contextualiza: encomienda, sermón de Montesinos (1511), bula _Sublimis Deus_ (1537) y ensayo de la Verapaz.",
+      "Sigue el hilo: Leyes Nuevas de 1542 y debate de Valladolid con Sepúlveda (1550-1551). Vitoria razona por otra vía.",
+      "Valora: defensa radical de los indios, pero propuso llevar esclavos africanos y luego se arrepintió. Su denuncia alimentó la leyenda negra."
+    ],
+    terminos: [["Encomienda", "reparto de indios a un español que cobra su tributo."], ["Guerra justa", "la que cumple condiciones morales y legales."], ["Requerimiento", "texto que se leía a los indios antes de atacar."]],
+    error: "Juzgarlo como un defensor moderno de los derechos humanos."
+  },
+  "ar-2014-a2-historia": {
+    pista: "¿Por qué dejan los restos justo en la puerta de la Diputación?",
+    pasos: [
+      "Clasifica: fuente secundaria, de un medievalista que trabaja con documentos de la época.",
+      "Resume: castigo público y calculado, con diferencias según la confesión.",
+      "Contextualiza: Fernando el Católico implanta la nueva Inquisición en Aragón en 1484, y las instituciones protestan por los fueros.",
+      "Explica el efecto: el asesinato en la Seo en septiembre de 1485 vuelve a la opinión contra los conversos y hunde la resistencia.",
+      "Relaciona: tribunal con jurisdicción sobre todos los reinos, familias conversas como los Santángel y expulsión de los judíos en 1492."
+    ],
+    terminos: [["Converso", "judío convertido al cristianismo, o su descendiente."], ["Fuero", "ley o privilegio propio de un territorio."], ["Relajar al brazo secular", "entregar al reo a la justicia civil para su ejecución."]],
+    error: "Confundir la Inquisición medieval con la que crean los Reyes Católicos."
+  },
+  "ar-2014-b1-geografia": {
+    pista: "Para los cálculos solo necesitas un número: 23° 26’.",
+    pasos: [
+      "Comenta el relieve: apalachense, crestas de cuarcita y valles de pizarra. Pliegues arrasados, levantados y erosionados de nuevo.",
+      "Localiza: Montes de Toledo y Villuercas. Vegetación mediterránea; colmenas, corcho y repoblaciones. Impacto: incendios; medidas: gestión del monte.",
+      "Primer cálculo: altura = 90° − latitud + declinación. El 22 de diciembre la declinación es −23° 26’. 90° − 40° 24’ − 23° 26’ = 26° 10’.",
+      "Segundo cálculo: en el equinoccio la declinación es 0°. Latitud = 90° − 67° 14’ = 22° 46’ sur, casi en el trópico de Capricornio.",
+      "Dibuja la Tierra con los rayos: el dibujo demuestra que entiendes la fórmula."
+    ],
+    terminos: [["Declinación solar", "latitud en la que el Sol cae a plomo ese día."], ["Solsticio", "día en que el Sol alcanza su máxima distancia al ecuador."], ["Erosión diferencial", "la que desgasta más las rocas blandas."]],
+    error: "Restar grados y minutos como si fueran decimales. Un grado tiene 60 minutos."
+  },
+  "ar-2014-b2-geografia": {
+    pista: "Las columnas son casi todas de seis lados. Ocurre también con el barro al secarse.",
+    pasos: [
+      "Comenta: domo de lava viscosa que se enfría despacio, se contrae y se parte en prismas. El mar ha dejado el corte a la vista.",
+      "Contextualiza: La Gomera, isla sin erupciones desde hace unos dos millones de años y muy erosionada. Compara con la Calzada del Gigante. Protección como monumento natural.",
+      "Primer cálculo: en Gough es verano. 90° − 40° + 23° 26’ = 73° 26’, con el Sol al norte.",
+      "Segundo cálculo: en Madrid, mínimo el 22 de diciembre, 90° − 40° 24’ − 23° 26’ = 26° 10’; máximo el 21 de junio, 90° − 40° 24’ + 23° 26’ = 73° 02’.",
+      "Saca la conclusión: el ángulo explica las estaciones, no la distancia al Sol."
+    ],
+    terminos: [["Disyunción columnar", "rotura en prismas de una lava al enfriarse."], ["Domo", "masa de lava viscosa que se acumula en la boca."], ["Cenit", "punto del cielo justo encima de la cabeza."]],
+    error: "Poner a Gough en invierno por usar el calendario del norte."
+  },
+  "ar-2014-c1-arte": {
+    pista: "Arriba, la novia. Abajo, los solteros. No hay camino entre las dos partes.",
+    pasos: [
+      "Identifica: Duchamp, Nueva York, dejada «definitivamente inacabada» en 1923.",
+      "Analiza los materiales: óleo, barniz, lámina y alambre de plomo, y polvo sobre dos vidrios. Se rompió en un traslado y aceptó las grietas.",
+      "Interpreta: máquina del deseo que no se cumple. Las notas de la _Caja verde_ forman parte de la obra.",
+      "Relaciona: dadá, _ready-made_, Picabia y Roussel. Influye en el arte conceptual.",
+      "Enumera: _Desnudo bajando una escalera_, _Fuente_, _L.H.O.O.Q._ y _Étant donnés_."
+    ],
+    terminos: [["Arte conceptual", "el que da más valor a la idea que al objeto."], ["Azar", "lo no buscado, aceptado como parte de la obra."], ["Ready-made", "objeto corriente presentado como arte."]],
+    error: "Dar una explicación única. Di que hay varias lecturas."
+  },
+  "ar-2014-c2-arte": {
+    pista: "Se llama en plural y es una. Se llama blanca y es gris.",
+    pasos: [
+      "Identifica: Sáenz de Oiza, promovida por el constructor Juan Huarte. Estaba prevista otra torre, y el mármol blanco no se usó.",
+      "Analiza la planta: círculos y curvas que se agrupan alrededor de los núcleos; terrazas como hojas y servicios en la copa.",
+      "Explica la técnica: hormigón armado visto, en el que muros y losas trabajan juntos, sin pilares al uso.",
+      "Interpreta: ciudad jardín en vertical. Une a Le Corbusier con el organicismo de Wright.",
+      "Enumera: santuario de Arantzazu, Banco de Bilbao en Madrid y viviendas de la M-30. Contextualiza en el desarrollismo."
+    ],
+    terminos: [["Organicismo", "arquitectura inspirada en formas naturales."], ["Brutalismo", "la que deja el hormigón a la vista."], ["Desarrollismo", "crecimiento económico rápido de los años sesenta."]],
+    error: "Olvidar que el examen daba la planta. Practica también leyéndola."
+  },
+  "ga-2014-a1-historia": {
+    pista: "El mismo texto cayó cuatro años después en Cantabria, sin el nombre del autor.",
+    pasos: [
+      "Clasifica: memorial a la Corona, fuente primaria económica. El autor se presenta como contador de Castilla y vecino de Burgos.",
+      "Resume: el dinero sale porque se compra fuera. Pide honrar los oficios, fabricar aquí y bajar los precios.",
+      "Contextualiza: bancarrota de 1557, guerras con Francia, plata de América y desprecio de los hidalgos por el trabajo manual.",
+      "Relaciona: antecedente del mercantilismo; la Escuela de Salamanca ya enlaza dinero y precios.",
+      "Valora: diagnóstico acertado y poco escuchado. Sigue hasta los arbitristas del XVII, como Cellorigo o Moncada."
+    ],
+    terminos: [["Arbitrista", "autor de propuestas a la Corona para remediar sus males."], ["Mercantilismo", "doctrina que mide la riqueza en metal y protege lo propio."], ["Hidalgo", "noble de rango bajo, exento de impuestos directos."]],
+    error: "Hacer un comentario de historia general del siglo XVI. Explica el texto."
+  },
+  "ga-2014-a2-historia": {
+    pista: "¿Dónde se juntan las líneas? Compara con las minas de carbón.",
+    pasos: [
+      "Clasifica: mapa de redes. En el examen, la clave era comparar dos fechas.",
+      "Describe: hacia 1840 solo hay red en Gran Bretaña, Bélgica y puntos de Francia y Alemania; en 1880 cubre casi toda Europa, más rala al sur y al este.",
+      "Explica: carbón, hierro, capital, llanura y apoyo del Estado. Primera línea de viajeros con locomotora entre Liverpool y Mánchester, en 1830.",
+      "Consecuencias: mercado nacional, siderurgia, banca, ciudades, emigración, horarios comunes y uso militar.",
+      "Aplica a España: Barcelona-Mataró (1848), Ley de 1855, trazado radial y ancho distinto."
+    ],
+    terminos: [["Red radial", "la que converge en un centro."], ["Efecto de arrastre", "demanda que un sector crea en otros."], ["Segunda revolución industrial", "la del acero, la electricidad y el petróleo."]],
+    error: "Limitarse a decir que hay más vías."
+  },
+  "ga-2014-b1-geografia": {
+    pista: "Hay dos picos de muerte en el siglo XX. Ponles nombre.",
+    pasos: [
+      "Clasifica: gráfico de dos líneas, en tanto por mil. El hueco entre ellas es el crecimiento natural.",
+      "Marca las fases: régimen antiguo hasta 1900, transición hasta 1975 y régimen moderno después.",
+      "Explica los picos: cólera en el XIX, gripe de 1918, guerra y posguerra. Y la natalidad: auge de 1956 a 1965 y caída desde 1976.",
+      "Compara: transición tardía y rápida frente a Francia o Gran Bretaña. Diferencias entre regiones.",
+      "Impacto y medidas: envejecimiento, pensiones y despoblación; conciliación, empleo, vivienda e inmigración. Actualiza: desde 2015 mueren más de los que nacen."
+    ],
+    terminos: [["Crecimiento natural", "nacimientos menos defunciones."], ["Transición demográfica", "paso de tasas altas a tasas bajas."], ["Mortalidad catastrófica", "la que se dispara por peste, hambre o guerra."]],
+    error: "Llamar «explosión demográfica» a todo el siglo XX."
+  },
+  "ga-2014-b2-geografia": {
+    pista: "Primero separa lo que sube de lo que baja. Después, por dónde pasa el agua.",
+    pasos: [
+      "Identifica: relieve jurásico o plegado, por los montes del Jura.",
+      "Nombra las formas directas: _mont_, sobre el anticlinal, y _val_, sobre el sinclinal.",
+      "Nombra las que abre la erosión: _ruz_ en la ladera, _cluse_ que corta el pliegue y comba en la cresta. Si avanza, relieve invertido.",
+      "Explica: capas de distinta dureza, plegadas en la orogenia alpina, y ríos que buscan salida.",
+      "Localiza en España: Cordillera Cantábrica oriental, Prepirineo e Ibérica. Relaciona: valles poblados, cluses con carreteras y embalses. Impacto: canteras y presas; medidas: estudios previos y restauración."
+    ],
+    terminos: [["Anticlinal", "pliegue hacia arriba."], ["Cluse", "paso estrecho que un río abre en un pliegue."], ["Comba", "valle excavado en lo alto de un anticlinal."]],
+    error: "Confundirlo con el apalachense, que ya fue arrasado y renovado."
+  },
+  "ga-2014-c-arte": {
+    pista: "Las dos suben girando. Una mira al pasado y la otra, al futuro.",
+    pasos: [
+      "Identifica las dos: constructivismo ruso y arte romano de finales de los Antoninos.",
+      "Analiza la torre: hierro y vidrio, eje inclinado, 400 metros previstos y salas que girarían a distinto ritmo. No se construyó.",
+      "Analiza la columna: banda con las guerras contra germanos y sármatas, relieve más hondo que en la de Trajano y emperador de frente.",
+      "Compara: espiral, altura y propaganda en ambas. Allí manda un emperador; aquí, una idea colectiva. Piedra que narra frente a máquina que funciona.",
+      "Contextualiza: Revolución rusa y Tercera Internacional (1919); crisis en la frontera del Danubio."
+    ],
+    terminos: [["Constructivismo", "vanguardia rusa que une arte, técnica y utilidad."], ["Tercera Internacional", "unión de partidos comunistas creada en 1919."], ["Relato continuo", "escenas seguidas en una misma banda."]],
+    error: "Describirlas por separado. El enunciado empieza por «compare»."
+  },
+  "md-2014-1-historia": {
+    pista: "¿A quién se dedica? Una historia por encargo no es inocente.",
+    pasos: [
+      "Clasifica: crónica oficial en latín, fuente narrativa. El autor es arzobispo de Toledo y participó en Las Navas de Tolosa.",
+      "Resume: la escritura vence al olvido, cita de autoridades y plan de la obra.",
+      "Analiza la intención: continuidad de los godos a Fernando III y primacía de Toledo sobre las demás sedes.",
+      "Contextualiza: unión de Castilla y León en 1230, conquista de Córdoba (1236) y Escuela de Traductores.",
+      "Valora: base de la _Estoria de España_ de Alfonso X. Escribió también una historia de los árabes, algo poco común."
+    ],
+    terminos: [["Neogoticismo", "idea de que los reinos cristianos heredan a los visigodos."], ["Primado", "arzobispo con preeminencia sobre los demás."], ["Crónica", "relato histórico ordenado en el tiempo."]],
+    error: "Usarlo como fuente segura sobre los primeros pobladores. Habla de su propio siglo."
+  },
+  "md-2014-2-geografia": {
+    pista: "Busca la zona donde la tierra se ve como siempre. Por ahí pasa el contacto.",
+    pasos: [
+      "Clasifica: mapa del mundo en proyección cilíndrica transversa. El cilindro toca la Tierra en un meridiano, no en el ecuador.",
+      "Describe: bien América en torno a 90° oeste; muy deformado lo que se aleja. Los demás meridianos se curvan.",
+      "Explica: conserva los ángulos, no las superficies. Es conforme.",
+      "Aplica: es la base del sistema UTM, que gira el cilindro en 60 husos de 6° para quedarse solo con la parte buena. España peninsular usa los husos 29, 30 y 31.",
+      "Compara: Mercator normal para navegar, Peters para superficies, Robinson para mapas generales. Toda elección tiene un coste."
+    ],
+    terminos: [["Proyección conforme", "la que conserva los ángulos."], ["UTM", "sistema de coordenadas en husos de seis grados."], ["Anamorfosis", "deformación de las superficies en un mapa."]],
+    error: "Decir que está mal hecho. Sirve para otra cosa."
+  },
+  "md-2014-3-arte": {
+    pista: "Las piernas se cruzan. Nadie se sostiene así mucho tiempo.",
+    pasos: [
+      "Identifica: Alonso Berruguete, para el monasterio de La Mejorada de Olmedo. Madera policromada.",
+      "Analiza: figura alargada, piernas cruzadas, equilibrio inestable, manto dorado y rostro dolorido.",
+      "Busca las fuentes: estancia en Italia, _Laocoonte_, Donatello y Miguel Ángel, y la expresión castellana.",
+      "Interpreta: la emoción importa más que la belleza correcta. El oro separa lo divino de la carne herida.",
+      "Relaciona: retablo de San Benito y sillería de Toledo. Compara con Juan de Juni y, después, con Gregorio Fernández."
+    ],
+    terminos: [["Ecce Homo", "Cristo presentado al pueblo por Pilato."], ["Estofado", "oro cubierto de color y rayado para imitar telas."], ["Serpentinata", "figura que gira sobre sí misma."]],
+    error: "Reprocharle errores de anatomía. Son buscados."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [
