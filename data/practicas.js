@@ -4939,6 +4939,130 @@ const practicas = [
     ]
   },
   {
+    id: "cm-2018-geografia",
+    examen: "cm-2018",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Un hexágono dentro de otro",
+    apartados: [
+      "Análisis y comentario de un documento geográfico (texto, representación cartográfica, mapa, plano, imagen, gráfico, estadístico, etc.)."
+    ],
+    documentos: [
+      {
+        tipo: "Esquema",
+        imagen: "assets/practicas/cm-2018-geografia-1.png",
+        ancho: 871,
+        alto: 900,
+        alt: "Red de hexágonos con un punto grande en el centro y flechas hacia él desde seis puntos medianos",
+        solucion: "Teoría de los lugares centrales, de Walter Christaller, 1933.",
+        credito: "Esquema equivalente, no el del examen: Laotseuphilo y Magasjukur2, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cm-2018-historia",
+    examen: "cm-2018",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "Una excepción en Asia",
+    apartados: [
+      "Análisis y comentario de un documento histórico (texto, mapa, imagen, gráfico, estadística, etc.)."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        texto: "Un historiador de la economía presenta a Japón como una excepción en el siglo XIX, distinta del resto del Tercer Mundo. A mediados de siglo ya era una sociedad con base técnica, consciente de la distancia que la separaba de Europa, y nada impedía que adoptara la nueva tecnología. El texto tiene derechos de autor: aquí se resume.",
+        solucion: "Paul Bairoch, _La agricultura y la revolución industrial, 1700-1914_, sobre la industrialización de Japón.",
+        enlaces: [["Leer el texto en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2929"]]
+      }
+    ]
+  },
+  {
+    id: "cm-2018-arte",
+    examen: "cm-2018",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Un cuerpo hecho a brochazos",
+    apartados: [
+      "Análisis y comentario de una representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/cm-2018-arte-1.jpg",
+        ancho: 850,
+        alto: 1094,
+        alt: "Pintura en blanco, negro y gris con trazos violentos que sugieren una figura con los brazos en alto",
+        solucion: "Antonio Saura, _Grito n.º 7_, 1959. Museo Nacional Centro de Arte Reina Sofía, Madrid.",
+        credito: "© Succession Antonio Saura, VEGAP. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "cm-2015-geografia",
+    examen: "cm-2015",
+    parte: "Ejercicio 1 de 3",
+    disciplina: "Geografía",
+    titulo: "Cuatro números sobre Asia",
+    apartados: [
+      "Análisis y comentario de un documento geográfico (texto, representación cartográfica, mapa, plano, imagen, gráfico, estadístico, etc.)."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/cm-2015-geografia-1.jpg",
+        ancho: 1300,
+        alto: 1021,
+        alt: "Mapa del relieve de Asia y el Índico con cuatro números: África oriental, océano Índico, sur del Tíbet y mar al este de Japón",
+        solucion: "Relieve y tectónica de placas. 1, valle del Rift; 2, dorsal del Índico; 3, Himalaya; 4, zona de subducción de la placa pacífica bajo la filipina.",
+        credito: "Mapa propio sobre ETOPO1 (NASA y NOAA). Tiene el mismo encuadre y los mismos números que la copia de un preparador; el del examen era en blanco y negro.",
+        enlaces: [["Ver el mapa de placas con los cuatro números", "https://fcallejah.github.io/opogina-geh/assets/practicas/cm-2015-geografia-placas.svg"]]
+      }
+    ]
+  },
+  {
+    id: "cm-2015-historia",
+    examen: "cm-2015",
+    parte: "Ejercicio 2 de 3",
+    disciplina: "Historia",
+    titulo: "Un chiste que acabó en asalto",
+    apartados: [
+      "Análisis y comentario de un documento histórico (texto, mapa, imagen, gráfico, estadística, etc.)."
+    ],
+    documentos: [
+      {
+        tipo: "Prensa",
+        imagen: "assets/practicas/cm-2015-historia-1.jpg",
+        ancho: 1100,
+        alto: 1082,
+        alt: "Viñeta en blanco y negro: un hombre de paisano y un militar hablan junto a la puerta de un frontón al que entra mucha gente",
+        solucion: "Joan Junceda, _Al Frontón Condal_, revista satírica _¡Cu-Cut!_, 23 de noviembre de 1905. Provocó el asalto de militares a la redacción.",
+        credito: "Dominio público, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "cm-2015-arte",
+    examen: "cm-2015",
+    parte: "Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Dos figuras en un solo bloque",
+    apartados: [
+      "Análisis y comentario de una representación artística."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/cm-2015-arte-1.jpg",
+        ancho: 900,
+        alto: 947,
+        alt: "Bloque de piedra tallado como dos figuras abrazadas, de perfil y frente a frente",
+        solucion: "Constantin Brancusi, _El beso_, 1907-1908.",
+        credito: "© Succession Brancusi, ADAGP, VEGAP. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
     id: "mc-2021-historia",
     examen: "mc-2021",
     parte: "Parte A · Ejercicio 1",

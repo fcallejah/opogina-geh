@@ -4,7 +4,8 @@ Web estática y adaptable con materiales de las oposiciones de Geografía e Hist
 
 - **Apuntes** (`apuntes/`): biblioteca con los 72 temas del temario de 1993, buscador, marcas y aviso de audiolibro.
 - **Almacén de exámenes** (`almacen.html`): los exámenes, por territorio y año.
-- **Simulacro de examen** (`banco.html`): un sorteo de temas, prácticas o las dos cosas, con bombo, dado o saquito, y debajo el banco con las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
+- **Simulacro** (`simulacro.html`): un sorteo de temas, prácticas o las dos cosas, con bombo, dado o saquito.
+- **Banco de prácticas** (`banco.html`): el listado con las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
 
 No hay frecuencias históricas calculadas.
 

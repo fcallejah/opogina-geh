@@ -1921,6 +1921,72 @@ const pautas = {
     terminos: [["Realismo social", "pintura de fin de siglo sobre pobreza, trabajo o enfermedad."], ["Exposición Nacional", "concurso oficial que consagraba a los artistas."], ["Academicismo", "arte ajustado a las normas de las academias."]],
     error: "Buscar rasgos cubistas. Aquí importa que domina la tradición antes de abandonarla."
   },
+  "cm-2018-geografia": {
+    pista: "Los puntos no son todos del mismo tamaño. ¿Qué ofrece el grande que no ofrecen los pequeños?",
+    pasos: [
+      "Identifica: modelo de los lugares centrales, de Walter Christaller, publicado en 1933 sobre el sur de Alemania.",
+      "Describe: un centro mayor, seis medianos y muchos menores. Los hexágonos cubren todo el espacio sin huecos ni solapes.",
+      "Explica: cada servicio tiene un umbral, la clientela mínima, y un alcance, la distancia que se está dispuesto a recorrer.",
+      "Valora: supone una llanura uniforme y consumidores racionales. Sirve de comparación, no de retrato de la realidad."
+    ],
+    terminos: [["Umbral", "demanda mínima para que un servicio se mantenga."], ["Alcance", "distancia máxima que recorre la gente para usar un servicio."], ["Jerarquía urbana", "orden de las ciudades según las funciones que ofrecen."]],
+    error: "Confundirlo con los anillos de Von Thünen, que explican los usos agrarios, o con los modelos de ciudad."
+  },
+  "cm-2018-historia": {
+    pista: "El autor no se pregunta por qué Japón se industrializó, sino qué tenía ya antes de hacerlo.",
+    pasos: [
+      "Clasifica: texto historiográfico y, por tanto, fuente secundaria. Es de historia económica, de Paul Bairoch.",
+      "Resume la tesis: el Japón de mediados del XIX no partía de cero, y por eso pudo adoptar la técnica europea.",
+      "Contextualiza: final del sogunato Tokugawa, llegada de Perry en 1853 y Revolución Meiji desde 1868.",
+      "Discute: junto a la base previa pesaron el Estado, la reforma agraria e impositiva y la apertura forzada al comercio."
+    ],
+    terminos: [["Sogunato", "gobierno militar del _shogun_, con el emperador apartado del poder."], ["Revolución Meiji", "restauración del poder imperial en 1868 y modernización del país."], ["_Zaibatsu_", "grandes grupos industriales y financieros familiares."]],
+    error: "Contar la era Meiji sin comentar el argumento del autor, que se refiere a la situación anterior."
+  },
+  "cm-2018-arte": {
+    pista: "Parece un gesto sin tema. Busca la cabeza, los brazos y la boca.",
+    pasos: [
+      "Identifica: _Grito n.º 7_, de Antonio Saura, 1959. Museo Reina Sofía. Informalismo español.",
+      "Analiza: gama de blanco, negro y grises, brochazos rápidos, goteos y materia. La figura se deshace, pero no desaparece.",
+      "Relaciona: Saura fundó El Paso en 1957 con Manolo Millares, Rafael Canogar y otros. Mira a Goya, a Velázquez y a la pintura de acción.",
+      "Interpreta: el cuerpo que grita se ha leído como angustia existencial y como protesta en la España de Franco."
+    ],
+    terminos: [["Informalismo", "abstracción europea de posguerra basada en el gesto y la materia."], ["Pintura de acción", "la que deja ver el movimiento del artista al pintar."], ["El Paso", "grupo madrileño de renovación artística, 1957-1960."]],
+    error: "Llamarla abstracta sin más. Conserva un motivo humano, y ahí está su fuerza."
+  },
+  "cm-2015-geografia": {
+    pista: "Los cuatro números señalan lugares donde la Tierra se mueve. ¿Se abre, choca o se hunde?",
+    pasos: [
+      "Clasifica: mapa del relieve terrestre y submarino, por colores y sombreado. Localiza cada número antes de explicarlo.",
+      "1 y 2, límites divergentes: el Rift africano separa un continente; la dorsal del Índico crea corteza oceánica.",
+      "3, choque de continentes: la placa índica empuja a la euroasiática y levanta el Himalaya y el Tíbet.",
+      "4, subducción: la placa pacífica se hunde bajo la filipina y forma fosas y arcos de islas volcánicas. Cierra con el riesgo sísmico."
+    ],
+    terminos: [["Dorsal", "cordillera submarina donde se forma corteza oceánica."], ["Subducción", "hundimiento de una placa bajo otra."], ["_Rift_", "fosa alargada donde la corteza se estira y se rompe."]],
+    error: "Describir solo montañas y mares. La pregunta de fondo es qué ocurre entre las placas."
+  },
+  "cm-2015-historia": {
+    pista: "El de uniforme pregunta qué se celebra. La respuesta le ofende. ¿Qué victoria no tenía el Ejército?",
+    pasos: [
+      "Clasifica: viñeta satírica de prensa, fuente primaria. _¡Cu-Cut!_, Barcelona, 23 de noviembre de 1905. Dibuja Joan Junceda.",
+      "Explica el chiste: hay un «banquete de la victoria». «Ah, serán paisanos», responde el militar, porque los suyos solo tenían derrotas.",
+      "Contextualiza: desastre de 1898, triunfo electoral de la Lliga Regionalista y malestar militar.",
+      "Consecuencias: asalto a las redacciones de _¡Cu-Cut!_ y _La Veu de Catalunya_, Ley de Jurisdicciones de 1906 y Solidaridad Catalana."
+    ],
+    terminos: [["Ley de Jurisdicciones", "la de 1906, que pasó a los tribunales militares las ofensas al Ejército y a la patria."], ["Lliga Regionalista", "partido catalanista conservador, fundado en 1901."], ["Solidaridad Catalana", "coalición de partidos catalanes que ganó las elecciones de 1907."]],
+    error: "Quedarse en la gracia del dibujo. Lo importante es lo que provocó."
+  },
+  "cm-2015-arte": {
+    pista: "Compáralo con _El beso_ de Rodin. ¿Qué ha quitado el escultor?",
+    pasos: [
+      "Identifica: _El beso_, de Constantin Brancusi, 1907-1908. Existen varias versiones en piedra.",
+      "Analiza: talla directa, un solo bloque, simetría y brazos planos que rodean el conjunto. Los dos perfiles forman un único ojo.",
+      "Relaciona: rechaza el modelado de Rodin, en cuyo taller estuvo poco tiempo, y mira al arte arcaico, popular y africano.",
+      "Valora: reduce la figura a lo esencial y abre el camino de la escultura abstracta del siglo XX."
+    ],
+    terminos: [["Talla directa", "trabajar la piedra sin copiar antes un modelo en barro o yeso."], ["Primitivismo", "interés moderno por artes ajenas a la tradición académica."], ["Bulto redondo", "escultura que puede verse desde todos los lados."]],
+    error: "Decir que es tosca. La sencillez es buscada, no falta de oficio."
+  },
   "cm-2021-historia": {
     pista: "El destronado es un muñeco. ¿Por qué montar un teatro para quitar a un rey?",
     pasos: [

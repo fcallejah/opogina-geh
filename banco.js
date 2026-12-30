@@ -268,6 +268,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
 }
 
 function mostrar() {
+  if (lista.hidden) return; // En el simulacro no se pinta el listado.
   const palabras = normalizar(busqueda.value).split(/\s+/).filter(Boolean);
   const guardadas = marcas.leer();
   const conMarca = { "": () => true, repasar: id => guardadas.repasar.includes(id), hechas: id => guardadas.hechas.includes(id), nuevas: id => !guardadas.hechas.includes(id) }[selectorMarca.value];
@@ -292,7 +293,7 @@ function mostrar() {
 }
 
 function mostrarPractica(ficha) {
-  const volver = crear("a", "back-link", "← Volver al simulacro y al banco");
+  const volver = crear("a", "back-link", "← Volver al banco");
   volver.href = "banco.html";
   const titulo = document.querySelector("h1");
   titulo.before(volver);
@@ -300,7 +301,6 @@ function mostrarPractica(ficha) {
   titulo.textContent = ficha ? ficha.titulo : "Práctica no encontrada";
   document.title = `${titulo.textContent}${ficha ? ` · ${ficha.lugar} ${ficha.examen.ano}` : ""} · OPÓgina GEH`;
   document.querySelector("#bank-controls").hidden = true;
-  document.querySelector("#simulacro").hidden = true;
   lista.replaceChildren(ficha
     ? crearFicha(ficha, true)
     : crear("p", "no-results", "Este enlace no corresponde a ninguna práctica del banco."));
@@ -333,6 +333,7 @@ formulario.addEventListener("submit", evento => evento.preventDefault());
 formulario.addEventListener("reset", () => requestAnimationFrame(() => elegirDisciplina("")));
 
 const parametros = new URLSearchParams(location.search);
+if (parametros.has("sorteo") && !lista.hidden) location.replace(`simulacro.html?sorteo=${encodeURIComponent(parametros.get("sorteo"))}`); // Enlaces antiguos.
 if (parametros.has("practica")) {
   mostrarPractica(fichas.find(ficha => ficha.id === parametros.get("practica")));
 } else {

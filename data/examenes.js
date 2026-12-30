@@ -875,6 +875,7 @@ const examenes = [
     fuente: { tipo: "Enunciado oficial · Gobierno Vasco", url: "https://www.euskadi.eus/contenidos/informacion/langile_d_ope_2018_sec_fp_exam/es_def/adjuntos/Geografia%20e%20Historia_Geografia_eta_Historia.pdf" }
   },
   {
+    id: "cm-2018",
     ccaa: "ES-CM", ano: 2018, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/15hchfk4ZoH7SovWJEUvQVDTpUpgSNtVE/view",
@@ -1098,6 +1099,7 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
+    id: "cm-2015",
     ccaa: "ES-CM", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
     drive: "https://drive.google.com/file/d/1j3f8LamadPuBszsU1ZyVesizPpO2rpap/view",

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d34">
+  <title>Simulacro de examen · OPÓgina GEH</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="OPÓgina GEH">
+  <meta property="og:title" content="Simulacro de examen · OPÓgina GEH">
+  <meta property="og:url" content="https://fcallejah.github.io/opogina-geh/simulacro.html">
+  <meta property="og:image" content="https://fcallejah.github.io/opogina-geh/assets/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=fa869cbc">
+  <link rel="stylesheet" href="almacen.css?v=0dd22fac">
+  <link rel="stylesheet" href="banco.css?v=6f244c3a">
+  <link rel="stylesheet" href="simulacro.css?v=573e31c9">
+  <script src="apariencia.js?v=6c74e139"></script>
+  <script src="data/territorios.js?v=b165f691" defer></script>
+  <script src="data/examenes.js?v=d8026675" defer></script>
+  <script src="data/practicas.js?v=8f8c5a28" defer></script>
+  <script src="data/pautas.js?v=7d318abc" defer></script>
+  <script src="progreso.js?v=0e0e7090" defer></script>
+  <script src="examen-enlaces.js?v=c31c7f85" defer></script>
+  <script src="banco.js?v=789d9d49" defer></script>
+  <script src="animaciones.js?v=5570f35f" defer></script>
+  <script src="data/temas.js?v=9bb9cbdd" defer></script>
+  <script src="simulacro.js?v=c32347f5" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#inicio"><span class="brand-mark">O<span>.</span></span><span>OPÓgina <small>GEH</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="empieza.html">Empieza aquí</a>
+      <a href="apuntes/">Apuntes</a>
+      <a href="almacen.html">Almacén de exámenes</a>
+      <a href="banco.html">Banco de prácticas</a>
+      <a aria-current="page" href="simulacro.html">Simulacro</a>
+      <a href="guias.html">Cómo comentar</a>
+      <a href="programacion.html">Programación</a>
+    </nav>
+    <span class="header-label">UN ARCHIVO EN ABIERTO</span>
+  </header>
+  <main>
+    <section class="storage-hero">
+      <div class="storage-hero-inner">
+        <h1>Simulacro de <em>examen.</em></h1>
+      </div>
+    </section>
+    <div class="storage-content">
+      <section class="dice-box" id="simulacro" aria-label="Sorteo">
+        <button type="button" class="dice"><span class="draw-stage" aria-hidden="true"></span><span class="dice-text">Girar el bombo</span></button>
+        <div>
+          <div class="draw-modes" role="group" aria-label="Qué quieres sortear"><button type="button" data-modo="tema">Solo tema</button><button type="button" data-modo="ambos">Tema y prácticas</button><button type="button" data-modo="practica">Solo prácticas</button></div>
+          <div class="draw-options">
+            <div role="group" aria-label="Número de bolas" data-para="tema"><span aria-hidden="true">Bolas</span>
+              <div class="draw-balls"><button type="button" data-bolas="1">1</button><button type="button" data-bolas="2">2</button><button type="button" data-bolas="3">3</button><button type="button" data-bolas="4">4</button><button type="button" data-bolas="5">5</button></div>
+            </div>
+            <label data-para="tema">Temas que entran
+              <select id="bombo"><option value="todos">Los 72 temas</option><option value="elegidos">Solo los que he elegido</option><option value="repasar">Solo los de repasar</option></select>
+            </label>
+            <label data-para="practica">Prácticas que entran
+              <select id="bombo-practicas"><option value="todas">Todas</option><option value="nuevas">Solo las no estudiadas</option><option value="repasar">Solo las de repasar</option></select>
+            </label>
+            <label>Animación
+              <select id="animacion"><option value="bombo">Bombo</option><option value="dado">Dado</option><option value="saco">Saquito</option></select>
+            </label>
+          </div>
+          <p class="dice-status" role="status"></p>
+          <ol class="draw-result"></ol>
+        </div>
+      </section>
+      <section class="draw-practice" id="practica-sorteada" aria-label="Prácticas del simulacro" hidden></section>
+      <div id="bank-controls" hidden>
+        <h2 class="bank-title">Banco de prácticas</h2>
+        <p class="bank-lead">Las prácticas que han caído, para buscarlas y estudiarlas a tu ritmo.</p>
+        <div class="discipline-buttons" role="group" aria-label="Disciplina">
+          <button type="button" data-disciplina="" aria-pressed="true">Todas</button>
+          <button type="button" data-disciplina="Geografía" aria-pressed="false">Geografía</button>
+          <button type="button" data-disciplina="Historia" aria-pressed="false">Historia</button>
+          <button type="button" data-disciplina="Historia del Arte" aria-pressed="false">Historia del Arte</button>
+        </div>
+        <form class="catalog-filters" id="filters">
+          <label class="search-field">Buscar
+            <input id="query" type="search" placeholder="Autor, obra, tema, comunidad…">
+          </label>
+          <label>Tipo de documento
+            <select id="type"><option value="">Todos</option></select>
+          </label>
+          <label>Comunidad
+            <select id="territory"><option value="">Todas</option></select>
+          </label>
+          <label>Año
+            <select id="year"><option value="">Todos</option></select>
+          </label>
+          <label>Mis marcas
+            <select id="mark"><option value="">Todas</option><option value="repasar">Para repasar</option><option value="hechas">Estudiadas</option><option value="nuevas">Sin estudiar</option></select>
+          </label>
+          <button type="reset"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg> Limpiar filtros</button>
+        </form>
+        <div class="results-heading"><span id="results-count" role="status" aria-live="polite"></span></div>
+      </div>
+      <div class="practice-list" id="practice-list" hidden></div>
+      <p class="guide-link"><a href="banco.html">Buscar una práctica concreta en el banco →</a></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-brand">OPÓgina <strong>GEH</strong></span>
+    <div class="footer-credit" id="firma">
+      <p><span>Página web creada por <a class="footer-repo" href="https://github.com/fcallejah/opogina-geh" target="_blank" rel="noopener noreferrer" title="Ver el repositorio en GitHub (se abre en una pestaña nueva)">Francisco Calleja Hidalgo</a></span> con mucho cariño desde<br>
+        <a href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">Cuevas Bajas (Málaga)</a></p>
+      <a class="footer-emoji" href="https://youtu.be/dGbyNi_Z25c" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeo sobre Cuevas Bajas y sus símbolos (se abre en una pestaña nueva)" title="Ver vídeo sobre Cuevas Bajas (se abre en una pestaña nueva)">🥕 💜 🫒 🏞️</a>
+      <a class="credit-social" href="https://x.com/fcallejah" target="_blank" rel="noopener noreferrer" aria-label="Perfil de @fcallejah en X (se abre en una pestaña nueva)" title="Perfil de @fcallejah en X (se abre en una pestaña nueva)"><span class="social-icon" aria-hidden="true">𝕏</span> <span>@fcallejah</span></a>
+    </div>
+    <span>ARCHIVO EN CONSTRUCCIÓN</span>
+  </footer>
+</body>
+</html>
