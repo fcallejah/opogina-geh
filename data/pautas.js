@@ -81,7 +81,7 @@ const pautas = {
   "cl-2026-t5-geografia": {
     pista: "Usa un solo color como guía: sigue el de los climas esteparios y mira cuánto avanza entre un mapa y otro.",
     pasos: [
-      "Clasifica: dos mapas de áreas con la clasificación de Köppen. El segundo no describe: proyecta el peor escenario, RCP 8.5.",
+      "Clasifica: dos mapas corocromáticos, de manchas de color, con la clasificación de Köppen. El segundo no describe: proyecta el peor escenario, RCP 8.5.",
       "Localiza el cambio: las estepas ganan el interior y el este, se reducen los climas húmedos del norte y casi desaparece la alta montaña.",
       "Explica las causas: más temperatura y más evaporación, con lluvia menor o más irregular.",
       "Baja al paisaje: menos agua, vegetación que sube en altitud, incendios y cultivos desplazados. Propón mitigación y adaptación por separado."
@@ -478,7 +478,7 @@ const pautas = {
   "md-2023-e-geografia": {
     pista: "La línea roja marca la media del año. Mira en qué meses la curva va por encima y piensa qué se está fundiendo.",
     pasos: [
-      "Clasifica: gráfico de coeficientes mensuales de caudal, 1949-2005. Aclara que K es el caudal del mes dividido entre el medio anual.",
+      "Clasifica: hidrograma, gráfico de coeficientes mensuales de caudal, 1949-2005. Aclara que K es el caudal del mes dividido entre el medio anual.",
       "Describe: máximo en mayo (1,53) y junio (1,42); mínimo en septiembre (0,54). Las aguas suben desde febrero.",
       "Explica: la nieve retiene agua en invierno y la suelta en primavera. La lluvia sostiene el resto. Es un régimen nivopluvial.",
       "Interpreta: caudal medio de 26,58 m³/s y relativo de 19,10 l/s/km², abundante. Apunta a una cabecera de montaña."
@@ -577,7 +577,7 @@ const pautas = {
   "vc-2025-geografia": {
     pista: "Busca la barra negra antes que la de España. Todo se compara con ella.",
     pasos: [
-      "Clasifica: gráfico de barras ordenadas, menores de 18 años en riesgo de pobreza o exclusión, 2023. Fuente: Eurostat.",
+      "Clasifica: gráfico de barras horizontales, ordenadas de mayor a menor y coloreadas por tramos: menores de 18 años en riesgo de pobreza o exclusión, 2023. Fuente: Eurostat.",
       "Lee: Rumanía 39 %, España 34,5 % y media de la Unión 24,8 %. En el otro extremo, Eslovenia, con 10,7 %.",
       "Explica: paro y empleo precario, precio de la vivienda y poco gasto en ayudas a familias. El orden no coincide con la riqueza del país.",
       "Enfoque competencial: buscar el dato de la Comunitat Valenciana, unirlo al ODS 1 y proponer medidas a su alcance."
@@ -830,7 +830,7 @@ const pautas = {
   "ex-2023-b-geografia": {
     pista: "Compara solo la barra de abajo en las dos pirámides. Después, la de arriba. Ya tienes medio comentario.",
     pasos: [
-      "Clasifica: dos pirámides de población de España, 1950 y 2022, con porcentajes por sexo y grupos de cinco años.",
+      "Clasifica: dos pirámides de población, es decir, dobles histogramas horizontales. España, 1950 y 2022, con porcentajes por sexo y grupos de cinco años.",
       "1950: 28 millones, base ancha con muescas en los nacidos entre 1936 y 1945. Son la guerra y la posguerra.",
       "2022: 47,5 millones, base de un 2 % por sexo y ensanche entre 40 y 59 años. Más mujeres arriba.",
       "Explica: transición demográfica, _baby boom_, caída de la fecundidad e inmigración. Cierra con cuidados, pensiones y despoblación."
@@ -984,7 +984,7 @@ const pautas = {
   "pv-2021-geografia": {
     pista: "El gráfico no muestra cuánta población extranjera hay, sino cuánto cambia cada año. Relee el título.",
     pasos: [
-      "Clasifica: gráfico de líneas, valores absolutos, 1998-2021. Dato de crecimiento interanual.",
+      "Clasifica: gráfico de líneas con marcadores y etiquetas de valor, en cifras absolutas, 1998-2021. Dato de crecimiento interanual.",
       "Divide en etapas: subida hasta 2008 (20 288), caída, saldos negativos en 2013 y 2014, recuperación y desplome en 2021 (4 777).",
       "Explica: empleo en la construcción y los servicios, crisis de 2008, recuperación y cierre de fronteras por la pandemia.",
       "Interpreta: la inmigración compensa el saldo natural negativo de Euskadi. Cierra con convivencia, vivienda y empleo."
@@ -1039,7 +1039,7 @@ const pautas = {
   "ga-2025-a-geografia": {
     pista: "No sumes barras. Busca, para cada color, qué país gana y con cuánto porcentaje.",
     pasos: [
-      "Clasifica: gráfico de barras, producción mundial de seis minerales en 2022. Fuente: Agencia Internacional de la Energía.",
+      "Clasifica: gráfico de barras agrupadas por países, con un color por mineral: producción mundial de seis minerales en 2022. Fuente: Agencia Internacional de la Energía.",
       "Describe: China ronda el 70 % en tierras raras y grafito; Congo pasa del 70 % en cobalto; Indonesia, cerca de la mitad del níquel.",
       "Explica para qué sirven: baterías, imanes, cables y renovables. Pocos países controlan piezas clave.",
       "Interpreta: dependencia de Europa, China también en el refinado, y coste social y ambiental, como en las minas del Congo."
@@ -1271,7 +1271,7 @@ const pautas = {
   "ga-2021-b-geografia": {
     pista: "El color marrón del noroeste y el amarillo claro del este separan dos mundos. Piensa en la roca y en la lluvia a la vez.",
     pasos: [
-      "Clasifica: mapa de áreas con tipos de suelo. Avisa de que usa nombres clásicos, no la clasificación internacional.",
+      "Clasifica: mapa corocromático, de manchas de color, con tipos de suelo. Avisa de que usa nombres clásicos, no la clasificación internacional.",
       "Agrupa la leyenda: suelos húmedos del norte, como ránker y tierra parda; mediterráneos; y azonales de los ríos.",
       "Explica con dos factores: roca (silícea o calcárea) y clima. El relieve y la mano humana completan el cuadro.",
       "Relaciona con el uso: prado y bosque al norte, cereal, olivo y vid al sur y este, y erosión en el sureste."
@@ -1394,7 +1394,7 @@ const pautas = {
   "nc-2021-a-geografia": {
     pista: "Junio es el mes más lluvioso y julio el más frío. ¿En qué hemisferio pasa eso?",
     pasos: [
-      "A y B. Climograma con tabla: 15,7 °C de media, 13,2 °C de amplitud y 517 mm. Seis meses secos, de noviembre a abril.",
+      "A y B. Gráfico combinado de doble eje: línea con marcadores para la temperatura y barras para la precipitación. Climograma con tabla: 15,7 °C de media, 13,2 °C de amplitud y 517 mm. Seis meses secos, de noviembre a abril.",
       "C. Hemisferio sur. En verano mandan las altas presiones; en invierno llegan los frentes del oeste.",
       "D. Mediterráneo, Csa. Puede ser el centro de Chile, el suroeste de Sudáfrica o el sur de Australia.",
       "E. Ríos con estiaje en verano, matorral de hoja dura, vid y fruta de contraestación."
@@ -1450,7 +1450,7 @@ const pautas = {
   "vc-2025-acceso-geografia": {
     pista: "Las dos líneas salen de 100. No es que fueran iguales: es el punto de partida.",
     pasos: [
-      "Clasifica: gráfico de líneas con números índice, base 2000 = 100, hasta 2022. Fuente: INE, Atlas Nacional.",
+      "Clasifica: gráfico de dos líneas con números índice, base 2000 = 100, hasta 2022. Fuente: INE, Atlas Nacional.",
       "Describe: la juventud baja sin parar hasta 82; el envejecimiento apenas cambia hasta 2010 y sube hasta casi 124.",
       "Explica: baja fecundidad y más años de vida. La inmigración frenó el envejecimiento entre 2002 y 2009; la crisis lo aceleró.",
       "Consecuencias: pensiones, sanidad, cuidados y pueblos sin niños. Añade políticas de conciliación y acogida."
@@ -1659,7 +1659,7 @@ const pautas = {
   "mc-2023-geografia": {
     pista: "La línea roja vale 1 en dos gráficos, pero en el primero está en 2. Comprueba la escala antes de comparar.",
     pasos: [
-      "Explica el índice: K es el caudal del mes dividido entre el caudal medio anual. Por encima de 1, aguas altas.",
+      "Clasifica: tres hidrogramas, gráficos de líneas con su tabla de datos.", "Explica el índice: K es el caudal del mes dividido entre el caudal medio anual. Por encima de 1, aguas altas.",
       "Luchena: 1,05 m³/s, picos en primavera y otoño y máximo en septiembre. Pluvial mediterráneo, vertiente mediterránea.",
       "Narcea: 15,3 m³/s y 28,81 l/s/km², máximo en invierno y verano suave. Pluvial oceánico, vertiente cantábrica.",
       "Tormes: máximos en diciembre y en abril, y casi seco en agosto. Pluvial con apoyo de la nieve de Gredos, vertiente atlántica. Cierra con usos y riesgos."
@@ -1802,7 +1802,7 @@ const pautas = {
   "cb-2021-b-geografia": {
     pista: "Compara julio en los dos gráficos. ¿En cuál se queda la lluvia muy por debajo de la línea roja?",
     pasos: [
-      "Lee los datos: ciudad 1, 19 m, 18,1 °C y 490 mm; ciudad 2, 76 m, 14,3 °C y 737 mm. Amplitudes parecidas: 14,1 y 16 °C.",
+      "Clasifica: dos climogramas con tabla. Gráfico combinado de doble eje: línea con marcadores para la temperatura y barras para la precipitación.", "Lee los datos: ciudad 1, 19 m, 18,1 °C y 490 mm; ciudad 2, 76 m, 14,3 °C y 737 mm. Amplitudes parecidas: 14,1 y 16 °C.",
       "Aplica la regla: un mes es seco si P es menor que 2T. La ciudad 1 tiene de mayo a septiembre secos; la 2, solo julio.",
       "Explica: anticiclón de las Azores en verano, borrascas atlánticas en invierno para la 1 y lluvias mediterráneas de primavera y otoño para la 2.",
       "Propón la localización con prudencia: costa suratlántica (Huelva) y noreste catalán (Girona). Añade vegetación, ríos y usos."
@@ -2001,7 +2001,7 @@ const pautas = {
   "cm-2021-geografia": {
     pista: "Mira cuándo hace más calor. ¿En qué hemisferio está esta ciudad?",
     pasos: [
-      "Lee: máximo térmico en enero y febrero, mínimo en julio, y lluvias concentradas de mayo a agosto. Hemisferio sur.",
+      "Clasifica: climograma. Gráfico combinado de doble eje: línea con marcadores para la temperatura y barras para la precipitación.", "Lee: máximo térmico en enero y febrero, mínimo en julio, y lluvias concentradas de mayo a agosto. Hemisferio sur.",
       "Clasifica: clima mediterráneo de verano seco, Csb. Corresponde a Ciudad del Cabo.",
       "Explica: en verano manda el anticiclón subtropical; en invierno llegan las borrascas del oeste. La corriente fría de Benguela suaviza.",
       "Compara con España: misma lógica, meses cambiados. Cita las otras zonas: California, Chile central y sur de Australia."
@@ -2034,7 +2034,7 @@ const pautas = {
   "mc-2021-geografia": {
     pista: "Localiza el tramo más ancho y calcula en qué años nació esa gente.",
     pasos: [
-      "Clasifica: pirámide de población en porcentajes, por sexo y grupos de cinco años. España, 2019.",
+      "Clasifica: pirámide de población, un doble histograma horizontal en porcentajes, por sexo y grupos de cinco años. España, 2019.",
       "Describe: base estrecha, máximo entre 40 y 49 años y cúspide ancha, con más mujeres. Forma regresiva, de urna o bulbo.",
       "Explica por generaciones: _baby boom_ de 1960 a 1975, caída de la natalidad desde 1975 e inmigración, sobre todo entre adultos jóvenes.",
       "Proyecta: jubilación de los más numerosos, dependencia, cuidados y diferencias entre regiones. Propón políticas posibles."
