@@ -7506,6 +7506,29 @@ const practicas = [
     ]
   },
   {
+    id: "cb-2016-g-arte",
+    examen: "cb-2016",
+    parte: "Bloque G · Metodología",
+    disciplina: "Historia del Arte",
+    titulo: "Un arquitecto que enseña preguntando",
+    apartados: [
+      "¿Con qué nombre se conoce al tipo de método básico para trabajar el conocimiento que está utilizando Le Corbusier en el texto?",
+      "¿En qué se basa el método anterior?",
+      "¿Qué requiere por parte del profesor el método anterior? Cite, en la explicación, algunos métodos de enseñanza-aprendizaje de las Ciencias Sociales que tienen como marco teórico de referencia el método anterior."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Me esforzaría en inculcar en mis alumnos el sentido agudo del control, del libre albedrío, del «¿cómo?» y del «¿por qué?». Al joven estudiante le pregunto: «¿Cómo haces una puerta? ¿De qué tamaño? ¿Dónde la haces? ¿Cómo es una ventana? Pero, a propósito, ¿para qué sirve una ventana? ¿Sabes en realidad por qué se hacen ventanas? Si lo sabes, dímelo. Si lo sabes, explícame por qué se hacen ventanas curvadas, cuadradas, rectangulares… Quiero razones para esto».",
+          "Y añadiría: «Atiende bien, ¿tenemos necesidad de ventanas hoy? ¿En qué lugar de la habitación abrirías una puerta? ¿Por qué allí es mejor que en otro lugar? ¡Ah! ¿Parece que tienes varias soluciones, y cada una de ellas da una sensación arquitectónica diferente? ¡Ah!, ¿te das cuenta, pues, de que estas varias soluciones son el fundamento mismo de la arquitectura?»."
+        ],
+        solucion: "Le Corbusier, «Si tuviese que enseñar arquitectura», en _Précisions_, 1930. El examen lo cita por Pilar Benejam, _¿Qué educación queremos?_, Barcelona, Octaedro, 2015.",
+        credito: "© Fondation Le Corbusier. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
     id: "cn-2016-1-geografia",
     examen: "cn-2016",
     parte: "Supuesto 1 de 3. Se elige uno",

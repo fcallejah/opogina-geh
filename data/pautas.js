@@ -3279,6 +3279,18 @@ const pautas = {
     terminos: [["Clima subtropical húmedo", "el de las fachadas orientales de los continentes."], ["Monzón", "viento que cambia de sentido según la estación."], ["Bochorno", "calor con mucha humedad."]],
     error: "Responder solo con el nombre de la ciudad. Cuenta el razonamiento."
   },
+  "cb-2016-g-arte": {
+    pista: "Cuenta las frases que terminan en interrogación. Ahí está el nombre del método.",
+    pasos: [
+      "Nombra el método: interrogativo o dialógico, heredero de la mayéutica de Sócrates. El profesor no da la respuesta, la hace buscar.",
+      "Explica en qué se basa: preguntas encadenadas que parten de lo que el alumno ya conoce, una puerta o una ventana, le piden razones y lo llevan de lo concreto a la idea general.",
+      "Señala el momento clave del texto: el alumno descubre que hay varias soluciones válidas y que elegir entre ellas, con razones, es hacer arquitectura.",
+      "Di qué exige al profesor: dominar la materia, preparar bien las preguntas, escuchar, dar tiempo, aceptar respuestas imprevistas y cuidar que participen todos.",
+      "Cita métodos de Ciencias Sociales que beben de él: aprendizaje por descubrimiento e indagación, resolución de problemas, estudio de casos, debate y trabajo por proyectos. Pon un ejemplo de aula en una línea."
+    ],
+    terminos: [["Mayéutica", "método de Sócrates: ayudar con preguntas a que el otro llegue a la idea."], ["Aprendizaje por descubrimiento", "el alumno construye el conocimiento en lugar de recibirlo hecho; lo defendió Jerome Bruner."], ["Pregunta abierta", "la que admite varias respuestas razonadas."]],
+    error: "Comentar la arquitectura de Le Corbusier. Aquí se pregunta cómo enseña, no cómo construye."
+  },
   "cn-2016-1-geografia": {
     pista: "La salida no es el premio del final. Es donde se comprueba lo aprendido.",
     pasos: [
