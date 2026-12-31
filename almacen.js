@@ -236,13 +236,6 @@ async function cargarMapa() {
       // Los recuadros de Canarias, Ceuta, Melilla y las islas Baleares se pueden pulsar enteros.
       svg.querySelector(`[data-box="${region[0]}"]`)?.addEventListener("click", elegir);
     });
-    // Las islas en su sitio son el mismo botón que su recuadro.
-    svg.querySelectorAll("path[data-isla]").forEach(path => {
-      path.dataset.community = path.dataset.isla;
-      path.setAttribute("aria-hidden", "true");
-      path.append(document.createElementNS("http://www.w3.org/2000/svg", "title"));
-      path.addEventListener("click", () => zonas.alternar(path.dataset.isla));
-    });
     mapa.replaceChildren(svg);
     actualizar();
   } catch (error) {

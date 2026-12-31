@@ -57,7 +57,7 @@ const fichas = practicas.map(practica => {
   const indice = normalizar([
     practica.titulo, practica.disciplina, practica.parte, sitio, examen.ano, examen.convocatoria,
     ...practica.apartados,
-    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion?.replaceAll("_", ""), ...(item.lectura || []), item.resumen, ...(item.comentario || [])])
+    ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion?.replaceAll("_", ""), ...(item.lectura || []), ...(item.original || []), ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
   return { ...practica, examen, lugar, sitio, documentos, indice };
 }).sort((a, b) => b.examen.ano - a.examen.ano);
@@ -139,11 +139,22 @@ function crearLectura(item, entera) {
     });
     bloque.append(boton);
   }
-  // Los textos en catalán, gallego o euskera llevan debajo de qué tratan, en español.
-  if (item.resumen) {
-    const nota = crear("p", "practice-text-gist", item.resumen);
-    nota.prepend(crear("strong", "", "En español, en resumen: "));
-    bloque.append(nota);
+  // Los textos que cayeron en catalán se leen en español, con el original a un toque.
+  if (item.original) {
+    const ver = crear("button", "original-toggle", "Ver el original en catalán");
+    const original = crear("blockquote", "practice-text-original");
+    ver.type = "button";
+    original.lang = "ca";
+    original.hidden = true;
+    original.append(...item.original.map(parrafo => crear("p", "", parrafo)));
+    ver.setAttribute("aria-expanded", "false");
+    ver.addEventListener("click", () => {
+      original.hidden = !original.hidden;
+      ver.textContent = original.hidden ? "Ver el original en catalán" : "Cerrar el original";
+      ver.classList.toggle("with-x", !original.hidden);
+      ver.setAttribute("aria-expanded", String(!original.hidden));
+    });
+    bloque.append(ver, original);
   }
   return bloque;
 }

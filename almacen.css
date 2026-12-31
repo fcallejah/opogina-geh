@@ -17,17 +17,20 @@
 .map-card, .years-card { box-sizing: border-box; min-width: 0; background: var(--surface); border: 1px solid var(--line); padding: 24px; }
 .map { min-height: 250px; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
 /* Reservar el espacio del viewBox de cargarMapa() antes de que llegue el SVG. */
-.map[aria-busy="true"] { aspect-ratio: 620 / 725; }
-.map[aria-busy="true"], .map svg { width: 100%; max-height: 580px; }
+.map[aria-busy="true"] { aspect-ratio: 620 / 601; }
+.map[aria-busy="true"], .map svg { width: 100%; max-height: 480px; }
 .map rect { fill: transparent; stroke: var(--edge); cursor: pointer; }
-.map rect:hover { stroke: var(--ink); }
+@media (hover: hover) { .map rect:hover { stroke: var(--ink); } }
 .map rect.is-selected { stroke: var(--map-selected); stroke-width: 3; }
 .map text { fill: var(--muted); font-weight: 700; pointer-events: none; }
 .map path[data-community] { fill: var(--map-empty); stroke: var(--surface); stroke-width: 1.5; cursor: pointer; transition: fill .15s; }
 .map path[data-community].has-others { fill: var(--map-others); }
 .map path[data-community].has-records { fill: var(--map-recorded); }
-.map path[data-community]:hover, .map path[data-community]:focus-visible { fill: #9db8a2; outline: none; stroke: var(--ink); stroke-width: 3; }
+.map path[data-community]:focus { outline: none; }
 .map path[data-community][aria-pressed="true"] { fill: var(--map-selected); }
+.map path[data-community]:focus-visible { stroke: var(--gold); stroke-width: 3; }
+/* En pantallas táctiles el último toque se queda como «encima» y tapaba las fronteras. */
+@media (hover: hover) { .map path[data-community]:not([aria-pressed="true"]):hover { fill: #9db8a2; } .map path[data-community][aria-pressed="true"]:hover { fill: color-mix(in srgb, var(--map-selected) 82%, white); } }
 .map-legend { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 .map-legend b { font-weight: inherit; }
 .map-legend em { font-style: normal; }
@@ -68,8 +71,9 @@
   .jump:not([hidden]) { display: block; margin-top: 14px; padding: 12px; background: var(--green); color: var(--on-green); font-size: 14px; font-weight: 700; text-align: center; text-decoration: none; }
   .finder { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .map-card, .years-card, .selection-panel { padding: 18px; }
-  .map[aria-busy="true"], .map svg { max-height: 440px; }
+  .map[aria-busy="true"], .map svg { max-height: 350px; }
   .map text { font-size: 20px; }
+  .map text.isla { font-size: 17px; }
   .contribute { display: block; padding: 25px; }
 }
 .stored-document :is(.pdf-link, .drive-link) { box-sizing: border-box; margin: 0; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px; border: 1px solid var(--green); color: var(--green); text-decoration: none; }
