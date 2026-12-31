@@ -1104,7 +1104,7 @@ const pautas = {
     error: "Confundirla con el Cristo velado. Están en la misma capilla, pero son de autores distintos."
   },
   "ga-2024-a-geografia": {
-    pista: "Fíjate en el círculo más grande y en el destino. ¿Qué tienen los países del Golfo que no tiene la India, y al revés?",
+    pista: "Fíjate en el círculo más grande y en el destino. ¿Qué tienen los países del golfo Pérsico que no tiene la India, y al revés?",
     pasos: [
       "Clasifica: mapa de flujos con círculos proporcionales, en miles de personas. Banco Mundial, 2011.",
       "Describe: India, 4 505; Pakistán, 1 702; Bangladés, 936; Filipinas, 906. También Egipto, Sri Lanka y Yemen.",
@@ -3141,7 +3141,7 @@ const pautas = {
       "Identifica: arquitectura militar del califato de Córdoba, siglo X.",
       "Analiza: arco de herradura, alfiz, sillares colocados a soga y tizón, y torres que la flanquean.",
       "Contextualiza: Abderramán III ocupa Ceuta en 931 para frenar a los fatimíes; la muralla se completa con al-Hakam II.",
-      "Explica la función: controlar el paso y mostrar el poder de Córdoba al otro lado del Estrecho.",
+      "Explica la función: controlar el paso y mostrar el poder de Córdoba al otro lado del estrecho de Gibraltar.",
       "Relaciona: Medina Azahara y la mezquita de Córdoba. Las murallas portuguesas la taparon y las obras recientes la sacaron a la luz."
     ],
     terminos: [["Alfiz", "moldura rectangular que enmarca el arco."], ["Soga y tizón", "sillares colocados a lo largo y a lo ancho, alternados."], ["Califato", "Estado cuyo jefe es también autoridad religiosa."]],
@@ -5456,7 +5456,7 @@ const pautas = {
     pista: "En el mapa de abajo no hay ninguna borrasca sobre España. ¿Dónde está el problema?",
     pasos: [
       "Identifica: A es un mapa de altura, con isohipsas en metros e isotermas; por las cotas, la topografía de 500 hPa. B es un mapa de superficie, con isobaras y frentes. No llevan fecha.",
-      "Analiza A: vaguada en el Atlántico, dorsal con alta sobre las islas británicas y, al sur, una baja cerrada con aire a -28 °C sobre la Península. Está aislada de la corriente del oeste.",
+      "Analiza A: vaguada en el Atlántico, dorsal con alta sobre las islas británicas y, al sur, una baja cerrada con aire a -28 °C sobre la península ibérica. Está aislada de la corriente del oeste.",
       "Analiza B: anticiclón de más de 1 028 hPa en las islas británicas, borrasca y frentes lejos, en el Atlántico, y presión más baja en el norte de África. Entre ambos llega viento del este al Mediterráneo.",
       "Explica: el chorro se ondula, una vaguada se estrangula y queda una bolsa de aire frío. Si debajo hay aire cálido y húmedo del mar, el aire sube con fuerza.",
       "Efectos: lluvias muy intensas en Levante, sureste y Baleares, más por el relieve costero. El riesgo es mayor en otoño, con el mar aún caliente; en invierno puede dar nieve. En el Cantábrico el tiempo suele ser más tranquilo.",
