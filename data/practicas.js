@@ -5431,9 +5431,13 @@ const practicas = [
       {
         nombre: "Imagen 2",
         tipo: "Escultura",
-        texto: "Grupo de madera policromada, colocado en un retablo dorado: la Sagrada Familia, con otras dos figuras de santos a los lados. No se ha encontrado una imagen libre.",
+        imagen: "assets/practicas/vc-2019-arte-2.jpg",
+        ancho: 720,
+        alto: 470,
+        alt: "Grupo de madera policromada en un retablo dorado: la Virgen, el Niño y san José, con dos santos a los lados",
         solucion: "Francisco Salzillo, _Sagrada Familia_, hacia 1765. Iglesia de Santiago, Orihuela.",
-        enlaces: [["Ver la imagen en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2406"]]
+        credito: "Fotografía: Vicente Moreno, en Alcantarilla Digital. Se incluye como cita, con fines docentes.",
+        enlaces: [["Ver la fotografía en su página", "https://alcantarilladigital.com/2026/12/26/reflexion-dominical-la-sagrada-familia-y-la-familia-cristiana-2/"]]
       },
       {
         nombre: "Imagen 3",
@@ -5778,29 +5782,12 @@ const practicas = [
       {
         nombre: "Serie de mapas",
         tipo: "Mapa",
-        texto: "Serie de mapas de Israel y Palestina: el plan de partición de la ONU de 1947; Israel desde 1949 y lo ocupado en junio de 1967; la etapa de 1967 a 1995, con la anexión del Golán en 1981; los acuerdos de Oslo, con las áreas A, B y C de Cisjordania; y la situación de 2011, con Gaza bajo Hamás. (Descripción de OPÓgina.)",
-        solucion: "El conflicto entre israelíes y palestinos, de 1947 a 2011.",
-        enlaces: [["Ver la serie en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2391"]]
-      },
-      {
-        nombre: "Mapa equivalente 1",
-        tipo: "Mapa",
-        imagen: "assets/practicas/mc-2018-historia-2.jpg",
-        ancho: 676,
-        alto: 1250,
-        alt: "Mapa del plan de partición de Palestina de 1947 con dos Estados y Jerusalén",
-        solucion: "Plan de partición de la ONU, 1947.",
-        credito: "Mapa equivalente: CIA, dominio público."
-      },
-      {
-        nombre: "Mapa equivalente 2",
-        tipo: "Mapa",
-        imagen: "assets/practicas/mc-2018-historia-3.jpg",
-        ancho: 820,
-        alto: 1250,
-        alt: "Mapa de Cisjordania y Gaza con las zonas repartidas por colores",
-        solucion: "Territorios palestinos ocupados.",
-        credito: "Mapa equivalente: Wickey-nl, CC BY-SA 3.0, Wikimedia Commons."
+        imagen: "assets/practicas/mc-2018-historia-1.svg",
+        ancho: 1760,
+        alto: 1144,
+        alt: "Cinco mapas del mismo territorio, de 1947 a 2011, con flechas y rótulos",
+        solucion: "El conflicto entre israelíes y palestinos, de 1947 a 2011. El rótulo «entidad zionista» es propio de quienes no reconocen al Estado de Israel: conviene señalarlo al valorar la fuente.",
+        credito: "Redibujado en vector por OPÓgina a partir de la imagen del examen, con sus mismos rótulos. Los límites son aproximados."
       }
     ]
   },
@@ -7167,9 +7154,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Es un mapa temático de la demanda total de agua en España en 2001. El color de cada cuenca indica qué parte del total nacional consume; la del Ebro es la que más. Unos círculos proporcionales reparten la demanda por usos: regadío, urbano, industrial y refrigeración. El círculo del total nacional muestra que el regadío es, con mucho, el uso principal. (Descripción de OPÓgina.)",
-        solucion: "Demanda de agua en España, 2001.",
-        enlaces: [["Ver el mapa en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2987"]]
+        imagen: "assets/practicas/as-2016-2-geografia-1.svg",
+        ancho: 1829,
+        alto: 1261,
+        alt: "Mapa de España por cuencas en cuatro tonos de amarillo, con círculos divididos por usos del agua",
+        solucion: "Demanda total de agua en España por cuencas y usos, 2001. Es un mapa de coropletas con círculos proporcionales.",
+        credito: "Redibujado en vector por OPÓgina a partir del original: Atlas Nacional de España, Instituto Geográfico Nacional, CC BY 4.0. Los sectores están medidos sobre la imagen."
       }
     ]
   },
@@ -7185,9 +7175,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        texto: "Es una pintura mural románica en el frente de un arco. A la izquierda, un personaje con nimbo y manto da vida a un hombre desnudo; a la derecha, un hombre y una mujer desnudos, junto a un árbol con una serpiente enroscada, se tapan con las manos. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/as-2016-3-arte-1.jpg",
+        ancho: 1079,
+        alto: 469,
+        alt: "Pintura mural en un arco: a la izquierda, una figura con nimbo toca a un hombre desnudo; a la derecha, un hombre y una mujer junto a un árbol con una serpiente",
         solucion: "Pinturas de la ermita de la Vera Cruz de Maderuelo (Segovia), siglo XII: creación de Adán y pecado original. Museo del Prado, Madrid.",
-        enlaces: [["Ver la imagen en la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=2987"]]
+        credito: "Fotografía tomada de Facebook, sin autoría indicada. Se incluye como cita, con fines docentes."
       }
     ]
   },
@@ -7203,9 +7196,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Fotografía",
-        texto: "Es una fotografía en blanco y negro. Unos diez hombres posan en un salón, casi todos sentados en semicírculo y dos de pie. Visten chaquetas, cazadoras y abrigos oscuros; detrás hay un cortinaje y un reloj de pared. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/as-2016-4-historia-1.jpg",
+        ancho: 680,
+        alto: 451,
+        alt: "Fotografía en blanco y negro de diez hombres en un salón con azulejos, casi todos sentados en semicírculo",
         solucion: "Consejo Soberano de Asturias y León, 1937.",
-        enlaces: [["Ver la fotografía en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2987"]]
+        credito: "Fotografía difundida por Adrián Barbón en Facebook, sin autoría indicada. Se incluye como cita, con fines docentes."
       }
     ]
   },
@@ -7242,9 +7238,13 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        texto: "Es un arco de herradura con alfiz, de sillares de piedra, integrado en un lienzo de muralla que quedó oculto dentro de otra posterior. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/ce-2016-3b-arte-1.jpg",
+        ancho: 960,
+        alto: 540,
+        alt: "Arco de herradura de piedra, con restos de pintura roja, y un vano iluminado al fondo",
         solucion: "Puerta califal de Ceuta, siglo X.",
-        enlaces: [["Ver la fotografía en la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=2895"]]
+        credito: "Fotografía: Ceuta al Día. Se incluye como cita, con fines docentes.",
+        enlaces: [["Ver la fotografía en su página", "https://www.ceutaldia.com/ocio/cultura/turismo-celebra-dia-ceuta-plazas-barco-turistico-visitas-patrimonio-gratis/20170813145559165131.html"]]
       }
     ]
   },
@@ -7703,9 +7703,13 @@ const practicas = [
     documentos: [
       {
         tipo: "Escultura",
-        texto: "Es una fotografía del interior de una iglesia gótica: una escalera de caracol sube alrededor de un pilar hasta el coro. Su antepecho está cubierto de relieves con muchas figuras pequeñas, policromadas, en escenas seguidas. (Descripción de OPÓgina.)",
+        imagen: "assets/practicas/vc-2016-3b-arte-1.jpg",
+        ancho: 1250,
+        alto: 833,
+        alt: "Escalera que sube alrededor de un pilar gótico, con el antepecho cubierto de relieves policromados",
         solucion: "Escalera del coro de Santa María la Mayor, Morella (Castellón), siglo XV.",
-        enlaces: [["Ver la imagen en la copia del preparador, página 6", "https://rafaelmontes.net/?descargar_pdf=2404"]]
+        credito: "Fotografía: © Abariltur, en Flickr. Se incluye como cita, con fines docentes.",
+        enlaces: [["Ver la fotografía en Flickr", "https://www.flickr.com/photos/abariltur/15831407187"]]
       }
     ]
   },
@@ -8400,10 +8404,11 @@ const practicas = [
         lectura: [
           "La metodología de una disciplina no es un cajón de sastre de técnicas especiales. En geografía, técnicas tales como la elaboración de mapas, los «métodos» de enseñanza, o las exposiciones históricas sobre el desarrollo de la ciencia se toman con frecuencia como metodología. El propósito de este trabajo es el de contribuir a disipar esta confusión. La metodología propiamente trata de la posición y objeto de una disciplina dentro del sistema total de las ciencias, y del carácter y naturaleza de sus conceptos.",
           "Los geógrafos que han escrito sobre el objeto y naturaleza de la geografía comienzan con frecuencia de forma apologética, como si tuvieran que justificar su misma existencia. Y extrañamente o quizás no tan extrañamente, psicológicamente hablando llegan a reivindicar demasiadas cosas. En tales escritos, la geografía, junto con la historia, aparece como la «ciencia integradora», completamente distinta a las otras disciplinas y cuya única importancia encuentra su expresión en los métodos especiales que debe usar para alcanzar sus profundos resultados. Por desgracia, los resultados reales de la investigación geográfica, aunque no deben ser minimizados, están un poco faltos de estas profundas y grandiosas visiones que uno esperaría de tan exuberantes caracterizaciones de la disciplina. En realidad, el desarrollo de la geografía ha sido más lento que el de algunas de las otras ciencias sociales, como por ejemplo la economía. Parte de este retraso quizás se deba a las irreales ambiciones que ha hecho nacer la confusa idea de una única ciencia integradora con una única metodología propia. Por otra parte, no hay necesidad de defensas que con mucha frecuencia preceden lamentaciones exageradas. Después de todo, la existencia de una disciplina es principalmente un resultado de la división del trabajo y no necesita ninguna justificación «metodológica».",
-          "En este obvio sentido la geografía es sin ninguna duda un importante campo (…). Con el desarrollo de las ciencias naturales en los siglos XVIII y XIX quedó claro que la mera descripción era insuficiente. La descripción, incluso si es seguida por una clasificación, no explica la forma en que se distribuyen los fenómenos en el mundo. Explicar los fenómenos que se han descrito significa siempre reconocerlos como ejemplos de leyes. Otra forma de decir lo mismo es insistir en que la ciencia no está tan interesada en los hechos individuales como en los patrones que presentan. En geografía las variables fundamentales desde el punto de vista de la elaboración de patrones son naturalmente las espaciales (…), están regidas por leyes. Para esta nueva clase de trabajo deben facilitarse instrumentos en forma de conceptos y leyes. De aquí que la geografía tenga que ser concebida como la ciencia que se refiere a la formulación de leyes que rigen la distribución espacial de ciertas características en la superficie de la tierra. Esta última limitación es esencial: con el notable desarrollo de la geofísica, la astronomía y la geología, la geografía ya no puede seguir tratando de todo nuestro planeta, sino solo de la superficie del mismo y «de los fenómenos terrestres que ocupan su espacio».",
+          "En este obvio sentido la geografía es sin ninguna duda un importante campo.",
+          "Con el desarrollo de las ciencias naturales en los siglos XVIII y XIX quedó claro que la mera descripción era insuficiente. La descripción, incluso si es seguida por una clasificación, no explica la forma en que se distribuyen los fenómenos en el mundo. Explicar los fenómenos que se han descrito significa siempre reconocerlos como ejemplos de leyes. Otra forma de decir lo mismo es insistir en que la ciencia no está tan interesada en los hechos individuales como en los patrones que presentan. En geografía las variables fundamentales desde el punto de vista de la elaboración de patrones son naturalmente las espaciales, están regidas por leyes. Para esta nueva clase de trabajo deben facilitarse instrumentos en forma de conceptos y leyes. De aquí que la geografía tenga que ser concebida como la ciencia que se refiere a la formulación de leyes que rigen la distribución espacial de ciertas características en la superficie de la tierra. Esta última limitación es esencial: con el notable desarrollo de la geofísica, la astronomía y la geología, la geografía ya no puede seguir tratando de todo nuestro planeta, sino solo de la superficie del mismo y «de los fenómenos terrestres que ocupan su espacio».",
           "Humboldt y Ritter reconocieron como el objeto fundamental de la geografía el estudio de la forma en que los fenómenos naturales, incluyendo el hombre, se distribuyen en el espacio. Esto implica que los geógrafos deben describir y explicar la forma en que las cosas se combinan «para ocupar un área». Naturalmente estas combinaciones se modifican de un área a otra. Áreas distintas contienen distintos factores o los mismos factores en diferentes combinaciones. Tales diferencias, bien en la combinación de factores o bien en su disposición de un lugar a otro, constituyen el fundamento de la noción, de sentido común, de que las áreas son diferentes. Siguiendo a los geógrafos griegos, este punto de vista es denominado corográfico o corológico, según el nivel de abstracción. La geografía, pues, debe prestar atención a la disposición espacial de los fenómenos en un área y no a los fenómenos mismos. Lo que importa en geografía son las relaciones espaciales y no otras. Las relaciones no espaciales existentes entre los fenómenos en un área constituyen el objeto de otros especialistas tales como los geólogos, antropólogos y economistas. De todas las limitaciones que afectan a la geografía esta parece ser la más difícil de observar para los geógrafos. Incluso, a juzgar por algunas investigaciones recientes, los geógrafos no siempre distinguen claramente entre, por ejemplo, las relaciones sociales, por un lado, y las relaciones espaciales entre factores sociales por otro. Realmente, puede decirse sin exagerar que la mayor parte de lo que se encuentra en un área determinada es de primario interés para otros científicos sociales. Por ejemplo, las conexiones entre ideología y comportamiento político o las existentes entre los caracteres psicológicos de una población y sus instituciones económicas no conciernen al geógrafo. Si intenta explicar tales cuestiones, el geógrafo se convierte en un aprendiz de todo y oficia de nada. Lo mismo que los otros especialistas, el geógrafo haría mejor en cultivar su especialidad, es decir, el estudio de las leyes referentes a la organización espacial. Pero ello no significa que alguna de estas leyes «geográficas» no sean de interés de otras disciplinas."
         ],
-        solucion: "Fred K. Schaefer, «Excepcionalismo en geografía», 1953, clave de la geografía cuantitativa. La copia no nombra al autor: se identifica por el contenido. Le faltaban palabras en dos frases, señaladas con (…).",
+        solucion: "Fred K. Schaefer, _Excepcionalismo en geografía_, 1953, clave de la geografía cuantitativa. Traducción de Horacio Capel, Universitat de Barcelona, 1971, pp. 32-35. La copia no nombra al autor.",
         enlaces: [["Ver la copia del examen en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
       }
     ]
@@ -9230,9 +9235,13 @@ const practicas = [
       },
       {
         tipo: "Fotografía",
-        texto: "Una mujer cocina en una olla sobre el fuego, delante de una choza de ramas y paja. Hay niños sentados alrededor, tierra desnuda, un termitero y monte bajo al fondo. La fotografía, de Charlie Hamilton James para National Geographic, está en el enlace.",
+        imagen: "assets/practicas/ib-2026-e-b-geografia-2.jpg",
+        ancho: 1250,
+        alto: 833,
+        alt: "Una mujer cocina en una olla sobre el fuego ante una casa de barro, con niños alrededor y monte al fondo",
         solucion: "Vida cotidiana cerca del Parque Nacional de Gorongosa.",
-        enlaces: [["Ver la fotografía en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b-2.pdf"]]
+        credito: "Fotografía: Charlie Hamilton James, National Geographic. Se incluye como cita, con fines docentes.",
+        enlaces: [["Ver el reportaje de National Geographic", "https://www.nationalgeographic.com.es/mundo-ng/gorongosa-paraiso-natural-mozambique_14250"]]
       }
     ]
   },
@@ -11418,9 +11427,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        texto: "Captura del mapa geológico de una zona próxima a Logroño. Una línea gruesa y dentada separa dos mundos: al sur, calizas y otras rocas mesozoicas de la sierra, en verdes y azules; al norte, los sedimentos cenozoicos de la depresión del Ebro, en amarillos y naranjas, con los depósitos de los ríos en gris. (Descripción de OPÓgina.)",
-        solucion: "Mapa geológico del IGME: cabalgamiento de la Sierra de Cameros sobre la depresión del Ebro.",
-        enlaces: [["Ver la imagen en la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=3025"]]
+        imagen: "assets/practicas/ri-2023-geografia-1.svg",
+        ancho: 1455,
+        alto: 745,
+        alt: "Mapa geológico con zonas de colores numeradas y una línea negra gruesa con triángulos",
+        solucion: "Mapa geológico del IGME: cabalgamiento de la sierra de Cameros sobre la depresión del Ebro. Por el color: morado, Triásico; azul, Jurásico; verde, Cretácico; naranja y amarillo, Cenozoico; gris, Cuaternario. «cg» son conglomerados, e «y», yesos.",
+        credito: "Redibujado en vector por OPÓgina a partir de la captura del examen: visor del Instituto Geológico y Minero de España, © IGME-CSIC. El mapa pequeño de situación es un esquema."
       }
     ]
   },
