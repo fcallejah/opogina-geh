@@ -7429,12 +7429,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Escultura",
-        imagen: "assets/practicas/cb-2016-c2-arte-1.jpg",
-        ancho: 833,
-        alto: 1250,
-        alt: "Detalle de la cabeza y los hombros de una figura de bronce de expresión grave",
+        imagen: "assets/practicas/cb-2016-c2-arte-1b.jpg",
+        ancho: 808,
+        alto: 295,
+        alt: "Detalle de un grupo de figuras de bronce: cuatro hombres de medio cuerpo; uno se inclina y levanta la mano",
         solucion: "Auguste Rodin, _Los burgueses de Calais_, 1884-1895.",
-        credito: "La misma obra, en otra fotografía de detalle: Nitot, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "La misma fotografía y el mismo recorte que cayeron. Luna04, «Calais statue bourgeois.jpg», CC BY-SA 3.0, Wikimedia Commons, recortada."
       }
     ]
   },
