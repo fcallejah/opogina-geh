@@ -7131,14 +7131,24 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "24 de octubre de 1915. […]",
-          "Los dos distritos de Mersina y Alejandreta y las partes de Siria situadas al oeste de los distritos de Damasco, Homs, Hama y Alepo no puede decirse que sean puramente árabes, y deben quedar excluidos de los límites pedidos.",
-          "Con esta modificación, y sin perjuicio de nuestros tratados vigentes con jefes árabes, aceptamos esos límites.",
-          "En cuanto a las regiones comprendidas en esas fronteras en las que Gran Bretaña es libre de actuar sin detrimento de los intereses de su aliada, Francia, estoy autorizado, en nombre del Gobierno de Gran Bretaña, a dar las siguientes garantías […]:",
-          "Con sujeción a las modificaciones anteriores, Gran Bretaña está dispuesta a reconocer y apoyar la independencia de los árabes en todas las regiones comprendidas en los límites pedidos por el jerife de La Meca. […]"
+          "«24 de octubre de 1915.",
+          "He recibido con mucho placer su carta del 29 de _shawwal_ de 1333, y sus muestras de amistad y sinceridad me han dado la mayor satisfacción. Lamento que mi última carta le diera la impresión de que yo miraba con frialdad y vacilación la cuestión de los límites y las fronteras. No era así, pero me pareció que no había llegado aún el momento de tratarla de manera concluyente.",
+          "Sin embargo, por su última carta he comprendido que considera esta cuestión de importancia vital y urgente. Por eso no he perdido tiempo en informar de su contenido al Gobierno de Gran Bretaña, y con gran placer le comunico en su nombre la siguiente declaración, que estoy seguro de que recibirá con satisfacción.",
+          "Los dos distritos de Mersina y Alejandreta y las partes de Siria situadas al oeste de los distritos de Damasco, Homs, Hama y Alepo no puede decirse que sean puramente árabes, y deben quedar excluidos de los límites pedidos. Con esta modificación, y sin perjuicio de nuestros tratados vigentes con jefes árabes, aceptamos esos límites.",
+          "En cuanto a las regiones comprendidas en esas fronteras en las que Gran Bretaña es libre de actuar sin detrimento de los intereses de su aliada, Francia, estoy autorizado, en nombre del Gobierno de Gran Bretaña, a dar las siguientes garantías y a responder así a su carta:",
+          "Con sujeción a las modificaciones anteriores, Gran Bretaña está dispuesta a reconocer y apoyar la independencia de los árabes en todas las regiones comprendidas en los límites pedidos por el jerife de La Meca.",
+          "Gran Bretaña garantizará los Santos Lugares contra toda agresión exterior y reconocerá su inviolabilidad.",
+          "Cuando la situación lo permita, Gran Bretaña dará su consejo a los árabes y los ayudará a establecer las formas de gobierno que parezcan más adecuadas en esos distintos territorios.",
+          "Por otra parte, se entiende que los árabes han decidido buscar únicamente el consejo y la guía de Gran Bretaña, y que serán británicos los consejeros y funcionarios europeos que hagan falta para formar una administración sólida.",
+          "Respecto a los _vilayatos_ de Bagdad y Basora, los árabes reconocerán que la posición y los intereses establecidos de Gran Bretaña exigen disposiciones administrativas especiales, para proteger esos territorios de la agresión extranjera, promover el bienestar de la población local y salvaguardar nuestros intereses económicos mutuos.",
+          "Estoy convencido de que esta declaración le asegurará, sin sombra de duda, la simpatía de Gran Bretaña hacia las aspiraciones de sus amigos los árabes, y de que dará lugar a una alianza firme y duradera, cuyos resultados inmediatos serán la expulsión de los turcos de los países árabes y la liberación de los pueblos árabes del yugo turco, que tantos años ha pesado sobre ellos.",
+          "En esta carta me he limitado a las cuestiones más vitales e importantes. Si en sus cartas hay otros asuntos que he omitido, podremos tratarlos en una fecha conveniente, más adelante.",
+          "He sabido con gran alivio y satisfacción que la Santa Alfombra y las ofrendas que la acompañan han llegado bien y que, gracias a la claridad de sus instrucciones y a la excelencia de sus preparativos, se desembarcaron sin tropiezos, a pesar de los peligros y dificultades de esta triste guerra. ¡Que Dios traiga pronto una paz duradera y la libertad a todos los pueblos!",
+          "Le envío esta carta por mano de su noble y fiel mensajero, el jeque Muhammad ibn Arif ibn Uraifan, que le informará de otros asuntos de interés, pero de menor importancia, que no he mencionado en ella».",
+          "Sir Henry McMahon"
         ],
         solucion: "Carta de Henry McMahon a Husayn, jerife de La Meca, 24 de octubre de 1915.",
-        credito: "Fragmento en traducción propia del inglés. El examen llevaba la carta más completa, en otra traducción."
+        credito: "La carta completa que cayó, en traducción propia del inglés."
       }
     ]
   },
@@ -7502,14 +7512,17 @@ const practicas = [
     disciplina: "Geografía",
     titulo: "Las islas, de la costa a la cumbre",
     apartados: [
-      "Diseñe un aprendizaje basado en proyectos, de seis sesiones de aula, con tareas que vinculen los elementos del medio natural canario, muestren los principales paisajes de las islas y ayuden a valorar el patrimonio natural y el medio ambiente.",
-      "El desarrollo debe aplicarse en una salida de campo por espacios naturales protegidos de medianías y cumbre, donde se evalúe lo trabajado en el aula."
+      "Para ello, el/la docente diseñará un aprendizaje basado en proyectos que incluya tareas que vinculen entre sí todos los elementos que integran el medio natural canario, muestren los principales paisajes naturales de las islas y contribuyan a la valoración del patrimonio natural y el medio ambiente.",
+      "La labor, que se desarrollará en seis sesiones de aula, relaciona varios criterios de evaluación e incide en un dominio de las técnicas de trabajo geográfico, con la finalidad de que los alumnos/as logren una visión integrada del medio natural canario, su diversidad y el dominio básico de estas técnicas.",
+      "El desarrollo propuesto, además, debe tener su aplicación en una salida de campo que abarque espacios naturales protegidos ubicados en las zonas de medianías y cumbre, en la cual se materialicen y evalúen los contenidos trabajados previamente en el aula."
     ],
     documentos: [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Centro de medianías o del interior insular, con nivel cultural medio y económico medio-bajo, y poca participación de las familias. Grupo de 24 alumnos con ritmos de aprendizaje distintos; uno tiene diagnóstico de TDAH.",
+        lectura: [
+          "Un/a docente se plantea la necesidad de fomentar estrategias conducentes a relacionar contenidos diversos con objeto de que el alumnado mejore en la adquisición del logro competencial. El grupo de referencia se sitúa en un centro de las medianías o del interior insular, con un nivel cultural medio y económico medio-bajo, con familias con poca participación en la dinámica del centro. Consta de 24 alumnos y alumnas que presentan unos ritmos de aprendizaje diferentes y debe atender a un discente diagnosticado de TDAH."
+        ],
         solucion: "Supuesto didáctico: paisajes naturales de Canarias."
       }
     ]
@@ -7521,15 +7534,19 @@ const practicas = [
     disciplina: "Geografía",
     titulo: "Una mañana en el casco antiguo",
     apartados: [
-      "Diseñe, planifique y desarrolle una actividad complementaria interdisciplinar, dentro del proyecto final de una unidad didáctica del segundo trimestre: la visita al casco histórico de una población con relevancia cultural y artística.",
-      "Mencione los contenidos de la unidad y explique el proyecto final y su potencial para unidades posteriores."
+      "Basado en este contexto, diseñe, planifique y desarrolle una actividad complementaria interdisciplinar enmarcada en el proyecto final de una de las unidades didácticas que se están desarrollando durante el segundo trimestre. Se trata de una visita al casco histórico de una población localizada en un núcleo con relevancia cultural y artística, en el que se desarrollan todos los elementos que caracterizan un espacio urbano y sus fases de desarrollo.",
+      "La actividad debe partir de los contenidos de la unidad, que deben ser mencionados en forma de organizador previo o sintetizados, y estos se deben concretar en la actividad.",
+      "Asimismo, el proyecto final de la unidad didáctica debe ser explicado, así como su potencialidad para la construcción de aprendizajes significativos en el desarrollo de unidades posteriores."
     ],
     documentos: [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto de línea uno en las medianías del sur de la isla, con familias de nivel económico y cultural medio. Participa en el proyecto CLIL y en RedECOS. Grupo de 3.º de ESO con 28 alumnos: 16 chicos y 12 chicas, uno con TDAH, cinco repetidores y seis de distintas nacionalidades.",
-        solucion: "Supuesto didáctico: visita a un casco histórico."
+        lectura: [
+          "Nuestro centro es un IES localizado en la zona de medianías del sur de la isla. Es de línea uno, con alumnos procedentes de familias de nivel económico y cultural medio. El centro está implicado en el Proyecto CLIL (en el cual está integrado el Departamento de Geografía e Historia) y RedECOS.",
+          "Se imparte docencia en un grupo de 3.º de ESO con una ratio de 28 alumnos/as: 16 chicos y 12 chicas, un alumno TDAH, 5 repetidores, 6 de distintas nacionalidades, todos con diferentes niveles de aprendizaje y niveles competenciales heterogéneos."
+        ],
+        solucion: "Supuesto didáctico: visita a un casco histórico. CLIL: aprendizaje integrado de contenidos y lenguas extranjeras."
       }
     ]
   },
@@ -7540,15 +7557,18 @@ const practicas = [
     disciplina: "Historia",
     titulo: "Los que llegaron y los que ya estaban",
     apartados: [
-      "Programe seis sesiones sobre la colonización de Canarias: la nueva organización política según los distintos modelos, los nuevos pobladores, la situación de la población aborigen y la sociedad resultante.",
-      "Haga una propuesta didáctica con atención a la diversidad, interdisciplinariedad y transversalidad, y con varios productos, entre ellos una salida a un lugar con vestigios del periodo."
+      "Ha de programar, partiendo del criterio correspondiente y teniendo en cuenta los estándares de aprendizaje, seis sesiones sobre la colonización de Canarias, que contendrán la nueva organización política de las islas (atendiendo a los distintos modelos), los nuevos pobladores, la situación de la población aborigen y la nueva sociedad resultante.",
+      "Deberá realizar una propuesta didáctica que incluya todos los aspectos, entre ellos la atención a la diversidad, la interdisciplinariedad y la transversalidad.",
+      "Se plantearán diversos productos, entre los que ha de estar una salida a un entorno donde existan vestigios de este periodo histórico (etnográficos, sociales, urbanísticos, arqueológicos, documentales o artísticos)."
     ],
     documentos: [
       {
         nombre: "Contexto",
         tipo: "Texto",
-        texto: "Instituto de un municipio turístico, con el éxito escolar y la lucha contra el abandono como prioridades. Grupo de 3.º de ESO con 29 alumnos; nueve son de seis nacionalidades y cuatro tienen dificultades con el idioma y asisten a clases de apoyo.",
-        solucion: "Supuesto didáctico: la colonización de Canarias, siglo XV."
+        lectura: [
+          "Ha sido destinado a un centro de Secundaria enclavado en un municipio turístico de las islas. Es un instituto con un Proyecto Educativo donde sus objetivos prioritarios son el éxito escolar y el abandono escolar temprano. Se le ha asignado un grupo de 3.º de ESO, que no incluye la medida de atención a la diversidad de PMAR. Hay un total de 29 alumnos/as, de los que nueve son de seis nacionalidades distintas; cuatro de ellos tienen dificultades idiomáticas que les obligan a asistir a clases de apoyo idiomático (que no coinciden con su horario)."
+        ],
+        solucion: "Supuesto didáctico: la colonización de Canarias, siglo XV. PMAR: programa de mejora del aprendizaje y del rendimiento."
       }
     ]
   },
@@ -8070,12 +8090,13 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Al oriente de Europa se alza un imperio temible y casi inaccesible, al que un impulso natural empuja hacia el oeste y hacia el sur. Cada nuevo paso suyo por ese camino lo acercaría a una monarquía universal. No soy enemigo de los rusos ni de los alemanes. Me opongo a cualquier dominación universal, porque sería una desgracia para todos.",
-          "En el sureste de Europa, a lo largo de la frontera rusa, viven pueblos muy distintos por su origen, su lengua, su historia y sus costumbres: eslavos, rumanos, magiares, y también griegos, turcos y albaneses. Ninguno es bastante fuerte para resistir solo a un vecino tan poderoso. Solo podrán hacerlo si un lazo firme los une. El Danubio es la arteria de esa unión, y el Estado que los reúne no debe alejarse de él. En verdad, si el Imperio austriaco no existiera desde hace tiempo, habría que apresurarse a crearlo en interés de Europa y de la propia humanidad. Pensad en una Austria deshecha en una multitud de repúblicas: ¡qué base tan oportuna para la monarquía universal rusa!",
-          "¿Por qué vemos hoy débil y sin rumbo a este Estado? Porque olvidó el fundamento moral de su existencia: la plena igualdad de derechos de todas las naciones reunidas bajo su corona. La naturaleza no conoce pueblos señores ni pueblos siervos. Aún no es tarde para volver a esa regla de justicia. Cuando miro más allá de las fronteras de Bohemia, motivos naturales e históricos me hacen volver los ojos hacia Viena, y no hacia Fráncfort. Allí busco el centro capaz de asegurar la paz, la libertad y los derechos de mi pueblo»."
+          "«(…) Al oriente de Europa se alza un imperio temible y casi inaccesible, al que un impulso natural empuja hacia el oeste y hacia el sur. Cada nuevo paso suyo por ese camino lo acercaría a una monarquía universal. No soy enemigo de Rusia, ni tampoco de Alemania; soy enemigo de cualquier dominación universal, porque la tengo por funesta para el bien de todos y para el progreso.",
+          "La historia ha reunido en el sureste de Europa, a lo largo de la frontera rusa, a pueblos muy distintos por su lengua, sus costumbres y su pasado: eslavos, rumanos y magiares, por no hablar de griegos, turcos y albaneses. Ninguno de ellos es bastante fuerte para resistir solo a un vecino tan temible, y por eso han juntado sus debilidades. El Danubio es el lazo que los une, y el Estado que los reúne no podría alejarse de él sin peligro. Ese Estado es, además, indispensable para la seguridad de Europa y de la humanidad. En verdad, si el Imperio austriaco no existiera desde hace tiempo, habría que apresurarse a crearlo en interés de Europa y de la propia humanidad (…). Pensad en una Austria deshecha en una multitud de repúblicas: ¡qué base tan incomparable para que Rusia levantara su monarquía universal!",
+          "Austria está hoy débil y amenazada porque ha olvidado el fundamento moral de su poder, que es el respeto pleno a los distintos pueblos que la forman. La igualdad de todas las nacionalidades es de justicia natural: ningún pueblo de la tierra puede exigir a otro que renuncie a ser lo que es, y la naturaleza no conoce pueblos señores ni pueblos siervos. Austria ha olvidado esta verdad, y de ahí vienen las dificultades en que se debate; pero aún no es tarde para que vuelva a agarrarse a esa tabla de salvación que es la justicia.",
+          "Cuando miro más allá de las fronteras de Bohemia, motivos naturales e históricos me hacen volver los ojos no hacia Fráncfort, sino hacia Viena. Allí busco el poder central capaz de asegurar y defender la paz, la libertad y los derechos de mi pueblo. Por el bien de Europa, no dejemos que Viena quede rebajada a capital de provincia»."
         ],
         solucion: "František Palacký, carta al Comité de los Cincuenta, 11 de abril de 1848.",
-        credito: "Los mismos pasajes que cayeron, en versión propia y abreviada.",
+        credito: "El mismo pasaje que cayó, completo y en versión propia.",
         enlaces: [["Leer el texto del examen, página 4", "https://rafaelmontes.net/?descargar_pdf=2402"]]
       }
     ]
@@ -8295,11 +8316,12 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«En segundo lugar, como el derecho de representar la persona de todos se da a quien hacen soberano solo por un pacto de unos con otros, y no de él con ninguno de ellos, no puede haber quebrantamiento del pacto por parte del soberano; y, en consecuencia, ninguno de sus súbditos puede librarse de su sujeción con el pretexto de una infracción. Que quien es hecho soberano no hace pacto alguno con sus súbditos de antemano es manifiesto, porque o bien debe hacerlo con toda la multitud, como una parte del pacto, o bien debe hacer un pacto particular con cada hombre. Con el conjunto, como una parte, es imposible, porque aún no son una persona; y si hace tantos pactos particulares como hombres hay, esos pactos son nulos una vez que tiene la soberanía. […]",
+          "«En segundo lugar, como el derecho de representar la persona de todos se da a quien hacen soberano solo por un pacto de unos con otros, y no de él con ninguno de ellos, no puede haber quebrantamiento del pacto por parte del soberano; y, en consecuencia, ninguno de sus súbditos puede librarse de su sujeción con el pretexto de una infracción. Que quien es hecho soberano no hace pacto alguno con sus súbditos de antemano es manifiesto, porque o bien debe hacerlo con toda la multitud, como una parte del pacto, o bien debe hacer un pacto particular con cada hombre. Con el conjunto, como una parte, es imposible, porque aún no son una persona; y si hace tantos pactos particulares como hombres hay, esos pactos son nulos una vez que tiene la soberanía, porque cualquier acto que uno de ellos pueda presentar como infracción es acto suyo y de todos los demás, ya que se hace en la persona y por el derecho de cada uno de ellos en particular.",
+          "Además, si uno o varios de ellos pretenden que el soberano ha quebrantado el pacto hecho al instituirlo, y otros, o uno solo de sus súbditos, o él mismo, pretenden que no hubo tal quebrantamiento, no hay en ese caso juez que decida la disputa. Todo vuelve entonces a la espada, y cada hombre recobra el derecho de protegerse por su propia fuerza, en contra del propósito que tenían al instituirlo. Es, por tanto, inútil conceder la soberanía por medio de un pacto previo.",
           "La opinión de que un monarca recibe su poder por un pacto, es decir, bajo condición, procede de no entender esta sencilla verdad: que los pactos, al no ser más que palabras y aliento, no tienen fuerza para obligar, contener, constreñir o proteger a ningún hombre, salvo la que reciben de la espada pública; es decir, de las manos libres de aquel hombre o asamblea de hombres que tiene la soberanía, y cuyas acciones son respaldadas por todos y ejecutadas con la fuerza de todos, unidos en él. Pero cuando se hace soberana a una asamblea de hombres, nadie imagina que en la institución haya habido un pacto semejante, pues ningún hombre es tan torpe como para decir, por ejemplo, que el pueblo de Roma hizo un pacto con los romanos para tener la soberanía bajo tales o cuales condiciones que, de no cumplirse, permitieran a los romanos deponer legalmente al pueblo romano. Que los hombres no vean que la razón es la misma en una monarquía y en un gobierno popular procede de la ambición de algunos, más favorables al gobierno de una asamblea, en la que pueden esperar participar, que al de la monarquía, de la que desesperan gozar»."
         ],
         solucion: "Thomas Hobbes, _Leviatán_, 1651, capítulo XVIII.",
-        credito: "El mismo pasaje que cayó, en traducción propia del inglés; se abrevia el centro."
+        credito: "El mismo pasaje que cayó, completo y en traducción propia del inglés."
       }
     ]
   },
@@ -8476,7 +8498,7 @@ const practicas = [
           "Nadie, en fin, ni las personas particulares, ni las Iglesias, ni siquiera los Estados, tiene título justo para invadir los derechos civiles y los bienes terrenales de otro con el pretexto de la religión»."
         ],
         solucion: "John Locke, _Carta sobre la tolerancia_, 1689.",
-        credito: "El mismo pasaje que cayó, en traducción propia del inglés."
+        credito: "El mismo pasaje que cayó, en traducción propia del inglés. Los cortes con (…) son del propio examen."
       }
     ]
   },
@@ -8695,11 +8717,11 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«(…) lo arrastraron vivo, y delante de la puerta mayor de la Seo le cortaron las dos manos, y de allí lo llevaron arrastrando al mercado, y en la horca le cortaron la cabeza y le hicieron cuartos, y las manos las enclavaron en la puerta pequeña de la Diputación, y los cuartos por los caminos.",
-          "(…) por esto fue Vidau arrastrado por la ciudad, y vuelto a la plaza de la Seo lo ahogaron y cortaron las manos, y esto se hizo por no darle tanta pena como al otro, porque dijo toda la verdad; y después de muerto lo arrastraron hasta el mercado y le hicieron allí cuartos, que los pusieron por los caminos, y las manos en la puerta de la Diputación»."
+          "«[A Juan de Esperandeo, zurrador, acusado de la muerte de Pedro Arbués,] lo arrastraron vivo, y delante de la puerta mayor de la Seo le cortaron las dos manos, y de allí lo llevaron arrastrando al mercado, y en la horca le cortaron la cabeza y le hicieron cuartos, y las manos las enclavaron en la puerta pequeña de la Diputación, y los cuartos por los caminos.",
+          "[A Vidal Durango, su criado y ayudante en el crimen, no se le dio el mismo castigo:] fue Vidau arrastrado por la ciudad, y vuelto a la plaza de la Seo lo ahogaron y cortaron las manos, y esto se hizo por no darle tanta pena como al otro, porque dijo toda la verdad; y después de muerto lo arrastraron hasta el mercado y le hicieron allí cuartos, que los pusieron por los caminos, y las manos en la puerta de la Diputación»."
         ],
         solucion: "Relación de los autos de fe de Zaragoza: ejecución, el 30 de junio de 1486, de Juan de Esperandeu y de su criado Vidau Durango por el asesinato del inquisidor Pedro Arbués (1485). En el examen, citada por José Ángel Sesma Muñoz en su estudio sobre la Inquisición en la Corona de Aragón.",
-        credito: "El mismo pasaje que cayó, tomado de la _Memoria de diversos autos_, que publicó Henry Charles Lea en _A History of the Inquisition of Spain_ (1906), con la grafía modernizada.",
+        credito: "El mismo pasaje que cayó, tomado de la _Memoria de diversos autos_, que publicó Henry Charles Lea en _A History of the Inquisition of Spain_ (1906), con la grafía modernizada. Entre corchetes, lo que el examen aclaraba en otras palabras.",
         enlaces: [["Leer el texto en la copia del preparador, página 4", "https://rafaelmontes.net/?descargar_pdf=2961"]]
       }
     ]
@@ -8924,13 +8946,19 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Al muy noble y bienaventurado rey don Fernando, por la gracia de Dios rey de Castilla, de Toledo, de León y de Galicia, de Córdoba y de Murcia, don Rodrigo, por esa misma gracia arzobispo de Toledo, os envía esta pequeña escritura.",
-          "La leal antigüedad y la antigua lealtad de los primeros fue siempre creadora y maestra de los que vinieron después. Como sabían que habían de morir y no podían durar siempre, trabajaron para que lo que habían aprendido con su estudio, su esfuerzo y su memoria lo supieran quienes vendrían detrás. Pero el olvido, que siempre fue enemigo de la memoria, se acompañó de la negligencia y encubrió lo que halló el estudio de los sabios. Y para que la pereza, enemiga del saber, no cerrase los caminos del estudio, los sabios inventaron las letras; con las letras formaron sílabas, y con las sílabas, palabras. Como los tejedores que traman y tejen una gran tela, así hicieron ellos una tela de muchas razones, para que los venideros conocieran las cosas pasadas como si fueran nuevas (…).",
-          "Escribieron también los hechos de los príncipes: unos fueron viles por su maldad; otros, nobles por su franqueza y su justicia, para que se vea cuánta diferencia hay de los buenos a los malos, y se aprenda el ejemplo de los unos y se huya del camino de los otros (…).",
-          "También se olvidó, por el largo tiempo y por falta de escritura, cuánto trabajo pasó España con tantos príncipes, y cómo cambió su linaje, de modo que apenas se sabe qué gente la pobló primero ni de dónde vino. Y porque plugo a vuestra majestad pedir a mi poco saber que os contase las antigüedades de España, qué gentes la quebrantaron, de dónde vinieron sus reyes y qué grandezas hicieron, no pude dejar de cumplir vuestro mandato. Es cosa muy grave de hacer, porque cuando los árabes entraron en la tierra y la destruyeron, se perdieron con ella los libros, salvo unos pocos que guardaron algunos hombres buenos. Así que recogí los dichos de san Isidoro y de san Ildefonso, de Hidacio, obispo de Galicia, de los concilios de Toledo, de Jordanes, de Tolomeo y de Pompeyo Trogo, y los ordené desde el tiempo de Jafet, hijo de Noé, hasta este en que vos, señor rey don Fernando, reináis (…)»."
+          "«A su señor, el serenísimo, invicto y siempre augusto Fernando, por la gracia de Dios rey de Castilla y Toledo, León y Galicia, Córdoba y Murcia, Rodrigo, indigno sacerdote de la silla de Toledo, [dedica] esta obrita, y al Rey de reyes con eterna devoción.",
+          "La fiel antigüedad y la antigua fidelidad de los primitivos, maestra y madre de los venideros, creyó que sería tenida en poco si estimaba que ella había nacido para su exclusivo beneficio. Pero como a través de los hechos inmateriales de Dios comprendieran que, por causa de la muerte, no podían subsistir los conocimientos que sobre los comportamientos de las criaturas habían ido acumulando poco a poco con la ayuda de la divina revelación, el trabajo constante, la enseñanza, la experiencia, la memoria y la inteligencia, a fuerza de intentos lograron transmitir a sus descendientes los hechos probados y el significado de las figuras y, teniendo por guía al espíritu, abarcaron el presente y anticiparon el futuro por medio de averiguaciones. Pero el olvido, eterno enemigo de la memoria, y la incuria que siempre le acompaña velaron lo que la escrupulosidad había descubierto. Sin embargo, con el fin de que el abandono, enemigo del saber, no cerrara los caminos del conocimiento, quienes tenían a la sabiduría como punto de referencia y la anteponían a todo lo demás inventaron los signos de las letras y las unieron en sílabas para formar con ellas palabras con las que, como los tejedores con el hilo y el tejido, se pudiese formar el discurso, y, por medio de ello, comunicaran a las siguientes generaciones lo pasado como si fuera del momento y, con la escritura, preservaran para el futuro el permanente avance de las artes liberales y los útiles inventos prácticos.",
+          "El curso de las estrellas, el movimiento de los planetas, la posición de los signos, el efecto de los astros —todo lo cual lo halló el infatigable afán de los astrónomos—, las partes de la geometría de las figuras, la diferencia de los grados, la distancia de los puntos, con qué obstáculo se ennegrece la resplandeciente luna, con qué eclipse se oscurece el brillo del sol, con qué método tuvieron conocimiento de las hierbas y su eficacia en la práctica, todo esto, si no existiera la escritura, ¿qué mente podría, por más esfuerzo que aplicara, recordarlo —y no digo ya hallarlo— si no le hubiera precedido la noticia de lo que antecedió y que los primitivos dejaron por escrito a sus descendientes?",
+          "Pero como las aficiones de los hombres son tan enormemente dispares, su infatigable preocupación relató con idéntica sabiduría e igual afán las acciones de los sabios y de los necios, de los fieles y de los paganos, los valores católicos y mundanos, las leyes canónicas y civiles, con la finalidad de que por medio de todo ello el curso del mundo prosiga con rectitud; también las hazañas de los príncipes, a algunos de los cuales la indolencia hizo despreciables y a otros la sabiduría, la valentía, la generosidad y la justicia los consagró para los siglos venideros, a fin de que se vea a las claras cuán diferente fue el final de cada uno y aprendan los descendientes a basarse en los buenos ejemplos y a apartarse de la senda de los malos, porque aunque parezca que el Señor se olvida ocasionalmente de los buenos, al final no les niega su misericordia, y también, si los impíos tienen éxito alguna vez, se debe a que son empujados hacia arriba para que su caída sea mayor.",
+          "Pues, sobre la creación del mundo, la sucesión de los patriarcas, la salida de Egipto, la ley antigua, los reyes de Tierra Santa, su aniquilación, la Anunciación, Nacimiento, Pasión, Resurrección y Ascensión del Señor Jesucristo, una vez que la muerte ha eliminado a los testigos, ¿quién podría saber algo con exactitud si no dejaran fe de ello las obras canónicas o los Evangelios? Estamos tanto más obligados a sus autores en cuanto que por su doctrina nos adentramos en el conocimiento del pasado.",
+          "Del mismo modo, sin la escritura habrían desaparecido del recuerdo los gloriosos combates de los romanos y de los demás pueblos que con sorprendente variedad existieron en el mundo. Pues como el devenir de las Españas, repetido bajo las sangrientas catástrofes de los distintos reyes, no solo ha cambiado su lengua, sino que ha olvidado el principio de su raza, sacudida por la diversidad de sus gobernantes, casi se desconoce ya la gente y el origen de los habitantes de España.",
+          "Por tanto, ya que la excelencia de vuestra majestad tuvo a bien recurrir a la ignorancia de mi pobre persona para que me afanara en relatar, a petición vuestra, lo que viniese a mi memoria de las antigüedades de España y también de lo que acaeció en los tiempos antiguos y modernos, y para que a través de la investigación de mis escritos hiciera llegar a conocimiento de vuestra curiosidad los pueblos de los que España sufrió calamidades y el origen de los reyes hispanos y las hazañas de los que persiguieron las glorias de sus antepasados con su gloriosa imitación, yo, ciertamente, me siento incapaz de negarme a los ruegos de tal y tan magnífico señor y, por respeto, me veo obligado a intentar lo que a duras penas me es posible.",
+          "Pues en la época de la destrucción de los árabes los escritos y los códices acompañaron en la muerte a la patria, salvo los pocos que se salvaron por el cuidado de los diligentes. De esta forma, a partir de las obras de los Santos Isidoro e Ildefonso y de Isidoro el Joven y de Hidacio, obispo de Galicia, y de Sulpicio de Aquitania y de los Concilios de Toledo y de Jordanes, canciller del sacro palacio, y de Claudio Ptolomeo, magnífico descriptor del orbe de la tierra, y de Dión, que fue escritor cierto de la historia goda, y de Pompeyo Trogo, que fue infatigable descifrador de las historias orientales, y de otros escritos que, leídos con trabajo en pergaminos y pieles, con más trabajo recopilé, me he esforzado con honestidad, en la medida de mis posibilidades, para poner en pie la historia de España que con tanto interés me pedisteis, desde los tiempos de Jafe, hijo de Noé, hasta el vuestro, gloriosísimo rey Fernando.",
+          "Entre todos los príncipes los siglos tuvieron por principales a los reyes de los godos y los transmitieron de generación en generación, y sus grandezas las he continuado hasta el tiempo que me precedió, añadiendo algunas leyendas que se cuentan de ellos, y también los desastres que con antelación sufrió España, lugar en el que se asentaron como posesión definitiva después de haber recorrido y asolado las provincias de Asia y Europa, y donde también padecieron el juicio de Dios por medio de los árabes en el reinado de Rodrigo.",
+          "Así pues, para vos, ínclito don Fernando, rey de Castilla y Toledo, León y Galicia, Córdoba y Murcia, descendiente de los primeros habitantes de las Españas, yo, Rodrigo, indigno sacerdote de la silla de Toledo, con torpe pluma y escasa sabiduría he recopilado para pregón de nuestro pueblo y gloria de vuestra majestad no solo las batallas que Hércules realizó contra los antepasados y los castigos morales que los romanos les infligieron, sino también las ruinas en las que desaparecieron los vándalos, silingos, alanos y suevos, según he podido recoger de los escritos antiguos y de la fiel narración, pidiendo perdón por haberme atrevido a entregar a la curiosidad de los lectores y a poner al alcance de tan gran rey un presente tan pequeño»."
         ],
         solucion: "Rodrigo Jiménez de Rada, _Historia de los hechos de España_ (_De rebus Hispaniae_), prólogo, 1243.",
-        credito: "El mismo prólogo que cayó, abreviado. Versión propia en castellano actual a partir de la antigua traducción castellana publicada en 1893 (_Colección de documentos inéditos para la historia de España_, tomo 105).",
+        credito: "El texto completo que cayó, en la traducción castellana del examen. Solo se han corregido las erratas de la copia.",
         enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf"]]
       }
     ]
@@ -9055,12 +9083,16 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«La revolución de los bolcheviques se ha injertado definitivamente en la revolución general del pueblo ruso. […]",
-          "La revolución de los bolcheviques está hecha más de ideología que de hechos. […] Es la revolución contra “El capital” de Karl Marx. “El capital” de Marx era, en Rusia, el libro de los burgueses más que el de los proletarios. Era la demostración crítica de la necesidad fatal de que en Rusia se formara una burguesía, se iniciara una era capitalista, se instaurase una civilización de tipo occidental, antes de que el proletariado pudiera siquiera pensar en su desquite. […] Los hechos han superado las ideologías. […]",
-          "La prédica socialista ha creado la voluntad social del pueblo ruso. ¿Por qué debería esperar ese pueblo a que la historia de Inglaterra se repita en Rusia? […]»."
+          "«La revolución de los bolcheviques se ha injertado definitivamente en la revolución general del pueblo ruso. Los maximalistas, que hasta hace dos meses habían sido el fermento necesario para que los acontecimientos no se estancaran, para que la marcha hacia el futuro no se detuviera y diera lugar a una forma definitiva de arreglo —que habría sido un arreglo burgués—, se han adueñado del poder, han establecido su dictadura y están elaborando las formas socialistas en las que la revolución tendrá por fin que asentarse para seguir desarrollándose de forma armónica, sin choques demasiado grandes, a partir de las grandes conquistas ya realizadas.",
+          "La revolución de los bolcheviques está hecha más de ideología que de hechos. (Por eso, en el fondo, poco nos importa saber más de lo que sabemos). Es la revolución contra “El capital” de Karl Marx. “El capital” de Marx era, en Rusia, el libro de los burgueses más que el de los proletarios. Era la demostración crítica de la necesidad fatal de que en Rusia se formara una burguesía, se iniciara una era capitalista, se instaurase una civilización de tipo occidental, antes de que el proletariado pudiera siquiera pensar en su emancipación, en sus reivindicaciones de clase, en su revolución. Los hechos han superado las ideologías. Los hechos han hecho estallar los esquemas críticos dentro de los cuales la historia de Rusia habría tenido que desarrollarse según los cánones del materialismo histórico. Los bolcheviques reniegan de Karl Marx: afirman, con el testimonio de la acción realizada, de las conquistas logradas, que los cánones del materialismo histórico no son tan férreos como se podría pensar y como se ha pensado.",
+          "Y, sin embargo, también en estos acontecimientos hay una fatalidad, y si los bolcheviques reniegan de algunas afirmaciones de “El capital”, no reniegan de su pensamiento inmanente, vivificador. No son “marxistas”, eso es todo; no han compilado con las obras del Maestro una doctrina exterior, de afirmaciones dogmáticas e indiscutibles. Viven el pensamiento marxista, el que no muere nunca, que es la continuación del pensamiento idealista italiano y alemán, y que en Marx se había contaminado de incrustaciones positivistas y naturalistas. Y este pensamiento pone siempre como máximo factor de la historia no los hechos económicos en bruto, sino al hombre, la sociedad de los hombres, de los hombres que se acercan unos a otros, se entienden entre sí, desarrollan a través de estos contactos (civilización) una voluntad social, colectiva, y comprenden los hechos económicos, y los juzgan, y los adaptan a su voluntad, hasta que esta se convierte en el motor de la economía, en la que da forma a la realidad objetiva, que vive, y se mueve, y toma el carácter de una materia telúrica en ebullición, que puede ser encauzada allí donde la voluntad quiera y como la voluntad quiera. (…)",
+          "(…) Normalmente, las dos clases del mundo capitalista crean la historia a través de la lucha de clases, cada vez más intensa. El proletariado siente su miseria actual, está en continuo estado de malestar y presiona sobre la burguesía para mejorar sus propias condiciones. Lucha, obliga a la burguesía a mejorar la técnica de la producción, a hacerla más útil, para que sea posible satisfacer sus necesidades más urgentes. (…)",
+          "Esto, normalmente. Cuando los hechos se repiten con cierto ritmo. Cuando la historia se desarrolla por momentos cada vez más complejos y ricos de significado y de valor, pero, a pesar de todo, semejantes. (…)",
+          "La prédica socialista ha puesto al pueblo ruso en contacto con las experiencias de los otros proletariados. La prédica socialista hace vivir dramáticamente en un instante la historia del proletariado, sus luchas contra el capitalismo, la larga serie de esfuerzos que tiene que hacer para emanciparse idealmente de los vínculos del servilismo que lo hacían abyecto, para convertirse en conciencia nueva, en testigo actual de un mundo por venir. La prédica socialista ha creado la voluntad social del pueblo ruso. ¿Por qué debería esperar ese pueblo a que la historia de Inglaterra se repita en Rusia, a que en Rusia se forme una burguesía, a que se suscite la lucha de clases, para que nazca la conciencia de clase y llegue por fin la catástrofe del mundo capitalista? (…)",
+          "Se tiene la impresión de que los maximalistas han sido en este momento la expresión espontánea, biológicamente necesaria, para que la humanidad rusa no cayera en la ruina más horrible; para que, absorbida en el trabajo gigantesco y autónomo de su propia regeneración, pudiera sentir menos los estímulos del lobo hambriento, y Rusia no se convirtiera en un enorme matadero de fieras que se despedazan entre sí»."
         ],
         solucion: "Antonio Gramsci, «La revolución contra “El capital”», _Il Grido del Popolo_, 1 de diciembre de 1917.",
-        credito: "Fragmentos en traducción propia. El examen llevaba el texto en catalán y más extenso.",
+        credito: "Todo el fragmento que cayó, en traducción propia del italiano. El examen lo daba en catalán.",
         enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-b.pdf"]]
       }
     ]
@@ -9120,14 +9152,43 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Remitido a consulta de la Nación y ratificado por mayoría de votos en el referéndum celebrado el día quince de diciembre de mil novecientos setenta y seis el Proyecto de Ley para la Reforma Política, de rango Fundamental […], dispongo:",
-          "Artículo primero. Uno. La democracia, en el Estado español, se basa en la supremacía de la Ley, expresión de la voluntad soberana del pueblo. Los derechos fundamentales de la persona son inviolables y vinculan a todos los órganos del Estado. Dos. La potestad de elaborar y aprobar las leyes reside en las Cortes. El Rey sanciona y promulga las leyes.",
-          "Artículo segundo. Uno. Las Cortes se componen del Congreso de los Diputados y del Senado. Dos. Los Diputados del Congreso serán elegidos por sufragio universal, directo y secreto de los españoles mayores de edad. Tres. Los Senadores serán elegidos en representación de las Entidades territoriales. El Rey podrá designar para cada legislatura Senadores en número no superior a la quinta parte del de los elegidos. […]",
-          "Artículo tercero. Uno. La iniciativa de reforma constitucional corresponderá: a) Al Gobierno. b) Al Congreso de los Diputados. […] Tres. El Rey, antes de sancionar una Ley de Reforma Constitucional, deberá someter el Proyecto a referéndum de la Nación. […]",
-          "Disposición final. La presente Ley tendrá rango de Ley Fundamental»."
+          "«Remitido a consulta de la Nación y ratificado por mayoría de votos en el referéndum celebrado el día quince de diciembre de mil novecientos setenta y seis el Proyecto de Ley para la Reforma Política, de rango Fundamental, que había sido aprobado por las Cortes en sesión plenaria del dieciocho de noviembre de mil novecientos setenta y seis, dispongo:",
+          "Artículo primero. Uno. La democracia, en el Estado español, se basa en la supremacía de la Ley, expresión de la voluntad soberana del pueblo.",
+          "Los derechos fundamentales de la persona son inviolables y vinculan a todos los órganos del Estado.",
+          "Dos. La potestad de elaborar y aprobar las leyes reside en las Cortes. El Rey sanciona y promulga las leyes.",
+          "Artículo segundo. Uno. Las Cortes se componen del Congreso de los Diputados y del Senado.",
+          "Dos. Los Diputados del Congreso serán elegidos por sufragio universal, directo y secreto de los españoles mayores de edad.",
+          "Tres. Los Senadores serán elegidos en representación de las Entidades territoriales. El Rey podrá designar para cada legislatura Senadores en número no superior a la quinta parte del de los elegidos.",
+          "Cuatro. La duración del mandato de Diputados y Senadores será de cuatro años.",
+          "Cinco. El Congreso y el Senado establecerán sus propios Reglamentos y elegirán sus respectivos Presidentes.",
+          "Seis. El Presidente de las Cortes y del Consejo del Reino será nombrado por el Rey.",
+          "Artículo tercero. Uno. La iniciativa de reforma constitucional corresponderá:",
+          "a) Al Gobierno.",
+          "b) Al Congreso de los Diputados.",
+          "Dos. Cualquier reforma constitucional requerirá la aprobación por la mayoría absoluta de los miembros del Congreso y del Senado. El Senado deliberará sobre el texto previamente aprobado por el Congreso, y si este no fuera aceptado en sus términos, las discrepancias se someterán a una Comisión Mixta, bajo la presidencia de quien ostentara la de las Cortes y de la que formarán parte los Presidentes del Congreso y del Senado, cuatro Diputados y cuatro Senadores, elegidos por las respectivas Cámaras. Si esta Comisión no llegara a un acuerdo o los términos del mismo no merecieran la aprobación de una y otra Cámara, la decisión se adoptará por mayoría absoluta de los componentes de las Cortes en reunión conjunta de ambas Cámaras.",
+          "Tres. El Rey, antes de sancionar una Ley de Reforma Constitucional, deberá someter el Proyecto a referéndum de la Nación.",
+          "Artículo cuarto. En la tramitación de los Proyectos de Ley ordinaria, el Senado deliberará sobre el texto previamente aprobado por el Congreso. En caso de que este no fuera aceptado en sus términos, las discrepancias se someterán a una Comisión Mixta, compuesta de la misma forma que se establece en el artículo anterior.",
+          "Si esta Comisión no llegara a un acuerdo o los términos del mismo no merecieran la aprobación, por mayoría simple, de una y otra Cámara, el Gobierno podrá pedir al Congreso de los Diputados que resuelva definitivamente por mayoría absoluta de sus miembros.",
+          "Artículo quinto. El Rey podrá someter directamente al pueblo una opción política de interés nacional, sea o no de carácter constitucional, para que decida mediante referéndum, cuyos resultados se impondrán a todos los órganos del Estado.",
+          "Si el objeto de la consulta se refiriera a materia de competencia de las Cortes y estas no tomaran la decisión correspondiente de acuerdo con el resultado del referéndum, quedarán disueltas, procediéndose a la convocatoria de nuevas elecciones.",
+          "Disposiciones transitorias. Primera. El Gobierno regulará las primeras elecciones a Cortes para constituir un Congreso de 350 diputados y elegir 207 senadores a razón de cuatro por provincia y uno más por cada provincia insular, dos por Ceuta y dos por Melilla.",
+          "Los Senadores serán elegidos por sufragio universal, directo y secreto, de los españoles mayores de edad que residan en el respectivo territorio.",
+          "Las elecciones al Congreso se inspirarán en criterios de representación proporcional, conforme a las siguientes bases:",
+          "Primera. Se aplicarán dispositivos correctores para evitar fragmentaciones inconvenientes de la Cámara, a cuyo efecto se fijarán porcentajes mínimos de sufragios para acceder al Congreso.",
+          "Segunda. La circunscripción electoral será la provincia, fijándose un número mínimo inicial de Diputados para cada una de ellas.",
+          "Las elecciones al Senado se inspirarán en criterios de escrutinio mayoritario.",
+          "Segunda. Una vez constituidas las nuevas Cortes:",
+          "Uno. Una Comisión compuesta por los Presidentes de las Cortes, del Congreso de los Diputados y del Senado, por cuatro diputados elegidos por el Congreso y por cuatro Senadores elegidos por el Senado, asumirá las funciones que el artículo 13 de la Ley de Cortes encomienda a la Comisión que en él se menciona.",
+          "Dos. Cada Cámara constituirá una Comisión que asuma las demás funciones encomendadas a la Comisión prevista en el artículo 12 de la Ley de Cortes.",
+          "Tres. Cada Cámara elegirá de entre sus miembros cinco Consejeros del Reino para cubrir las vacantes producidas por el cese de los actuales Consejeros electivos.",
+          "Tercera. Desde la constitución de las nuevas Cortes y hasta que cada Cámara establezca su propio Reglamento, se regirán por el de las actuales Cortes en lo que no esté en contradicción con la presente Ley, sin perjuicio de la facultad de acordar, de un modo inmediato, las modificaciones parciales que resulten necesarias o se estimen convenientes.",
+          "Disposición final. La presente Ley tendrá rango de Ley Fundamental.",
+          "Dada en Madrid a cuatro de enero de mil novecientos setenta y siete.",
+          "Juan Carlos",
+          "El Presidente de las Cortes Españolas, Torcuato Fernández-Miranda y Hevia»."
         ],
         solucion: "Ley 1/1977, de 4 de enero, para la Reforma Política. _BOE_, 5 de enero de 1977.",
-        credito: "Texto oficial, abreviado. El examen lo daba completo.",
+        credito: "Texto oficial, completo, como lo daba el examen.",
         enlaces: [["Leer la ley completa en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2026-illes-balears-practico-opcion-a-2.pdf"]]
       }
     ]
@@ -9281,14 +9342,17 @@ const practicas = [
         lectura: [
           "Doña Juana, reina de Castilla […] por cuanto que el rey mi señor y padre y la reina mi señora madre que esté en Santa Gloria, siempre tuvieron mucha voluntad en que los caciques e indios de la isla Española viniesen en conocimiento de nuestra santa fe católica […]",
           "Artículo 1. Ordenamos y mandamos […] mudar a los indios y hacerles sus estancias junto con las de los españoles […] a quien estén encomendados […]",
-          "Artículo 4. Ordenamos y mandamos que cada quincena el encomendero examine a los indios a su cargo para comprobar lo que han aprendido […]",
+          "Artículo 3. Ordenamos y mandamos que el encomendero esté obligado a tener una casa para iglesia juntamente con la hacienda […]",
+          "Artículo 4. Ordenamos y mandamos que cada quincena el encomendero examine a los indios a su cargo para comprobar lo que han aprendido y que asimismo les enseñe los diez mandamientos, los siete pecados capitales y los artículos de la fe […]",
+          "Artículo 9. Ordenamos y mandamos que cada encomendero que tuviere 50 indios o más encomendados […] enseñen a un muchacho a leer y a escribir y las cosas de nuestra fe […]",
           "Artículo 11. Ordenamos y mandamos que ninguna persona […] eche carga a cuestas a los indios […]",
           "Artículo 13. Ordenamos y mandamos […] que cojan oro con los indios que […] tuvieran encomendados cinco meses al año y que cumplidos estos cinco meses huelguen los dichos indios cuarenta días […]",
-          "Artículo 18. Ordenamos y mandamos que a ninguna mujer preñada de más de cuatro meses se le envíe a las minas […]",
+          "Artículo 17. Ordenamos y mandamos que todos los hijos de caciques […] de edad de trece años se le den a los frailes […] para que les enseñen a leer y a escribir y las cosas de nuestra fe durante cuatro años […]",
+          "Artículo 18. Ordenamos y mandamos que a ninguna mujer preñada de más de cuatro meses se le envíe a las minas sino que las tengan en las estancias […] y después de parir, críe a su hijo hasta que sea de tres años sin que en todo este tiempo le manden ir a las minas […]",
           "Artículo 24. Ordenamos y mandamos que nadie ose pegar o insultar a ningún indio […]"
         ],
         solucion: "Leyes de Burgos, 1512: _Ordenanzas reales para el buen regimiento y tratamiento de los indios_.",
-        credito: "Selección de los artículos que daba el examen, ya adaptados.",
+        credito: "El texto completo del examen, que ya venía adaptado. Los cortes con […] son del propio examen.",
         enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-a.pdf"]]
       }
     ]
@@ -9380,12 +9444,12 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Habiéndonos reunido felizmente en Milán yo, Constantino Augusto, y yo, Licinio Augusto, y habiendo tratado de todo lo que toca al bienestar y a la seguridad públicos, creímos que […] debía regularse ante todo lo relativo al respeto a la divinidad: dar a los cristianos y a todos libre facultad de seguir la religión que cada uno quiera, para que cuanto hay de divino en la sede celeste nos sea favorable y propicio a nosotros y a todos los que están bajo nuestro poder. […]",
-          "Además, hemos decidido establecer respecto a los cristianos que, si alguien parece haber comprado antes, a nuestro fisco o a cualquier otro, los lugares en que solían reunirse […], los devuelva a los cristianos sin dinero y sin pedir precio alguno […].",
-          "Y como se sabe que esos mismos cristianos no solo tenían los lugares en que solían reunirse, sino también otros que pertenecían a su comunidad, es decir, a las iglesias y no a personas particulares, […] mandarás que se devuelvan»."
+          "«Habiéndonos reunido felizmente en Milán yo, Constantino Augusto, y yo, Licinio Augusto, y habiendo tratado de todo lo que toca al bienestar y a la seguridad públicos, creímos que, entre las demás cosas que veíamos que iban a ser provechosas para la mayoría de los hombres, debía regularse ante todo lo relativo al respeto a la divinidad: dar a los cristianos y a todos libre facultad de seguir la religión que cada uno quiera, para que cuanto hay de divino en la sede celeste nos sea favorable y propicio a nosotros y a todos los que están bajo nuestro poder. Por eso, con criterio sano y muy recto, creímos que debía tomarse esta decisión: que a nadie en absoluto se le niegue la facultad de entregar su espíritu a la observancia de los cristianos o a aquella religión que él sienta como la más apropiada para sí. […]",
+          "Además, hemos decidido establecer respecto a los cristianos que, si alguien parece haber comprado antes, a nuestro fisco o a cualquier otro, los lugares en que solían reunirse […], los devuelva a los cristianos sin dinero y sin pedir precio alguno, dejando aparte todo engaño y toda ambigüedad. […]",
+          "Y como se sabe que esos mismos cristianos no solo tenían los lugares en que solían reunirse, sino también otros que pertenecían por derecho a su comunidad, es decir, a las iglesias y no a personas particulares, mandarás que todos ellos, según la ley que hemos expuesto, se devuelvan sin duda ni discusión alguna a los mismos cristianos. […]»"
         ],
         solucion: "El llamado Edicto de Milán, 313, según Lactancio, _Sobre la muerte de los perseguidores_, 48.",
-        credito: "El mismo pasaje que cayó, en traducción propia del latín y abreviado.",
+        credito: "El mismo pasaje que cayó, completo y en traducción propia del latín. Los cortes con […] son del propio examen.",
         enlaces: [["Leer el texto en el examen", "https://fcallejah.github.io/opogina-geh/examenes/2024-illes-balears-practico-opcion-b.pdf"]]
       }
     ]
@@ -9557,10 +9621,10 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Y porque viene a propósito, no quiero dejar de decir a V. M. que la comparación que hace del servicio que el reino de Francia ha hecho ahora a su Rey, estando consumido de amigos y enemigos, no es igual para todos los reinos, porque, además de que la fertilidad de aquel reino es tan grande que lo puede sufrir y soportar, la esterilidad de estos reinos es la que V. M. sabe, y de un año contrario queda la gente muy pobre […]. La gente común, a quien toca pagar los servicios, está reducida a tan extrema calamidad y miseria que muchos de ellos andan desnudos, sin tener con qué cubrirse, y es tan universal el daño que no solo se extiende esta pobreza a los vasallos de V. M., sino que aún es mayor en los de los señores, que ni les pueden pagar sus rentas ni tienen con qué, y las cárceles están llenas y todos se van a perder»."
+          "«Y porque viene a propósito, no quiero dejar de decir a V. M. que la comparación que hace del servicio que el reino de Francia ha hecho ahora a su Rey, estando consumido de amigos y enemigos, no es igual para todos los reinos, porque, además de que la fertilidad de aquel reino es tan grande que lo puede sufrir y soportar, la esterilidad de estos reinos es la que V. M. sabe, y de un año contrario queda la gente muy pobre, de manera que no pueden levantar cabeza en otros muchos (…). La gente común, a quien toca pagar los servicios, está reducida a tan extrema calamidad y miseria que muchos de ellos andan desnudos, sin tener con qué cubrirse, y es tan universal el daño que no solo se extiende esta pobreza a los vasallos de V. M., sino que aún es mayor en los de los señores, que ni les pueden pagar sus rentas ni tienen con qué, y las cárceles están llenas y todos se van a perder»."
         ],
         solucion: "El príncipe Felipe al emperador Carlos V, Valladolid, 25 de marzo de 1545.",
-        credito: "Versión propia a partir del texto en catalán del examen, que lo tomaba de Ramón Carande, _Carlos V y sus banqueros_."
+        credito: "El texto completo del examen, que iba en catalán, en versión propia. Lo tomaba de Ramón Carande, _Carlos V y sus banqueros_."
       }
     ]
   },
@@ -9847,7 +9911,7 @@ const practicas = [
           "Al ver venir de alta mar la flota romana, la creyeron una presa y se atrevieron a atacarla, y en el primer choque la cubrieron con una enorme nube de piedras y cantos (…). Pero la pedrea no asustó mucho tiempo a los romanos. Cuando se llegó de cerca a los espolones y les cayeron encima los dardos, huyeron hacia la costa gritando como un rebaño y se dispersaron por los túmulos vecinos, y hubo que buscarlos para vencerlos»."
         ],
         solucion: "Floro, _Epítome de la historia de Tito Livio_, I, 43: conquista de Mallorca y Menorca por Quinto Cecilio Metelo, 123 a. C.",
-        credito: "Versión propia en castellano del texto del examen."
+        credito: "El texto completo del examen, en versión propia en castellano. El corte con (…) es del propio examen."
       }
     ]
   },
@@ -10013,11 +10077,15 @@ const practicas = [
         nombre: "El texto",
         tipo: "Texto",
         lectura: [
-          "«La forma de la muralla determinó la construcción de la ciudad; por eso hay que conocer primero la fortificación para entender la disposición urbana. Fue Carlos V quien mandó levantar la muralla que aún existe alrededor de la ciudad, y confió la dirección al famoso ingeniero Gianbattista Calvi, constructor de las fortificaciones de Rosas, de Perpiñán y de una parte de Cádiz. Debía proteger la ciudad contra un ataque de los berberiscos que la amenazaban. Como al Estado le faltaban medios, se pidió un préstamo de 20 000 ducados al arzobispo de Valencia, entonces santo Tomás de Villanueva. Pero fue Felipe II quien acabó la obra empezada por su padre (…). Hoy la fortaleza ha perdido todo su significado militar; por eso el Gobierno tenía la intención de derribarla, pero el proyecto se abandonó por demasiado costoso.",
-          "Entre estos dos baluartes (…) está la puerta principal, llamada portal de ses Taules o Principal, a la que se sube por un camino (…) que parte de la plaza de la Constitución, en la Marina (…). El portal es sencillo y de dovelas toscas. Encima hay un gran escudo español, tallado en piedra, con esta inscripción: “Siendo Felipe rey católico e invictísimo de las Españas y de las Indias Orientales y Occidentales se construyó esto, y para bien de esta isla era su gobernador y capitán general el noble don Fernando Zanoguera. Año 1585”»."
+          "«La forma de la muralla determinó la construcción de la ciudad; por eso hay que conocer primero la fortificación para entender la disposición urbana. Fue Carlos V quien mandó levantar la muralla que aún existe alrededor de la ciudad, y confió la dirección al famoso ingeniero Gianbattista Calvi, constructor de las fortificaciones de Rosas, de Perpiñán, de una parte de Cádiz y de otros lugares. Debía proteger la ciudad contra un ataque de los berberiscos o magrebíes que la amenazaban. Como al Estado le faltaban medios para estas obras, se pidió un préstamo de 20 000 ducados al arzobispo de Valencia, entonces santo Tomás de Villanueva. Pero fue Felipe II quien acabó la obra empezada por su padre, según consta en la inscripción que hay encima del portal principal, del que hablaremos más adelante. Hoy la fortaleza ha perdido todo su significado militar; por eso el Gobierno tenía la intención de derribarla, pero el proyecto se abandonó por demasiado costoso.",
+          "Entre estos dos baluartes (…) está la puerta principal, llamada portal de ses Taules o Principal, a la que se sube por un camino (…) que parte de la plaza de la Constitución, situada en la Marina. (…) Un puente levadizo comunica todavía hoy el camino con la ciudad; en agosto de 1867, por miedo a las revueltas que hubieran podido provocar los movimientos de la Península, se construyó de nuevo, siguiendo el estilo antiguo (…).",
+          "El portal en sí es sencillo y de dovelas toscas. Encima hay un gran escudo de armas español, tallado en piedra, que lleva debajo esta inscripción:",
+          "_Philippo rege catholico et invictissimo Hispaniarum Indiarumque Orientalium et Occidentalium haec construebantur et huius insulae pro sua S. C. R. M.te gubernatore et cap.eo gnali. nobili don Ferdinando Çanoguera. Anno 1585._",
+          "[Siendo Felipe rey católico e invictísimo de las Españas y de las Indias Orientales y Occidentales se construyó esto, y para bien de esta isla era su gobernador y capitán general, por la Sacra Católica Real Majestad, el noble don Fernando Zanoguera. Año 1585.]",
+          "Esta inscripción se puede ver, reproducida fielmente, en nuestro grabado en madera de boj “Portal de ses Taules”»."
         ],
         solucion: "Archiduque Luis Salvador de Austria, _Die Balearen_, volumen I, _Las antiguas Pitiusas_, 1869.",
-        credito: "Versión propia en castellano, algo abreviada, del texto del examen."
+        credito: "El texto completo del examen, en versión propia en castellano."
       },
       {
         nombre: "El grabado",
@@ -10102,7 +10170,7 @@ const practicas = [
           "Isla de Santa Elena, 3 de marzo de 1817."
         ],
         solucion: "Napoleón Bonaparte, conversación en Santa Elena, 3 de marzo de 1817.",
-        credito: "Versión propia en castellano del texto del examen."
+        credito: "El texto completo del examen, en versión propia en castellano."
       }
     ]
   },
@@ -10306,12 +10374,19 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Escribo estas líneas el 8 de octubre, con poca esperanza de que lleguen a manos de los camaradas de Petrogrado para el 9 (…). Está claro que todo el poder debe pasar a los Sóviets (…). En lo que sí hay que detenerse es en algo que seguramente no está del todo claro para todos los camaradas: que el paso del poder a los Sóviets significa hoy, en la práctica, la insurrección armada (…). Renunciar hoy a ella significaría renegar de la consigna principal del bolchevismo, “¡Todo el poder a los Sóviets!”.",
-          "Pero la insurrección armada es un tipo especial de lucha política, sometido a leyes especiales (…). Karl Marx escribió que “la insurrección es un arte, lo mismo que la guerra”. Entre sus reglas más importantes destaca estas: 1. No jugar nunca a la insurrección y, una vez empezada, saber que hay que llevarla hasta el final. 2. Concentrar en el lugar y en el momento decisivos fuerzas muy superiores. 3. Una vez empezada, obrar con la mayor energía y pasar a la ofensiva. “La defensiva es la muerte de todo alzamiento armado”. 4. Sorprender al enemigo mientras sus tropas estén dispersas. 5. Conquistar éxitos cada día, aunque sean pequeños (…).",
-          "Aplicado a Rusia y a octubre de 1917, esto quiere decir: ofensiva simultánea, y lo más repentina y rápida posible, sobre Petrogrado; (…) combinar nuestras tres fuerzas principales, la flota, los obreros y las unidades militares, para ocupar y mantener, cueste lo que cueste: a) la central de teléfonos, b) la central de telégrafos, c) las estaciones y d) los puentes en primer lugar (…). El triunfo de la revolución rusa y de la revolución mundial depende de dos o tres días de lucha»."
+          "«Escribo estas líneas el 8 de octubre, con poca esperanza de que lleguen a manos de los camaradas de Petrogrado para el 9. Es posible que lleguen ya tarde, pues el Congreso de los Sóviets de la región del Norte está convocado para el 10 de octubre. (…) Está claro que todo el poder debe pasar a los Sóviets. También debe ser indiscutible para todo bolchevique que un poder proletario revolucionario (o bolchevique, que hoy es lo mismo) tendría aseguradas la mayor simpatía y el apoyo abnegado de los trabajadores y explotados del mundo entero en general, de los países beligerantes en particular y, sobre todo, de los campesinos rusos. (…) En lo que sí hay que detenerse es en algo que seguramente no está del todo claro para todos los camaradas: que el paso del poder a los Sóviets significa hoy, en la práctica, la insurrección armada. (…) Renunciar hoy a la insurrección armada significaría renegar de la consigna principal del bolchevismo (“¡Todo el poder a los Sóviets!”) y de todo el internacionalismo proletario revolucionario en general.",
+          "Pero la insurrección armada es un tipo especial de lucha política, sometido a leyes especiales, que hay que analizar con atención. Karl Marx (…) escribió que “la insurrección es un arte, lo mismo que la guerra”. Entre las reglas más importantes de ese arte destaca las siguientes:",
+          "1. No jugar nunca a la insurrección y, una vez empezada, saber con firmeza que hay que llevarla hasta el final.",
+          "2. Hay que concentrar en el lugar y en el momento decisivos fuerzas muy superiores, porque, de lo contrario, el enemigo, mejor preparado y organizado, aniquilará a los insurrectos.",
+          "3. Una vez empezada la insurrección, hay que obrar con la mayor energía y pasar obligatoria e incondicionalmente a la ofensiva. “La defensiva es la muerte de todo alzamiento armado”.",
+          "4. Hay que esforzarse por sorprender al enemigo y aprovechar el momento en que sus tropas estén todavía dispersas.",
+          "5. Hay que conquistar éxitos cada día (incluso podría decirse que cada hora, si se trata de una sola ciudad), aunque sean pequeños, y mantener por encima de todo la “superioridad moral”.",
+          "Marx resume las enseñanzas de todas las revoluciones, en lo que toca a la insurrección armada, con unas palabras de Danton, el mayor maestro de la táctica revolucionaria que se ha conocido: “_De l’audace, de l’audace, encore de l’audace_” [Audacia, audacia y siempre audacia].",
+          "Aplicado a Rusia y al mes de octubre de 1917, esto quiere decir: ofensiva simultánea, y lo más repentina y rápida posible, sobre Petrogrado; (…) combinar nuestras tres fuerzas principales, la flota, los obreros y las unidades militares, de modo que, por encima de todo, podamos ocupar y mantener, cueste las bajas que cueste: a) la central de teléfonos; b) la central de telégrafos; c) las estaciones de ferrocarril, y d) los puentes en primer término. Elegir a los elementos más decididos (nuestras “tropas de choque” y la juventud obrera, así como a los mejores marinos) y formar con ellos pequeños destacamentos destinados a (…) cercar y aislar Petrogrado (…); formar con los mejores obreros destacamentos armados de fusiles y bombas de mano para atacar y rodear los “centros” del enemigo (escuelas militares, centrales de telégrafos y teléfonos, etc.). La consigna de estos destacamentos debe ser: antes perecer todos que dejar pasar al enemigo (…).",
+          "El triunfo de la revolución rusa y de la revolución mundial depende de dos o tres días de lucha»."
         ],
         solucion: "Lenin, _Consejos de un ausente_, 8 de octubre de 1917 (21 de octubre en nuestro calendario).",
-        credito: "Versión propia en castellano, abreviada, del texto del examen."
+        credito: "El texto completo del examen, en versión propia en castellano. Los cortes con (…) son del propio examen."
       }
     ]
   },
@@ -10370,13 +10445,15 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Tenga Vuestra Majestad por el negocio más importante de su monarquía el hacerse rey de España; quiero decir, Señor, que no se contente Vuestra Majestad con ser rey de Portugal, de Aragón, de Valencia, conde de Barcelona, sino que trabaje y piense con consejo maduro y secreto por reducir estos reinos de que se compone España al estilo y las leyes de Castilla (…).",
-          "Tres son, Señor, los caminos que a Vuestra Majestad le puede ofrecer la ocasión y la atención en esta parte (…). El primero, Señor, y el más dificultoso de conseguir, pero el mejor pudiendo ser, sería que Vuestra Majestad favoreciese los de aquellos reinos introduciéndolos en Castilla, casándolos en ella y los de acá allá (…).",
-          "El segundo sería si hallándose Vuestra Majestad con alguna gruesa armada y gente desocupada introdujese el tratar de estas materias por vía de negociación, dándole la mano a aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere (…).",
+          "«Tenga Vuestra Majestad por el negocio más importante de su monarquía el hacerse rey de España; quiero decir, Señor, que no se contente Vuestra Majestad con ser rey de Portugal, de Aragón, de Valencia, conde de Barcelona, sino que trabaje y piense con consejo maduro y secreto por reducir estos reinos de que se compone España al estilo y las leyes de Castilla […].",
+          "(…) conociendo que la división presente de leyes y fueros enflaquece su poder y le estorba conseguir fin tan justo y glorioso, (…), y conociendo que los fueros y prerrogativas particulares que no tocan en el punto de la justicia (que esa en todas partes es una y se ha de guardar) reciben alteración por la diversidad de los tiempos y por mayores conveniencias se alteran cada día y los mismos naturales lo pueden hacer en sus cortes, (…)",
+          "Tres son, Señor, los caminos que a Vuestra Majestad le puede ofrecer la ocasión y la atención en esta parte, y aunque muy diferentes, podría la disposición de Vuestra Majestad juntarlos y que, sin parecerlo, se ayudasen el uno al otro.",
+          "El primero, Señor, y el más dificultoso de conseguir, pero el mejor pudiendo ser, sería que Vuestra Majestad favoreciese los de aquellos reinos introduciéndolos en Castilla, casándolos en ella y los de acá allá. […] por la admisión a los oficios y dignidades de Castilla se olvidasen de los corazones de manera que aquellos privilegios […].",
+          "El segundo sería si hallándose Vuestra Majestad con alguna gruesa armada y gente desocupada introdujese el tratar de estas materias por vía de negociación, dándole la mano a aquel poder con la inteligencia y procurando que, obrando mucho la fuerza, se desconozca lo más que se pudiere, disponiendo como sucedido acaso, lo que tocare a las armas y al poder.",
           "El tercer camino, aunque no con medio tan justificado, pero el más eficaz, sería que, hallándose Vuestra Majestad con esta fuerza que dije, fuera en persona como a visitar aquel reino donde hubiere de hacer el efecto y hacer que se ocasione algún tumulto popular grande, y con este pretexto meter la gente, y con ocasión de sosiego general y prevención en adelante, como por nueva conquista, asentar y disponer las leyes en la conformidad de las de Castilla, y de esta misma manera irlo ejecutando en los otros reinos»."
         ],
         solucion: "Conde-duque de Olivares, _Gran Memorial_ a Felipe IV, diciembre de 1624.",
-        credito: "Fragmento del examen, algo abreviado."
+        credito: "El fragmento completo del examen. Los cortes son del propio examen."
       }
     ]
   },
@@ -10531,12 +10608,23 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "«Ítem, que dichos regente y capitán, viéndose cercados de los enemigos, quisieron ver y saber en secreto qué gente había dentro de la villa para poder pelear (…), y hallaron que los de Ciudadela eran unos cuatrocientos hombres, los de Alayor ciento diez, los de Mercadal cien y los de Mahón siete u ocho, que entre todos eran seiscientos veinte, con cuarenta soldados de la compañía del capitán Negrete. Ítem, que dicha armada turca tenía ciento cuarenta velas, todas galeras, salvo seis o siete galeotas (…); y sacó veinticuatro cañones gruesos, con los que durante siete días seguidos, de día y de noche, batieron y derribaron la muralla (…).",
-          "Ítem, (…) aunque la gente era poca, con la ayuda de las mujeres y doncellas se fortificaban con ramas, leña y tierra, lanas, colchones, sacas de ropa y otras cosas, y así trabajaban de noche y de día hasta caer en tierra de puro sueño y cansancio (…). Ítem, que habiendo gastado la mayor parte de la munición, prendió fuego en la casa de la Universidad, donde se quemó todo lo que quedaba (…).",
-          "Ítem, que los jurados y capitanes de la villa (…) requirieron al regente y al capitán que una noche abandonasen la villa y con buen orden se fueran, llevándose a mujeres y niños, hacia Mahón (…). Ítem, que por la mañana, avisados los turcos de todo por algunos que prendieron aquella noche, atacaron con gran ímpetu la muralla, donde, hallando poca resistencia, entraron en la villa y mataron a muchos hombres que resistían con valor (…), y así entraron matando, saqueando y quemando con mucha crueldad»."
+          "«Ítem, que dichos regente y capitán, viéndose cercados de los enemigos, quisieron ver y saber en secreto qué gente había dentro de la villa para poder pelear, pidiendo a cada capitán lista y nómina de la gente que tenía, y hallaron que los de Ciudadela eran unos cuatrocientos hombres, los de Alayor ciento diez, los de Mercadal cien y los de Mahón siete u ocho, que entre todos eran seiscientos veinte hombres, contando cuarenta soldados de la compañía de dicho capitán Negrete.",
+          "Ítem, que dicha armada turca constaba de ciento cuarenta velas, todas galeras, salvo seis o siete galeotas, y aquellas armadas de buenos remeros, salvo cinco o seis de forzados; y sacó dicha armada veinticuatro cañones gruesos, con los que durante siete días seguidos, de día y de noche, batieron y derribaron la muralla y los bastiones. […]",
+          "Ítem, mientras los enemigos batían la muralla sin cesar, los de dentro les tiraban así con la artillería como con la arcabucería, matando a muchos de los enemigos, desmontándoles muchas piezas de artillería y desbaratándoles las trincheras y los bastiones; y, por otra parte, aunque la gente era poca, con la ayuda de las mujeres y doncellas se fortificaban y se abastionaban con ramas, leña y tierra, lanas, colchones, sacas de ropa y otras cosas, y así trabajaban de noche y de día hasta caer en tierra de puro sueño y cansancio; y en esto morían muchos por las piedras que saltaban de la muralla con los golpes de la artillería. […]",
+          "Ítem, que, gastada la mayor parte de la munición, prendió fuego en la casa de la Universidad, donde se quemó todo lo que quedaba de las municiones, esto es, pólvora, dardos e hilo de ballesta; en fin, que no quedó nada para resistir a los enemigos. […]",
+          "Ítem, que los jurados y capitanes de dicha villa, y otras muchas personas principales, viendo la gran fuerza de los enemigos […], requirieron a dicho regente y capitán que una noche desampararan y dejaran la villa y con buen orden se fueran, llevándose a mujeres y niños, hacia Mahón. […] Ítem, que, siendo dos horas de noche, toda la gente, así hombres como mujeres, se fueron al portal de Mahón para salir […].",
+          "Ítem, que por la mañana, teniendo los turcos información de todo por algunos que prendieron aquella noche, arremetieron con gran ímpetu contra la muralla, donde, hallando poca resistencia y la entrada tan fácil, entraron en dicha villa, matando a muchos hombres que resistían con valor; y al llegar los enemigos al Born, se rehicieron algunos cristianos, que hicieron retroceder a los enemigos hasta la batería; y, si no hubieran sido muy pocos, con la ayuda divina los habrían echado de la villa; pero como eran pocos y los turcos muchos, no pudieron resistir tanto, y así entraron matando, saqueando y quemando con mucha crueldad»."
+        ],
+        original: [
+          "«Item, que lo dit Regent e Capità, vent-se çercats dels inimichs, volgueren veure y entendre secretament quina gent havia dins la vila per a poder pelear, demenant a cada capità lista e nòmina de la gent que tenia, e trobaren que los de Ciutadella eren circa quatre-cents hòmens, y los de Alayor cent y deu, y los de Mercadal cent, y los de Mahó set o vuit hòmens, que per tot eren sis-cents y vint hòmens, compresos quoranta soldats de la companyia del dit capità Negret.",
+          "Item, que la dita armada turquesca consistia en cent quoranta veles, tot galeres sinó sis o set galeotas, y aquelles armades de bona voga sinó sinch o sis de forçats; e tragué dita armada vint-y-quatre canons grosos ab los quals, set dies arreu, de die y de nit, donaren bateria e derrocaren la murada y bestions. […]",
+          "Item, al temps que los inimichs batien la muralle incessantment y los de dintre los tiraven axí ab la artilleria com arcabusseria, metant molts dels inimichs, desencavalcant-los moltes peses de artilleria e desbertant-los les trinxeas y bestions; e de altre part, no obstant que la gent era poca, ab la ajuda de les dones y donzelles se fortificaven y bestionaven ab rames, lenya y terre, llanes, matalasos y saques de robes y altres coses, y axí trebellaven de nit e de dia, fins a caure en terra de pura son y cansancio; y en açò morien molts de les pedres que sortien de la muralle per los colps de la artilleria. […]",
+          "Item, que havent despesa la major part de la monició, se posà foch en la case de la Universitat, a hont se cremà tot lo restant de les monicions, ço és, pòlvore, dardells y fil de ballesta; finalment, que no restà res per a resistir als inimichs. […]",
+          "Item, que los jurats e capitans de dita vila, e moltes altres persones principals, veent la molta força dels inimichs […] requeriren lo dit Regent e Capità que deguessen una nit desemperar y dexar la vila y ab algun bon orde anar-se’n, aportant-se’n dones y minyons, a la volta de Mahó. […] Item, que essent dos ores de nit, tota la gent, axí hòmens com dones, s’anaren al portal de Mahó per a ixir […]",
+          "Item, que en lo metí, tenint los turchs informació de tota cose per alguns que prengueren aquelle nit, arremeteren ab molts impetut a la murada, a hont trobant poca resistència y la entrada tant fàcil, entraren en dita vila, matant molts hòmens que virilment resistien; e arribant los inimichs al Born, se refferen alguns crestians qui feren tornar atràs los inimichs fins a la bateria; e sinó que eren molt pochs, ab lo adjutori divinal, los hagueren trets de la vila, però com que eren pochs e los turchs molts, no pogueren tant resistir, y axí entraren matant, saquejant y cremant ab molta crueldat»."
         ],
         solucion: "_Acta de Constantinopla_, del notario Pere Quintana, 7 de octubre de 1558: asalto turco a Ciudadela, 9 de julio de 1558.",
-        credito: "Versión propia en castellano, abreviada, del texto en catalán del examen."
+        credito: "El texto completo del examen, en versión propia en castellano. Los cortes con […] son del propio examen, que lo daba en el catalán del siglo XVI, adaptado."
       }
     ]
   },
@@ -11350,7 +11438,7 @@ const practicas = [
     disciplina: "Historia",
     titulo: "Dos mundos y seis sesiones",
     apartados: [
-      "Programe seis sesiones, siguiendo el criterio o los criterios de evaluación correspondientes, que relacionen la sociedad de los antiguos pobladores de Canarias con la de los nuevos conquistadores y colonizadores de las islas, que pertenecían al mundo moderno.",
+      "Programe seis sesiones, siguiendo el criterio o los criterios de evaluación correspondientes, que relacionen la sociedad de los antiguos pobladores de Canarias con la de los nuevos conquistadores y colonizadores de las islas, que pertenecían al mundo moderno. Su alumnado debe enlazar dos tiempos de la historia en un espacio y en un momento concreto.",
       "Plantee una exposición final en la que participe todo el grupo, de manera que los objetivos queden constatados a través de los contenidos y las competencias trabajadas. También puede plantear una visita al casco histórico de la ciudad."
     ],
     documentos: [
