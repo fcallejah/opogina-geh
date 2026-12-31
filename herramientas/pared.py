@@ -79,12 +79,14 @@ def cartel(k,x,z,w,giro=0,capa=1,esq=(),roto=.5,sem=0):
     T.links.new(alfa,B.inputs['Alpha']); me.materials.append(M)
 # x, z, ancho; de izquierda (cerca) a derecha (lejos)
 A=.72
-C=[('poum',-.96,-.60,.84,1.5,1,[],.15),('bar',-.92,.60,.80,-1.5,2,[(1,0,.26,.12)],.12),
-('sol',-.08,.60,.82,-1.4,4,[(1,1,.34,.20),(0,0,.2,.08)],.10),('vig',-.10,-.58,.84,1.4,3,[(1,0,.34,.20)],.12),
-('cru',.70,-.60,.82,-2,5,[(1,1,.30,.17),(1,0,.22,.10)],.10),('cnt',.72,.58,.80,1.6,3,[(1,0,.32,.18)],.12),
-('aux',1.50,.60,.82,-1.6,5,[(1,1,.32,.19)],.28),('rs3',1.48,-.58,.82,1.5,4,[(1,1,.26,.13)],.10),('fle',2.26,-.58,.80,-1.8,5,[(1,0,.30,.17)],.10),
-('rs2',2.28,.58,.82,1.8,4,[(1,1,.26,.13)],.2),('lee',3.06,.60,.82,-1.2,5,[(1,0,.26,.13)],.1),('enero',3.04,-.58,.80,1.2,4,[(1,1,.24,.12)],.1),
-('sol',3.84,-.6,.82,-1,5,[],.1),('vig',3.84,.58,.82,1,4,[],.1),('cnt',4.62,.58,.82,-1,5,[],.1),('poum',4.62,-.6,.82,1,4,[],.1),('cru',5.4,.58,.82,1,5,[],.1),('bar',5.4,-.6,.82,-1,4,[],.1)]
+# Filas de arriba abajo; cada una, de izquierda (cerca) a derecha (lejos). La pared queda forrada
+FILAS={2.92:'. . . . dones rs3 poum vig cru',1.75:'. s25 front ama diada dones bar cnt rs2',.59:'bar sol cnt aux rs2 lee s25 vig ama',-.57:'poum vig cru rs3 fle enero diada sol front',-1.73:'. aux dones front s25 rs2 poum lee cnt',-2.89:'. . . . bar cru aux dones vig'}
+rz=random.Random(5); C=[]
+for z,l in FILAS.items():
+    for i,k in enumerate(l.split()):
+        if k=='.': continue
+        e_=[(rz.choice((0,1,1)),rz.choice((0,1)),rz.uniform(.22,.34),rz.uniform(.10,.20))] if rz.random()<.75 else []
+        C.append((k,-.94+i*.79+rz.uniform(-.02,.02),z+rz.uniform(-.025,.025),.87 if k!='bar' else .83,rz.uniform(-2,2),1+(i*2+int(z*3))%5,e_,.24 if k=='aux' else .10))
 for i,(k,x,z,w,g,c,e_,ro) in enumerate(C): cartel(k,x,z,w,g,c,e_,ro,i+1)
 # ---- luz de tarde, rasante
 def luz(tipo,ene,color,rot,**k):
