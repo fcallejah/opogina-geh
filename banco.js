@@ -125,7 +125,7 @@ function crearGaleria(documentos) {
 function crearLectura(item, entera) {
   const bloque = crear("div", "practice-text");
   const cuerpo = crear("blockquote");
-  cuerpo.append(...item.lectura.map(parrafo => crear("p", "", parrafo)));
+  cuerpo.append(...item.lectura.map(parrafo => crearTexto("p", parrafo)));
   bloque.append(crear("p", "practice-text-name", item.nombre.startsWith(item.tipo) ? item.nombre : `${item.nombre} · ${item.tipo}`), cuerpo);
   if (!entera && item.lectura.join("").length > 650) {
     bloque.classList.add("is-cut");
@@ -139,18 +139,18 @@ function crearLectura(item, entera) {
     });
     bloque.append(boton);
   }
-  // Los textos que cayeron en catalán se leen en español, con el original a un toque.
+  // Los textos que cayeron en catalán o gallego se leen en español, con el original a un toque.
   if (item.original) {
-    const ver = crear("button", "original-toggle", "Ver el original en catalán");
+    const ver = crear("button", "original-toggle", `Ver el original en ${item.idioma || "catalán"}`);
     const original = crear("blockquote", "practice-text-original");
     ver.type = "button";
-    original.lang = "ca";
+    original.lang = item.idioma === "gallego" ? "gl" : "ca";
     original.hidden = true;
-    original.append(...item.original.map(parrafo => crear("p", "", parrafo)));
+    original.append(...item.original.map(parrafo => crearTexto("p", parrafo)));
     ver.setAttribute("aria-expanded", "false");
     ver.addEventListener("click", () => {
       original.hidden = !original.hidden;
-      ver.textContent = original.hidden ? "Ver el original en catalán" : "Cerrar el original";
+      ver.textContent = original.hidden ? `Ver el original en ${item.idioma || "catalán"}` : "Cerrar el original";
       ver.classList.toggle("with-x", !original.hidden);
       ver.setAttribute("aria-expanded", String(!original.hidden));
     });

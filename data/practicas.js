@@ -1537,9 +1537,13 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Síntesis historiográfica sobre la presencia portuguesa en Mozambique, la guerra colonial y la independencia de 1975. (Resumen de OPÓgina.)",
-        pagina: 1,
-        solucion: "Fuente secundaria reciente; el examen no indica el autor."
+        lectura: [
+          "Con la llegada del navegante Vasco de Gama en 1498 a la isla de Mozambique, durante su ruta comercial hacia las Indias, comenzó la incursión de Portugal en el África Oriental. A partir de entonces, desde los enclaves costeros controlados por comerciantes musulmanes, los militares portugueses avanzaron hacia el sur (Sofala) y se adentraron hacia las tierras del interior en busca de las minas de oro. Durante siglos, se expandieron territorialmente, fundaron ciudades a lo largo del río Zambeze, cristianizaron a los oriundos que habitaban la región y, finalmente, consiguieron dominar al poderoso Imperio Mwenemutapa en 1629. A partir de entonces, militares portugueses y compañías privadas comenzaron a implantar un férreo sistema colonial en Mozambique, que fue internacionalmente reconocido en la Conferencia de Berlín en 1885, y llegó a convertirse, al igual que Angola y Guinea Bissau, en Provincia de Ultramar de Portugal en 1951.",
+          "En aquellos años, y a pesar de los planes de desarrollo para extender las infraestructuras nacionales y mejorar la economía, las ideologías comunistas y anticoloniales, junto a los movimientos de liberación, comenzaron a calar entre las tribus y comunidades nativas. En 1964, el Frente de Liberación de Mozambique (FRELIMO) —especialmente fuerte en la zona rural del centro y norte del país, y liderado, entre otros, por Samora Machel— declaró la guerra a Portugal, cuyo poder se limitaba entonces a las grandes ciudades; entre ellas, la capital Maputo.",
+          "Comenzó así una larga y cruenta «guerra de guerrillas» por la independencia —que en Lisboa denominaron campañas ultramarinas, pues nunca consideraron colonias a las 5 provincias africanas, sino parte de la nación «pluricontinental y multirracial»—, que exigió a la metrópoli el refuerzo militar para doblegar a los rebeldes de FRELIMO, apoyados con armas y financiación de la URSS y la República de China.",
+          "Sin embargo, el final de la guerra no se resolvió en el estancado frente de batalla, sino que fue propiciado por la Revolución de los Claveles de 1974 en Lisboa y el derrocamiento del Estado Novo fundado por Salazar en 1933. Así, el nuevo gobierno revolucionario de Lisboa, sustentado en un ideario socialista y proclive a los movimientos guerrilleros con igual pensamiento, dio orden de regresar a los militares de ultramar y declaró la independencia de Mozambique el 25 de junio de 1975."
+        ],
+        solucion: "Fuente secundaria reciente; el examen no indica el autor. Se han corregido dos erratas del enunciado: «Solafa» por Sofala y «el tribus» por las tribus. Matiz para el comentario: la guerra colonial también se libró en Angola y en Guinea, y la Conferencia de Berlín se clausuró en febrero de 1885."
       }
     ]
   },
@@ -1599,9 +1603,12 @@ const practicas = [
       {
         nombre: "Texto",
         tipo: "Estudio arqueológico",
-        texto: "La casa «C» organiza el espacio con conocimientos nuevos en el mundo vettón, en la etapa final de sus castros, cuando se transforman en oppida. Las novedades no parecen locales, sino de aire oriental: la tradición de la zona eran muros de adobe y tapial con las estancias bajo un solo techo, como en El Raso. Apoyada en la muralla sur del primer recinto, supera los 250 m²: sería la mayor vivienda vettona conocida. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Francisco Javier González-Tablas Sastre, 2008, según el propio examen. Trata del proceso de formación de los _oppida_. El examen no nombra el yacimiento."
+        lectura: [
+          "Toda esta concepción del espacio doméstico, su organización y su diferente tratamiento estructural, pone de manifiesto unos conocimientos técnicos y organizativos desconocidos hasta el momento en el mundo vettón y sitúan a estos, al menos en los momentos finales de su desarrollo, en un claro proceso de transformación, que ya se intuía, coincidente con el denominado proceso de oppidización de los castros vettones.",
+          "Lo que sí parece cierto es que todos estos elementos novedosos en la arquitectura doméstica no parecen ser originarios de la zona, sino que tienen aires claramente orientales. La tradición constructiva en este espacio geográfico se ligaba más a la utilización exclusiva del adobe y tapial en el levantamiento de los muros, en las que las distintas dependencias se articulan en el interior del espacio techado siguiendo el modelo de El Raso, que al modelo descrito en la casa «C». No podemos dejar de señalar que esta vivienda se apoya en la muralla meridional del primer recinto, lo que supone que la superficie delimitada por el muro perimetral se sitúa por encima de los 250 metros cuadrados, lo que supone a su vez que nos encontraríamos ante la vivienda más grande de las conocidas en el mundo vettón."
+        ],
+        solucion: "Francisco Javier González-Tablas Sastre, 2008. El examen no nombra el yacimiento: es el castro de La Mesa de Miranda (Chamartín, Ávila), donde el mismo autor estudia la casa «C» en un artículo de 2009. Trata del proceso de formación de los _oppida_.",
+        enlaces: [["Leer el artículo de 2009, con los planos de la casa «C»", "https://revistas.usal.es/uno/index.php/0514-7336/article/download/7209/7282/25542"]]
       },
       {
         nombre: "Planta de la vivienda",
@@ -3208,9 +3215,14 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Texto sobre la presión aliada a Franco en 1942 y 1943: los servicios secretos perciben su cambio de postura, la guerrilla ataca las minas de Casaio (Ourense) y Hoare le exige en Meirás que deje de apoyar al Eje. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Emilio Grandío Seoane, _No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la segunda Guerra Mundial_."
+        lectura: [
+          "Es a partir de finales de 1942 cuando se comienza a percibir desde los servicios secretos americanos el cambio de postura de Franco respecto a Gran Bretaña: la balanza comenzaba a desequilibrarse a favor de los aliados. Los rumores sobre la invasión alemana se desvanecían. Pero iba ganando terreno la misma idea pero desde el otro bando: una invasión aliada de la península para asegurar su posición en el Mediterráneo y Atlántico. Y el lugar elegido: la costa norte española, en especial la gallega. La intensificación de la campaña no se hace esperar. Desde principios de 1943 la guerrilla hostiga enclaves estratégicos de la economía gallega, como las minas de wolframio de Casaio (Ourense), en un espacio cercano a sus emplazamientos operativos. También se incrementa el número de sabotajes en la vía férrea para interrumpir el comercio «oficial» del wolframio con Alemania. Pero el empuje definitivo lo realiza sin duda la presión estadounidense: el 23 de marzo de 1943 los servicios secretos de EE. UU. plantean un «Plan militar especial de guerra psicológica en España». La pasividad de Franco en estos meses lleva a que en la reunión entre Churchill y Roosevelt de Quebec —mediados de agosto de 1943— se acuerde presionar a Franco para que cambie su política de privilegio hacia Alemania. Horas después Hoare solicita una entrevista de urgencia con el general Franco en su residencia veraniega de Meirás… la entrevista se produjo. Hoare conminaba a Franco, tras denuncia directa de participar contra los intereses y ciudadanos británicos en España, a cambiar su política de apoyo al Eje o dejar el poder."
+        ],
+        original: [
+          "É a partir de finais de 1942 cando se comeza a percibir desde os servizos secretos americanos o cambio de postura de Franco respecto a Gran Bretaña: a balanza comezaba a desequilibrarse a favor dos aliados. Os rumores sobre a invasión alemá esvanecíanse. Pero ía gañando terreo a mesma idea pero desde o outro bando: unha invasión aliada da península para asegurar a súa posición no Mediterráneo e Atlántico. E o lugar elixido: a costa norte española, en especial a galega. A intensificación da campaña non se fai esperar. Desde principios de 1943 a guerrilla hostiga enclaves estratéxicos da economía galega, como as minas de wolframio de Casaio (Ourense), nun espazo próximo aos seus emprazamentos operativos. Tamén se incrementa o número de sabotaxes na vía férrea para interromper o comercio «oficial» do wolframio con Alemaña. Pero o empuxe definitivo realízao sen dúbida a presión estadounidense: o 23 de marzo de 1943 os servizos secretos de EEUU expoñen un «Plan militar especial de guerra psicolóxica en España». A pasividade de Franco nestes meses leva a que na reunión entre Churchill e Roosevelt de Quebec —mediados de agosto de 1943— acórdese presionar a Franco para que cambie a súa política de privilexio cara a Alemaña. Horas despois Hoare solicita unha entrevista de urxencia co xeneral Franco na súa residencia estival de Meirás… a entrevista produciuse. Hoare cominaba a Franco, tras denuncia directa de participar contra os intereses e cidadáns británicos en España, a cambiar a súa política de apoio ao Eixo ou deixar o poder."
+        ],
+        idioma: "gallego",
+        solucion: "Emilio Grandío Seoane, _No solo Wolframio. Galicia, campo de juego de las redes de inteligencia durante la Segunda Guerra Mundial_. El examen daba el texto en gallego y en castellano."
       }
     ]
   },
@@ -3766,9 +3778,12 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre la rivalidad por la capitalidad de Canarias: no hubo capital única hasta el siglo XIX, el pleito nace con la provincia creada tras la Constitución de 1812 y se aplaza con la división de 1927. (Resumen de OPÓgina.)",
-        pagina: 2,
-        solucion: "Marcos Guimerá Peraza, _El pleito insular_ (1989)."
+        lectura: [
+          "La lucha por la capitalidad, primero, y por la división, después, cuentan con más de un siglo de antigüedad en el archipiélago canario. Y gozan siempre, por desdicha, de actualidad, tan pronto se apunta, siquiera, el tema de la unidad regional, después de más de cuarenta años de la división, en dos, de la provincia de Canarias.",
+          "Con la renovación del pleito insular, el tema de la capitalidad resurge. Orillado con la división de 1927, sustituido mucho antes por el divisionismo, con la pensada creación de regiones cobra el problema de la capitalidad del archipiélago nuevos bríos.",
+          "Como es sabido, la organización de las islas Canarias, antes y después de la conquista, a fines del siglo XV, fue por islas. No hubo nunca una capitalidad provincial o regional que extendiera su jurisdicción a todo el territorio. Había, sí, en la isla de Gran Canaria una Audiencia y un Obispado; como en la de Tenerife una Comandancia o Capitanía General, desde finales del siglo XVII: concretamente, instalada en Santa Cruz desde 1723, por el marqués de Vallehermoso. Pero no existió una capital administrativa, política ni económica, hasta bien entrado el siglo XIX (…). Al nacer la provincia de Canarias con la Constitución de 1812, surgió, casi de inmediato, el pleito sobre la capitalidad."
+        ],
+        solucion: "Marcos Guimerá Peraza, _El pleito insular_, 1989, en Manuel Lobo Cabrera, _Textos para la historia de Canarias_, Ediciones del Cabildo Insular de Gran Canaria, p. 417."
       }
     ]
   },
@@ -3848,9 +3863,11 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre la economía canaria del siglo XIX: caen el vino, la barrilla y la orchilla, crece la cochinilla y los puertos francos de 1852 animan el comercio. (Resumen de OPÓgina.)",
-        pagina: 6,
-        solucion: "Informe consular británico, recogido por Francisco Quintana Navarro, _Informes consulares británicos sobre Canarias (1856-1914)_, 1992."
+        lectura: [
+          "Hasta 1816, el valor de las exportaciones de las islas Canarias fue muy superior al habido en los últimos años. En el periodo de referencia, el vino de Tenerife se vendía a precios que fluctuaban entre las 22 y las 37 libras esterlinas la pipa; la barrilla, de 28 a 30 libras la tonelada…, la orchilla de 16 a 20 libras el quintal. Los precios de dichos artículos han ido descendiendo y ya no se exportan en cantidades importantes. La cantidad de estos artículos habría representado un desastre de grandes proporciones para la prosperidad comercial de las islas Canarias de no haber sido por la introducción del cultivo de la cochinilla hace algunos años, cuya producción ha ido aumentando progresivamente el éxito hasta la fecha. Es de prever que de la situación actual, con una explotación relativamente pequeña de la tierra dedicada a la producción de este cultivo, se pase a otra, a fechas no muy lejanas, en la que la cochinilla asumirá cada vez más importancia y producirá un aumento paralelo en la importación de artículos británicos y del extranjero.",
+          "El sistema de puertos francos, existente en las islas Canarias desde octubre de 1852, ha demostrado ser beneficioso en general, tanto respecto al gran alivio que ha supuesto para los comerciantes, al verse liberado de las restricciones y retrasos irritantes de la Oficina de Aduanas y el desembolso de las elevadas sumas por el inmediato pago de impuestos, como por el incremento de la demanda y consumo de artículos extranjeros en las islas."
+        ],
+        solucion: "Informe consular británico, en Francisco Quintana Navarro, _Informes consulares británicos sobre Canarias (1856-1914)_, 1992; recogido por Manuel Lobo Cabrera, _Textos para la historia de Canarias_, Ediciones del Cabildo Insular de Gran Canaria, p. 400."
       }
     ]
   },
@@ -3944,9 +3961,10 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre la arquitectura canaria de los siglos XV y XVI: la levantan maestros llegados de fuera, con pocos medios, y se consolida con el Renacimiento. (Resumen de OPÓgina.)",
-        pagina: 4,
-        solucion: "Juan S. López García, _Historia del Arte en Canarias_, 1982."
+        lectura: [
+          "Al conquistarse las islas, los naturales no aportaron técnicas constructivas, por lo que la arquitectura canaria de los siglos XV y XVI fue obra de pioneros (maestros canteros, alarifes, etc.) venidos de otras zonas (de la península ibérica y hasta Italia). Esta arquitectura (primero gótica) se encuentra con el fuerte freno de una tierra sin tradición constructiva y con escasez de medios, por lo que no es de extrañar que algunas de nuestras primeras construcciones fuesen prácticamente chozas (…). Con el Renacimiento, las técnicas constructivas están más generalizadas, será el estilo de edificios de gran importancia civil, como cabildos o casas de personajes de la vida política."
+        ],
+        solucion: "Juan S. López García, «Arte del Renacimiento», en _Historia del Arte en Canarias_, 1982, p. 80."
       }
     ]
   },
@@ -3972,9 +3990,12 @@ const practicas = [
       },
       {
         tipo: "Texto",
-        texto: "Texto sobre los grandes incendios forestales de Canarias: dependen de pocos episodios con sequía, tiempo del sur y relieve difícil, aunque los de 2007 no siguieron ese patrón. (Resumen de OPÓgina.)",
-        pagina: 6,
-        solucion: "D. F. Rasilla Álvarez, V. Carracedo Martín y Á. Cuero, _Tiempo, clima y grandes incendios forestales en las islas Canarias_."
+        lectura: [
+          "La cuantía de la superficie quemada en Canarias está estrechamente unida a la génesis de un número reducido de grandes incendios forestales, cuya progresión está facilitada por unas condiciones atmosféricas que combinan un elevado riesgo de incendio a corto plazo (tiempo del sur) y una situación de estrés hídrico en la vegetación, ligado a la sequía, y unas condiciones topográficas que dificultan su extinción. Claramente, esta combinación de condiciones atmosféricas favorece la predicción de estos eventos, tanto a escala estacional como semanal, lo que puede redundar en una mejora de las medidas de prevención. No obstante, los dos mayores incendios ocurridos en las islas (2007) no siguieron plenamente ese patrón climático habitual. Cabe preguntarse si la ausencia de estrés hídrico podría haber favorecido la inflamabilidad del pinar mediante una mayor producción de combustible fino.",
+          "La evolución climática reciente en las islas Canarias (Cropper, 2013; Cropper et al., 2014) invita a pensar en una intensificación del riesgo de incendios a largo plazo, pero es necesario conocer mejor la naturaleza de eventos como los del año 2007, cuya singularidad hace difícil anticipar si se repetirán en un futuro próximo con la misma intensidad."
+        ],
+        solucion: "Domingo F. Rasilla Álvarez, Virginia Carracedo Martín y Álvaro Cuero, «Tiempo, clima y grandes incendios forestales en las islas Canarias», en _Actas del XI Congreso de la Asociación Española de Climatología_, 2018, pp. 849-859. Es el final del artículo.",
+        enlaces: [["Leer el artículo completo en la Asociación Española de Climatología", "http://aeclim.org/wp-content/uploads/2019/07/849-RASILLA.pdf"]]
       }
     ]
   },
@@ -5491,7 +5512,11 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Un reportaje de 2012 cuenta el viaje de tres mil ultras del Estrella Roja de Belgrado a Zagreb, el 13 de mayo de 1990, para el partido contra el Dinamo. Una semana antes, las primeras elecciones habían dado la victoria en Croacia al nacionalista Franjo Tudjman. En el estadio Maksimir los esperaban los Bad Blue Boys. Aquel choque se considera a menudo un anuncio de la guerra. (Resumen de OPÓgina.)",
+        lectura: [
+          "Yugoslavia. Dentro de un año y un mes estallará la guerra. Tres mil Delije (ultras del Estrella Roja, equipo de fútbol serbio con más aficionados) esperan el tren que les llevará a Zagreb apelotonados en el andén de la Central de Belgrado. Sus voces, graves, rudas, hacen rugir la estación: «¡Zagreb es Serbia! ¡Zagreb es Serbia!». La policía yugoslava, ese día, extraordinaria en número, les vigila; los agentes son también, en su mayoría, serbios.",
+          "Es el 13 de mayo de 1990. Siete días antes han tenido lugar las primeras elecciones regionales de Yugoslavia desde su reunificación bajo el régimen comunista en 1945. En Croacia, todavía república yugoslava y lugar al que se dirigen los ultras, el pueblo no ha titubeado: gana con claridad la Unión Democrática Croata, presidida por el nacionalista Franjo Tudjman. El nacionalismo emancipador se impone al comunismo unificador. «¡Mataremos a Tudjman!», atruena la estación de Belgrado.",
+          "El tren parte a primera hora de la mañana y depositará a los tres mil Delije (héroes) en el estadio de Maksimir donde por la tarde se disputa el partido de fútbol de máxima rivalidad Dinamo de Zagreb-Estrella Roja y donde les esperan los Bad Blue Boys, ultras nacionalistas croatas. Atrás queda el andén en silencio, una calma aliviadora tras la tensión, mientras la capital croata aguarda el encontronazo. Ese día tendrá lugar un violento enfrentamiento considerado por muchos el inicio de la guerra de Yugoslavia. El choque que hará desmoronarse un país."
+        ],
         solucion: "Nacho Carretero, «Yugoslavia, de la grada a la trinchera», _Jot Down_, 2012. El final de Yugoslavia.",
         enlaces: [["Leer el artículo en Jot Down", "https://www.jotdown.es/2012/07/yugoslavia-de-la-grada-a-la-trinchera/"]]
       }
@@ -6698,14 +6723,15 @@ const practicas = [
       {
         nombre: "17 de abril de 1521",
         tipo: "Texto",
-        texto: "Narración de un historiador actual. Un religioso robusto y de gesto expresivo comparece ante el joven emperador. Le muestran unos libros y le hacen dos preguntas: si son suyos y si se retracta. A la primera responde que sí, y que faltan otros. Para la segunda pide tiempo, y se le concede un día. (Resumen. El preparador avisa de que este no es el texto exacto que cayó, solo uno similar.)",
-        solucion: "Primera comparecencia de Martín Lutero ante Carlos V en la Dieta de Worms, 17 de abril de 1521.",
-        enlaces: [
-          [
-            "Leer el texto en la copia del preparador, página 3",
-            "https://rafaelmontes.net/?descargar_pdf=2973"
-          ]
-        ]
+        lectura: [
+          "Era un hombre recio, tanto en su físico como en su actitud, con la tonsura recién arreglada, alto y fuerte, que bizqueaba ligeramente y con unos rasgos faciales que, por su movilidad, «sugerían desparpajo», según el anónimo informador español. El cardenal Aleandro, por supuesto, anotó posteriormente que, al verlo entrar, el joven emperador les dijo a los miembros de su consejo privado reunidos a su alrededor: «Ese hombre nunca hará de mí un herético».",
+          "El moderador de la entrevista era el obispo de Tréveris, Johannes von Eck, un hombre de gran estatura. Primero en latín y luego en alemán, instó a Lutero a responder a las dos preguntas que se habían preparado para él. ¿Eran suyos los libros que llevaban su nombre? Y, en tal caso, ¿estaba dispuesto a retractarse de lo que estaba escrito en ellos? Tras leerse en voz alta los títulos de los libros que se le atribuían, el emperador volvió a hacer un comentario despectivo, expresando sus dudas acerca de que «ese hombre pudiera haber escrito todos esos libros».",
+          "En cuanto a la primera pregunta, Lutero respondió con arrogancia, diciendo que sí, él era el autor de todos esos libros, y que aún echaba en falta otros más que él también había escrito. Por lo que respecta a la segunda pregunta, Lutero solicitó tiempo para reflexionar. Sin embargo, la ansiedad empezaba a hacer mella en él, al encontrarse enfrente del hombre por cuyas manos pasaban los destinos de dos continentes, lo que le hizo perder el control de sus rasgos faciales, que ora expresaban angustia, ora reflejaban su satisfacción por el desafío que estaba planteando.",
+          "A regañadientes, puesto que Lutero ya sabía por qué había sido convocado, y por intercesión del emperador, se le concedió un día para reflexionar, recordándosele, siempre por boca de Von Eck, la responsabilidad que tenía hacia Alemania e incluso el mundo entero, dado lo extendida que estaba ya su herética doctrina."
+        ],
+        solucion: "Primera comparecencia de Martín Lutero ante Carlos V en la Dieta de Worms, 17 de abril de 1521, contada por un historiador actual. La copia no da el autor. Ojo: Johannes von Eck no era el obispo, sino un oficial del arzobispo de Tréveris, y no hay que confundirlo con el teólogo Johannes Eck.",
+        enlaces: [["Ver la copia del preparador, página 3", "https://rafaelmontes.net/?descargar_pdf=2973"]],
+        credito: "El preparador avisa de que no es el texto exacto que cayó, sino uno similar."
       },
       {
         nombre: "18 de abril de 1521",
@@ -8302,9 +8328,17 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Es un texto adaptado del Instituto de Estudios Estratégicos sobre la acción exterior de las Fuerzas Armadas. Parte del artículo 8.1 de la Constitución, explica cómo la ONU pasó a autorizar a grupos de Estados desde la guerra del Golfo de 1991 y repasa la participación de España: Angola, Bosnia, Albania y Afganistán. (Resumen de OPÓgina.)",
-        solucion: "Las operaciones de paz de las Fuerzas Armadas españolas, 1988-2002.",
-        enlaces: [["Leer el texto en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
+        lectura: [
+          "Según el artículo 8.1 de la Constitución española, las Fuerzas Armadas tienen como misión garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional. Ahora bien, la garantía de la soberanía e independencia y la defensa de la integridad territorial del Estado pueden exigir el despliegue de actividades con proyección exterior por parte de las Fuerzas Armadas, en el marco de una cooperación con otros Estados o en el seno de organizaciones internacionales, universales (Naciones Unidas) o regionales (OTAN, UEO, Unión Europea). Actividades cuya base jurídico-constitucional se encuentra no solo en el citado artículo 8.1 —cuya interpretación no debe llevar a descartar la posibilidad de ejercicio de funciones hacia el exterior, no confinadas, pues, puertas adentro de las fronteras del Estado—, sino en otras disposiciones de la propia Constitución (artículos 63.3, 94.1.b, 96.1, 97) que requieren una lectura contextual entre sí y con el referido precepto básico relativo a las funciones centrales de los ejércitos.",
+          "Consecuentemente, y según se apunta en el Libro Blanco de la Defensa, la seguridad y la defensa nacionales se basan, por una parte, en la capacidad de defensa propia, y, por otra, en la seguridad compartida y la defensa colectiva, resultado, en este caso, de la solidaridad y la cohesión entre España y sus socios y aliados, en el marco de lo que se ha dado en llamar una «opción multinacional de defensa colectiva».",
+          "Como se sabe, diversas causas de orden político-estratégico hicieron inviable en la práctica el esquema de seguridad colectiva diseñado en el capítulo VII de la Carta de las Naciones Unidas. Superada a finales de la década de los ochenta del pasado siglo la larga etapa de tensión bipolar, parecía que sería posible recuperar en su pureza prístina los mecanismos de aquel esquema. El primer ensayo, la guerra del Golfo en 1991, no respondió a esas expectativas, optándose en aquella ocasión por un _modus operandi_, introducido por la resolución 678 (1990) del Consejo de Seguridad —y reproducido en situaciones de crisis posteriores (Bosnia-Herzegovina, Somalia, Ruanda, Haití)—, consistente en autorizar a un grupo de Estados coaligados a utilizar en caso necesario la violencia bélica contra la parte o las partes transgresoras. Sin entrar aquí en una valoración jurídico-política de esta técnica de autorizaciones para el uso de la fuerza, lo cierto es que se corresponde con una práctica institucional en vías de consolidación, a través de la cual se produjo la participación de contingentes armados de diversos países en operaciones emprendidas en defensa de la legalidad internacional.",
+          "En algunos casos, surge la posibilidad de que esas acciones autorizadas por el Consejo de Seguridad concurran con el despliegue de operaciones de paz en las zonas conflictivas y de que ciertos aspectos de tales acciones sean encomendados por los Estados interesados a organizaciones regionales: así, en el caso del conflicto de la ex Yugoslavia —en realidad, una cadena de conflictos interrelacionados—, en cuyo contexto convivieron o se sucedieron acciones coercitivas (conjuntas pero no institucionalizadas) con operaciones de mantenimiento de la paz (UNPROFOR) y, por transferencia de determinados aspectos del mandato de estas operaciones, con actuaciones de fuerzas multinacionales con cometidos específicos (IFOR y, sucesivamente, SFOR, guiadas o gobernadas por la OTAN) o de nuevas operaciones emergentes en el seno de la Organización Mundial (Misión de las Naciones Unidas en Bosnia-Herzegovina, UNMIBH). En estos casos pueden plantearse delicados problemas de deslinde de tareas y responsabilidades entre las operaciones de mantenimiento de la paz, los Estados interesados (en el contexto, en su caso, de un acuerdo de paz específico, como el Acuerdo para la Paz en Bosnia-Herzegovina suscrito a finales de 1995) y los acuerdos regionales delegados por ellos, así como de control institucional sobre la actuación de esas distintas instancias.",
+          "Aparte de esas acciones de naturaleza coercitiva autorizadas por el Consejo de Seguridad, existen otros tipos de acciones, llevadas a cabo por fuerzas multinacionales, que pueden surgir de la disposición de ciertos Estados para establecer esas fuerzas y que cuentan con el beneplácito del Consejo de Seguridad. En este caso, las correspondientes acciones, que suelen responder a objetivos de carácter humanitario, necesitan la aceptación del Estado en cuyo territorio va a desarrollarse la operación, y se basan, por una parte, en una resolución del Consejo de Seguridad acogiendo el ofrecimiento de los Estados que se declaran dispuestos a constituir la fuerza multinacional y autorizando a estos a realizar la operación en forma neutral e imparcial para lograr los objetivos deseados, y, por otra parte, en un acuerdo específico entre el Estado receptor de la operación y los Estados integrantes de la fuerza así establecida. Un caso de la práctica que puede servir de ejemplo es el de la Fuerza Multinacional de Protección (FMP) en Albania, desplegada sobre la base de la resolución 1101 (1997) aprobada por el Consejo de Seguridad de las Naciones Unidas el 28 de marzo de 1997 ante la situación de crisis de dicho país, y para cuya actuación —consistente en dispensar protección a fin de que la entrega de asistencia humanitaria se realice en condiciones de seguridad y sin demora— hubo de suscribirse un acuerdo _ad hoc_ entre Albania y los Estados contribuyentes a la FMP (entre ellos España) relativo al estatuto de dicha Fuerza.",
+          "Otro caso más reciente lo representa la autorización dada por el Consejo de Seguridad en virtud de su resolución 1386 (2001), adoptada el 20 de diciembre de 2001, para establecer, de acuerdo con lo previsto en el anexo 1 del Acuerdo sobre las disposiciones provisionales en Afganistán (Acuerdo de Bonn, alcanzado unos días antes de la adopción de la resolución), una Fuerza internacional de asistencia para la seguridad (ISAF) que apoye a la Autoridad Provisional afgana para que esta y el personal de las Naciones Unidas puedan realizar sus actividades en un entorno seguro; exhortando en la misma resolución a los Estados miembros de las Naciones Unidas a que aporten personal, equipo y otros recursos a dicha Fuerza y autorizando a aquellos que participen en ella, a que adopten todas las medidas necesarias para cumplir su mandato. Atendiendo esta exhortación, el Consejo de Ministros español aprobó, el 27 de diciembre de 2001, la participación de un máximo de 485 soldados españoles en la ISAF, que, de conformidad con la citada resolución del Consejo de Seguridad, habrá de desplegarse en Kabul y sus alrededores con carácter temporal (tres meses a partir de que la Fuerza sea operativa).",
+          "Desde finales de 1988, fecha en que España destacó por vez primera un grupo de observadores militares en una misión de paz (la Misión de Verificación en Angola, UNAVEM), nuestro país viene participando en diversas operaciones de mantenimiento de la paz _lato sensu_, ya se trate de misiones de observación (UNAVEM I y II, MONUA, ONUCA, ONUSAL, MINUGUA, UNMIBH) o de fuerzas de mantenimiento de la paz (UNTAG, ONUMOZ, UNPROFOR, UNCRO, UNAMIR). Ello supone en la actualidad la presencia de más de tres mil militares españoles en operaciones de paz —incluidas aquí algunas lideradas desde el entorno aliado— en diferentes partes del globo, lo cual, como se ha señalado, implica el reconocimiento de España por parte de la comunidad internacional como país responsable, capaz, fiable y comprometido con la defensa de los principios de las Naciones Unidas."
+        ],
+        solucion: "Instituto de Estudios Estratégicos, texto adaptado por el tribunal, h. 2002. Las operaciones de paz de las Fuerzas Armadas españolas, 1988-2002. Se han corregido las erratas de la copia.",
+        enlaces: [["Ver la copia del examen en la web de origen", "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf"]]
       }
     ]
   },
