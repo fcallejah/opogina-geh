@@ -1055,7 +1055,7 @@ const pautas = {
       "Contexto: Pipino depone al último merovingio en 751. Esteban II lo unge en 754 y busca ayuda contra los lombardos.",
       "Alcance: monarquía sagrada, alianza entre papas y francos y origen de los Estados Pontificios. Prepara la coronación de Carlomagno."
     ],
-    terminos: [["Unción", "consagración con óleo santo."], ["Mayordomo de palacio", "cargo que gobernaba de hecho en nombre de los merovingios."], ["Patricio de los romanos", "título que el papa da a Pipino como protector."]],
+    terminos: [["Unción", "consagración con óleo santo."], ["Mayordomo de palacio", "cargo que gobernaba _de facto_ en nombre de los merovingios."], ["Patricio de los romanos", "título que el papa da a Pipino como protector."]],
     error: "Dar por seguras la autoría y la fecha. La mayoría lo acepta como auténtico, pero aún hay quien lo duda."
   },
   "ga-2025-a-arte": {
@@ -4544,7 +4544,7 @@ const pautas = {
     pasos: [
       "Clasifica: mapa temático de coropletas por países, cualitativo, con dos escalas opuestas: azul, protección; rojo, castigo. Los iconos añaden matrimonio, adopción y censura.",
       "Define: geografía de los derechos. El Estado, y no la cultura sola, dibuja el límite.",
-      "Describe: protección en Europa, América y Oceanía, y en Sudáfrica; castigo en África, Oriente Próximo y sur de Asia. En 2020, 69 Estados penalizaban, dos de ellos solo de hecho, y en 11 podía haber pena de muerte: seis con certeza y cinco sin ella.",
+      "Describe: protección en Europa, América y Oceanía, y en Sudáfrica; castigo en África, Oriente Próximo y sur de Asia. En 2020, 69 Estados penalizaban, dos de ellos solo _de facto_, y en 11 podía haber pena de muerte: seis con certeza y cinco sin ella.",
       "Explica: herencia de leyes coloniales británicas, interpretación religiosa y tipo de régimen; al otro lado, movimientos sociales y tribunales.",
       "Pena de muerte: normas basadas en una lectura estricta de la _sharia_. Irán, Código Penal Islámico de 2013; Brunéi, código de 2013 aplicado desde 2019, con moratoria; Arabia Saudí, sin código escrito, por decisión judicial. Cierra con los Principios de Yogyakarta y avisa de que el mapa ha cambiado desde 2020."
     ],
