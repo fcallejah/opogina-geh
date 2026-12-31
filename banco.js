@@ -9,6 +9,13 @@ const lista = document.querySelector("#practice-list");
 const recuento = document.querySelector("#results-count");
 let disciplina = "";
 
+// «Una al azar» saca una práctica entre las que cumplen los filtros; al tocar un filtro vuelve el listado.
+const botonAzar = document.querySelector("#random");
+const otraAzar = document.querySelector("#random-again");
+const salirAzar = document.querySelector("#random-exit");
+const yaSalidas = new Set();
+let alAzar = null;
+
 function normalizar(valor) {
   return valor.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
@@ -327,6 +334,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   return tarjeta;
 }
 
+let visiblesAhora = [];
 function mostrar() {
   if (lista.hidden) return; // En el simulacro no se pinta el listado.
   const palabras = normalizar(busqueda.value).split(/\s+/).filter(Boolean);
@@ -345,7 +353,17 @@ function mostrar() {
     boton.textContent = `${valor || "Todas"} (${deDisciplina(valor).length})`;
     boton.setAttribute("aria-pressed", String(valor === disciplina));
   }
-  const visibles = deDisciplina(disciplina);
+  const visibles = visiblesAhora = deDisciplina(disciplina);
+  if (botonAzar) {
+    botonAzar.disabled = !visibles.length;
+    botonAzar.querySelector("span").textContent = alAzar ? "Otra al azar" : "Una al azar";
+    salirAzar.hidden = otraAzar.hidden = !alAzar;
+  }
+  if (alAzar) {
+    recuento.textContent = `1 práctica al azar de ${visibles.length}`;
+    lista.replaceChildren(crearFicha(alAzar));
+    return;
+  }
   recuento.textContent = `${visibles.length} ${visibles.length === 1 ? "práctica" : "prácticas"}`;
   lista.replaceChildren(...(visibles.length
     ? visibles.map(ficha => crearFicha(ficha))
@@ -379,6 +397,7 @@ function guardarFiltros() {
 }
 
 function elegirDisciplina(valor) {
+  alAzar = null;
   disciplina = valor;
   guardarFiltros();
   mostrar();
@@ -403,14 +422,48 @@ rellenar(selectorTipo, fichas.flatMap(ficha => ficha.documentos.map(item => item
 const zonas = crearZonas({
   selector: selectorTerritorio,
   contar: codigo => fichas.filter(({ examen }) => examen.ccaa === codigo || zonasDe(examen).includes(codigo)).length,
-  alCambiar() { guardarFiltros(); mostrar(); }
+  alCambiar() { alAzar = null; guardarFiltros(); mostrar(); }
 });
 selectorTerritorio.closest("label").after(zonas.fichas);
 zonas.pintar();
 for (const ano of [...new Set(fichas.map(ficha => ficha.examen.ano))].sort((a, b) => b - a)) selectorAno.append(new Option(ano, ano));
 for (const boton of botones) boton.addEventListener("click", () => elegirDisciplina(boton.dataset.disciplina));
-formulario.addEventListener("input", mostrar);
+formulario.addEventListener("input", () => { alAzar = null; mostrar(); });
 formulario.addEventListener("change", guardarFiltros);
+if (botonAzar) {
+  const tirar = () => {
+    // No repite ninguna hasta que han salido todas.
+    let quedan = visiblesAhora.filter(({ id }) => !yaSalidas.has(id));
+    if (!quedan.length) {
+      for (const { id } of visiblesAhora) yaSalidas.delete(id);
+      quedan = visiblesAhora.filter(ficha => ficha !== alAzar);
+      if (!quedan.length) quedan = visiblesAhora;
+    }
+    alAzar = quedan[Math.floor(Math.random() * quedan.length)];
+    yaSalidas.add(alAzar.id);
+    abiertas.clear();
+    abiertas.add(alAzar.id);
+    mostrar();
+    for (const boton of [botonAzar, otraAzar]) {
+      boton.classList.remove("is-rolling");
+      void boton.offsetWidth; // Reinicia el giro del dado.
+      boton.classList.add("is-rolling");
+    }
+    // En el móvil, los filtros tapan el resultado: se baja hasta él.
+    const cabecera = recuento.parentElement.getBoundingClientRect();
+    if (cabecera.top > innerHeight * 0.6 || cabecera.top < 0) window.scrollBy({ top: cabecera.top - 90, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  };
+  botonAzar.addEventListener("click", tirar);
+  otraAzar.addEventListener("click", tirar);
+  otraAzar.setAttribute("aria-label", "Otra al azar");
+  salirAzar.setAttribute("aria-label", "Volver al listado");
+  salirAzar.addEventListener("click", () => {
+    alAzar = null;
+    abiertas.clear();
+    mostrar();
+    botonAzar.focus();
+  });
+}
 formulario.addEventListener("submit", evento => evento.preventDefault());
 formulario.addEventListener("reset", () => requestAnimationFrame(() => { zonas.poner([]); elegirDisciplina(""); }));
 

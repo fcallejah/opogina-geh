@@ -5235,6 +5235,17 @@ const practicas = [
     ],
     documentos: [
       {
+        nombre: "La pieza",
+        tipo: "Inscripción",
+        imagen: "assets/practicas/ga-2019-a-historia-1.jpg",
+        ancho: 996,
+        alto: 1500,
+        alt: "Placa rectangular de bronce con marco moldurado, un remate circular arriba y un texto grabado en capitales latinas",
+        solucion: "Tabla de Castromao. Museo Arqueolóxico Provincial de Ourense.",
+        credito: "La misma pieza que cayó, en otra fotografía: Joseolgon, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      {
+        nombre: "La transcripción",
         tipo: "Inscripción",
         lectura: [
           "G(neo) IVLIO · SERVIO · AVGVRINO · G(neo) TREBIO · SERGIANO · CO(n)S(ulibus) · COELERNI · EX HISPANIA · CITERIORE · CONVENTVS · BRACARI · CVM · G(neo) · ANTONIO · AQVILO · NOVAVGVSTANO · PRAEF(ecto) · COH(ortis) · I · CELTIBERORVM · LIBERIS · POSTERISQVE · EIVS · HOSPITIVM · FECERVNT",
@@ -5277,12 +5288,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Pintura",
-        imagen: "assets/practicas/ga-2019-a-arte-1.jpg",
-        ancho: 1100,
-        alto: 785,
-        alt: "Grupo de jóvenes con diademas y capas ricas que cantan ante un atril tallado",
+        imagen: "assets/practicas/ga-2019-a-arte-1b.jpg",
+        ancho: 862,
+        alto: 2000,
+        alt: "Tabla rematada en arco: grupo de jóvenes con diademas y capas ricas que cantan ante un atril tallado",
         solucion: "Jan van Eyck, _Ángeles cantores_, políptico de Gante, 1432. Catedral de San Bavón, Gante.",
-        credito: "Dominio público, Wikimedia Commons."
+        credito: "La tabla completa. Dominio público, Wikimedia Commons."
       }
     ]
   },
@@ -5298,12 +5309,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        imagen: "assets/practicas/ga-2019-b-historia-1.jpg",
-        ancho: 1100,
-        alto: 793,
-        alt: "Mapa político de Europa a mediados del siglo XVII, con el Imperio muy fragmentado",
+        imagen: "assets/practicas/ga-2019-b-historia-1b.jpg",
+        ancho: 725,
+        alto: 556,
+        alt: "Mapa político de Europa en el siglo XVII, con los territorios de España, los anexionados por Francia y el límite del Sacro Imperio",
         solucion: "La guerra de los Treinta Años.",
-        credito: "Mapa equivalente, no el del examen: Europa en 1648, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "Mapa tomado del examen, de editorial sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -5320,22 +5331,22 @@ const practicas = [
       {
         nombre: "Documento 1",
         tipo: "Fotografía",
-        imagen: "assets/practicas/ga-2019-b-geografia-1.jpg",
-        ancho: 1100,
-        alto: 619,
-        alt: "Río ancho y tranquilo que rodea un espolón rocoso entre laderas muy altas",
+        imagen: "assets/practicas/ga-2019-b-geografia-1b.jpg",
+        ancho: 1400,
+        alto: 786,
+        alt: "Río ancho y tranquilo que gira al pie de una gran pared rocosa, entre laderas muy altas",
         solucion: "Cañón del Sil, en la Ribeira Sacra (Ourense y Lugo).",
-        credito: "El mismo paisaje, en otra fotografía: Fernando, CC BY-SA 4.0, Wikimedia Commons."
+        credito: "Fotografía tomada del examen, de autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       },
       {
         nombre: "Documento 2",
         tipo: "Mapa",
-        imagen: "assets/practicas/ga-2019-b-geografia-2.jpg",
-        ancho: 1600,
-        alto: 1240,
+        imagen: "assets/practicas/ga-2019-b-geografia-2b.jpg",
+        ancho: 1335,
+        alto: 850,
         alt: "Mapa topográfico con las curvas muy juntas a los dos lados de un río que hace un recodo cerrado",
         solucion: "Relieve del cañón del Sil: fondo a unos 200 metros y mesetas por encima de los 800.",
-        credito: "Mapa equivalente, hecho por OPÓgina. En el examen cayó la hoja del Instituto Geográfico Nacional. Alturas: Terrain Tiles, datos abiertos.",
+        credito: "El mapa que cayó: Mapa Topográfico Nacional 1:50 000, hoja 188, 2007. © Instituto Geográfico Nacional, CC BY 4.0.",
         enlaces: [["Verlo en Iberpix, el visor del IGN: buscar «cañón do Sil»", "https://www.ign.es/iberpix/visor/"]]
       }
     ]
@@ -5352,12 +5363,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Arquitectura",
-        imagen: "assets/practicas/ga-2019-b-arte-1.jpg",
-        ancho: 938,
-        alto: 1250,
-        alt: "Torre de hormigón formada por cilindros, con terrazas curvas escalonadas",
+        imagen: "assets/practicas/ga-2019-b-arte-1b.jpg",
+        ancho: 1000,
+        alto: 1381,
+        alt: "Torre de hormigón formada por cilindros, con terrazas curvas y remates circulares en lo alto",
         solucion: "Francisco Javier Sáenz de Oiza, Torres Blancas, Madrid, 1964-1969.",
-        credito: "Zarateman, CC0, Wikimedia Commons."
+        credito: "La misma fotografía que cayó: Luis García (Zaqarbal), CC BY-SA 3.0, Wikimedia Commons."
       }
     ]
   },

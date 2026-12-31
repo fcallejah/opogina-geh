@@ -874,7 +874,7 @@ const examenes = [
     id: "ga-2019",
     ccaa: "ES-GA", ano: 2019, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2019", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/10H3JD5DAmrCcpSRBHv_27xYGnQE6wBxk/view",
+    drive: "https://drive.google.com/file/d/1JP0VslJucuBTPokX7ipOaHOtMeSRjZ9p/view",
     pdf: "examenes/2019-galicia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2977" },
