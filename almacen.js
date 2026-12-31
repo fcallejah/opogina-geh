@@ -127,6 +127,7 @@ function actualizar() {
   const sinElegir = !territorio && !anoSeleccionado;
   const ambito = unidades.length > 3 ? `${unidades.length} comunidades` : unidades.map(({ nombre }) => nombre).join(", ").replace(/, ([^,]*)$/, " y $1");
 
+  document.querySelector("#limpiar").disabled = sinElegir;
   anoMapa.textContent = anoSeleccionado ? ` en ${anoSeleccionado}` : "";
   document.querySelector(".map-others").hidden = !anoSeleccionado;
   // Cada comunidad enlaza con su ficha; sin elegir, con la página entera.

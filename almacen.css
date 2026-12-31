@@ -90,3 +90,8 @@
 .stored-document > :last-child { margin-bottom: 0; }
 
 .finder .map-hint { margin: -4px 0 12px; }
+/* Limpiar quita comunidades y año, así que va encima de las dos tarjetas. */
+.archive-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin-bottom: 18px; }
+.archive-top .totals { margin: 0; }
+.archive-top .clear-filters:disabled { border-color: var(--edge); background: transparent; color: var(--muted); opacity: .6; cursor: default; }
+@media (max-width: 700px) { .archive-top .clear-filters { width: 100%; } }
