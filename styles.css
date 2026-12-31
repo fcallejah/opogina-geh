@@ -468,3 +468,11 @@ input[type="search"] { padding-left: 42px !important; background-image: url("dat
 [data-theme="dark"] .with-x.with-x.with-x:hover { background: #e58a7f; color: #1b1110; }
 dialog:is(.image-viewer, .figure-viewer, .cover-viewer) .with-x.with-x.with-x, .tuto-close.tuto-close, .audio-row .audio-close.audio-close { border-color: #c0392b; background: #a32a1e; color: #fff; }
 dialog:is(.image-viewer, .figure-viewer, .cover-viewer) .with-x.with-x.with-x:hover, .tuto-close.tuto-close:hover, .audio-row .audio-close.audio-close:hover { background: #c0392b; color: #fff; }
+/* Comunidades elegidas: cada una se quita pulsándola. */
+.zone-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.zone-chips[hidden] { display: none; }
+.zone-chips .zone-chip { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid var(--green); background: var(--green); color: var(--on-green); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.zone-chip::after { content: ""; width: 10px; height: 10px; margin-left: 9px; background: linear-gradient(45deg, transparent 43%, currentColor 43% 57%, transparent 57%), linear-gradient(-45deg, transparent 43%, currentColor 43% 57%, transparent 57%); }
+.zone-chips .zone-chip:hover { border-color: #a32a1e; background: #a32a1e; color: #fff; }
+.catalog-filters .zone-chips { grid-column: 1 / -1; order: 1; margin: 0; }
+@media (max-width: 700px) { .catalog-filters .zone-chips { order: 0; } }

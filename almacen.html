@@ -17,13 +17,14 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=ccd35988">
-  <link rel="stylesheet" href="almacen.css?v=bca5fe22">
+  <link rel="stylesheet" href="styles.css?v=e9948e4f">
+  <link rel="stylesheet" href="almacen.css?v=9649e0e7">
   <script src="apariencia.js?v=622a677f"></script>
-  <script src="data/territorios.js?v=b165f691" defer></script>
+  <script src="data/territorios.js?v=25238b51" defer></script>
   <script src="data/examenes.js?v=25f7e74a" defer></script>
   <script src="examen-enlaces.js?v=c31c7f85" defer></script>
-  <script src="almacen.js?v=a51b250d" defer></script>
+  <script src="zonas.js?v=4b3dc3a9" defer></script>
+  <script src="almacen.js?v=f61c7bb0" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -50,9 +51,10 @@
       <section class="finder" aria-label="Buscar exámenes">
         <div class="map-card">
           <div class="finder-place">
-            <h2><label for="territory">Comunidad</label></h2>
+            <h2><label for="territory">Comunidades</label></h2>
             <select id="territory"><option value="">Todas</option></select>
           </div>
+          <p class="fine map-hint">Puedes marcar varias: pulsa otra vez para quitarla. Cada isla balear va aparte.</p>
           <div id="map" class="map" aria-label="Mapa de comunidades autónomas" aria-busy="true"><p>Cargando mapa…</p></div>
           <p class="map-legend"><span aria-hidden="true"></span> Con documentos<b id="map-year"></b> <em class="map-others" hidden><span class="legend-others" aria-hidden="true"></span> Solo de otros años</em></p>
           <p class="fine map-credit">Ceuta y Melilla: © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>.</p>
@@ -67,7 +69,7 @@
         <button type="button" class="clear-filters" id="limpiar"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg> Limpiar filtros</button>
       </section>
       <section class="selection-panel" id="selection" aria-live="polite">
-        <h2 id="selection-title">Elige una comunidad o un año</h2>
+        <h2 id="selection-title">Elige comunidades o un año</h2>
         <p id="selection-description"></p>
         <p class="guide-more" id="practice-link"><a href="practicas-por-comunidad.html">Cómo pregunta cada comunidad →</a></p>
         <div id="documents"></div>

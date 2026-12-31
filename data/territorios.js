@@ -7,3 +7,5 @@ const territorios = [
   ["ES-NC", "Comunidad Foral de Navarra"], ["ES-PV", "País Vasco"], ["ES-RI", "La Rioja"],
   ["ES-CE", "Ceuta"], ["ES-ML", "Melilla"]
 ];
+// En Baleares cada isla suele poner su propio examen; si la convocatoria no nombra ninguna, el examen es de todas.
+const islas = [["ES-IB-MA", "Mallorca", /Mallorca/], ["ES-IB-ME", "Menorca", /Menorca/], ["ES-IB-EF", "Ibiza y Formentera", /Eivissa|Ibiza/]];

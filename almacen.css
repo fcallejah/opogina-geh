@@ -17,8 +17,8 @@
 .map-card, .years-card { box-sizing: border-box; min-width: 0; background: var(--surface); border: 1px solid var(--line); padding: 24px; }
 .map { min-height: 250px; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
 /* Reservar el espacio del viewBox de cargarMapa() antes de que llegue el SVG. */
-.map[aria-busy="true"] { aspect-ratio: 620 / 601; }
-.map[aria-busy="true"], .map svg { width: 100%; max-height: 480px; }
+.map[aria-busy="true"] { aspect-ratio: 620 / 725; }
+.map[aria-busy="true"], .map svg { width: 100%; max-height: 580px; }
 .map rect { fill: transparent; stroke: var(--edge); cursor: pointer; }
 .map rect:hover { stroke: var(--ink); }
 .map rect.is-selected { stroke: var(--map-selected); stroke-width: 3; }
@@ -68,7 +68,7 @@
   .jump:not([hidden]) { display: block; margin-top: 14px; padding: 12px; background: var(--green); color: var(--on-green); font-size: 14px; font-weight: 700; text-align: center; text-decoration: none; }
   .finder { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .map-card, .years-card, .selection-panel { padding: 18px; }
-  .map[aria-busy="true"], .map svg { max-height: 350px; }
+  .map[aria-busy="true"], .map svg { max-height: 440px; }
   .map text { font-size: 20px; }
   .contribute { display: block; padding: 25px; }
 }
@@ -84,3 +84,5 @@
 .stored-document > p { margin: 0 0 12px; }
 .stored-document .document-links { margin-bottom: 12px; }
 .stored-document > :last-child { margin-bottom: 0; }
+
+.finder .map-hint { margin: -4px 0 12px; }

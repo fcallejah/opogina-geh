@@ -47,17 +47,19 @@ function crearDesplegable(titulo, contenido, clase) {
 const fichas = practicas.map(practica => {
   const examen = examenes.find(item => item.id === practica.examen);
   const lugar = territorios.find(([codigo]) => codigo === examen.ccaa)[1];
+  const suyas = islasDe(examen);
+  const sitio = suyas.length === 1 ? `${lugar} (${islas.find(([codigo]) => codigo === suyas[0])[1]})` : lugar;
   const varios = practica.documentos.length > 1;
   const documentos = practica.documentos.map((item, posicion) => ({
     ...item, nombre: item.nombre || (varios ? `Documento ${posicion + 1}` : "Documento")
   }));
   // Incluye la identificación, aunque esté plegada, para poder buscar por autor u obra.
   const indice = normalizar([
-    practica.titulo, practica.disciplina, practica.parte, lugar, examen.ano, examen.convocatoria,
+    practica.titulo, practica.disciplina, practica.parte, sitio, examen.ano, examen.convocatoria,
     ...practica.apartados,
     ...documentos.flatMap(item => [item.tipo, item.texto, item.solucion?.replaceAll("_", ""), ...(item.lectura || []), item.resumen, ...(item.comentario || [])])
   ].filter(Boolean).join(" "));
-  return { ...practica, examen, lugar, documentos, indice };
+  return { ...practica, examen, lugar, sitio, documentos, indice };
 }).sort((a, b) => b.examen.ano - a.examen.ano);
 
 function rellenar(selector, valores) {
@@ -239,7 +241,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   tarjeta.dataset.tono = ficha.disciplina;
 
   const etiquetas = crear("ul", "practice-tags");
-  etiquetas.append(...[ficha.disciplina, `${ficha.lugar} · ${examen.ano}`, ficha.parte, examen.convocatoria].map(texto => crear("li", "", texto)));
+  etiquetas.append(...[ficha.disciplina, `${ficha.sitio} · ${examen.ano}`, ficha.parte, examen.convocatoria].map(texto => crear("li", "", texto)));
   if (examen.reconstruccion) etiquetas.append(crear("li", "is-rebuilt", "Reconstrucción")); // Se ve también con la ficha cerrada.
   tarjeta.append(etiquetas);
   if (!individual) {
@@ -321,7 +323,7 @@ function mostrar() {
   const conMarca = { "": () => true, repasar: id => guardadas.repasar.includes(id), hechas: id => guardadas.hechas.includes(id), nuevas: id => !guardadas.hechas.includes(id) }[selectorMarca.value];
   const candidatas = fichas.filter(ficha =>
     (!selectorTipo.value || ficha.documentos.some(item => item.tipo === selectorTipo.value)) &&
-    (!selectorTerritorio.value || ficha.lugar === selectorTerritorio.value) &&
+    zonas.incluye(ficha.examen) &&
     (!selectorAno.value || String(ficha.examen.ano) === selectorAno.value) &&
     conMarca(ficha.id) &&
     palabras.every(palabra => ficha.indice.includes(palabra))
@@ -357,7 +359,7 @@ function mostrarPractica(ficha) {
 // Los filtros van en la dirección para conservarlos al volver desde una práctica.
 function guardarFiltros() {
   const url = new URL(location.href);
-  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: selectorTerritorio.value, ano: selectorAno.value, marca: selectorMarca.value };
+  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: zonas.unidades().map(({ codigo }) => codigo).join(","), ano: selectorAno.value, marca: selectorMarca.value };
   for (const [clave, valor] of Object.entries(filtros)) {
     if (valor) url.searchParams.set(clave, valor);
     else url.searchParams.delete(clave);
@@ -387,13 +389,19 @@ if (totales) {
 }
 
 rellenar(selectorTipo, fichas.flatMap(ficha => ficha.documentos.map(item => item.tipo)));
-rellenar(selectorTerritorio, fichas.map(ficha => ficha.lugar));
+const zonas = crearZonas({
+  selector: selectorTerritorio,
+  contar: codigo => fichas.filter(({ examen }) => examen.ccaa === codigo || zonasDe(examen).includes(codigo)).length,
+  alCambiar() { guardarFiltros(); mostrar(); }
+});
+selectorTerritorio.closest("label").after(zonas.fichas);
+zonas.pintar();
 for (const ano of [...new Set(fichas.map(ficha => ficha.examen.ano))].sort((a, b) => b - a)) selectorAno.append(new Option(ano, ano));
 for (const boton of botones) boton.addEventListener("click", () => elegirDisciplina(boton.dataset.disciplina));
 formulario.addEventListener("input", mostrar);
 formulario.addEventListener("change", guardarFiltros);
 formulario.addEventListener("submit", evento => evento.preventDefault());
-formulario.addEventListener("reset", () => requestAnimationFrame(() => elegirDisciplina("")));
+formulario.addEventListener("reset", () => requestAnimationFrame(() => { zonas.poner([]); elegirDisciplina(""); }));
 
 const parametros = new URLSearchParams(location.search);
 if (parametros.has("sorteo") && !lista.hidden) location.replace(`simulacro.html?sorteo=${encodeURIComponent(parametros.get("sorteo"))}`); // Enlaces antiguos.
@@ -413,9 +421,11 @@ if (parametros.has("practica")) {
 } else {
   const pedida = parametros.get("disciplina");
   if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
-  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorTerritorio, "comunidad"], [selectorAno, "ano"], [selectorMarca, "marca"]]) {
+  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorAno, "ano"], [selectorMarca, "marca"]]) {
     campo.value = parametros.get(clave) || "";
     if (campo.selectedIndex === -1) campo.value = "";
   }
+  // Los enlaces antiguos llevan el nombre de la comunidad en vez de su código.
+  zonas.poner((parametros.get("comunidad") || "").split(",").map(valor => territorios.find(([, nombre]) => nombre === valor)?.[0] || valor));
   mostrar();
 }
