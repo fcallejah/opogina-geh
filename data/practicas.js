@@ -11386,12 +11386,12 @@ const practicas = [
       {
         nombre: "Los datos",
         tipo: "Tabla",
-        imagen: "assets/practicas/ib-2019-e-b-geografia-1.jpg",
-        ancho: 701,
-        alto: 1057,
+        imagen: "assets/practicas/ib-2019-e-b-geografia-1.svg",
+        ancho: 800,
+        alto: 719,
         alt: "Tabla de ocupados en la industria y la construcción de 2001 a 2010",
         solucion: "Población ocupada en la industria y la construcción en las Illes Balears, 2001-2010.",
-        credito: "Imagen tomada del examen. Fuente: _Geografia_, 3.º de ESO, Santillana, 2011."
+        credito: "Tabla del examen rehecha por OPÓgina y traducida del catalán. Fuente: _Geografia_, 3.º de ESO, Santillana, 2011."
       },
       {
         nombre: "La noticia",
@@ -13344,12 +13344,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Gráfico",
-        imagen: "assets/practicas/mc-2021-geografia-1.jpg",
-        ancho: 724,
-        alto: 659,
+        imagen: "assets/practicas/mc-2021-geografia-1.svg",
+        ancho: 1100,
+        alto: 859,
         alt: "Pirámide de población con la parte más ancha entre 40 y 49 años",
         solucion: "Pirámide de población de España, 2019.",
-        credito: "Mismos datos que en el gráfico del examen."
+        credito: "Gráfico rehecho por OPÓgina con los números que trae escritos, los mismos que en el examen. Aquí el eje llega al 6 %; en el original, al 10 %."
       }
     ]
   },
@@ -13408,12 +13408,12 @@ const practicas = [
     documentos: [
       {
         tipo: "Tabla",
-        imagen: "assets/practicas/vc-2021-geografia-1.jpg",
-        ancho: 923,
-        alto: 579,
+        imagen: "assets/practicas/vc-2021-geografia-1.svg",
+        ancho: 1000,
+        alto: 546,
         alt: "Tabla con número de municipios y población por tamaño del municipio",
         solucion: "Distribución de la población española según el tamaño de los municipios.",
-        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
+        credito: "Tabla rehecha por OPÓgina con los números de la copia de un preparador, que coinciden con los de otra copia."
       }
     ]
   },
