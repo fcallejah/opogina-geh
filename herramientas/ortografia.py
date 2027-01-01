@@ -34,7 +34,7 @@ def nota(f, a, b):
     return b
 
 def pagina(f):
-    s = f.read_text(encoding='utf8'); partes = re.split(r'(?s)(<(?:script|style)\b.*?</(?:script|style)>|<h[1-3]\b.*?</h[1-3]>|<title>.*?</title>|<em>.*?</em>|<nav\b.*?</nav>|<[^>]+>)', s); fuentes = False; fuera = f.name == 'index.html'
+    s = f.read_text(encoding='utf8'); partes = re.split(r'(?s)(<(?:script|style)\b.*?</(?:script|style)>|<h[1-3]\b.*?</h[1-3]>|<title>.*?</title>|<em>.*?</em>|<nav\b.*?</nav>|<[^>]+>)', s); fuentes = False; fuera = f.name in ('index.html', 'frecuencias.html')
     for i, p in enumerate(partes):
         if i % 2:
             if 'id="fuentes"' in p: fuentes = True
