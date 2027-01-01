@@ -4907,6 +4907,7 @@ const practicas = [
     id: "ce-2021-a-historia",
     examen: "ce-2021",
     parte: "Ejercicio 1, texto A",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Todos los pueblos tienen derecho",
     apartados: [
@@ -4945,6 +4946,7 @@ const practicas = [
     id: "ce-2021-b-historia",
     examen: "ce-2021",
     parte: "Ejercicio 1, texto B",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "La cabeza y los miembros",
     apartados: [
@@ -4964,6 +4966,7 @@ const practicas = [
     id: "ce-2021-a-geografia",
     examen: "ce-2021",
     parte: "Ejercicio 2, opción A",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Una pila de losas de piedra",
     apartados: [
@@ -4985,6 +4988,7 @@ const practicas = [
     id: "ce-2021-b-geografia",
     examen: "ce-2021",
     parte: "Ejercicio 2, opción B",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Una pirámide con dos ensanches",
     apartados: [
@@ -5006,6 +5010,7 @@ const practicas = [
     id: "ce-2021-arte",
     examen: "ce-2021",
     parte: "Ejercicio 3",
+    cuenta: "6 obras: se elige una de arquitectura, una de escultura y una de pintura",
     disciplina: "Historia del Arte",
     titulo: "Seis obras, tres artes",
     apartados: [
@@ -5078,6 +5083,7 @@ const practicas = [
     id: "ml-2021-a-historia",
     examen: "ml-2021",
     parte: "Ejercicio 1, documento A",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Hacerse rey de España",
     apartados: [
@@ -5101,6 +5107,7 @@ const practicas = [
     id: "ml-2021-b-historia",
     examen: "ml-2021",
     parte: "Ejercicio 1, documento B",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "África, país por país",
     apartados: [
@@ -5122,6 +5129,7 @@ const practicas = [
     id: "ml-2021-a-geografia",
     examen: "ml-2021",
     parte: "Ejercicio 2, opción A",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Ciudades grandes y regiones que crecen",
     apartados: [
@@ -5143,6 +5151,7 @@ const practicas = [
     id: "ml-2021-b-geografia",
     examen: "ml-2021",
     parte: "Ejercicio 2, opción B",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Un continente de casi todos los climas",
     apartados: [
@@ -5164,6 +5173,7 @@ const practicas = [
     id: "ml-2021-a-arte",
     examen: "ml-2021",
     parte: "Ejercicio 3, opción A",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Dos diosas que salen del agua",
     apartados: [
@@ -5196,6 +5206,7 @@ const practicas = [
     id: "ml-2021-b-arte",
     examen: "ml-2021",
     parte: "Ejercicio 3, opción B",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Dos iglesias que no se parecen",
     apartados: [
@@ -5423,6 +5434,7 @@ const practicas = [
     id: "vc-2019-arte",
     examen: "vc-2019",
     parte: "Ejercicio 3 de 3",
+    cuenta: "3 imágenes: se comenta una y se identifican las tres",
     disciplina: "Historia del Arte",
     titulo: "Tres obras valencianas",
     apartados: [
@@ -5592,6 +5604,7 @@ const practicas = [
     id: "ex-2018-1a-arte",
     examen: "ex-2018",
     parte: "Parte 1.A.1, opción A",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Un pasillo de piedra hacia una cámara",
     apartados: [
@@ -5614,6 +5627,7 @@ const practicas = [
     id: "ex-2018-1b-geografia",
     examen: "ex-2018",
     parte: "Parte 1.A.1, opción B",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Un mapa de vías rápidas",
     apartados: [
@@ -5636,6 +5650,7 @@ const practicas = [
     id: "ex-2018-1c-arte",
     examen: "ex-2018",
     parte: "Parte 1.A.1, opción C",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Una madre con el hijo muerto en brazos",
     apartados: [
@@ -5658,6 +5673,7 @@ const practicas = [
     id: "ex-2018-1d-historia",
     examen: "ex-2018",
     parte: "Parte 1.A.1, opción D",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Creados iguales, y creadas",
     apartados: [
@@ -6211,6 +6227,7 @@ const practicas = [
     id: "ar-2018-a1-historia",
     examen: "ar-2018",
     parte: "Apartado a, texto 1",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Un partido sin caudillo",
     apartados: [
@@ -6242,6 +6259,7 @@ const practicas = [
     id: "ar-2018-a2-historia",
     examen: "ar-2018",
     parte: "Apartado a, texto 2",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "El vientre y los miembros",
     apartados: [
@@ -6264,6 +6282,7 @@ const practicas = [
     id: "ar-2018-b1-geografia",
     examen: "ar-2018",
     parte: "Apartado b, documento 1",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Cuatro ciudades en una",
     apartados: [
@@ -6285,6 +6304,7 @@ const practicas = [
     id: "ar-2018-b2-geografia",
     examen: "ar-2018",
     parte: "Apartado b, documento 2",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Un río que cambia de sitio",
     apartados: [
@@ -6675,6 +6695,7 @@ const practicas = [
     id: "ce-2018-1a-historia",
     examen: "ce-2018",
     parte: "Ejercicio 1, texto A, de 3",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "La libertad sin garbanzos",
     apartados: [
@@ -6695,6 +6716,7 @@ const practicas = [
     id: "ce-2018-1b-historia",
     examen: "ce-2018",
     parte: "Ejercicio 1, texto B, de 3",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Hacerse rey de España",
     apartados: [
@@ -6764,6 +6786,7 @@ const practicas = [
     id: "ce-2018-3a-arte",
     examen: "ce-2018",
     parte: "Ejercicio 3, arquitectura, primera obra, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Muros entre dos mares",
     apartados: [
@@ -6785,6 +6808,7 @@ const practicas = [
     id: "ce-2018-3b-arte",
     examen: "ce-2018",
     parte: "Ejercicio 3, arquitectura, segunda obra, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Una fachada con tres órdenes",
     apartados: [
@@ -6806,6 +6830,7 @@ const practicas = [
     id: "ce-2018-3c-arte",
     examen: "ce-2018",
     parte: "Ejercicio 3, escultura, primera obra, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Una familia en procesión",
     apartados: [
@@ -6827,6 +6852,7 @@ const practicas = [
     id: "ce-2018-3d-arte",
     examen: "ce-2018",
     parte: "Ejercicio 3, escultura, segunda obra, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Mármol que respira",
     apartados: [
@@ -6848,6 +6874,7 @@ const practicas = [
     id: "ce-2018-3e-arte",
     examen: "ce-2018",
     parte: "Ejercicio 3, pintura, primera obra, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "El poeta y sus herederos",
     apartados: [
@@ -6869,6 +6896,7 @@ const practicas = [
     id: "ml-2018-1a-historia",
     examen: "ml-2018",
     parte: "Ejercicio 1, documento A, de 3",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Un cordón contra las ideas",
     apartados: [
@@ -6888,6 +6916,7 @@ const practicas = [
     id: "ml-2018-1b-historia",
     examen: "ml-2018",
     parte: "Ejercicio 1, documento B, de 3",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Un continente partido con regla",
     apartados: [
@@ -6910,6 +6939,7 @@ const practicas = [
     id: "ml-2018-2a-geografia",
     examen: "ml-2018",
     parte: "Ejercicio 2, opción A, de 3",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Cuatro torres al final del paseo",
     apartados: [
@@ -6932,6 +6962,7 @@ const practicas = [
     id: "ml-2018-2b-geografia",
     examen: "ml-2018",
     parte: "Ejercicio 2, opción B, de 3",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Dos mil años en unas barras",
     apartados: [
@@ -6954,6 +6985,7 @@ const practicas = [
     id: "ml-2018-3a-arte",
     examen: "ml-2018",
     parte: "Ejercicio 3, opción A, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Una madre mira y piensa",
     apartados: [
@@ -6975,6 +7007,7 @@ const practicas = [
     id: "ml-2018-3b-arte",
     examen: "ml-2018",
     parte: "Ejercicio 3, opción B, de 3",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Dos guerreros salidos del mar",
     apartados: [
@@ -8691,6 +8724,7 @@ const practicas = [
     id: "ri-2015-2a-historia",
     examen: "ri-2015",
     parte: "Supuesto de Historia, opción 2.A",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Mezclar para que nadie mande",
     apartados: [
@@ -8713,6 +8747,7 @@ const practicas = [
     id: "ri-2015-2b-historia",
     examen: "ri-2015",
     parte: "Supuesto de Historia, opción 2.B",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Un pacto en el que el rey no firma",
     apartados: [
@@ -8735,6 +8770,7 @@ const practicas = [
     id: "ri-2015-3a-arte",
     examen: "ri-2015",
     parte: "Supuesto de Historia del Arte, opción 3.A",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Una sala alrededor de la orquesta y un retrato con basura",
     apartados: [
@@ -8765,6 +8801,7 @@ const practicas = [
     id: "ri-2015-3b-arte",
     examen: "ri-2015",
     parte: "Supuesto de Historia del Arte, opción 3.B",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Cápsulas de quita y pon y una piedra para el bosque",
     apartados: [
@@ -9092,6 +9129,7 @@ const practicas = [
     id: "ar-2014-a1-historia",
     examen: "ar-2014",
     parte: "Apartado a, texto 1",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Injusta, inicua y tiránica",
     apartados: [
@@ -9115,6 +9153,7 @@ const practicas = [
     id: "ar-2014-a2-historia",
     examen: "ar-2014",
     parte: "Apartado a, texto 2",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Castigo en las calles de Zaragoza",
     apartados: [
@@ -10100,6 +10139,7 @@ const practicas = [
     id: "ib-2023-a-historia",
     examen: "ib-2023-a",
     parte: "Opción A. Se elige A o B",
+    cuenta: "3 textos: se elige uno",
     disciplina: "Historia",
     titulo: "Tres miradas a unas islas partidas en dos",
     apartados: [
@@ -10261,6 +10301,7 @@ const practicas = [
     id: "ib-2023-b-arte",
     examen: "ib-2023-b",
     parte: "Opción B. Se elige A o B",
+    cuenta: "3 figuras: se elige una",
     disciplina: "Historia del Arte",
     titulo: "Roma en tres piezas isleñas",
     apartados: [
@@ -13401,6 +13442,7 @@ const practicas = [
     id: "an-2021-1a",
     examen: "an-2021",
     parte: "Historia · Opción 1A",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Escuelas en cada rincón",
     apartados: [
@@ -13423,6 +13465,7 @@ const practicas = [
     id: "an-2021-1b",
     examen: "an-2021",
     parte: "Historia · Opción 1B",
+    esOpcion: true,
     disciplina: "Historia",
     titulo: "Un círculo rosa entre dos mares",
     apartados: [
@@ -13444,6 +13487,7 @@ const practicas = [
     id: "an-2021-2a",
     examen: "an-2021",
     parte: "Geografía · Opción 2A",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Un mar de plástico junto al mar",
     apartados: [
@@ -13465,6 +13509,7 @@ const practicas = [
     id: "an-2021-2b",
     examen: "an-2021",
     parte: "Geografía · Opción 2B",
+    esOpcion: true,
     disciplina: "Geografía",
     titulo: "Ladrillo abajo, torres arriba",
     apartados: [
@@ -13487,6 +13532,7 @@ const practicas = [
     id: "an-2021-3a",
     examen: "an-2021",
     parte: "Arte · Opción 3A",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Un joven de bronce con las manos vacías",
     apartados: [
@@ -13508,6 +13554,7 @@ const practicas = [
     id: "an-2021-3b",
     examen: "an-2021",
     parte: "Arte · Opción 3B",
+    esOpcion: true,
     disciplina: "Historia del Arte",
     titulo: "Una mujer que ocupa todo el cuadro",
     apartados: [

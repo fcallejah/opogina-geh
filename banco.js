@@ -251,6 +251,9 @@ function crearPauta(pauta) {
 }
 
 // En los listados la ficha sale cerrada: título, imágenes y principio del texto. «Ver más» muestra lo demás.
+// Cuando el enunciado habla de elegir, pero aquí solo está una de las opciones.
+const avisoOpcion = ({ esOpcion, documentos }) => !esOpcion ? "" : `En el examen real se elegía entre varias opciones. Esta es una de ellas, completa${documentos.length > 1 ? `: sus ${["dos", "tres", "cuatro"][documentos.length - 2]} documentos se comentan juntos` : ""}.`;
+
 const abiertas = new Set();
 function crearFicha(ficha, individual = false, enSorteo = false) {
   const { examen, documentos } = ficha;
@@ -271,7 +274,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   }
   const botones = crearMarcas({ id: ficha.id, nombre: ficha.titulo });
   if (individual) tarjeta.append(botones);
-  tarjeta.append(crear("p", "practice-count", documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento"));
+  tarjeta.append(crear("p", documentos.length > 1 ? "practice-count is-many" : "practice-count", ficha.cuenta || (documentos.length > 1 ? `${documentos.length} documentos para comentar juntos` : "1 documento")));
 
   const conImagen = documentos.filter(item => item.imagen);
   const sinImagen = documentos.filter(item => !item.imagen && !item.lectura);
@@ -295,6 +298,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   const tareas = crear("ul", "practice-tasks");
   tareas.append(...ficha.apartados.map(texto => crear("li", "", texto)));
   tarjeta.append(crear(individual ? "h2" : "h4", "practice-heading", "Qué se pide"), tareas);
+  if (ficha.esOpcion) tarjeta.append(crear("p", "practice-choice", avisoOpcion(ficha)));
 
   if (pautas[ficha.id]) tarjeta.append(crearPauta(pautas[ficha.id]));
 

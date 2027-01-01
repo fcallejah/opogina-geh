@@ -45,6 +45,8 @@
   .exam-sheet h1 { font-size: 20pt; line-height: 1.2; }
   .exam-sheet h2 { margin: 9mm 0 3mm; padding-bottom: 1.5mm; border-bottom: .5mm solid #000; font-size: 14pt; }
   .exam-sheet h3 { margin: 5mm 0 2mm; font-size: 12.5pt; }
+  .exam-sheet .exam-option { margin-top: 4mm; padding: 1mm 2.5mm; border: .3mm solid #000; font-size: 11.5pt; }
+  .exam-sheet .is-other .exam-option { margin-top: 8mm; }
   .exam-sheet h4 { margin: 3mm 0 1mm; font-size: 11pt; }
   .exam-sheet p { margin: 0 0 2.5mm; orphans: 3; widows: 3; }
   .exam-subject { color: #444; }
@@ -52,11 +54,11 @@
   .exam-data span { flex: 1; padding-bottom: 1mm; border-bottom: .2mm solid #000; }
   .exam-topics { margin: 0; padding: 0; list-style: none; }
   .exam-topics li { margin-bottom: 2.5mm; break-inside: avoid; }
-  .exam-practical, .exam-practice + .exam-practice, .exam-answers { break-before: page; }
+  .exam-practical, .exam-practice + .exam-practice:not(.is-other), .exam-answers { break-before: page; }
   .exam-sheet .exam-practical, .exam-answers h2 { margin-top: 0; }
   .exam-document { text-align: justify; }
   .exam-document img { display: block; width: auto; max-width: 100%; height: auto; max-height: 165mm; margin: 2mm auto; break-inside: avoid; }
-  .exam-practice:has(img):has(.exam-document:nth-of-type(2)) img { max-height: 92mm; } /* Con varias imágenes, caben dos por página. */
+  .exam-practice:has(.exam-document:nth-of-type(2)) img, .exam-practice:has(.exam-option) img { max-height: 92mm; } /* Con varias imágenes, caben dos por página. */
   .exam-document:has(img) { break-inside: avoid; }
   .exam-sheet .exam-caption { color: #444; font-size: 9.5pt; text-align: left; overflow-wrap: anywhere; }
   .exam-answers { font-size: 10pt; }
@@ -69,11 +71,22 @@
 .draw-modes button[aria-pressed="true"] { border-color: transparent; background: #fff; color: #17302a; }
 .draw-practice { display: grid; gap: 18px; margin-bottom: 44px; scroll-margin-top: 14px; }
 .draw-practice-title { margin: 0; font-size: clamp(27px, 3vw, 36px); }
+.draw-practice-lead { margin: -8px 0 0; }
+.draw-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; gap: 14px 18px; margin-top: 10px; }
+.draw-pair-title { grid-column: 1 / -1; margin: 0; font-size: 24px; }
+.draw-option { width: fit-content; margin: 0 0 12px; padding: 5px 12px; background: var(--base); color: #fff; font-size: 15px; font-weight: 700; }
+.draw-practice .is-closed > .draw-option { display: block; }
+.draw-practice .is-closed > .practice-count.is-many { display: block; margin: 8px 0 0; }
 .dice-box { align-items: flex-start; margin: 0 0 34px; }
 .dice-box > div { flex: 1; min-width: 0; }
 .draw-options { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 24px; }
 .draw-options > div > span, .dice-box .draw-options label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 700; }
 .draw-balls { display: flex; gap: 7px; }
+.draw-choices { display: flex; }
+.draw-choices button { min-height: 44px; padding: 0 16px; border: 1px solid #ffffff70; background: transparent; color: #fff; font-size: 14px; font-weight: 700; cursor: pointer; }
+.draw-choices button + button { margin-left: -1px; }
+.draw-choices button:hover { border-color: #fff; }
+.draw-choices button[aria-pressed="true"] { border-color: transparent; background: var(--accent); color: #18211d; }
 .draw-balls button { width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff70; border-radius: 50%; background: transparent; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; }
 .draw-balls button:hover { border-color: #fff; }
 .draw-balls button[aria-pressed="true"] { border-color: transparent; background: radial-gradient(circle at 34% 28%, #fff, var(--accent) 45%); color: #18211d; box-shadow: 0 4px 9px #0007; }

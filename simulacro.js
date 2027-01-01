@@ -27,19 +27,21 @@
   };
   const hoja = document.querySelector("#practica-sorteada");
   const clave = "opogina-geh:simulacro";
-  let bolas = 5, modo = "ambos", animacion = "bombo", recientes = [];
+  let bolas = 5, opciones = 1, modo = "ambos", animacion = "bombo", recientes = [];
   try {
     const guardado = JSON.parse(localStorage.getItem(clave)) || {};
     if (guardado.bolas >= 1 && guardado.bolas <= 5) bolas = guardado.bolas;
+    if (guardado.opciones === 2) opciones = 2;
     if (["tema", "ambos", "practica"].includes(guardado.modo)) modo = guardado.modo;
     if (ponerAparato[guardado.animacion]) animacion = guardado.animacion;
   } catch (error) { /* Se usan los valores iniciales. */ }
-  const recordar = () => { try { localStorage.setItem(clave, JSON.stringify({ bolas, modo, animacion })); } catch (error) { /* Solo no se recuerda. */ } };
+  const recordar = () => { try { localStorage.setItem(clave, JSON.stringify({ bolas, opciones, modo, animacion })); } catch (error) { /* Solo no se recuerda. */ } };
 
   let sacando = false;
   const pide = parte => modo === "ambos" || modo === parte;
   function pintar() {
     for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.setAttribute("aria-pressed", String(Number(opcion.dataset.bolas) === bolas));
+    for (const opcion of caja.querySelectorAll("[data-opciones]")) opcion.setAttribute("aria-pressed", String(Number(opcion.dataset.opciones) === opciones));
     for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.setAttribute("aria-pressed", String(opcion.dataset.modo === modo));
     for (const opcion of caja.querySelectorAll("[data-para]")) opcion.hidden = !pide(opcion.dataset.para);
     $("#animacion").value = animacion;
@@ -51,6 +53,7 @@
     }
   }
   for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.addEventListener("click", () => { bolas = Number(opcion.dataset.bolas); recordar(); pintar(); });
+  for (const opcion of caja.querySelectorAll("[data-opciones]")) opcion.addEventListener("click", () => { opciones = Number(opcion.dataset.opciones); recordar(); pintar(); });
   for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.addEventListener("click", () => { modo = opcion.dataset.modo; recordar(); pintar(); });
   $("#animacion").addEventListener("change", evento => { animacion = evento.target.value; recordar(); resultado.classList.add("is-restored"); pintar(); });
 
@@ -94,15 +97,15 @@
     return fichas.filter(ficha => repasar.includes(ficha.id));
   }
 
-  // Una práctica de cada disciplina. Evita repetir las últimas mientras queden otras.
+  // Una práctica de cada disciplina, o dos para elegir. Evita repetir las últimas mientras queden otras.
   const disciplinas = ["Geografía", "Historia", "Historia del Arte"];
-  function sacarPracticas(bombo) {
+  function sacarPracticas(bombo, porDisciplina) {
     const salen = [];
-    for (const disciplina of disciplinas) {
-      const posibles = bombo.filter(ficha => ficha.disciplina === disciplina);
+    for (const disciplina of disciplinas) for (let vez = 0; vez < porDisciplina; vez += 1) {
+      const posibles = bombo.filter(ficha => ficha.disciplina === disciplina && !salen.includes(ficha));
       if (!posibles.length) continue;
       const nuevas = posibles.filter(ficha => !recientes.includes(ficha.id));
-      const distintas = posibles.filter(ficha => !recientes.slice(-3).includes(ficha.id));
+      const distintas = posibles.filter(ficha => !recientes.slice(-3 * porDisciplina).includes(ficha.id));
       const opciones = nuevas.length ? nuevas : distintas.length ? distintas : posibles;
       salen.push(opciones[azar(opciones.length)]);
     }
@@ -110,13 +113,27 @@
     return salen;
   }
 
+  // [disciplina, prácticas]: con dos, son la opción A y la opción B.
+  const porDisciplinas = salen => disciplinas.map(disciplina => [disciplina, salen.filter(ficha => ficha.disciplina === disciplina)]).filter(([, suyas]) => suyas.length);
+  const enumerar = salen => porDisciplinas(salen).map(([disciplina, suyas]) => suyas.length > 1 ? `${disciplina} (A o B)` : disciplina).join(", ");
   function mostrarHoja(salen) {
-    hoja.replaceChildren(crear("h2", "draw-practice-title", salen.length === 1 ? "Tu práctica" : `Tus ${salen.length === 3 ? "tres" : "dos"} prácticas`), ...salen.map(ficha => {
-      const tarjeta = crearFicha(ficha, false, true);
-      tarjeta.removeAttribute("id"); // La misma práctica está también en el listado.
-      tarjeta.dataset.practica = ficha.id;
-      return tarjeta;
-    }));
+    const grupos = porDisciplinas(salen);
+    const conOpciones = grupos.some(([, suyas]) => suyas.length > 1);
+    hoja.replaceChildren(crear("h2", "draw-practice-title", grupos.length === 1 ? "Tu práctica" : `Tus ${grupos.length === 3 ? "tres" : "dos"} prácticas`));
+    if (conOpciones) hoja.append(crear("p", "draw-practice-lead", "En cada disciplina, elige una de las dos opciones."));
+    for (const [disciplina, suyas] of grupos) {
+      const tarjetas = suyas.map((ficha, i) => {
+        const tarjeta = crearFicha(ficha, false, true);
+        tarjeta.removeAttribute("id"); // La misma práctica está también en el listado.
+        tarjeta.dataset.practica = ficha.id;
+        if (suyas.length > 1) tarjeta.prepend(crear("p", "draw-option", `Opción ${"AB"[i]}`));
+        return tarjeta;
+      });
+      if (suyas.length === 1) { hoja.append(...tarjetas); continue; }
+      const grupo = crear("section", "draw-pair");
+      grupo.append(crear("h3", "draw-pair-title", disciplina), ...tarjetas);
+      hoja.append(grupo);
+    }
     hoja.hidden = false;
   }
 
@@ -141,7 +158,7 @@
     aviso.textContent = "";
     sacando = true;
     boton.setAttribute("aria-disabled", "true");
-    const [conTemas, conPractica, cuantas] = [pide("tema"), pide("practica"), bolas]; // Por si se cambia algo mientras rueda.
+    const [conTemas, conPractica, cuantas, porDisciplina] = [pide("tema"), pide("practica"), bolas, opciones]; // Por si se cambia algo mientras rueda.
     const mover = mostrarAparato(animacion);
     const partes = [];
     let sorteados = [], practicasSorteadas = [];
@@ -161,10 +178,10 @@
       aviso.textContent = partes.join(" ");
     }
     if (conPractica) {
-      const salen = practicasSorteadas = sacarPracticas(practicasPosibles);
+      const salen = practicasSorteadas = sacarPracticas(practicasPosibles, porDisciplina);
       if (!conTemas) await mover();
       mostrarHoja(salen);
-      partes.push(`${salen.length === 1 ? "Práctica" : "Prácticas"}: ${salen.map(ficha => ficha.disciplina).join(", ")}.`);
+      partes.push(`${salen.length === 1 ? "Práctica" : "Prácticas"}: ${enumerar(salen)}.`);
       const faltan = disciplinas.filter(disciplina => !salen.some(ficha => ficha.disciplina === disciplina));
       if (faltan.length) partes.push(`En ese grupo no hay de ${faltan.join(" ni de ")}.`);
     }
@@ -244,7 +261,7 @@
       bloque.append(imagen);
     }
     for (const parrafo of item.lectura || []) bloque.append(crearTexto("p", parrafo));
-    if (item.texto) bloque.append(crearTexto("p", item.texto));
+    if (item.texto && !item.lectura && !item.imagen) bloque.append(crearTexto("p", item.texto));
     if (item.pie) {
       const pie = crearTexto("p", item.pie);
       pie.className = "exam-caption";
@@ -273,11 +290,16 @@
       partes.push(crear("h2", simulacro.temas.length ? "exam-practical" : "", "Ejercicio práctico"));
       const soluciones = crear("div", "exam-answers");
       soluciones.append(crear("h2", "", "Soluciones y créditos"), crear("p", "", "No mires esta página hasta haber terminado."));
-      salen.forEach((ficha, i) => {
-        const practica = crear("article", "exam-practice");
-        practica.append(crear("h3", "", `${i + 1}. ${ficha.disciplina}`), ...ficha.apartados.map(texto => crearTexto("p", texto)), ...ficha.documentos.map(item => documentoImpreso(item, ficha.examen)));
+      porDisciplinas(salen).forEach(([disciplina, suyas], i) => suyas.forEach((ficha, j) => {
+        const practica = crear("article", j ? "exam-practice is-other" : "exam-practice");
+        const opcion = suyas.length > 1 ? `Opción ${"AB"[j]}` : "";
+        if (!j) practica.append(crear("h3", "", `${i + 1}. ${disciplina}${opcion ? ": elige una de las dos opciones" : ""}`));
+        if (opcion) practica.append(crear("h3", "exam-option", opcion));
+        practica.append(...ficha.apartados.map(texto => crearTexto("p", texto)));
+        if (ficha.esOpcion) practica.append(crear("p", "exam-caption", avisoOpcion(ficha)));
+        practica.append(...ficha.documentos.map(item => documentoImpreso(item, ficha.examen)));
         partes.push(practica);
-        soluciones.append(crear("h3", "", `${i + 1}. ${ficha.disciplina}`), crear("p", "", `Cayó en ${ficha.sitio}, ${ficha.examen.ano}. ${ficha.parte}.`));
+        soluciones.append(crear("h3", "", `${i + 1}. ${disciplina}${opcion && `. ${opcion}`}`), crear("p", "", `Cayó en ${ficha.sitio}, ${ficha.examen.ano}. ${ficha.parte}.`));
         for (const item of ficha.documentos) if (item.solucion || item.credito) {
           const linea = crear("p");
           if (item.nombre) linea.append(crear("strong", "", `${item.nombre}. `));
@@ -285,7 +307,7 @@
           soluciones.append(linea);
         }
         soluciones.append(crear("p", "exam-caption", `Pistas y guion: ${new URL(`compartir/${ficha.id}.html`, document.baseURI).href}`));
-      });
+      }));
       partes.push(soluciones);
     }
     impreso.replaceChildren(...partes);

@@ -19,20 +19,20 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css?v=2eaca0ee">
   <link rel="stylesheet" href="almacen.css?v=0f140482">
-  <link rel="stylesheet" href="banco.css?v=ca187090">
-  <link rel="stylesheet" href="simulacro.css?v=6ba219e7">
+  <link rel="stylesheet" href="banco.css?v=a4592acb">
+  <link rel="stylesheet" href="simulacro.css?v=a3924ed9">
   <script src="apariencia.js?v=364e098f"></script>
   <script src="data/territorios.js?v=25238b51" defer></script>
   <script src="data/examenes.js?v=be12aeb1" defer></script>
-  <script src="data/practicas.js?v=d9c4c8eb" defer></script>
+  <script src="data/practicas.js?v=0f072bdf" defer></script>
   <script src="data/pautas.js?v=588f8008" defer></script>
   <script src="progreso.js?v=0e0e7090" defer></script>
   <script src="examen-enlaces.js?v=5dac8981" defer></script>
   <script src="zonas.js?v=7ee9cd00" defer></script>
-  <script src="banco.js?v=b3736d17" defer></script>
+  <script src="banco.js?v=e04b1364" defer></script>
   <script src="animaciones.js?v=f9d3febe" defer></script>
   <script src="data/temas.js?v=9bb9cbdd" defer></script>
-  <script src="simulacro.js?v=e7eb2600" defer></script>
+  <script src="simulacro.js?v=3794e5a3" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -66,6 +66,9 @@
             <label data-para="tema">Temas que entran
               <select id="bombo"><option value="todos">Los 72 temas</option><option value="elegidos">Solo los que he elegido</option><option value="repasar">Solo los de repasar</option></select>
             </label>
+            <div role="group" aria-label="Opciones en cada disciplina" data-para="practica"><span aria-hidden="true">Opciones por disciplina</span>
+              <div class="draw-choices"><button type="button" data-opciones="1">Una</button><button type="button" data-opciones="2">A y B</button></div>
+            </div>
             <label data-para="practica">Prácticas que entran
               <select id="bombo-practicas"><option value="todas">Todas</option><option value="nuevas">Solo las no estudiadas</option><option value="repasar">Solo las de repasar</option></select>
             </label>
