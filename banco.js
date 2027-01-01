@@ -4,6 +4,7 @@ const selectorTipo = document.querySelector("#type");
 const selectorTerritorio = document.querySelector("#territory");
 const selectorAno = document.querySelector("#year");
 const selectorMarca = document.querySelector("#mark");
+const selectorRepetidas = document.querySelector("#repeated");
 const botones = [...document.querySelectorAll("[data-disciplina]")];
 const lista = document.querySelector("#practice-list");
 const recuento = document.querySelector("#results-count");
@@ -254,6 +255,23 @@ function crearPauta(pauta) {
 // Cuando el enunciado habla de elegir, pero aquí solo está una de las opciones.
 const avisoOpcion = ({ esOpcion, documentos }) => !esOpcion ? "" : `En el examen real se elegía entre varias opciones. Esta es una de ellas, completa${documentos.length > 1 ? `: sus ${["dos", "tres", "cuatro"][documentos.length - 2]} documentos se comentan juntos` : ""}.`;
 
+// Las otras veces que ha caído el mismo documento: [qué se repite, fichas].
+const otrasVeces = id => repetidas.filter(([, ids]) => ids.includes(id)).map(([que, ids]) => [que, ids.filter(otra => otra !== id).map(otra => fichas.find(ficha => ficha.id === otra))]);
+const seRepite = id => repetidas.some(([, ids]) => ids.includes(id));
+function crearRepetida(ficha) {
+  const linea = crear("p", "practice-again");
+  for (const [que, otras] of otrasVeces(ficha.id)) {
+    linea.append(linea.childNodes.length ? " " : "", `${ficha.documentos.length > 1 ? "Parte de este ejercicio" : que} ha caído en más exámenes: `);
+    otras.forEach((otra, i) => {
+      const enlace = crear("a", "", `${otra.sitio}, ${otra.examen.ano}`);
+      enlace.href = `compartir/${otra.id}.html`;
+      linea.append(i ? "; " : "", enlace);
+    });
+    linea.append(".");
+  }
+  return linea;
+}
+
 const abiertas = new Set();
 function crearFicha(ficha, individual = false, enSorteo = false) {
   const { examen, documentos } = ficha;
@@ -264,6 +282,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   const etiquetas = crear("ul", "practice-tags");
   etiquetas.append(...[ficha.disciplina, `${ficha.sitio} · ${examen.ano}`, ficha.parte, examen.convocatoria].map(texto => crear("li", "", texto)));
   if (examen.reconstruccion) etiquetas.append(crear("li", "is-rebuilt", "Reconstrucción")); // Se ve también con la ficha cerrada.
+  if (seRepite(ficha.id)) etiquetas.append(crear("li", "is-repeated", "Repetida"));
   tarjeta.append(etiquetas);
   if (!individual) {
     const enlace = crear("a", "", ficha.titulo);
@@ -299,6 +318,8 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   tareas.append(...ficha.apartados.map(texto => crear("li", "", texto)));
   tarjeta.append(crear(individual ? "h2" : "h4", "practice-heading", "Qué se pide"), tareas);
   if (ficha.esOpcion) tarjeta.append(crear("p", "practice-choice", avisoOpcion(ficha)));
+
+  if (seRepite(ficha.id)) tarjeta.append(crearRepetida(ficha));
 
   if (pautas[ficha.id]) tarjeta.append(crearPauta(pautas[ficha.id]));
 
@@ -349,6 +370,7 @@ function mostrar() {
     zonas.incluye(ficha.examen) &&
     (!selectorAno.value || String(ficha.examen.ano) === selectorAno.value) &&
     conMarca(ficha.id) &&
+    (!selectorRepetidas.value || seRepite(ficha.id)) &&
     palabras.every(palabra => ficha.indice.includes(palabra))
   );
   const deDisciplina = valor => candidatas.filter(ficha => !valor || ficha.disciplina === valor);
@@ -392,7 +414,7 @@ function mostrarPractica(ficha) {
 // Los filtros van en la dirección para conservarlos al volver desde una práctica.
 function guardarFiltros() {
   const url = new URL(location.href);
-  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: zonas.unidades().map(({ codigo }) => codigo).join(","), ano: selectorAno.value, marca: selectorMarca.value };
+  const filtros = { disciplina, buscar: busqueda.value.trim(), tipo: selectorTipo.value, comunidad: zonas.unidades().map(({ codigo }) => codigo).join(","), ano: selectorAno.value, marca: selectorMarca.value, repetidas: selectorRepetidas.value };
   for (const [clave, valor] of Object.entries(filtros)) {
     if (valor) url.searchParams.set(clave, valor);
     else url.searchParams.delete(clave);
@@ -490,7 +512,7 @@ if (practica) {
 } else {
   const pedida = parametros.get("disciplina");
   if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;
-  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorAno, "ano"], [selectorMarca, "marca"]]) {
+  for (const [campo, clave] of [[busqueda, "buscar"], [selectorTipo, "tipo"], [selectorAno, "ano"], [selectorMarca, "marca"], [selectorRepetidas, "repetidas"]]) {
     campo.value = parametros.get(clave) || "";
     if (campo.selectedIndex === -1) campo.value = "";
   }

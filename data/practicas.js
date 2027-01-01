@@ -6718,7 +6718,7 @@ const practicas = [
     parte: "Ejercicio 1, texto B, de 3",
     esOpcion: true,
     disciplina: "Historia",
-    titulo: "Hacerse rey de España",
+    titulo: "Muchos reinos para un solo rey",
     apartados: [
       "Elija uno de los dos textos y realice su comentario histórico."
     ],
@@ -8715,7 +8715,7 @@ const practicas = [
         ancho: 1659,
         alto: 821,
         alt: "Bloque en perspectiva, de una sierra con un río encajado a una llanura y una meseta, con números en cada tipo de roca",
-        solucion: "Sierra de bloques fallados, con una fosa en medio, y cuenca sedimentaria de la Meseta. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
+        solucion: "De la sierra de Guadarrama a Arganda (Madrid): Montes Carpetanos, fosa del Paular con el río Lozoya, Cuerda Larga, cuenca sedimentaria y páramo. El examen no daba los nombres; se ven en el de Madrid de 2025. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
         credito: "Bloque del examen redibujado por OPÓgina a partir de la copia, con las mismas rocas, fallas y números; el relieve del fondo es aproximado."
       }
     ]
@@ -11596,7 +11596,7 @@ const practicas = [
     examen: "ib-2019-n",
     parte: "Menorca, opción B. Se elige A o B",
     disciplina: "Historia",
-    titulo: "La libertad sin garbanzos",
+    titulo: "La libertad que solo salió en la Gaceta",
     apartados: [
       "Analice y comente el siguiente texto histórico."
     ],

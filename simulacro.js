@@ -102,7 +102,7 @@
   function sacarPracticas(bombo, porDisciplina) {
     const salen = [];
     for (const disciplina of disciplinas) for (let vez = 0; vez < porDisciplina; vez += 1) {
-      const posibles = bombo.filter(ficha => ficha.disciplina === disciplina && !salen.includes(ficha));
+      const posibles = bombo.filter(ficha => ficha.disciplina === disciplina && !salen.some(otra => otra === ficha || repetidas.some(([, ids]) => ids.includes(otra.id) && ids.includes(ficha.id))));
       if (!posibles.length) continue;
       const nuevas = posibles.filter(ficha => !recientes.includes(ficha.id));
       const distintas = posibles.filter(ficha => !recientes.slice(-3 * porDisciplina).includes(ficha.id));
@@ -300,6 +300,7 @@
         practica.append(...ficha.documentos.map(item => documentoImpreso(item, ficha.examen)));
         partes.push(practica);
         soluciones.append(crear("h3", "", `${i + 1}. ${disciplina}${opcion && `. ${opcion}`}`), crear("p", "", `Cayó en ${ficha.sitio}, ${ficha.examen.ano}. ${ficha.parte}.`));
+        if (seRepite(ficha.id)) soluciones.append(crear("p", "", crearRepetida(ficha).textContent));
         for (const item of ficha.documentos) if (item.solucion || item.credito) {
           const linea = crear("p");
           if (item.nombre) linea.append(crear("strong", "", `${item.nombre}. `));

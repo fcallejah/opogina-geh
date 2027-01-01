@@ -3823,7 +3823,7 @@ const pautas = {
     pista: "Lo más joven está arriba en la cuenca y lo más viejo, arriba en la sierra.",
     pasos: [
       "Ordena en el tiempo: zócalo hercínico, mares del Mesozoico, orogenia alpina, relleno de la cuenca en el Mioceno y ríos del Cuaternario.",
-      "Describe las formas: dos bloques levantados y, entre ellos, una fosa hundida con su río; cuestas al pie de la sierra; campiña, y páramo.",
+      "Describe las formas: dos bloques levantados y, entre ellos, una fosa hundida con su río; cuestas al pie de la sierra; campiña, y páramo. Encaja con la sierra de Guadarrama y la cuenca de Madrid.",
       "Explica: rocas duras arriba y blandas debajo dan relieve en mesas. La caliza protege.",
       "Resuelve B₄rA’a’: índice hídrico entre 80 y 100, muy húmedo; sin falta de agua; calor todo el año; verano con menos del 48 % de la eficacia térmica. Es un clima ecuatorial o tropical lluvioso.",
       "Relaciona usos: pastos en la sierra, prados y huerta en la vega de la fosa, cereal en páramo y campiña. Impacto: yeseras, erosión y acuíferos. Medidas: restaurar canteras y conservar suelos."
