@@ -261,6 +261,9 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .footer-credit p a { color: white; font-weight: 700; white-space: nowrap; }
 .footer-credit p a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .footer-credit a:not(.credit-social)::after { content: "\2197\FE0E"; content: "\2197\FE0E" / ""; font-family: Inter, Arial, sans-serif; font-variant-emoji: text; margin-left: .3em; font-size: 12px; opacity: .8; }
+.footer-legal { order: 1; align-items: baseline; grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 14px; padding-top: 9px; border-top: 1px solid rgb(255 255 255 / .18); text-align: center; line-height: 1.5; }
+.footer-legal p { margin: 0; }
+.footer-legal a { display: inline-block; padding: 3px 0; color: inherit; text-underline-offset: 3px; }
 .footer-emoji { font-size: 18px; white-space: nowrap; }
 .credit-social { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid #bad2c2; border-radius: 0; background: #f3f8f3; color: #245b46; font-size: 12px; font-weight: 700; line-height: 1.7; }
 .credit-social:hover { background: #e2f0e5; }

@@ -58,6 +58,7 @@ PAGINAS = {
     "guias/ejemplos.html": ("Comentarios resueltos", "ejemplos"),
     "guias/mujeres-artistas.html": ("Mujeres artistas", "feminismo Roldana"),
     "guias/redactar-tema.html": ("Cómo redactar un tema", ""),
+    "aviso-legal.html": ("Aviso legal y privacidad", "derechos licencia copyright cookies datos contacto"),
     "creditos-portadas.html": ("Créditos de las portadas", "imágenes licencias"),
 }
 paginas = []

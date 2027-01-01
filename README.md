@@ -89,3 +89,7 @@ Las voces son sintéticas, creadas con Qwen3-TTS (licencia Apache 2.0); no imita
 `empieza.html` guía en tres pasos. El avance (temas elegidos y estudiados) lo gestiona `progreso.js` y se guarda solo en el navegador (`localStorage`, clave `opogina-geh:progreso`). `apuntes/tema.js` añade a cada tema el botón de estudiado y el visor de la portada en alta resolución (`assets/portadas/grande/`).
 
 `programacion.html` lee `data/programacion.js`, con una ficha por comunidad de su convocatoria de Secundaria más reciente. Un dato que no se ha podido confirmar se dice en la propia ficha. Al publicarse una convocatoria nueva hay que revisar la ficha entera, sus `fuentes` y la fecha `programacionRevisada`. `data/curriculo-estatal.js` reproduce los anexos II de los Reales Decretos 217/2022 y 243/2022.
+
+## Derechos
+
+© 2026-2027 Francisco Calleja Hidalgo. Derechos reservados. El contenido propio se puede consultar, descargar e imprimir para uso personal y gratuito, y enlazar o citar indicando la fuente. Para republicarlo, adaptarlo o venderlo hace falta permiso. Las obras, mapas, textos y enunciados ajenos pertenecen a sus autores y conservan su licencia. Más detalles en el [aviso legal](https://fcallejah.github.io/opogina-geh/aviso-legal.html). El pie de las páginas se pone con `herramientas/pie.py`.
