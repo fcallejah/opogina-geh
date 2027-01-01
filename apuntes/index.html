@@ -19,13 +19,13 @@
   <link rel="icon" type="image/png" sizes="96x96" href="../assets/favicon-96.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <meta name="description" content="Los 72 temas de la oposición de Geografía e Historia, con buscador y audiolibros.">
-  <link rel="stylesheet" href="../styles.css?v=37369fbc">
+  <link rel="stylesheet" href="../styles.css?v=adcc2fb4">
   <link rel="stylesheet" href="../almacen.css?v=1e9ee1f8">
   <link rel="stylesheet" href="../recorrido.css?v=88f9e35c">
-  <link rel="stylesheet" href="biblioteca.css?v=36c9182f">
+  <link rel="stylesheet" href="biblioteca.css?v=1c0659f5">
   <script src="../apariencia.js?v=622a677f"></script>
   <script src="../progreso.js?v=0e0e7090" defer></script>
-  <script src="biblioteca.js?v=4e073ddb" defer></script>
+  <script src="biblioteca.js?v=4ce1cfe6" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -46,7 +46,7 @@
       <h1>Apuntes</h1>
       <div class="library-tools" hidden>
         <div class="search-row">
-          <input id="buscar" type="search" aria-label="Buscar un tema" placeholder="Buscar un tema" autocomplete="off">
+          <input id="buscar" type="search" aria-label="Buscar un tema o cualquier cosa dentro de los temas" placeholder="Un tema, un nombre, un concepto…" autocomplete="off">
           <button type="button" class="clear-filters" id="limpiar" aria-label="Limpiar la búsqueda y los filtros" title="Limpiar la búsqueda y los filtros"><svg class="eraser" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M4 20h16"/><g transform="rotate(-42 12 10)"><rect x="8" y="3" width="8" height="14" rx="1.5" stroke-width="1.8"/><path stroke-width="1.5" d="M8.5 12h7"/></g></svg></button>
         </div>
         <div class="switch" role="group" aria-label="Qué temas ver">
@@ -365,6 +365,10 @@
             <div><p class="library-number">Tema 72</p><h3><a href="tema-72.html">Feminismo, pacifismo y ecologismo</a></h3><p class="library-official">Cambio social y movimientos alternativos. Feminismo, pacifismo y ecologismo.</p></div>
           </li>
         </ul>
+      </section>
+      <section class="library-inside" id="dentro" aria-labelledby="t-dentro" hidden>
+        <div class="library-head"><h2 id="t-dentro">Dentro de los temas</h2><span class="library-count" id="dentro-cuantos"></span></div>
+        <ul id="dentro-lista"></ul>
       </section>
       <p class="fine">Los temas 2 a 72 son borradores pendientes de revisión. <a href="../creditos-portadas.html">Créditos de las portadas</a>.</p>
     </div>

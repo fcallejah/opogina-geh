@@ -112,9 +112,9 @@
 .tuto-practice { display: flex; gap: 13px; }
 .tuto-draw { flex: none; width: 104px; height: 147px; overflow: hidden; }
 /* Las portadas corren de izquierda a derecha y frenan a la vez que el dado; queda la primera. */
-.tuto-draw div { display: flex; width: max-content; animation: tuto-carousel 2.6s both cubic-bezier(.2, .55, .3, 1); }
+.tuto-draw div { display: flex; width: max-content; animation: tuto-carousel 2.1s .6s both cubic-bezier(.2, .55, .3, 1); } /* El primer bote del dado pone en marcha las portadas. */
 .tuto-draw img { flex: none; width: 104px; height: 147px; object-fit: cover; }
-.tuto-die { position: absolute; top: calc(50% - 26px); left: -40px; z-index: 1; width: 52px; filter: drop-shadow(0 4px 6px #0007); rotate: -12deg; animation: tuto-die 1.9s .7s both, tuto-turn 1.9s .7s both; }
+.tuto-die { position: absolute; top: calc(50% - 26px); left: -40px; z-index: 1; width: 52px; filter: drop-shadow(0 4px 6px #0007); rotate: -12deg; animation: tuto-die 1.9s .1s both, tuto-turn 1.9s .1s both; }
 .tuto-practice > div:last-child { flex: 1; animation: tuto-in .4s 2.7s both; }
 .tuto-practice span { display: block; width: fit-content; margin-bottom: 9px; padding: 5px 11px; font-size: 14px; font-weight: 700; }
 .tuto-practice .hint { background: var(--accent); }

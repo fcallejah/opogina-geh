@@ -476,3 +476,9 @@ dialog:is(.image-viewer, .figure-viewer, .cover-viewer) .with-x.with-x.with-x:ho
 .zone-chips .zone-chip:hover { border-color: #a32a1e; background: #a32a1e; color: #fff; }
 .catalog-filters .zone-chips { grid-column: 1 / -1; order: 1; margin: 0; }
 @media (max-width: 700px) { .catalog-filters .zone-chips { order: 0; } }
+
+/* Portada: una sola fila de accesos y lo demás, plegado. */
+.entry-section .bank-card span b { font-weight: inherit; }
+.entry-section .more { margin-top: 14px; }
+.entry-section .more-body > p { max-width: 78ch; }
+.entry-section .more-body a { color: var(--green); }

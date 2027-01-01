@@ -421,6 +421,7 @@ if (totales) {
 rellenar(selectorTipo, fichas.flatMap(ficha => ficha.documentos.map(item => item.tipo)));
 const zonas = crearZonas({
   selector: selectorTerritorio,
+  unica: !lista.hidden, // En el simulacro se pueden mezclar varias.
   contar: codigo => fichas.filter(({ examen }) => examen.ccaa === codigo || zonasDe(examen).includes(codigo)).length,
   alCambiar() { alAzar = null; guardarFiltros(); mostrar(); }
 });
