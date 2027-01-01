@@ -305,7 +305,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
 
   const enlaces = crear("div", "practice-links");
   if (examen.drive) enlaces.append(...enlacesExamen(examen));
-  enlaces.append(crearEnlace("Ver fuente original", examen.fuente.url), ...crearCompartir(ficha));
+  enlaces.append(crearEnlace(textoFuente(examen.fuente.url), examen.fuente.url), ...crearCompartir(ficha));
   const guia = crear("a", "", "Cómo se comenta");
   guia.href = `guias/comentario-${{ "Geografía": "geografia", "Historia": "historia", "Historia del Arte": "arte" }[ficha.disciplina]}.html`;
   enlaces.insertBefore(guia, enlaces.querySelector(".share-button"));

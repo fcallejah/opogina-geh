@@ -21,6 +21,39 @@
 .dice[aria-disabled="true"] { cursor: progress; }
 .dice-text { padding: 11px 17px; background: var(--accent); color: #18211d; font-size: 14px; font-weight: 700; }
 @media print { .dice-box { display: none; } }
+.draw-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 18px; }
+.draw-action { min-height: 44px; padding: 10px 17px; border: 0; background: var(--accent); color: #18211d; font-size: 14px; font-weight: 700; cursor: pointer; }
+.draw-action:hover { text-decoration: underline; }
+.draw-history { display: flex; flex-wrap: wrap; min-width: 0; max-width: 100%; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; }
+.draw-history select { min-width: 0; max-width: 100%; text-overflow: ellipsis; min-height: 44px; padding: 0 10px; border: 1px solid #ffffff70; background: var(--surface); color: var(--ink); font-size: 14px; }
+.draw-result.is-restored .ball::before, .draw-result.is-restored :is(.ball b, .draw-name, .draw-topic) { animation: none !important; }
+/* Hoja de examen: solo existe al imprimir. */
+.exam-sheet { display: none; }
+@media print {
+  @page { margin: 18mm; @bottom-center { content: "Simulacro · OPÓgina GEH · Página " counter(page) " de " counter(pages); color: #555; font: 9pt Arial, sans-serif; } }
+  body.is-exam { background: #fff; }
+  body.is-exam > :not(.exam-sheet) { display: none !important; }
+  body.is-exam .exam-sheet { display: block; color: #000; font: 11.5pt/1.5 Arial, sans-serif; }
+  .exam-sheet :is(h1, h2, h3, h4) { margin: 0; color: #000; font-family: Arial, sans-serif; font-weight: 700; letter-spacing: 0; break-after: avoid; }
+  .exam-sheet h1 { font-size: 20pt; line-height: 1.2; }
+  .exam-sheet h2 { margin: 9mm 0 3mm; padding-bottom: 1.5mm; border-bottom: .5mm solid #000; font-size: 14pt; }
+  .exam-sheet h3 { margin: 5mm 0 2mm; font-size: 12.5pt; }
+  .exam-sheet h4 { margin: 3mm 0 1mm; font-size: 11pt; }
+  .exam-sheet p { margin: 0 0 2.5mm; orphans: 3; widows: 3; }
+  .exam-subject { color: #444; }
+  .exam-sheet .exam-data { display: flex; gap: 6mm; margin-top: 5mm; }
+  .exam-data span { flex: 1; padding-bottom: 1mm; border-bottom: .2mm solid #000; }
+  .exam-topics { margin: 0; padding: 0; list-style: none; }
+  .exam-topics li { margin-bottom: 2.5mm; break-inside: avoid; }
+  .exam-practical, .exam-practice + .exam-practice, .exam-answers { break-before: page; }
+  .exam-sheet .exam-practical, .exam-answers h2 { margin-top: 0; }
+  .exam-document { text-align: justify; }
+  .exam-document img { display: block; width: auto; max-width: 100%; height: auto; max-height: 165mm; margin: 2mm auto; break-inside: avoid; }
+  .exam-practice:has(img):has(.exam-document:nth-of-type(2)) img { max-height: 92mm; } /* Con varias imágenes, caben dos por página. */
+  .exam-document:has(img) { break-inside: avoid; }
+  .exam-sheet .exam-caption { color: #444; font-size: 9.5pt; text-align: left; overflow-wrap: anywhere; }
+  .exam-answers { font-size: 10pt; }
+}
 /* Simulacro */
 .dice-box[hidden], .dice-box [hidden], .draw-practice[hidden] { display: none; }
 .draw-modes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }

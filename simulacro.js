@@ -142,11 +142,15 @@
     const [conTemas, conPractica, cuantas] = [pide("tema"), pide("practica"), bolas]; // Por si se cambia algo mientras rueda.
     const mover = mostrarAparato(animacion);
     const partes = [];
+    let sorteados = [], practicasSorteadas = [];
+    resultado.classList.remove("is-restored");
+    acciones.hidden = true;
     if (conTemas) {
       const salen = [];
       const total = Math.min(cuantas, temasPosibles.length);
       while (salen.length < total) salen.push(...temasPosibles.splice(azar(temasPosibles.length), 1));
       if (animacion !== "saco") for (const n of salen) new Image().src = laminaBola(n); // Se cargan mientras gira el aparato.
+      sorteados = salen;
       await mover(salen[0]);
       resultado.replaceChildren(...salen.map(crearBola));
       const estados = progreso.leer();
@@ -156,7 +160,7 @@
       aviso.textContent = partes.join(" ");
     }
     if (conPractica) {
-      const salen = sacarPracticas(practicasPosibles);
+      const salen = practicasSorteadas = sacarPracticas(practicasPosibles);
       if (!conTemas) await mover();
       mostrarHoja(salen);
       partes.push(`${salen.length === 1 ? "Práctica" : "Prácticas"}: ${salen.map(ficha => ficha.disciplina).join(", ")}.`);
@@ -168,8 +172,132 @@
     boton.removeAttribute("aria-disabled");
     sacando = false;
     $(".dice-text").textContent = "Sortear otra vez";
+    guardarSimulacro(sorteados, practicasSorteadas, aviso.textContent);
   }
   boton.addEventListener("click", sortear);
+
+  // Los últimos diez simulacros se guardan en este navegador: al volver, aparece el último que se vio.
+  const claveHechos = "opogina-geh:simulacros";
+  let hechos = [], actual = null;
+  try {
+    hechos = (JSON.parse(localStorage.getItem(claveHechos)) || []).filter(s => s && Array.isArray(s.temas) && Array.isArray(s.practicas));
+  } catch (error) { /* Se empieza sin ninguno. */ }
+  const anotar = () => { try { localStorage.setItem(claveHechos, JSON.stringify(hechos)); } catch (error) { /* Solo no se recuerda. */ } };
+  const acciones = crear("div", "draw-actions");
+  const botonPdf = crear("button", "draw-action", "Guardar en PDF o imprimir");
+  const anteriores = crear("select");
+  const rotuloAnteriores = crear("label", "draw-history", "Mis simulacros ");
+  botonPdf.type = "button";
+  rotuloAnteriores.append(anteriores);
+  acciones.append(botonPdf, rotuloAnteriores);
+  acciones.hidden = true;
+  resultado.after(acciones);
+
+  const fechaDe = ({ fecha }) => new Date(fecha).toLocaleString("es-ES", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  function pintarAcciones() {
+    acciones.hidden = !actual;
+    document.body.classList.remove("is-exam"); // La hoja preparada era de otro simulacro.
+    rotuloAnteriores.hidden = hechos.length < 2;
+    anteriores.replaceChildren(...hechos.map((simulacro, i) => new Option(`${fechaDe(simulacro)}${simulacro.temas.length ? ` · temas ${simulacro.temas.join(", ")}` : " · solo prácticas"}`, i)));
+    anteriores.value = String(hechos.indexOf(actual));
+  }
+  function guardarSimulacro(temasSorteados, practicasElegidas, texto) {
+    actual = { fecha: Date.now(), temas: temasSorteados, practicas: practicasElegidas.map(({ id }) => id), texto };
+    hechos = [actual, ...hechos].slice(0, 10);
+    anotar();
+    pintarAcciones();
+  }
+  const practicasDe = simulacro => simulacro.practicas.map(id => fichas.find(ficha => ficha.id === id)).filter(Boolean);
+  function verSimulacro(simulacro) {
+    actual = simulacro;
+    resultado.classList.add("is-restored"); // Sin volver a lanzar las bolas.
+    resultado.replaceChildren(...simulacro.temas.filter(n => temas[n - 1]).map(crearBola));
+    const salen = practicasDe(simulacro);
+    if (salen.length) mostrarHoja(salen);
+    else hoja.hidden = true;
+    aviso.textContent = `Simulacro del ${fechaDe(simulacro)}. ${simulacro.texto || ""}`;
+    $(".dice-text").textContent = "Sortear otra vez";
+    pintarAcciones();
+  }
+  anteriores.addEventListener("change", () => {
+    if (sacando) return;
+    const elegido = hechos[Number(anteriores.value)];
+    hechos = [elegido, ...hechos.filter(s => s !== elegido)]; // El último que se mira es el que vuelve a salir.
+    anotar();
+    verSimulacro(elegido);
+  });
+
+  // Hoja de examen para imprimir o guardar en PDF: sin pistas; las soluciones y los créditos, en la última página.
+  const impreso = crear("section", "exam-sheet");
+  impreso.setAttribute("aria-hidden", "true");
+  document.body.append(impreso);
+  function documentoImpreso(item, examen) {
+    const bloque = crear("div", "exam-document");
+    if (item.nombre) bloque.append(crear("h4", "", item.nombre));
+    if (item.imagen) {
+      const imagen = crear("img");
+      Object.assign(imagen, { src: item.imagen, alt: item.alt || "", width: item.ancho, height: item.alto });
+      bloque.append(imagen);
+    }
+    for (const parrafo of item.lectura || []) bloque.append(crearTexto("p", parrafo));
+    if (item.texto) bloque.append(crearTexto("p", item.texto));
+    if (item.pie) {
+      const pie = crearTexto("p", item.pie);
+      pie.className = "exam-caption";
+      bloque.append(pie);
+    }
+    if (!item.imagen && !item.lectura && item.pagina) bloque.append(crear("p", "exam-caption", `El documento está en la página ${item.pagina} del examen: ${new URL(examen.pdf || examen.fuente.url, document.baseURI).href}`));
+    return bloque;
+  }
+  function prepararHoja(simulacro) {
+    const salen = practicasDe(simulacro);
+    const partes = [crear("h1", "", "Simulacro de examen"), crear("p", "exam-subject", "Geografía e Historia · Cuerpo de Profesores de Enseñanza Secundaria")];
+    const datos = crear("p", "exam-data");
+    datos.append(crear("span", "", "Fecha:"), crear("span", "", "Hora de inicio:"), crear("span", "", "Hora de fin:"));
+    partes.push(datos);
+    if (simulacro.temas.length) {
+      partes.push(crear("h2", "", "Ejercicio teórico"), crear("p", "", simulacro.temas.length === 1 ? "Desarrolla el siguiente tema:" : `Desarrolla uno de los siguientes ${["dos", "tres", "cuatro", "cinco"][simulacro.temas.length - 2]} temas, sacados al azar:`));
+      const relacion = crear("ul", "exam-topics");
+      for (const n of simulacro.temas) {
+        const linea = crear("li");
+        linea.append(crear("strong", "", `Tema ${n}. `), temas[n - 1][1]);
+        relacion.append(linea);
+      }
+      partes.push(relacion);
+    }
+    if (salen.length) {
+      partes.push(crear("h2", simulacro.temas.length ? "exam-practical" : "", "Ejercicio práctico"));
+      const soluciones = crear("div", "exam-answers");
+      soluciones.append(crear("h2", "", "Soluciones y créditos"), crear("p", "", "No mires esta página hasta haber terminado."));
+      salen.forEach((ficha, i) => {
+        const practica = crear("article", "exam-practice");
+        practica.append(crear("h3", "", `${i + 1}. ${ficha.disciplina}`), ...ficha.apartados.map(texto => crearTexto("p", texto)), ...ficha.documentos.map(item => documentoImpreso(item, ficha.examen)));
+        partes.push(practica);
+        soluciones.append(crear("h3", "", `${i + 1}. ${ficha.disciplina}`), crear("p", "", `Cayó en ${ficha.sitio}, ${ficha.examen.ano}. ${ficha.parte}.`));
+        for (const item of ficha.documentos) if (item.solucion || item.credito) {
+          const linea = crear("p");
+          if (item.nombre) linea.append(crear("strong", "", `${item.nombre}. `));
+          linea.append(...conCursivas([item.solucion, item.credito].filter(Boolean).join(" ")));
+          soluciones.append(linea);
+        }
+        soluciones.append(crear("p", "exam-caption", `Pistas y guion: ${new URL(`compartir/${ficha.id}.html`, document.baseURI).href}`));
+      });
+      partes.push(soluciones);
+    }
+    impreso.replaceChildren(...partes);
+  }
+  const tituloPagina = document.title;
+  addEventListener("afterprint", () => setTimeout(() => { document.title = tituloPagina; }, 5000)); // Con margen: en el iPad avisa antes de terminar.
+  botonPdf.addEventListener("click", async () => {
+    if (!actual) return;
+    botonPdf.disabled = true;
+    prepararHoja(actual);
+    await Promise.allSettled([...impreso.querySelectorAll("img")].map(imagen => imagen.decode()));
+    document.body.classList.add("is-exam");
+    document.title = `Simulacro de examen ${new Date(actual.fecha).toLocaleDateString("sv-SE")}`; // Nombre con el que se guarda el PDF.
+    botonPdf.disabled = false;
+    print();
+  });
 
   // La práctica sorteada y su ficha del listado comparten las marcas.
   hoja.addEventListener("click", evento => { if (evento.target.closest("[data-marca]")) mostrar(); });
@@ -190,4 +318,5 @@
     setTimeout(sortear, 400);
   }
   pintar();
+  if (hechos[0] && !pedido) verSimulacro(hechos[0]);
 })();

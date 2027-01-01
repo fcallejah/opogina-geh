@@ -15,3 +15,6 @@ function enlacesExamen({ pdf, drive, reconstruccion }) {
     return enlace;
   });
 }
+
+// La fuente original, con aviso si lo que se descarga es un archivo comprimido.
+const textoFuente = url => /\.zip(\/|\?|$)/i.test(url) ? "Ver fuente original (zip)" : "Ver fuente original";

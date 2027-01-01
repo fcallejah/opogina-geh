@@ -87,7 +87,7 @@ function crearFicha(item, nivel) {
   }
   const sourceLink = document.createElement("a");
   sourceLink.href = item.fuente.url;
-  sourceLink.textContent = "Ver fuente original";
+  sourceLink.textContent = textoFuente(item.fuente.url);
   sourceLink.target = "_blank";
   sourceLink.rel = "noopener noreferrer";
   links.append(sourceLink);
