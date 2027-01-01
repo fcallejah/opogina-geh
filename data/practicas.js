@@ -1791,11 +1791,11 @@ const practicas = [
       {
         tipo: "Gráfico",
         imagen: "assets/practicas/md-2025-geografia-1.jpg",
-        ancho: 650,
-        alto: 338,
-        alt: "Corte geológico desde los Montes Carpetanos hasta Arganda, con su leyenda",
+        ancho: 1659,
+        alto: 936,
+        alt: "Bloque geológico desde los Montes Carpetanos hasta Arganda, con nombres, números y leyenda",
         solucion: "Corte geológico de la sierra de Guadarrama y la cuenca de Madrid: bloques del zócalo levantados y hundidos por fallas (_horst_ y _graben_) y relleno sedimentario horizontal rematado por la caliza del páramo.",
-        credito: "Imagen tomada del examen, que no indica la fuente."
+        credito: "Dibujo del examen rehecho por OPÓgina para verlo más nítido, con las mismas rocas, fallas, números y nombres. El original, que no indica la fuente, está en el PDF."
       }
     ]
   },

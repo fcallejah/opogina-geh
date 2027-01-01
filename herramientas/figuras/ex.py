@@ -180,6 +180,8 @@ def valencia():
     guarda('vc-2015-1-geografia-1',1000,h,b,'')
 # ---------- Corte geológico: bloque en perspectiva, calcado de la copia del examen
 def corte():
+    for nombres in (0,1): bloque(nombres)
+def bloque(nombres):
     from scipy.ndimage import gaussian_filter,gaussian_filter1d
     E=1.5; KX,KY=105,118; X0,X1,YB=138,1320,545; PROF=300.  # escala, fuga de la profundidad, límites del corte
     N_=lambda s,n,k:(lambda r:gaussian_filter(r.standard_normal(n),k,mode='nearest'))(np.random.default_rng(s))
@@ -240,9 +242,13 @@ def corte():
     im=f'<image x="{X0}" y="15" width="{Wp/E:.1f}" height="{Hp/E:.1f}" href="data:image/png;base64,{base64.b64encode(q.getvalue()).decode()}"/>'
     g=im+perfil+lado+cara
     for X,Y,n_ in((330,300,'1'),(922,362,'3'),(1122,360,'5'),(1265,436,'4'),(1290,307,'6'),(1290,473,'2')): g+=f'<circle cx="{X}" cy="{Y}" r="{13 if n_=="5" else 11.5}" fill="#fff" stroke="#222" stroke-width="1.6"/>'+tx(X,Y+6,n_,17,'#222','middle',700)
-    W_=X1+KX-X0+40; b+=rect(0,0,W_,YB+3,'#f4f8fa')+f'<g transform="translate({ox},{oy})">{g}</g>'
+    T=92 if nombres else 0   # el examen de Madrid de 2025 trae los nombres; el de La Rioja de 2015, no
+    if nombres:
+        for X,Y,n_,p in((300,-22,'Montes Carpetanos',(352,38)),(500,20,'Río Lozoya',(498,212)),(700,-22,'Cuerda Larga',(692,90)),(822,70,'Paramera',(786,178)),(892,140,'Cuesta',(872,258)),(985,112,'Pedimento',(968,276)),(1085,140,'Madrid',(1075,284)),(1218,112,'Arganda',(1206,246))): g+=linea([(X,Y+6),p],'#222',1.5)+tx(X,Y,n_,18,'#222','middle',600)
+        g+=tx(500,-30,'Graben intramontano',18,'#222','middle',600)+tx(500,-9,'de El Paular',18,'#222','middle',600)+linea([(215,-44),(215,-56),(775,-56),(775,-44)],'#222',1.5)+tx(495,-63,'SIERRA DE GUADARRAMA',18,'#222','middle',700)
+    YB+=T; oy+=T; W_=X1+KX-X0+40; b+=rect(0,0,W_,YB+3,'#f4f8fa')+f'<g transform="translate({ox},{oy})">{g}</g>'
     for i,(p,s_) in enumerate((('gr','1. Granito'),('gn','1. Gneis'),('cr','2. Cretácico'),('de','3. Mioceno detrítico'),('ev','4. Evaporitas'),('ar','5. Arcillas y margas'),('pa','6. Caliza del páramo'),('al','Aluvial'))): X=20+(i%4)*330; Y=YB+14+(i//4)*52; b+=rect(X,Y,54,36,f'url(#{p})',' stroke="#333"')+tx(X+66,Y+26,s_,24)
-    guarda('ri-2015-1b-geografia-1',W_,YB+112,b,'')
+    guarda('md-2025-geografia-1' if nombres else 'ri-2015-1b-geografia-1',W_,YB+112,b,'')
 if __name__=='__main__':
     for n in sys.argv[1:] or 'africa industria agrario tren roma sil ue valencia corte'.split():
         globals()[n]()

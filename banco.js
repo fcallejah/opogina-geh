@@ -272,6 +272,26 @@ function crearRepetida(ficha) {
   return linea;
 }
 
+// El autor va antes del título (_en cursiva_): así no cuenta quien solo se cita en él.
+const obrasDe = artistas.map(([nombre, clave]) => [nombre, clave, fichas.filter(ficha => ficha.disciplina === "Historia del Arte" && ficha.documentos.some(({ solucion = "" }) => normalizar(solucion.startsWith("_") ? solucion : solucion.split("_")[0]).includes(clave) && !/según|círculo de/.test(solucion.split("_")[0])))]).filter(([, , suyas]) => suyas.length > 1).sort((a, b) => b[2].length - a[2].length);
+function crearArtistas(ficha) {
+  return obrasDe.filter(([, , suyas]) => suyas.includes(ficha)).map(([nombre, , suyas]) => {
+    const linea = crear("p", "", `${nombre} ha caído en más exámenes: `);
+    suyas.filter(otra => otra !== ficha).forEach((otra, i) => {
+      const enlace = crear("a", "", `${otra.sitio}, ${otra.examen.ano}`);
+      enlace.href = `compartir/${otra.id}.html`;
+      linea.append(i ? "; " : "", enlace);
+    });
+    linea.append(".");
+    return linea;
+  });
+}
+const grupoArtistas = crear("optgroup");
+grupoArtistas.label = "El mismo artista";
+grupoArtistas.append(...obrasDe.map(([nombre, clave, suyas]) => new Option(`${nombre} (${suyas.length})`, clave)));
+selectorRepetidas.append(grupoArtistas);
+const cumpleRepetidas = ficha => !selectorRepetidas.value || (selectorRepetidas.value === "varias" ? seRepite(ficha.id) : obrasDe.find(([, clave]) => clave === selectorRepetidas.value)[2].includes(ficha));
+
 const abiertas = new Set();
 function crearFicha(ficha, individual = false, enSorteo = false) {
   const { examen, documentos } = ficha;
@@ -325,7 +345,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
 
   const identificados = documentos.filter(item => item.solucion);
   if (identificados.length) {
-    tarjeta.append(crearDesplegable("Ver identificación y créditos", identificados.flatMap(item => [crearSolucion(item), ...(item.comentario || []).map(texto => crear("p", "", texto))])));
+    tarjeta.append(crearDesplegable("Ver identificación y créditos", identificados.flatMap(item => [crearSolucion(item), ...(item.comentario || []).map(texto => crear("p", "", texto))]).concat(crearArtistas(ficha))));
   }
 
   const enlaces = crear("div", "practice-links");
@@ -370,7 +390,7 @@ function mostrar() {
     zonas.incluye(ficha.examen) &&
     (!selectorAno.value || String(ficha.examen.ano) === selectorAno.value) &&
     conMarca(ficha.id) &&
-    (!selectorRepetidas.value || seRepite(ficha.id)) &&
+    cumpleRepetidas(ficha) &&
     palabras.every(palabra => ficha.indice.includes(palabra))
   );
   const deDisciplina = valor => candidatas.filter(ficha => !valor || ficha.disciplina === valor);

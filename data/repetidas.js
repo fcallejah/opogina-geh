@@ -24,3 +24,15 @@ const repetidas = [
   ["La misma obra", ["ga-2021-b-arte", "ml-2021-b-arte"]],
   ["La misma obra", ["cl-2015-6-arte", "an-2004-1-arte"]]
 ];
+
+// Artistas que han caído en más de un examen: [nombre, cómo se busca en la identificación]. La web cuenta sola en cuántas prácticas están.
+const artistas = [
+  ["Alberti", "alberti"], ["Artemisia Gentileschi", "artemisia gentileschi"], ["Bernini", "gian lorenzo bernini"], ["Botticelli", "botticelli"], ["Brancusi", "brancusi"],
+  ["Caravaggio", "caravaggio"], ["Cézanne", "cezanne"], ["Clara Peeters", "clara peeters"], ["Claus Sluter", "claus sluter"], ["Duchamp", "duchamp"],
+  ["Gargallo", "gargallo"], ["Georges de La Tour", "georges de la tour"], ["Ghiberti", "ghiberti"], ["Goya", "francisco de goya"], ["Gropius", "gropius"],
+  ["Josep Lluís Sert", "josep lluis sert"], ["Le Corbusier", "le corbusier"], ["Lempicka", "lempicka"], ["Luis de Morales", "luis de morales"], ["Luisa Roldán", "luisa roldan"],
+  ["Magritte", "magritte"], ["Manet", "manet"], ["Mantegna", "mantegna"], ["Mies van der Rohe", "mies van der rohe"], ["Morisot", "morisot"],
+  ["Picasso", "picasso"], ["Pompeo Leoni", "pompeo leoni"], ["Rodin", "auguste rodin"], ["Rubens", "rubens"], ["Sáenz de Oiza", "saenz de oiza"],
+  ["Sofonisba Anguissola", "anguissola"], ["Sullivan", "louis sullivan"], ["Tiziano", "tiziano"], ["Van der Weyden", "van der weyden"], ["Vandelvira", "vandelvira"],
+  ["Velázquez", "velazquez"], ["Vermeer", "vermeer"], ["Zurbarán", "zurbaran"]
+];
