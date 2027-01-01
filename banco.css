@@ -54,7 +54,8 @@
 .practice-text p:last-child { margin-bottom: 0; }
 .practice-text.is-cut blockquote { max-height: 210px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
 .practice-text button { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--green); font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-.share-button { padding: 11px 15px; border: 1px solid var(--edge); background: transparent; color: var(--green); font-size: 13px; font-weight: 700; cursor: pointer; }
+.share-button { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border: 1px solid var(--edge); background: transparent; color: var(--green); font-size: 13px; font-weight: 700; cursor: pointer; }
+.share-button svg { width: 21px; height: 21px; }
 .share-button:hover { border-color: var(--green); }
 .share-status { color: var(--muted); font-size: 12px; font-weight: 400; overflow-wrap: anywhere; }
 .practice-card a { color: var(--green); }

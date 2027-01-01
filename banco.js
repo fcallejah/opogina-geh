@@ -194,7 +194,8 @@ function crearOriginal(item, { drive, pdf }) {
 
 // La página de compartir/ lleva la miniatura que enseñan WhatsApp y las redes.
 function crearCompartir(ficha) {
-  const boton = crear("button", "share-button", "Compartir");
+  const boton = crear("button", "share-button");
+  boton.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V2.500M7.800 6.500L12 2.500l4.200 4M8 9.500H5.500v12h13v-12H16"/></svg><span>Compartir</span>';
   boton.type = "button";
   boton.setAttribute("aria-label", `Compartir: ${ficha.titulo}`);
   const aviso = crear("span", "share-status");
