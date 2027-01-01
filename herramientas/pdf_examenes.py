@@ -42,7 +42,8 @@ def bajar(ident, destino):
 def ficha(partes):
     bloque = partes[0]
     enlace = re.search(r'\n( +)drive: "https://drive\.google\.com/file/d/([^/"]+)/[^"]*",', bloque)
-    if not enlace:
+    if not enlace:  # Sin copia en Drive: el PDF se ha puesto a mano en examenes/
+        usados.update(re.findall(r'pdf: "examenes/([^"]+)"', bloque))
         return bloque
     ident = enlace[2]
     previo = re.search(r'pdf: "examenes/([^"]+)"', bloque)

@@ -8283,29 +8283,29 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/cl-2015-1-historia-1.jpg",
-        ancho: 561,
-        alto: 462,
+        ancho: 1627,
+        alto: 1340,
         alt: "Mapa de los Balcanes y Anatolia con el Imperio otomano en naranja y los cambios de 1878",
         solucion: "Los Balcanes y el Imperio otomano tras el Congreso de Berlín, 1878-1908.",
-        credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Mapa rehecho por OPÓgina: fronteras calcadas de la copia del preparador y costas de Natural Earth. El preparador no asegura que sea el mismo del examen."
       },
       {
         tipo: "Mapa",
         imagen: "assets/practicas/cl-2015-1-historia-2.jpg",
-        ancho: 495,
-        alto: 365,
+        ancho: 1300,
+        alto: 1139,
         alt: "Mapa mudo de un país balcánico dividido en territorios numerados del 1 al 6, con 5a y 5b",
         solucion: "República Federal Socialista de Yugoslavia, 1945-1991: 1, Bosnia y Herzegovina; 2, Croacia; 3, Macedonia; 4, Montenegro; 5, Serbia, con 5a, Kosovo, y 5b, Voivodina; 6, Eslovenia.",
-        credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Mapa rehecho por OPÓgina con datos de Natural Earth y la misma numeración de la copia del preparador, que no asegura que sea el mismo del examen."
       },
       {
         tipo: "Mapa",
         imagen: "assets/practicas/cl-2015-1-historia-3.jpg",
-        ancho: 435,
-        alto: 451,
+        ancho: 1300,
+        alto: 1408,
         alt: "Mapa de Serbia y Montenegro con las principales ciudades",
         solucion: "Serbia y Montenegro, 2003-2006.",
-        credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Mapa rehecho por OPÓgina con datos de Natural Earth a partir del de la copia del preparador, que estaba en inglés. No asegura que sea el mismo del examen."
       }
     ]
   },
@@ -9010,11 +9010,11 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/an-2014-1a-historia-1.jpg",
-        ancho: 965,
-        alto: 659,
+        ancho: 1700,
+        alto: 1161,
         alt: "Mapa de la península ibérica dividida en tres provincias romanas: Tarraconensis, Lusitania y Baetica",
         solucion: "División provincial de Hispania con Augusto: Tarraconense, Bética y Lusitania.",
-        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Mapa del examen rehecho por OPÓgina, calcado de la copia del preparador."
       }
     ]
   },
@@ -9032,11 +9032,11 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/an-2014-1b-historia-1.jpg",
-        ancho: 834,
-        alto: 659,
+        ancho: 1668,
+        alto: 1318,
         alt: "Mapa de la península en 1080 con reinos cristianos al norte y numerosas taifas al sur",
         solucion: "La península ibérica en 1080: reinos cristianos y taifas.",
-        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Mapa del examen rehecho por OPÓgina, calcado de la copia del preparador. En ella casi no se leen Tudela, Huesca, Lérida, Tortosa, Medinaceli y Denia: esos nombres son la lectura más probable."
       }
     ]
   },
@@ -11290,12 +11290,12 @@ const practicas = [
       {
         nombre: "El clima",
         tipo: "Gráfico",
-        imagen: "assets/practicas/ib-2019-e-a-geografia-1.jpg",
-        ancho: 904,
-        alto: 677,
+        imagen: "assets/practicas/ib-2019-e-a-geografia-1.svg",
+        ancho: 970,
+        alto: 636,
         alt: "Climograma con lluvias máximas en octubre y casi nulas en julio",
-        solucion: "Climograma de Ibiza: 17,6 °C de media y 442 mm al año, según los datos del gráfico.",
-        credito: "Imagen tomada del examen. Fuente: Climate-Data.org."
+        solucion: "Climograma de Ibiza: 17,4 °C de media y 443 mm al año, según los datos del gráfico.",
+        credito: "Climograma del examen rehecho por OPÓgina con los valores leídos en él. Fuente: Climate-Data.org."
       },
       {
         nombre: "Los acuíferos",
@@ -11509,22 +11509,22 @@ const practicas = [
       {
         nombre: "Ibiza",
         tipo: "Gráfico",
-        imagen: "assets/practicas/ib-2019-n-a-geografia-1.jpg",
-        ancho: 1100,
-        alto: 515,
+        imagen: "assets/practicas/ib-2019-n-a-geografia-1.svg",
+        ancho: 1070,
+        alto: 608,
         alt: "Gráfico del agua urbana de Ibiza, con barras de agua subterránea y desalinizada y dos líneas que suben",
         solucion: "Consumo urbano de agua en Ibiza, 2000-2015, en hectómetros cúbicos.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "Gráfico del examen, que se conserva fotocopiado, rehecho por OPÓgina con los valores leídos en él y traducido del catalán. Los colores son nuestros."
       },
       {
         nombre: "Menorca",
         tipo: "Gráfico",
-        imagen: "assets/practicas/ib-2019-n-a-geografia-2.jpg",
-        ancho: 1100,
-        alto: 522,
+        imagen: "assets/practicas/ib-2019-n-a-geografia-2.svg",
+        ancho: 1070,
+        alto: 608,
         alt: "Gráfico del agua urbana de Menorca, con barras solo de agua subterránea y líneas que bajan",
         solucion: "Consumo urbano de agua en Menorca, 2000-2015, en hectómetros cúbicos.",
-        credito: "Imagen tomada del examen, que se conserva fotocopiado."
+        credito: "Gráfico del examen, que se conserva fotocopiado, rehecho por OPÓgina con los valores leídos en él y traducido del catalán. Los colores son nuestros."
       }
     ]
   },
@@ -13198,11 +13198,11 @@ const practicas = [
       {
         tipo: "Esquema",
         imagen: "assets/practicas/cm-2018-geografia-1.jpg",
-        ancho: 789,
-        alto: 725,
+        ancho: 1320,
+        alto: 1280,
         alt: "Red de hexágonos de tres tamaños, unos dentro de otros, con un centro marcado en rojo",
         solucion: "Teoría de los lugares centrales, de Walter Christaller, 1933.",
-        credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Esquema del examen redibujado por OPÓgina con los mismos hexágonos, centros y colores."
       }
     ]
   },

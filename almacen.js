@@ -82,7 +82,7 @@ function crearFicha(item, nivel) {
   details.textContent = [convocatoriaSinAno(item), item.tribunal, item.titulo.startsWith(item.tipo) ? "" : item.tipo, item.fuente.tipo].filter(Boolean).join(" · ");
   const links = document.createElement("div");
   links.className = "document-links";
-  if (item.drive) {
+  if (item.pdf) {
     links.append(...enlacesExamen(item));
   }
   const sourceLink = document.createElement("a");
