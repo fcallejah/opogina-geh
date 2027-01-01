@@ -2415,6 +2415,186 @@ const pautas = {
     terminos: [["Alfiz", "marco rectangular que rodea un arco."], ["Tribuna", "espacio alto, aquí reservado al rey."], ["Bulevar", "avenida ancha y arbolada del París reformado."]],
     error: "Llamar prerrománico a Valdediós sin decir que es arte asturiano."
   },
+  "as-2018-1-historia": {
+    pista: "Distingue dos igualdades: la que está en la ley y la que el autor echa de menos.",
+    pasos: [
+      "Clasifica: manifiesto político y clandestino de 1796, en pleno Directorio. Lo escribe Maréchal para el grupo de Babeuf, que no aprobó todas sus frases.",
+      "Resume: la Revolución ha proclamado la igualdad, pero sigue siendo una «ficción de la ley». Los Iguales exigen la igualdad real, también por la fuerza.",
+      "Contextualiza: caída de Robespierre en 1794, fin del precio máximo, hambre de 1795, Constitución con voto censitario. La burguesía quiere cerrar la Revolución.",
+      "Explica el plan: suprimir la propiedad privada de la tierra, almacén común y una dictadura provisional. La policía lo descubre en mayo de 1796; Babeuf es guillotinado en 1797.",
+      "Cierra: Buonarroti publica su historia en 1828 e influye en Blanqui y en los socialistas. Debate: ¿último jacobinismo o primer comunismo?"
+    ],
+    terminos: [["Igualdad formal", "la que reconoce la ley."], ["Ley agraria", "reparto de tierras; los Iguales van más lejos y piden que sean comunes."], ["Directorio", "gobierno de Francia entre 1795 y 1799."]],
+    error: "Llamarlo marxista: Marx nació en 1818."
+  },
+  "as-2018-2-geografia": {
+    pista: "Mira qué edificios están más altos y cuáles se repiten. Nada es casual.",
+    pasos: [
+      "Clasifica: fotografía de un paisaje industrial y urbano en un valle de la cuenca minera del Caudal.",
+      "Describe: viviendas pareadas con huerto o jardín, calles ordenadas, iglesia y edificios de servicios; detrás, laderas con bosque.",
+      "Explica el origen: una empresa hullera necesita fijar mano de obra. El marqués de Comillas ofrece casa, escuela, hospital, economato y capilla.",
+      "Interpreta: es paternalismo industrial. La vivienda premia al obrero modelo y el poblado refleja la jerarquía de la mina. También pretende frenar al sindicalismo.",
+      "Cierra: auge del carbón hasta mediados del siglo XX, creación de Hunosa en 1967, cierres y despoblación. Hoy es patrimonio y recurso turístico. Compáralo con las colonias textiles catalanas."
+    ],
+    terminos: [["Paternalismo industrial", "la empresa organiza también la vida del trabajador."], ["Economato", "tienda de la empresa para sus obreros."], ["Reconversión", "cierre o cambio de un sector en crisis."]],
+    error: "Describir solo un pueblo bonito de montaña."
+  },
+  "as-2018-4-arte": {
+    pista: "Compara esta cara con la de Augusto. ¿Qué se ha dejado a la vista?",
+    pasos: [
+      "Identifica: retrato oficial romano, de bulto redondo y en mármol, de época flavia.",
+      "Describe: cabeza ancha, calva, frente con surcos, ojos pequeños, boca apretada y cuello grueso. El busto lleva manto.",
+      "Analiza: realismo moderado, con juego de luces en las arrugas. Recuerda la tradición republicana de las máscaras de los antepasados.",
+      "Interpreta: tras el lujo de Nerón y la guerra civil del 69, el nuevo emperador se muestra como un soldado sobrio y cercano. La imagen es propaganda.",
+      "Relaciona: retrato idealizado de Augusto de Prima Porta; trépano y peinados flavios; el Coliseo, obra de la misma dinastía."
+    ],
+    terminos: [["Flavios", "dinastía de Vespasiano, Tito y Domiciano, 69-96."], ["Verismo", "retrato que no oculta la edad ni los defectos."], ["Trépano", "taladro para abrir huecos en el mármol."]],
+    error: "Creer que el realismo es falta de intención política."
+  },
+  "ib-2018-m-a-historia": {
+    pista: "El tema no es la conquista, sino cómo se investiga.",
+    pasos: [
+      "Clasifica: texto historiográfico, fuente secundaria. Es la introducción a la edición de un documento medieval.",
+      "Resume: para conocer la isla del siglo XIII hay que leer entre líneas documentos escritos con otro fin, sobre todo el _Llibre del Repartiment_.",
+      "Contextualiza: Jaime I conquista Mallorca entre 1229 y 1231. Las tierras se reparten entre el rey y los magnates; muchos andalusíes acaban cautivos o huyen; llegan colonos catalanes. En 1230 la isla recibe su carta de población.",
+      "Comenta la fuente: se conservan versiones en latín, árabe y catalán. Permite conocer alquerías, rafales, molinos y nombres de lugar andalusíes.",
+      "Cierra con el método: toponimia, arqueología hidráulica y registros notariales. Debate: ¿continuidad o ruptura entre la isla andalusí y la feudal?"
+    ],
+    terminos: [["Repartiment", "reparto de tierras y casas entre los conquistadores."], ["Alquería", "pequeño núcleo rural andalusí."], ["Fuente indirecta", "la que informa de algo sin proponérselo."]],
+    error: "Contar la conquista y no decir nada de las fuentes."
+  },
+  "ib-2018-m-a-geografia": {
+    pista: "Saldo no es lo mismo que llegadas: un país puede recibir mucha gente y perder aún más.",
+    pasos: [
+      "Clasifica: mapa temático de coropletas a escala mundial. Variable: saldo migratorio acumulado entre 1995 y 2010.",
+      "Describe: ganan Norteamérica, Europa occidental, Australia, Rusia y el Golfo. Pierden México, China, el sur de Asia y buena parte de África y Sudamérica.",
+      "Explica: diferencias de renta, demanda de trabajo, demografía envejecida, guerras y redes familiares. España pasa de emigrar a recibir.",
+      "Matiza: el mapa oculta los flujos entre países del sur, a los refugiados, la migración interna y las diferencias dentro de cada país.",
+      "Cierra: efectos en origen (remesas, pérdida de jóvenes formados) y en destino (rejuvenecimiento, debate político). Usa teorías: factores de expulsión y atracción, sistema mundial, redes."
+    ],
+    terminos: [["Saldo migratorio", "entradas menos salidas."], ["Remesas", "dinero que los emigrantes envían a casa."], ["Fuga de cerebros", "salida de población con estudios."]],
+    error: "Pensar que todos los migrantes van de los países más pobres a los más ricos."
+  },
+  "ib-2018-m-a-arte": {
+    pista: "Arriba del todo hay un clavo con su sombra. ¿Qué pinta ahí?",
+    pasos: [
+      "Identifica: cubismo analítico, en los años en que Braque y Picasso trabajan casi a la par.",
+      "Describe: un violín, una jarra y un papel con la esquina doblada, sobre una mesa. El violín se reconoce; la jarra se deshace en aristas.",
+      "Analiza: planos pequeños que se funden, varios puntos de vista, poca profundidad y color reducido a ocres y grises para que mande la forma.",
+      "Interpreta: el clavo está pintado con la ilusión tradicional. Braque pone juntas dos maneras de representar y avisa de que toda pintura es un artificio.",
+      "Relaciona: Cézanne, _Las señoritas de Aviñón_, los paisajes de L’Estaque. Después llegan las letras y el papel pegado de 1912, ya en el cubismo sintético."
+    ],
+    terminos: [["Cubismo analítico", "descompone el objeto en planos, 1909-1912."], ["Simultaneidad", "varios puntos de vista en una sola imagen."], ["Trampantojo", "pintura que engaña al ojo."]],
+    error: "Atribuirlo a Picasso sin dar razones."
+  },
+  "ib-2018-m-b-historia": {
+    pista: "El autor no habla de culpas, sino de por qué no hubo paz.",
+    pasos: [
+      "Clasifica: texto historiográfico de 2005, en la introducción de una historia de Europa desde 1945.",
+      "Resume: ni victoria clara, ni fronteras aceptadas, ni equilibrio. 1918 es una pausa.",
+      "Explica: tratados de París, reparaciones, Estados nuevos con minorías, ausencia de Estados Unidos y aislamiento de Rusia.",
+      "Desarrolla la idea de la violencia que continúa: guerra civil rusa, cuerpos francos, _squadristi_, guerra entre Grecia y Turquía, Guerra Civil española.",
+      "Debate: la tesis de una segunda guerra de los Treinta Años. Contrasta con quienes recuerdan la mejora de 1924-1929 y ven en la crisis de 1929 el giro decisivo."
+    ],
+    terminos: [["Revisionismo", "aquí, querer cambiar las fronteras de los tratados."], ["Entreguerras", "período de 1918 a 1939."], ["Reparaciones", "pagos impuestos a los vencidos."]],
+    error: "Decir que Versalles llevó por sí solo a la Segunda Guerra Mundial."
+  },
+  "ib-2018-m-b-geografia": {
+    pista: "Busca un río que lleve agua todo el año. No lo encontrarás.",
+    pasos: [
+      "Clasifica: mapa temático hidrográfico a escala insular.",
+      "Describe: cauces cortos que nacen sobre todo en la Serra de Tramuntana y van a las bahías de Palma y Alcúdia. El sureste casi no tiene. Hay humedales junto a la costa.",
+      "Explica: clima mediterráneo con sequía en verano y lluvia fuerte en otoño; roca caliza que filtra el agua; cuencas pequeñas y con mucha pendiente en el norte.",
+      "Añade lo que no se ve: los acuíferos abastecen a la isla. Su explotación causa entrada de agua del mar. Hay embalses, Cúber y Gorg Blau, y desaladoras.",
+      "Cierra con los riesgos: crecida de Sant Llorenç en octubre de 2018, con trece muertos. S’Albufera es parque natural. El turismo sube la demanda justo cuando falta agua."
+    ],
+    terminos: [["Torrente", "cauce que solo lleva agua cuando llueve."], ["Karst", "relieve de roca caliza disuelta por el agua."], ["Intrusión marina", "entrada de agua salada en un acuífero."]],
+    error: "Llamar ríos a los torrentes."
+  },
+  "ib-2018-m-b-arte": {
+    pista: "Miguel Ángel eligió el momento de antes. ¿Cuál elige este?",
+    pasos: [
+      "Identifica: escultura barroca en mármol, encargo del cardenal Scipione Borghese a un artista de veinticinco años.",
+      "Describe: el joven gira el torso, aprieta los labios y tensa la honda. A los pies, la armadura de Saúl y el arpa.",
+      "Analiza: composición en diagonal y espiral, varios puntos de vista, contraste entre piel pulida y telas. El enemigo está en el espacio del espectador.",
+      "Interpreta: es el instante de más tensión. El arte barroco quiere implicar a quien mira y conmover.",
+      "Compara con los de Donatello, Verrocchio y Miguel Ángel: triunfo tranquilo, reposo atento y, aquí, acción. Ecos del _Gladiador Borghese_ y de Annibale Carracci."
+    ],
+    terminos: [["Escorzo", "parte del cuerpo vista en profundidad."], ["Instante pregnante", "el momento que resume toda la acción."], ["Teatralidad", "recurso barroco para implicar al espectador."]],
+    error: "Describirlo de frente, como si solo tuviera una vista."
+  },
+  "ib-2018-e-a-historia": {
+    pista: "Fíjate en la fecha: el zar ya ha caído, pero Lenin aún no ha llegado.",
+    pasos: [
+      "Clasifica: manifiesto político de un órgano obrero y militar, con mayoría de mencheviques y socialistas revolucionarios. Se dirige a los pueblos, no a los gobiernos.",
+      "Resume: Rusia es libre, habrá Asamblea Constituyente, la guerra es de conquista y los obreros alemanes deben rebelarse también.",
+      "Contextualiza: revolución de febrero de 1917, abdicación de Nicolás II y doble poder entre el Gobierno provisional y el Sóviet.",
+      "Analiza el equilibrio: pide paz sin conquistas, pero promete defender la revolución con las armas. Es el «defensismo revolucionario».",
+      "Cierra: Lenin lo rechaza en abril con sus _Tesis_. La guerra sigue, el Gobierno se desgasta y los bolcheviques toman el poder en octubre. La Constituyente se reúne en enero de 1918 y se disuelve al día siguiente."
+    ],
+    terminos: [["Sóviet", "consejo de delegados de obreros y soldados."], ["Doble poder", "Gobierno provisional y Sóviet a la vez."], ["Internacionalismo", "solidaridad de los obreros por encima de las naciones."]],
+    error: "Atribuirlo a los bolcheviques."
+  },
+  "ib-2018-e-a-geografia": {
+    pista: "Pon el dedo en la muralla en las dos fotos y mira qué ha crecido a su alrededor.",
+    pasos: [
+      "Clasifica: dos fotografías aéreas del mismo lugar y un gráfico de líneas. Permiten un análisis diacrónico.",
+      "Describe 1956: Dalt Vila y la Marina, huertas en parcelas pequeñas y secano con casas dispersas.",
+      "Describe 2008: ensanche en cuadrícula, ronda, polígonos, puertos deportivos y el dique que une es Botafoc con el nuevo muelle.",
+      "Explica: turismo de masas desde los años sesenta, aeropuerto, construcción e inmigración. El gráfico lo confirma: Ibiza pasa de 92 722 habitantes en 2002 a 151 264 en 2017; Formentera, de 5846 a 13 249.",
+      "Cierra: suelo agrario perdido, falta de agua, vivienda cara, temporalidad. La población residente no cuenta a quienes solo están en verano. Dalt Vila es patrimonio mundial desde 1999."
+    ],
+    terminos: [["Ensanche", "barrio planificado fuera del núcleo antiguo."], ["Presión humana", "suma de residentes y visitantes en un momento dado."], ["Estacionalidad", "concentración de la actividad en unos meses."]],
+    error: "Describir cada foto por separado sin explicar el cambio."
+  },
+  "ib-2018-e-a-arte": {
+    pista: "Mira las manos de las dos mujeres. Una presenta; la otra alimenta.",
+    pasos: [
+      "Identifica: talla románica del Pirineo catalán y tabla flamenca del siglo XV, pequeña, para la devoción privada.",
+      "Analiza la primera: frontalidad, simetría, pliegues geométricos, ojos grandes y policromía. El Niño bendice como un adulto.",
+      "Analiza la segunda: óleo, detalle, luz, pliegues quebrados y una hornacina fingida con relieves de la vida de María.",
+      "Interpreta: de la _sedes sapientiae_, trono de la sabiduría, a la _Virgo lactans_, madre humana. Cambia la espiritualidad: franciscanos, _devotio moderna_, clientes burgueses.",
+      "Compara materia, función, espacio y relación entre las figuras. Señala lo común: una mujer sentada en un trono que sigue siendo reina."
+    ],
+    terminos: [["_Sedes sapientiae_", "la Virgen como trono de Cristo."], ["_Devotio moderna_", "religiosidad íntima y personal del final de la Edad Media."], ["Grisalla", "pintura en grises que imita la piedra."]],
+    error: "Decir que la talla románica es torpe. No busca el parecido."
+  },
+  "ib-2018-e-b-historia": {
+    pista: "Subraya dos verbos que se oponen: rogar y forzar.",
+    pasos: [
+      "Clasifica: tratado político de 1513, dedicado a un Médici e impreso en 1532. Autor: exsecretario de la República de Florencia, apartado del poder.",
+      "Resume: quien llega al poder por su virtud sufre al principio, pero dura. Innovar es peligroso. Hace falta fuerza propia.",
+      "Explica los conceptos: virtud no es bondad, sino capacidad; fortuna es lo que no se controla. El ejemplo del profeta desarmado es Savonarola.",
+      "Contextualiza: guerras de Italia desde 1494, ciudades divididas, Estados fuertes como Francia y España. César Borgia aparece en el capítulo siguiente.",
+      "Cierra: separa la política de la moral y abre el pensamiento político moderno. Debate: ¿consejero de tiranos o republicano, como en los _Discursos_? Contrasta con Erasmo y con la idea de razón de Estado."
+    ],
+    terminos: [["Virtud", "en Maquiavelo, energía y habilidad para actuar."], ["Fortuna", "azar o circunstancias."], ["Principado nuevo", "Estado ganado, no heredado."]],
+    error: "Citar «el fin justifica los medios»: no lo escribió así."
+  },
+  "ib-2018-e-b-geografia": {
+    pista: "Una encuesta mide opiniones. Pregúntate qué dato pondrías al lado.",
+    pasos: [
+      "Clasifica: artículo de prensa de 2016 que resume una encuesta. Fuente secundaria sobre la percepción, no sobre el impacto.",
+      "Resume: más de la mitad ve demasiados turistas; en Ibiza, casi dos de cada tres.",
+      "Explica: modelo de sol y playa desde los sesenta, concentrado en verano y en la costa. Aporta empleo y renta, pero consume agua, energía y suelo.",
+      "Aplica conceptos: capacidad de carga, ciclo de vida del destino de Butler, alquiler turístico y turismofobia.",
+      "Cierra con medidas: impuesto de turismo sostenible de 2016, límites de plazas, menos estacionalidad. Critica la fuente: quién financia la encuesta y cómo se pregunta."
+    ],
+    terminos: [["Capacidad de carga", "máximo de visitantes que un lugar soporta sin dañarse."], ["Estacionalidad", "concentración de la actividad en unos meses."], ["Turismo sostenible", "el que cuida recursos, economía y vecinos."]],
+    error: "Dar una opinión sobre los turistas en vez de analizar."
+  },
+  "ib-2018-e-b-arte": {
+    pista: "Una se esconde en el bosque y el otro planta cara a la ciudad. Las dos salen de la misma idea.",
+    pasos: [
+      "Identifica: dos obras de madurez de Wright, máximo representante de la arquitectura orgánica.",
+      "Analiza la casa: voladizos de hormigón, muros de piedra del lugar, ventanas en las esquinas y el arroyo por debajo. La roca asoma junto a la chimenea.",
+      "Analiza el museo: rampa continua en espiral, luz cenital y volumen cerrado al exterior. Se baja mientras se ve la exposición.",
+      "Compara: línea recta y curva, campo y ciudad, vida privada y pública. En común, espacio que fluye, hormigón y unidad entre forma y función.",
+      "Relaciona: casas de la pradera, arquitectura japonesa, diferencias con Le Corbusier y Mies. Señala críticas: goteras y voladizos que cedieron en la casa; paredes curvas poco cómodas para colgar cuadros."
+    ],
+    terminos: [["Arquitectura orgánica", "la que nace del lugar y del uso."], ["Voladizo", "parte que sobresale sin apoyo en el extremo."], ["Planta libre", "interior sin muros de carga que lo dividan."]],
+    error: "Meterlas sin matices en el racionalismo."
+  },
   "ar-2018-a1-historia": {
     pista: "Presume de no tener jefe. ¿A qué partidos critica sin nombrarlos?",
     pasos: [
@@ -5090,6 +5270,42 @@ const pautas = {
     ],
     terminos: [["Aprendizaje basado en proyectos", "el que parte de un reto y acaba en un producto real."], ["Historia oral", "la que usa entrevistas como fuente."], ["Codocencia", "dos docentes que trabajan juntos en un grupo."]],
     error: "Dejar el producto para la última semana."
+  },
+  "pv-2025-geografia": {
+    pista: "Ningún río llena esa hondonada. ¿Quién la excavó?",
+    pasos: [
+      "Clasifica: fotografía panorámica de un paisaje transformado, en los montes de Triano.",
+      "Describe: lagunas encajadas, taludes escalonados, prados, un pueblo y, al fondo, las montañas.",
+      "Explica el origen: minas de hierro a cielo abierto en la segunda mitad del siglo XIX. El mineral, pobre en fósforo, servía para el convertidor Bessemer y salía hacia Gran Bretaña. Al parar las bombas, los huecos se llenaron de agua.",
+      "Relaciona: inmigración, barracones, huelga de 1890, Altos Hornos y ría de Bilbao. Aquí nace parte del movimiento obrero vasco.",
+      "Cierra: cierre de las minas en el siglo XX, parque de esculturas de Meatzaldea Goikoa y uso de ocio. Plantea si es un paisaje restaurado o solo cubierto de verde."
+    ],
+    terminos: [["Cielo abierto", "extracción desde la superficie, sin galerías."], ["Paisaje cultural", "el que resulta del trabajo humano sobre el medio."], ["Convertidor Bessemer", "horno que hace acero barato a partir de arrabio."]],
+    error: "Explicarlas como lagunas glaciares."
+  },
+  "pv-2025-arte": {
+    pista: "El nombre del lugar significa, según la leyenda, «¿tú en el espino?». Mira las torres.",
+    pasos: [
+      "Identifica: arquitectura religiosa española de posguerra. Proyecto ganador de Sáenz de Oiza y Laorga en 1950.",
+      "Describe: tres torres de piedra labrada en punta de diamante, fachada lisa y hundida, friso con catorce apóstoles y una Piedad en lo alto.",
+      "Analiza: volúmenes claros, texturas ásperas, hormigón y piedra. Una basílica tradicional con lenguaje moderno.",
+      "Interpreta: es una obra colectiva. Oteiza vacía las figuras; Chillida hace las puertas de hierro; Lucio Muñoz, el ábside; Basterretxea, la cripta.",
+      "Cuenta la polémica: la Iglesia paró las esculturas en 1955 y los apóstoles esperaron en la cuneta hasta 1969. Relaciona con Ronchamp y con el Concilio Vaticano II."
+    ],
+    terminos: [["Punta de diamante", "sillar tallado en forma de pirámide."], ["Integración de las artes", "arquitectura, escultura y pintura pensadas juntas."], ["Escuela vasca", "grupo de artistas en torno a Oteiza en los años sesenta."]],
+    error: "Atribuirlo solo al arquitecto, o solo a Oteiza."
+  },
+  "pv-2025-historia": {
+    pista: "Los aliados venían a liberar la ciudad. Lo que pasó después explica por qué se escribió la novela.",
+    pasos: [
+      "Clasifica: texto literario, de novela histórica. No es una fuente de la época; sirve para ver cómo se recuerda el pasado.",
+      "Localiza: San Sebastián, río Urumea, verano de 1813. Dentro, guarnición francesa; fuera, británicos y portugueses.",
+      "Contextualiza: final de la guerra de la Independencia. Derrota de José I en Vitoria en junio; Wellington necesita la plaza antes de entrar en Francia.",
+      "Explica el desenlace: asalto del 31 de agosto de 1813. Los propios aliados saquean e incendian la ciudad. Queda en pie poco más que una calle, hoy 31 de Agosto.",
+      "Cierra: reconstrucción neoclásica, memoria local y debate sobre quién dio la orden. Valora lo que aporta la ficción, la vida de los vecinos, y sus límites."
+    ],
+    terminos: [["Brecha", "abertura en la muralla hecha por la artillería."], ["Glacis o escarpe", "pendientes que protegen una fortaleza."], ["Novela histórica", "ficción situada en un pasado documentado."]],
+    error: "Tratar la novela como si fuera un testimonio de 1813."
   },
   "ri-2025-historia": {
     pista: "Fíjate en la fórmula que cierra cada punto: nadie la escribiría en un sermón.",

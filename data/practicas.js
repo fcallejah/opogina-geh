@@ -5835,6 +5835,364 @@ const practicas = [
     ]
   },
   {
+    id: "as-2018-1-historia",
+    examen: "as-2018",
+    parte: "Ejercicio 1 de 4",
+    disciplina: "Historia",
+    titulo: "Iguales de verdad",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "El manifiesto de los iguales. ¡Pueblo de Francia! Durante quince siglos has vivido esclavo y, por lo tanto, desgraciado. Desde hace unos años apenas respiras, a la espera de la independencia, de la felicidad y de la igualdad.",
+          "¡La igualdad! ¡Primer deseo de la naturaleza, primera necesidad del hombre y principal nudo de toda asociación legítima! ¡Pueblo de Francia! No has tenido más suerte que las demás naciones que vegetan en este globo infortunado. Siempre y en todas partes, la pobre especie humana, entregada a antropófagos más o menos hábiles, ha servido de juguete a todas las ambiciones y de pasto a todas las tiranías. Siempre y en todas partes se ha adormecido a los hombres con bellas palabras; nunca, en ninguna parte, han obtenido la cosa junto con la palabra. Desde tiempo inmemorial se nos repite con hipocresía: “Los hombres son iguales”; y desde tiempo inmemorial la más envilecedora y monstruosa desigualdad pesa con insolencia sobre el género humano.",
+          "Desde que hay sociedades civiles, la igualdad, el más hermoso atributo del hombre, se reconoce sin discusión, pero no ha podido realizarse ni una sola vez: no ha sido más que una bella y estéril ficción de la ley. Hoy, cuando se reclama con voz más fuerte, nos responden: “¡Callad, miserables! La igualdad de hecho es solo una quimera; conformaos con la igualdad condicional: todos sois iguales ante la ley. Canalla, ¿qué más quieres?”. Legisladores, gobernantes, ricos propietarios, escuchad ahora vosotros.",
+          "Somos todos iguales, ¿no es así? Nadie discute ese principio, porque, a menos que esté loco, nadie diría en serio que es de noche cuando es de día. Pues bien: pretendemos vivir y morir iguales, como hemos nacido. Queremos la igualdad real o la muerte; eso es lo que necesitamos. Y la tendremos, esa igualdad real, a cualquier precio. ¡Ay de quienes encontremos entre ella y nosotros! ¡Ay de quien se resista a un deseo expresado con tanta firmeza!"
+        ],
+        solucion: "_Manifiesto de los Iguales_, 1796, redactado por Sylvain Maréchal para la conspiración de Babeuf. El mismo pasaje que cayó, en traducción propia del francés.",
+        enlaces: [["Ver la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=14018"]]
+      }
+    ]
+  },
+  {
+    id: "as-2018-2-geografia",
+    examen: "as-2018",
+    parte: "Ejercicio 2 de 4",
+    disciplina: "Geografía",
+    titulo: "Casas iguales, iglesia al fondo",
+    apartados: [
+      "Analice y comente el siguiente ejercicio de Geografía."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/as-2018-2-geografia-1.jpg",
+        ancho: 914,
+        alto: 610,
+        alt: "Viviendas blancas con tejados rojos, todas parecidas, y una iglesia de piedra en un valle verde",
+        solucion: "Poblado minero de Bustiello, Mieres (Asturias), construido por la Sociedad Hullera Española entre finales del siglo XIX y comienzos del XX.",
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "as-2018-4-arte",
+    examen: "as-2018",
+    parte: "Ejercicio 4 de 4",
+    disciplina: "Historia del Arte",
+    titulo: "Un emperador sin adornos",
+    apartados: [
+      "Comente la imagen artística."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/as-2018-4-arte-1.jpg",
+        ancho: 697,
+        alto: 883,
+        alt: "Busto de un hombre mayor, calvo y con arrugas, vestido con un manto de pliegues",
+        solucion: "Retrato del emperador Vespasiano, 69-79. Época flavia.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-m-a-historia",
+    examen: "ib-2018",
+    parte: "Mallorca, opción A. Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Una isla repartida en un libro",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        nombre: "Resumen del texto; puede no ser el exacto",
+        tipo: "Texto",
+        texto: "Un historiador explica cómo se estudió la Mallorca del siglo XIII. Como faltaban fuentes directas, recurrió a las indirectas. La principal es un libro que anota el reparto de la isla tras la conquista, muy útil para conocer la sociedad y la economía. Sus huecos se completan con los registros del Archivo del Reino de Mallorca.",
+        solucion: "Ricard Soto Company, _Còdex català del Llibre del repartiment de Mallorca_, 1984. El preparador avisa de que puede no ser el texto exacto.",
+        enlaces: [["Leer el fragmento en la copia, página 2", "https://rafaelmontes.net/?descargar_pdf=14029"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2018-m-a-geografia",
+    examen: "ib-2018",
+    parte: "Mallorca, opción A. Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Unos ganan gente y otros la pierden",
+    apartados: [
+      "Analice y comente el siguiente ejercicio de Geografía."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2018-m-a-geografia-1.jpg",
+        ancho: 1400,
+        alto: 678,
+        alt: "Mapamundi en rojos y verdes según el saldo migratorio de cada país",
+        solucion: "Saldo migratorio acumulado por países, 1995-2010.",
+        credito: "Mapa equivalente, no el del examen: cayó uno de migraciones mundiales entre los siglos XX y XXI. Elaboración propia con datos del Banco Mundial, CC BY 4.0, y base de Natural Earth."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-m-a-arte",
+    examen: "ib-2018",
+    parte: "Mallorca, opción A. Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Un clavo que hace trampa",
+    apartados: [
+      "Análisis de la siguiente imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2018-m-a-arte-1.jpg",
+        ancho: 472,
+        alto: 774,
+        alt: "Cuadro de tonos ocres y grises con un violín y una jarra rotos en planos",
+        solucion: "Georges Braque, _Violín y jarra_, 1910. Óleo sobre lienzo. Kunstmuseum, Basilea.",
+        credito: "© Georges Braque, VEGAP. Imagen tomada del examen. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-m-b-historia",
+    examen: "ib-2018",
+    parte: "Mallorca, opción B. Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Una guerra que no arregló nada",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        nombre: "Resumen del texto; puede no ser el exacto",
+        tipo: "Texto",
+        texto: "La Primera Guerra Mundial fue una matanza que no resolvió nada. Alemania no quedó aplastada y, al no pagar sus deudas, salió relativamente más fuerte que en 1913. Los países nacidos de los viejos imperios eran pobres, inestables y desconfiaban unos de otros. Varios Estados querían revisar las fronteras. Desde 1918 no volvió el equilibrio: fue un descanso por agotamiento. La violencia siguió dentro de cada país, con nacionalismo, racismo, lucha de clases y guerras civiles.",
+        solucion: "Tony Judt, _Postguerra. Una historia de Europa desde 1945_, 2005. El preparador avisa de que puede no ser el texto exacto.",
+        enlaces: [["Leer el fragmento en la copia, página 5", "https://rafaelmontes.net/?descargar_pdf=14029"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2018-m-b-geografia",
+    examen: "ib-2018",
+    parte: "Mallorca, opción B. Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "Una isla sin ríos",
+    apartados: [
+      "Analice y comente el siguiente ejercicio de Geografía."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ib-2018-m-b-geografia-1.jpg",
+        ancho: 1400,
+        alto: 1131,
+        alt: "Mapa de Mallorca con cauces cortos en azul y manchas de agua junto a la costa norte",
+        solucion: "Red hidrográfica de Mallorca: torrentes y humedales. La mancha mayor es s’Albufera.",
+        credito: "Redibujado por OPÓgina a partir de la copia. Según el preparador, el mapa del examen era parecido."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-m-b-arte",
+    examen: "ib-2018",
+    parte: "Mallorca, opción B. Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "El segundo antes del golpe",
+    apartados: [
+      "Análisis de la siguiente imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2018-m-b-arte-1.jpg",
+        ancho: 336,
+        alto: 537,
+        alt: "Joven de mármol que gira el cuerpo y tensa una honda",
+        solucion: "Gian Lorenzo Bernini, _David_, 1623-1624. Mármol. Galería Borghese, Roma.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-e-a-historia",
+    examen: "ib-2018",
+    parte: "Ibiza, opción A. Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Una carta a los obreros de todos los países",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "¡Camaradas, proletarios y trabajadores de todos los países! Nosotros, obreros y soldados rusos unidos en el Sóviet de Diputados Obreros y Soldados de Petrogrado, os enviamos nuestro saludo más caluroso y os anunciamos un gran acontecimiento. La democracia rusa ha derribado el despotismo secular de los zares y entra en vuestra familia como miembro de pleno derecho y como una fuerza temible en la lucha por la liberación de todos. Nuestra victoria es una gran victoria de la libertad y de la democracia en el mundo. Ya no existe el principal pilar de la reacción mundial, el “gendarme de Europa”. Que pese sobre su tumba una losa de granito. ¡Viva la libertad! ¡Viva la solidaridad internacional del proletariado y su lucha por la victoria final!",
+          "Nuestra obra no está terminada. Aún no se han disipado las sombras del viejo orden y no son pocos los enemigos que reúnen fuerzas contra la revolución rusa. Pero lo conseguido es enorme. Los pueblos de Rusia expresarán su voluntad en la Asamblea Constituyente, que se convocará pronto por sufragio universal, igual, directo y secreto. Ya puede anunciarse con seguridad que en Rusia triunfará la república democrática. El pueblo ruso posee plena libertad política y puede hacer oír su voz dentro y fuera del país. Y, al dirigirnos a todos los pueblos arruinados y destruidos por esta guerra monstruosa, decimos que ha llegado la hora de luchar con decisión contra las ambiciones de conquista de los gobiernos de todos los países; ha llegado la hora de que los pueblos tomen en sus manos la cuestión de la guerra y de la paz.",
+          "Consciente de su fuerza revolucionaria, la democracia rusa declara que se opondrá por todos los medios a la política de conquista de sus clases dominantes, y llama a los pueblos de Europa a una acción común y decidida en favor de la paz. Nos dirigimos a nuestros hermanos proletarios de la coalición austroalemana y, ante todo, al proletariado alemán. Desde los primeros días de la guerra os convencieron de que, al tomar las armas contra la Rusia autocrática, defendíais la cultura de Europa del despotismo asiático. Muchos visteis en ello una justificación de la guerra. Esa justificación ya no existe: la Rusia democrática no puede ser una amenaza para la libertad ni para la civilización.",
+          "Defenderemos con firmeza nuestra libertad de cualquier ataque reaccionario, de dentro o de fuera. La revolución rusa no retrocederá ante las bayonetas de los conquistadores ni se dejará aplastar por una fuerza militar extranjera. Pero os llamamos a sacudiros el yugo de vuestro régimen semiautocrático, como el pueblo ruso se ha sacudido la autocracia del zar. Negaos a servir de instrumento de conquista y violencia en manos de reyes, terratenientes y banqueros; y, con nuestro esfuerzo unido, pondremos fin a la horrible matanza que deshonra a la humanidad y ensombrece los grandes días en que nace la libertad rusa. ¡Trabajadores de todos los países! Os tendemos la mano de hermanos por encima de las montañas de cadáveres, de los ríos de sangre y lágrimas inocentes, de las ruinas humeantes de ciudades y aldeas y de los tesoros perdidos de la cultura. ¡Proletarios de todos los países, uníos!"
+        ],
+        solucion: "Manifiesto del Sóviet de Petrogrado a los pueblos del mundo, 14 de marzo de 1917 (27 en el calendario actual). El mismo texto que cayó, en versión propia.",
+        enlaces: [["Ver la copia del preparador, página 8", "https://rafaelmontes.net/?descargar_pdf=14029"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2018-e-a-geografia",
+    examen: "ib-2018",
+    parte: "Ibiza, opción A. Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "La misma bahía, medio siglo después",
+    apartados: [
+      "Analice y comente el siguiente ejercicio de Geografía."
+    ],
+    documentos: [
+      {
+        nombre: "Fotografía aérea de 1956",
+        tipo: "Fotografía aérea",
+        imagen: "assets/practicas/ib-2018-e-a-geografia-1.jpg",
+        ancho: 1400,
+        alto: 787,
+        alt: "Vista aérea en blanco y negro de una ciudad pequeña junto a una bahía, rodeada de huertas",
+        solucion: "Ciudad de Ibiza en 1956-1957: núcleo amurallado, huertas de regadío y secano.",
+        credito: "Vuelo americano de 1956-1957. © Instituto Geográfico Nacional, CC BY 4.0. La misma imagen del examen, con más calidad."
+      },
+      {
+        nombre: "Fotografía aérea actual",
+        tipo: "Fotografía aérea",
+        imagen: "assets/practicas/ib-2018-e-a-geografia-2.jpg",
+        ancho: 1400,
+        alto: 787,
+        alt: "La misma bahía en color, con ensanche, carreteras de ronda y puertos deportivos",
+        solucion: "Ciudad de Ibiza en 2008: ensanche, puertos deportivos, dique de es Botafoc y polígonos.",
+        credito: "PNOA 2008. © Instituto Geográfico Nacional, CC BY 4.0. La misma imagen del examen, con más calidad."
+      },
+      {
+        nombre: "Gráfico de población",
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ib-2018-e-a-geografia-3.jpg",
+        ancho: 1400,
+        alto: 1018,
+        alt: "Dos líneas ascendentes de población, una por isla, entre 2002 y 2017",
+        solucion: "Población residente en Ibiza y Formentera, 2002-2017. Fuente: INE.",
+        credito: "Rehecho por OPÓgina con los datos de la copia. Según el preparador, el del examen era parecido."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-e-a-arte",
+    examen: "ib-2018",
+    parte: "Ibiza, opción A. Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "De trono a madre",
+    apartados: [
+      "Análisis comparativo de las siguientes imágenes."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ib-2018-e-a-arte-1.jpg",
+        ancho: 542,
+        alto: 725,
+        alt: "Talla de madera pintada de una Virgen sentada, rígida, con el Niño de frente sobre las rodillas",
+        solucion: "_Virgen de Ger_, segunda mitad del siglo XII. Talla en madera policromada. MNAC, Barcelona.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      },
+      {
+        nombre: "Imagen 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ib-2018-e-a-arte-2.jpg",
+        ancho: 490,
+        alto: 725,
+        alt: "Virgen vestida de azul que amamanta al Niño dentro de una hornacina gótica",
+        solucion: "Rogier van der Weyden, _La Virgen con el Niño entronizada_, hacia 1433. Óleo sobre tabla. Museo Thyssen-Bornemisza, Madrid.",
+        credito: "Dominio público. Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ib-2018-e-b-historia",
+    examen: "ib-2018",
+    parte: "Ibiza, opción B. Ejercicio 1 de 3",
+    disciplina: "Historia",
+    titulo: "Profetas con armas y sin ellas",
+    apartados: [
+      "Realice un comentario del texto que a continuación se expone."
+    ],
+    documentos: [
+      {
+        nombre: "El pasaje de la copia; puede no ser el exacto",
+        tipo: "Texto",
+        lectura: [
+          "Digo, pues, que en los principados del todo nuevos, donde hay un príncipe nuevo, se encuentra más o menos dificultad para conservarlos según sea más o menos virtuoso quien los adquiere. Y como pasar de particular a príncipe supone virtud o fortuna, parece que una u otra de estas dos cosas mitiga en parte muchas dificultades. Sin embargo, quien ha dependido menos de la fortuna se ha mantenido mejor. También lo facilita que el príncipe, por no tener otros Estados, se vea obligado a vivir en él en persona. […]",
+          "Los que por caminos de virtud, como estos, llegan a ser príncipes adquieren el principado con dificultad, pero lo conservan con facilidad. Las dificultades que encuentran nacen en parte de las nuevas leyes y costumbres que se ven forzados a introducir para fundar su Estado y su seguridad. Y debe considerarse que no hay cosa más difícil de tratar, ni más dudosa de conseguir, ni más peligrosa de manejar que ponerse al frente para introducir un orden nuevo. Porque quien lo introduce tiene por enemigos a todos los que se benefician del orden antiguo, y solo encuentra defensores tibios en todos los que se beneficiarían del nuevo. Esa tibieza nace, en parte, del miedo a los adversarios, que tienen las leyes de su lado, y, en parte, de la incredulidad de los hombres, que no creen de verdad en las cosas nuevas si no las ven nacidas de una experiencia firme. […]",
+          "Es necesario, por tanto, si se quiere examinar bien este punto, ver si estos innovadores se valen por sí mismos o dependen de otros; es decir, si para llevar a cabo su obra necesitan rogar o pueden forzar. En el primer caso acaban siempre mal y no consiguen nada; pero cuando dependen de sí mismos y pueden forzar, rara vez corren peligro. De ahí nace que todos los profetas armados vencieran y los desarmados se arruinaran. Porque, además de lo dicho, la naturaleza de los pueblos es cambiante: es fácil persuadirlos de una cosa, pero difícil mantenerlos en esa persuasión. Por eso conviene estar organizado de modo que, cuando ya no crean, se les pueda hacer creer por la fuerza."
+        ],
+        solucion: "Nicolás Maquiavelo, _El príncipe_, 1513, capítulo VI. Traducción propia del italiano.",
+        enlaces: [["Ver la copia del preparador, página 12", "https://rafaelmontes.net/?descargar_pdf=14029"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2018-e-b-geografia",
+    examen: "ib-2018",
+    parte: "Ibiza, opción B. Ejercicio 2 de 3",
+    disciplina: "Geografía",
+    titulo: "¿Cuántos turistas son demasiados?",
+    apartados: [
+      "Analice y comente el siguiente ejercicio de Geografía."
+    ],
+    documentos: [
+      {
+        nombre: "Resumen del texto; según el preparador, el del examen era parecido",
+        tipo: "Texto",
+        texto: "Una encuesta anual sobre medio ambiente, hecha a los mayores de 18 años de Baleares, dice que el 52,5 % ve excesivo el número de turistas en verano. En Ibiza llega al 64,4 %, el porcentaje más alto. También preocupan la energía, el derroche y la calidad del agua, los incendios, los residuos y la pérdida de biodiversidad. Su director explica que el estudio busca adelantarse a los riesgos.",
+        solucion: "Artículo de Elena Soto sobre el Ecobarómetro 2016, _El Mundo_, edición de Baleares, 2016.",
+        enlaces: [["Leer el artículo en la copia, página 13", "https://rafaelmontes.net/?descargar_pdf=14029"]]
+      }
+    ]
+  },
+  {
+    id: "ib-2018-e-b-arte",
+    examen: "ib-2018",
+    parte: "Ibiza, opción B. Ejercicio 3 de 3",
+    disciplina: "Historia del Arte",
+    titulo: "Una casa horizontal y un museo en espiral",
+    apartados: [
+      "Análisis comparativo de las siguientes imágenes."
+    ],
+    documentos: [
+      {
+        nombre: "Imagen 1",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2018-e-b-arte-1.jpg",
+        ancho: 242,
+        alto: 368,
+        alt: "Casa de terrazas de hormigón sobre una cascada, entre árboles",
+        solucion: "Frank Lloyd Wright, casa de la Cascada, 1935-1939. Mill Run, Pensilvania.",
+        credito: "© Frank Lloyd Wright Foundation, VEGAP. Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+      },
+      {
+        nombre: "Imagen 2; puede no ser la exacta",
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/ib-2018-e-b-arte-2.jpg",
+        ancho: 242,
+        alto: 159,
+        alt: "Edificio blanco con forma de espiral que se ensancha hacia arriba, en una esquina de la ciudad",
+        solucion: "Frank Lloyd Wright, Museo Guggenheim, 1943-1959. Nueva York. La copia no asegura que fuera este edificio.",
+        credito: "© Frank Lloyd Wright Foundation, VEGAP. Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
     id: "ar-2018-a1-historia",
     examen: "ar-2018",
     parte: "Apartado a, texto 1",
@@ -11511,6 +11869,67 @@ const practicas = [
     ]
   },
   {
+    id: "pv-2025-geografia",
+    examen: "pv-2025",
+    parte: "Ejercicio de Geografía",
+    disciplina: "Geografía",
+    titulo: "Un lago que no debería estar ahí",
+    apartados: [
+      "Comentario geográfico de la imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/pv-2025-geografia-1.jpg",
+        ancho: 952,
+        alto: 723,
+        alt: "Laguna verdosa en una hondonada con taludes, prados y un pueblo al fondo",
+        solucion: "La Arboleda (Zugaztieta), Bizkaia: antiguas minas de hierro a cielo abierto, hoy lagunas y zona de recreo.",
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "pv-2025-arte",
+    examen: "pv-2025",
+    parte: "Ejercicio de Arte",
+    disciplina: "Historia del Arte",
+    titulo: "Torres con piel de espino",
+    apartados: [
+      "Comentario artístico de la imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Arquitectura",
+        imagen: "assets/practicas/pv-2025-arte-1.jpg",
+        ancho: 1400,
+        alto: 810,
+        alt: "Fachada de piedra entre dos torres cubiertas de puntas, con una torre más alta a la izquierda",
+        solucion: "Francisco Javier Sáenz de Oiza y Luis Laorga, santuario de Arantzazu, Oñati, desde 1950. Esculturas de la fachada de Jorge Oteiza.",
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "pv-2025-historia",
+    examen: "pv-2025",
+    parte: "Ejercicio de Historia",
+    disciplina: "Historia",
+    titulo: "Casacas rojas al otro lado del río",
+    apartados: [
+      "Comentario del texto."
+    ],
+    documentos: [
+      {
+        nombre: "Resumen del texto; puede no ser el exacto",
+        tipo: "Texto",
+        texto: "Dos amigos miran el asedio de su ciudad desde debajo de un tejadillo. Los morteros aliados llevan días disparando y los vecinos ya se han acostumbrado al ruido. En la muralla se ha abierto una brecha por la que cabría un ejército. Miles de casacas rojas cruzan el río por un puente de barcazas y otros llegan por el istmo con la marea baja. Dentro, los soldados franceses esperan con los cañones callados y la pólvora amontonada.",
+        solucion: "Fragmento adaptado de _La brecha_, novela de Toti Martínez de Lezea, 2006: asedio de San Sebastián, 1813.",
+        enlaces: [["Leer el fragmento en la copia, página 4", "https://rafaelmontes.net/?descargar_pdf=13363"]]
+      }
+    ]
+  },
+  {
     id: "ri-2025-historia",
     examen: "ri-2025",
     parte: "Supuesto práctico de Historia",
@@ -11599,10 +12018,10 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "[Los romanos] enviaron embajadores a Asdrúbal e hicieron con él un tratado en el que no se hablaba del resto de Iberia, pero se disponía que los cartagineses no cruzarían en son de guerra el río llamado Íber.",
-          "Como este Asdrúbal había mostrado una habilidad admirable para atraerse a los pueblos y unirlos a su dominio, el pueblo romano había renovado con él el tratado, de modo que el río Hiberus fuera el límite de ambos imperios y que los saguntinos, situados en medio de los dominios de los dos pueblos, conservaran la libertad."
+          "[Los romanos] mandaron legados a Asdrúbal y concluyeron con él un pacto en el que, pasando por alto el resto del territorio hispano, se dispuso que los cartagineses no atravesarían con fines bélicos el río denominado Iber.",
+          "Con este, Asdrúbal, dado que había demostrado una sorprendente habilidad para atraerse a los pueblos e incorporarlos a su dominio, había renovado el pueblo romano el tratado de alianza, según el cual el río Hiberus constituiría la línea de demarcación entre ambos imperios y se respetaría la independencia de los saguntinos, situados en la zona intermedia entre los dominios de ambos pueblos."
         ],
-        solucion: "Tratado del Ebro, 226 a. C. El primer párrafo es de Polibio, _Historias_, II, 13; el segundo, de Tito Livio, _Historia de Roma desde su fundación_, XXI, 2. Los mismos pasajes que cayeron, en traducción propia del griego y del latín.",
+        solucion: "Tratado del Ebro, 226 a. C. El primer párrafo es de Polibio, _Historias_, II, 13; el segundo, de Tito Livio, _Historia de Roma desde su fundación_, XXI, 2. Textos de la copia, palabra por palabra.",
         enlaces: [["Ver la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=14028"]]
       }
     ]
@@ -11620,10 +12039,10 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "Leovigildo les dio [a Hermenegildo y a su esposa Ingunda] una de sus ciudades, para que residieran en ella y reinaran. Cuando llegaron, Ingunda empezó a predicar a su marido que dejara el engaño de la herejía y reconociera la verdad de la ley católica. Él se negó durante mucho tiempo, pero al final, conmovido por su predicación, se convirtió a la ley católica y, al ser ungido, recibió el nombre de Juan. Cuando Leovigildo lo supo, empezó a buscar motivos para perderlo.",
-          "Él se dio cuenta y se unió al partido del emperador: trabó amistad con su prefecto, que entonces atacaba Hispania. Leovigildo le envió mensajeros a decirle: “Ven a mí, que hay asuntos que debemos tratar juntos”. Y él: “No iré, porque eres mi enemigo por ser yo católico”. Entonces el padre dio al prefecto del emperador treinta mil sueldos para que dejara de ayudarlo, reunió el ejército y marchó contra él. Hermenegildo llamó a los griegos y salió contra su padre, tras dejar a su esposa en la ciudad. Cuando Leovigildo avanzó contra él, se vio abandonado por sus aliados y comprendió que no podía vencer. Se refugió en una iglesia cercana y dijo: “Que no venga mi padre contra mí, pues es un crimen que un padre muera a manos de su hijo o un hijo a manos de su padre”."
+          "Por su parte, Leovigildo les dio [a Hermenegildo y su esposa Ingunda] una de sus ciudades, en la que residiendo ejerciesen el gobierno. Tras marchar a la cual comenzó Ingunda a predicar a su marido para que, abandonando el engaño de la herejía, reconociera la verdad del dogma católico. Lo que rechazando aquel durante bastante tiempo, conmovido finalmente por sus predicaciones se convirtió al dogma católico y en el momento de ser ungido se hizo llamar Juan. Lo que tan pronto como oyó Leovigildo, comenzó a buscar los medios con que perderle.",
+          "Pero teniendo aquel conocimiento de ello, se unió a la causa del emperador, ligando amistad con su prefecto, que entonces atacaba a Hispania. Por su parte, Leovigildo le envió un embajador diciéndole: “Ven a mí, puesto que existen razones que podemos intercambiarnos a la vez”. Y aquel: “No iré, puesto que eres mi enemigo por ser yo católico”. Pero aquel, tras entregar al prefecto del emperador treinta mil sólidos, para que se negase a apoyarle, movilizado un ejército, vino contra él. Por su parte, Hermenegildo, tras convocar a los griegos, marchó contra su padre, dejada en la ciudad su esposa. Y al echársele Leovigildo encima por la espalda, abandonado del apoyo [de los griegos], viendo que en absoluto podía vencer, huyó a una iglesia, que estaba próxima, diciendo: “No vendrá sobre mí mi padre; pues sacrílego es que el padre por el hijo, o el hijo por el padre, sea muerto”."
         ],
-        solucion: "Gregorio de Tours, _Historias_, V, 38, finales del siglo VI: la conversión y la rebelión de Hermenegildo. El mismo pasaje que cayó, en traducción propia del latín.",
+        solucion: "Gregorio de Tours, _Historias_, V, 38, finales del siglo VI: la conversión y la rebelión de Hermenegildo. Texto de la copia, palabra por palabra.",
         enlaces: [["Ver la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=14028"]]
       }
     ]
@@ -11704,11 +12123,11 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ce-2025-geografia-2-1.jpg",
-        ancho: 985,
-        alto: 676,
+        ancho: 2000,
+        alto: 1373,
         alt: "Mapa de isobaras del Atlántico y Europa, con un anticiclón cerca de las islas Británicas y una borrasca al suroeste de la península",
         solucion: "Análisis en superficie del 8 de enero de 2021: borrasca Filomena.",
-        credito: "Mapa de la misma situación; la copia no asegura que sea el exacto. © AEMET.",
+        credito: "Mapa de la misma situación; la copia no asegura que sea el exacto. © AEMET. Redibujado por OPÓgina.",
         enlaces: [["Vídeo del preparador que lo resuelve", "https://rafaelmontes.net/blog/como-comentar-un-mapa-del-tiempo-en-las-oposiciones-de-geografia-e-historia/"]]
       }
     ]
@@ -11873,10 +12292,15 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Resumen del texto; puede no ser el exacto",
+        nombre: "El texto de la copia; puede no ser el exacto",
         tipo: "Texto",
-        texto: "Una organización de científicos ha hecho un mapa interactivo de las zonas que pueden quedar bajo el mar. La costa catalana está al límite: pierde playas, dunas y hábitats. La subida es inevitable; lo que se discute es cuánto. Un informe de la ONU calcula de dos a tres metros en los próximos dos mil años si el calentamiento se queda en 1,5 °C, y hasta seis si llega a 2 °C. Una reducción profunda y rápida de las emisiones la frenaría. Cierra con los objetivos del Acuerdo de París.",
-        solucion: "Artículo «Los litorales se hunden», _Barcelona Metròpolis_, sobre la subida del nivel del mar. El preparador avisa de que no sabe si fue este el texto.",
+        lectura: [
+          "(…) A finales del pasado año, la organización independiente Climate Central, formada por científicos y organizaciones ambientales, creó un mapa interactivo que detalla las áreas del planeta que se hallan en riesgo de quedar sumergidas bajo las aguas. (…)",
+          "En cuanto al litoral de Cataluña, se encuentra en una situación límite, y la fisonomía de la costa (reducción de playas, desaparición de dunas, degradación y pérdida de hábitats) ya se ha ido transformando en los últimos años.",
+          "La comunidad científica concuerda con que la subida del nivel del mar es inevitable. Las diferencias radican en los posibles escenarios. (…) un informe del Grupo Intergubernamental de Expertos sobre el Cambio Climático de Naciones Unidas estimaba que, en los próximos dos mil años, el nivel medio del agua de los mares aumentará entre dos y tres metros si el calentamiento global se limita a 1,5 grados. En caso de que sean 2 más, la subida alcanzaría los seis metros. El documento (…) subraya que “los efectos del calentamiento global acelerado son inevitables en los próximos siglos o milenios y supondrán descalabros ecológicos y humanitarios”. Sin embargo, señala que “una reducción profunda, rápida y sostenida” de las emisiones de dióxido de carbono y otros gases de efecto invernadero podría desacelerar el aumento del nivel del mar.",
+          "(…) los datos demuestran que el nivel del mar está subiendo tres milímetros cada año, más rápidamente de lo previsto. Si esta tendencia sigue, sin que se reduzcan las emisiones de efecto invernadero, a finales de siglo el nivel del mar habrá subido 0,9 metros. Sin embargo, si cumplimos con los objetivos del Acuerdo de París, en el año 2050 el nivel del mar posiblemente habría subido solo un poco en comparación con el actual. El Acuerdo de París (2016) estableció, por primera vez en un tratado internacional, el objetivo de mantener el incremento de la temperatura media global por debajo de los 2 grados respecto a los niveles preindustriales y de impulsar todas las acciones posibles para limitar el calentamiento global a 1,5 grados."
+        ],
+        solucion: "Artículo «Los litorales se hunden», _Barcelona Metròpolis_, sobre la subida del nivel del mar. Se incluye como cita, con fines docentes. El preparador avisa de que puede no ser el que cayó.",
         enlaces: [["Leer el artículo", "https://www.barcelona.cat/metropolis/es/contenidos/los-litorales-se-hunden"], ["Ver el fragmento en la copia, página 7", "https://rafaelmontes.net/?descargar_pdf=14014"]]
       }
     ]

@@ -64,10 +64,13 @@ const examenes = [
   },
   {
     id: "cb-2026",
-    ccaa: "ES-CB", ano: 2026, titulo: "Primera prueba, parte B: práctica, opciones A y B",
-    convocatoria: "Orden EDU/12/2025", tipo: "Práctico",
+    ccaa: "ES-CB", ano: 2026, titulo: "Tema y práctica, opciones A y B",
+    convocatoria: "Orden EDU/12/2025", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/12FZeY1kRUdGuubzMvdTQDXMt7RCnZcrU/view",
+    pdf: "examenes/2026-cantabria-tema-y-practica-opciones-a-y-b.pdf",
+    reconstruccion: true,
     fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documentos/SUPUESTOS-PRACTICOS_EDU_12_2025.zip" },
-    nota: "El enlace oficial es un ZIP con todas las especialidades: busca Geografía e Historia (005). Sus seis prácticas están en el banco."
+    nota: "El PDF es una reconstrucción no oficial, con marca de agua: la práctica está cotejada con el enunciado oficial y los cuatro temas salen de la copia del preparador Rafael Montes. El enlace oficial es un ZIP con todas las especialidades: busca Geografía e Historia (005)."
   },
   {
     id: "ga-2025-a",
@@ -420,6 +423,16 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la copia de un preparador, con comentarios para la solución."
   },
   {
+    id: "pv-2025",
+    ccaa: "ES-PV", ano: 2025, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/18m4wDtXkI0Mw1dP9SijhlONoJjqFRthv/view",
+    pdf: "examenes/2025-pais-vasco-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=13363" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El texto de Historia puede no ser el exacto: se resume y se enlaza."
+  },
+  {
     id: "ri-2025",
     ccaa: "ES-RI", ano: 2025, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
@@ -433,7 +446,7 @@ const examenes = [
     id: "ce-2025",
     ccaa: "ES-CE", ano: 2025, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1RPj1MCeq5ROh_ZY67fOs2xW0mNP7Apt0/view",
+    drive: "https://drive.google.com/file/d/1w1BOXzP65oEBSr7_bzZHjU5Z6TAikXHO/view",
     pdf: "examenes/2025-ceuta-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14028" },
@@ -443,7 +456,7 @@ const examenes = [
     id: "ml-2025",
     ccaa: "ES-ML", ano: 2025, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1GZ72TfnX7RC9uxGnmhWLThyxXfHT6KU-/view",
+    drive: "https://drive.google.com/file/d/1-hsmmPT2-bYYWRxKS2ZAyleQyLKLibyf/view",
     pdf: "examenes/2025-melilla-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14014" },
@@ -925,6 +938,26 @@ const examenes = [
     pdf: "examenes/2018-madrid-practico.pdf",
     fuente: { tipo: "Enunciado oficial · Comunidad de Madrid", url: "https://www.comunidad.madrid/docs/assets/2020/02/17/edu_rrhh_opo_sec_2020_exam_2018_geografia_e_historia.pdf" },
     nota: "Según la academia Opogeo, salieron los temas 5, 12, 19, 50 y 71."
+  },
+  {
+    id: "as-2018",
+    ccaa: "ES-AS", ano: 2018, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2018", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1x54zxrr41jQsTtFCPBIuIwmweC9QKPVh/view",
+    pdf: "examenes/2018-asturias-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14018" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Del segundo ejercicio de Geografía solo se conserva la descripción."
+  },
+  {
+    id: "ib-2018",
+    ccaa: "ES-IB", ano: 2018, titulo: "Práctico, opciones A y B de cada isla",
+    convocatoria: "Proceso selectivo 2018 · Mallorca e Ibiza", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1drWQvRjJFXOCEIsl3fOYrot6wo2DprHU/view",
+    pdf: "examenes/2018-illes-balears-practico-opciones-a-y-b-de-cada-isla.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14029" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Faltan Menorca y Formentera. Varios documentos pueden no ser los exactos: cada uno lo avisa."
   },
   {
     id: "pv-2018",
