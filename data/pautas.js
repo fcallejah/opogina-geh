@@ -3225,7 +3225,7 @@ const pautas = {
       "Clasifica: dos gráficos de barras agrupadas, en porcentaje. Arriba, la superficie; abajo, el número.",
       "Describe: en 2013, las explotaciones de 100 hectáreas o más son el 5,5 % y ocupan el 55,5 %; las de menos de 10 son el 66 % y ocupan el 8,7 %.",
       "Compara fechas: bajan las pequeñas, suben medianas y grandes en número, y el reparto de la tierra cambia poco.",
-      "Explica: Reconquista, desamortizaciones, reforma agraria fallida, éxodo rural, mecanización y PAC. Minifundio al norte, latifundio al sur.",
+      "Explica: repartos de tierra de la «Reconquista», desamortizaciones, reforma agraria fallida, éxodo rural, mecanización y PAC. Minifundio al norte, latifundio al sur.",
       "Impacto: envejecimiento y abandono de fincas pequeñas. Medidas: concentración parcelaria, cooperativas, relevo generacional y ayudas mejor repartidas."
     ],
     terminos: [["SAU", "superficie agrícola utilizada."], ["Explotación", "unidad de gestión; no es lo mismo que la propiedad."], ["Concentración parcelaria", "unión de parcelas dispersas de un mismo dueño."]],
