@@ -18,7 +18,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Vista previa: Un pueblo dibujado con regla · Extremadura 2015">
   <meta name="twitter:card" content="summary_large_image">
-  <script>location.replace("../banco.html?practica=ex-2015-g-geografia");</script>
+  <script>
+    document.documentElement.style.visibility = "hidden";
+    fetch("../banco.html").then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+      document.open();
+      document.write(t.replace("<head>", '<head><base href="' + new URL("..", location.href).href + '">'));
+      document.close();
+    }).catch(() => { document.documentElement.style.visibility = ""; });
+  </script>
 </head>
 <body>
   <h1>Un pueblo dibujado con regla · Extremadura 2015</h1>

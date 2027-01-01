@@ -18,7 +18,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Vista previa: Quién invierte en saber · Comunitat Valenciana 2019">
   <meta name="twitter:card" content="summary_large_image">
-  <script>location.replace("../banco.html?practica=vc-2019-geografia");</script>
+  <script>
+    document.documentElement.style.visibility = "hidden";
+    fetch("../banco.html").then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+      document.open();
+      document.write(t.replace("<head>", '<head><base href="' + new URL("..", location.href).href + '">'));
+      document.close();
+    }).catch(() => { document.documentElement.style.visibility = ""; });
+  </script>
 </head>
 <body>
   <h1>Quién invierte en saber · Comunitat Valenciana 2019</h1>

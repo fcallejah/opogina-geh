@@ -18,7 +18,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Vista previa: Un patio que llegó de Génova en barco · Comunitat Valenciana 2016">
   <meta name="twitter:card" content="summary_large_image">
-  <script>location.replace("../banco.html?practica=vc-2016-3a-arte");</script>
+  <script>
+    document.documentElement.style.visibility = "hidden";
+    fetch("../banco.html").then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+      document.open();
+      document.write(t.replace("<head>", '<head><base href="' + new URL("..", location.href).href + '">'));
+      document.close();
+    }).catch(() => { document.documentElement.style.visibility = ""; });
+  </script>
 </head>
 <body>
   <h1>Un patio que llegó de Génova en barco · Comunitat Valenciana 2016</h1>

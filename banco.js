@@ -470,19 +470,19 @@ formulario.addEventListener("reset", () => requestAnimationFrame(() => { zonas.p
 
 const parametros = new URLSearchParams(location.search);
 if (parametros.has("sorteo") && !lista.hidden) location.replace(`simulacro.html?sorteo=${encodeURIComponent(parametros.get("sorteo"))}`); // Enlaces antiguos.
-if (parametros.has("practica")) {
+// La página de compartir/ carga este banco dentro de sí misma; ahí el identificador va en el nombre del archivo.
+const practica = location.pathname.match(/\/compartir\/([^/]+?)(?:\.html)?$/)?.[1];
+if (practica) {
+  const canonica = crear("link");
+  canonica.rel = "canonical";
+  canonica.href = `compartir/${practica}.html`;
+  document.head.append(canonica);
+  mostrarPractica(fichas.find(({ id }) => id === practica));
+} else if (parametros.has("practica")) {
+  // Enlaces antiguos: se pasa a la dirección que lleva la miniatura.
   const ficha = fichas.find(({ id }) => id === parametros.get("practica"));
-  // La dirección pasa a ser la de compartir/, que lleva la miniatura: así sale también al compartir desde el navegador. Al recargarla, vuelve aquí.
-  if (ficha) {
-    const base = crear("base"), canonica = crear("link");
-    base.href = new URL(".", location.href).href;
-    document.head.prepend(base);
-    canonica.rel = "canonical";
-    canonica.href = `compartir/${ficha.id}.html`;
-    document.head.append(canonica);
-    history.replaceState(null, "", canonica.href);
-  }
-  mostrarPractica(ficha);
+  if (ficha) location.replace(`compartir/${ficha.id}.html`);
+  else mostrarPractica();
 } else {
   const pedida = parametros.get("disciplina");
   if (botones.some(boton => boton.dataset.disciplina === pedida)) disciplina = pedida;

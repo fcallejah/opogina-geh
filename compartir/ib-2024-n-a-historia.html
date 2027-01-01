@@ -18,7 +18,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Vista previa: Sesenta y siete palabras con larga historia · Illes Balears 2024">
   <meta name="twitter:card" content="summary_large_image">
-  <script>location.replace("../banco.html?practica=ib-2024-n-a-historia");</script>
+  <script>
+    document.documentElement.style.visibility = "hidden";
+    fetch("../banco.html").then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+      document.open();
+      document.write(t.replace("<head>", '<head><base href="' + new URL("..", location.href).href + '">'));
+      document.close();
+    }).catch(() => { document.documentElement.style.visibility = ""; });
+  </script>
 </head>
 <body>
   <h1>Sesenta y siete palabras con larga historia · Illes Balears 2024</h1>

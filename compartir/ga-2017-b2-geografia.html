@@ -18,7 +18,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Vista previa: El mapa de los bosques que habría · Galicia 2017">
   <meta name="twitter:card" content="summary_large_image">
-  <script>location.replace("../banco.html?practica=ga-2017-b2-geografia");</script>
+  <script>
+    document.documentElement.style.visibility = "hidden";
+    fetch("../banco.html").then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+      document.open();
+      document.write(t.replace("<head>", '<head><base href="' + new URL("..", location.href).href + '">'));
+      document.close();
+    }).catch(() => { document.documentElement.style.visibility = ""; });
+  </script>
 </head>
 <body>
   <h1>El mapa de los bosques que habría · Galicia 2017</h1>

@@ -42,6 +42,16 @@ h1{{margin:0 0 18px;font:400 50px/1.1 Georgia,"Liberation Serif",serif;letter-sp
 </style>
 <nav><span>{e(lugar)}</span><span>{e(p["disciplina"])}</span><b>OPÓgina GEH</b></nav><h1>{e(p["titulo"])}</h1><div class="c">{cuerpo(p)}</div>"""
 
+# El banco se dibuja dentro de esta misma página: así la dirección es siempre la que lleva la miniatura, también en los navegadores que comparten la primera que se abrió.
+CARGA = """<script>
+    document.documentElement.style.visibility = "hidden";
+    fetch("../banco.html").then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+      document.open();
+      document.write(t.replace("<head>", '<head><base href="' + new URL("..", location.href).href + '">'));
+      document.close();
+    }).catch(() => { document.documentElement.style.visibility = ""; });
+  </script>"""
+
 def pagina(p, lugar):
     url, foto = f'{WEB}compartir/{p["id"]}.html', f'{WEB}assets/compartir/{p["id"]}.jpg'
     destino = f'../banco.html?practica={p["id"]}'
@@ -66,7 +76,7 @@ def pagina(p, lugar):
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Vista previa: {t}">
   <meta name="twitter:card" content="summary_large_image">
-  <script>location.replace("{destino}");</script>
+  {CARGA}
 </head>
 <body>
   <h1>{t}</h1>
