@@ -38,6 +38,7 @@
       <button type="button" class="audio-back" aria-label="Retroceder 15 segundos">−15</button>
       <button type="button" class="audio-play" aria-label="Reproducir">${play}</button>
       <button type="button" class="audio-forward" aria-label="Avanzar 30 segundos">+30</button>
+      <button type="button" class="audio-follow" aria-label="Seguir lectura: ir al párrafo que se está leyendo" title="Ir al párrafo que se está leyendo" disabled>${icono('<path d="M4 4h16v2H4zM4 18h16v2H4z" opacity=".55"/><path d="M9 9h11v6H9zM2 8.500 6.500 12 2 15.500z"/>')}<span>Seguir lectura</span></button>
       <span class="audio-time"></span>
       <select class="audio-chapter" aria-label="Capítulo"></select>
       <select class="audio-speed" aria-label="Velocidad">${[0.8, 1, 1.15, 1.3, 1.5, 1.75, 2].map(v => `<option value="${v}">${String(v).replace(".", ",")}×</option>`).join("")}</select>
@@ -138,13 +139,28 @@
     $(".audio-progress").setAttribute("aria-valuetext", `${reloj(ahora)} de ${reloj(datos.duracion)}`);
     $(".audio-time").textContent = `${reloj(ahora)} / ${reloj(datos.duracion)}`;
     $(".audio-chapter").selectedIndex = Math.max(0, ultimo(datos.capitulos.map(([segundo]) => segundo), ahora));
+    lejos();
     const nuevo = audio.paused && !ahora ? -1 : ultimo(datos.bloques, ahora);
     if (nuevo === activo || !bloques.length) return;
     bloques[activo]?.classList.remove("is-reading");
     activo = nuevo;
     const elemento = bloques[activo];
     elemento?.classList.add("is-reading");
-    if (elemento && seguir && !audio.paused) elemento.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    if (seguir && !audio.paused) mostrar();
+    lejos();
+  }
+
+  // Lo que no cabe en la pantalla, como una tabla larga, se enseña desde el principio.
+  function mostrar() {
+    const elemento = bloques[activo];
+    elemento?.scrollIntoView({ block: elemento.offsetHeight > innerHeight * .6 ? "start" : "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+
+  // «Seguir lectura» se enciende cuando el párrafo que suena ha quedado fuera de la pantalla.
+  function lejos() {
+    const boton = $(".audio-follow"), lugar = bloques[activo]?.getBoundingClientRect();
+    boton.disabled = !lugar;
+    boton.classList.toggle("is-away", !!lugar && (lugar.bottom < 70 || lugar.top > innerHeight - barra.offsetHeight - 20));
   }
 
   function saltar(segundos) { ir(audio.currentTime + segundos); }
@@ -186,6 +202,7 @@
   $(".audio-play").addEventListener("click", () => datos ? alternar() : abrir());
   $(".audio-back").addEventListener("click", () => datos && saltar(-15));
   $(".audio-forward").addEventListener("click", () => datos && saltar(30));
+  $(".audio-follow").addEventListener("click", () => { seguir = true; mostrar(); });
   $(".audio-close").addEventListener("click", () => {
     ley.parar();
     audio.pause();
@@ -234,6 +251,10 @@
 
   // Si la persona se desplaza por su cuenta, la página deja de seguir la lectura.
   for (const tipo of ["wheel", "touchmove"]) addEventListener(tipo, evento => { if (!barra.contains(evento.target)) seguir = false; }, { passive: true });
+  addEventListener("click", evento => { if (evento.target.closest?.('a[href^="#"]')) seguir = false; });
+  addEventListener("keydown", evento => { if (["PageUp", "PageDown", "Home", "End", "ArrowUp", "ArrowDown"].includes(evento.key) && !barra.contains(evento.target)) seguir = false; });
+  let pendiente;
+  addEventListener("scroll", () => { if (!barra.hidden) pendiente ??= requestAnimationFrame(() => { pendiente = undefined; lejos(); }); }, { passive: true });
   let guardado = 0;
   audio.addEventListener("timeupdate", () => { pintar(); if (Math.abs(audio.currentTime - guardado) > 5) { guardado = audio.currentTime; guardar({ segundo: guardado }); } });
   for (const tipo of ["play", "pause"]) audio.addEventListener(tipo, () => { estado(); pintar(); });
