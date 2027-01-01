@@ -70,7 +70,7 @@ const examenes = [
     pdf: "examenes/2026-cantabria-tema-y-practica-opciones-a-y-b.pdf",
     reconstruccion: true,
     fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documentos/SUPUESTOS-PRACTICOS_EDU_12_2025.zip" },
-    nota: "El PDF es una reconstrucción no oficial, con marca de agua: la práctica está cotejada con el enunciado oficial y los cuatro temas salen de la copia del preparador Rafael Montes. El enlace oficial es un ZIP con todas las especialidades: busca Geografía e Historia (005)."
+    nota: "El PDF es una reconstrucción no oficial, con el aviso en cada página: la práctica está cotejada con el enunciado oficial y los cuatro temas salen de la copia del preparador Rafael Montes. El enlace oficial es un ZIP con todas las especialidades: busca Geografía e Historia (005)."
   },
   {
     id: "ga-2025-a",
@@ -181,7 +181,7 @@ const examenes = [
     pdf: "examenes/2023-murcia-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2393" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-RI", ano: 2023, titulo: "Pruebas del proceso selectivo",
@@ -420,7 +420,7 @@ const examenes = [
     pdf: "examenes/2025-castilla-la-mancha-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=14021" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la copia de un preparador, con comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página; su última página dice qué falta por confirmar. La fuente es la copia de un preparador, con comentarios para la solución."
   },
   {
     id: "pv-2025",
@@ -547,7 +547,7 @@ const examenes = [
     pdf: "examenes/2024-canarias-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2891" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-EX", ano: 2024, titulo: "Tema (estabilización)",
@@ -556,7 +556,7 @@ const examenes = [
     pdf: "examenes/2024-extremadura-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2923" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-NC", ano: 2024, titulo: "Tema (estabilización)",
@@ -565,7 +565,7 @@ const examenes = [
     pdf: "examenes/2024-navarra-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3017" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-RI", ano: 2024, titulo: "Tema (estabilización)",
@@ -574,7 +574,7 @@ const examenes = [
     pdf: "examenes/2024-la-rioja-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3027" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     id: "ib-2023-a",
@@ -607,7 +607,7 @@ const examenes = [
     pdf: "examenes/2023-aragon-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2965" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     id: "pv-2023",
@@ -643,7 +643,7 @@ const examenes = [
     pdf: "examenes/2023-castilla-la-mancha-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2933" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-CL", ano: 2023, titulo: "Tema (estabilización)",
@@ -652,7 +652,7 @@ const examenes = [
     pdf: "examenes/2023-castilla-y-leon-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2957" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-AS", ano: 2023, titulo: "Tema (estabilización)",
@@ -661,7 +661,7 @@ const examenes = [
     pdf: "examenes/2023-asturias-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2990" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-CB", ano: 2023, titulo: "Tema (estabilización)",
@@ -670,7 +670,7 @@ const examenes = [
     pdf: "examenes/2023-cantabria-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3003" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-CE", ano: 2023, titulo: "Tema (estabilización)",
@@ -679,7 +679,7 @@ const examenes = [
     pdf: "examenes/2023-ceuta-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2901" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     ccaa: "ES-ML", ano: 2023, titulo: "Tema (estabilización)",
@@ -688,7 +688,7 @@ const examenes = [
     pdf: "examenes/2023-melilla-tema-estabilizacion.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2911" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página. En este proceso no hubo ejercicio práctico: solo un tema y una unidad didáctica."
   },
   {
     id: "ri-2023",
@@ -842,7 +842,7 @@ const examenes = [
     pdf: "examenes/2021-andalucia-practico-opciones-a-y-b.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=2355" },
-    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con el aviso en cada página; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
   },
   {
     id: "cm-2021",
@@ -852,7 +852,7 @@ const examenes = [
     pdf: "examenes/2021-castilla-la-mancha-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=2931" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
   },
   {
     id: "vc-2021",
@@ -862,7 +862,7 @@ const examenes = [
     pdf: "examenes/2021-comunitat-valenciana-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/?descargar_pdf=2408" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página; su última página dice qué falta por confirmar. Coincide con la copia de otro preparador, David Molina."
   },
   {
     id: "mc-2021",
