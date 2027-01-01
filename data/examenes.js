@@ -1237,7 +1237,7 @@ const examenes = [
     id: "ri-2015",
     ccaa: "ES-RI", ano: 2015, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2015", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1XSBCCCFLgfljrpJJqMMWoWqOcFQiY9vJ/view",
+    drive: "https://drive.google.com/file/d/1em_pk1WOfTKbPoZ6VrE8fDFeMwSZ4jpS/view",
     pdf: "examenes/2015-la-rioja-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3023" },

@@ -178,20 +178,71 @@ def valencia():
     for i,(t,c,rr) in enumerate((('Sistema metropolitano','#d8452a',(15,10)),('Sistema de ciudades medias','#4c9a3c',(12,8)),('Sistema rural','#2f64ad',(11,7)))):
         y=h-190+i*62; b+=f'<circle cx="36" cy="{y}" r="{rr[0]}" fill="{c}"/><circle cx="66" cy="{y}" r="{rr[1]}" fill="{c}"/>'+tx(86,y+7,t,20)
     guarda('vc-2015-1-geografia-1',1000,h,b,'')
-# ---------- Corte geológico
+# ---------- Corte geológico: bloque en perspectiva, calcado de la copia del examen
 def corte():
+    from scipy.ndimage import gaussian_filter,gaussian_filter1d
+    E=1.5; KX,KY=105,118; X0,X1,YB=138,1320,545; PROF=300.  # escala, fuga de la profundidad, límites del corte
+    N_=lambda s,n,k:(lambda r:gaussian_filter(r.standard_normal(n),k,mode='nearest'))(np.random.default_rng(s))
+    # perfil del terreno en la cara del corte
+    px=[138,192,252,292,316,356,376,391.9,392,400,532,539.9,540,572,600,628,656,684,736,772,800,838,860,940,1100]; py=[214,174,126,112,120,166,204,230,236,238,238,238,214,180,168,170,196,220,262,288,300,314,317,319,321]
+    nx,nt=int((X1-X0)*E)+1,420; x=np.linspace(X0,X1,nx); t=np.linspace(0,1,nt)[:,None]; sm=lambda a,b,v:np.clip((v-a)/(b-a),0,1)**2*(3-2*np.clip((v-a)/(b-a),0,1))
+    ent=sm(0,.12,t); ond=lambda s,k:(lambda q:(q-q[0])/np.abs(q-q[0]).max())(gaussian_filter1d(np.random.default_rng(s).standard_normal(nt),k))[:,None]
+    P=lambda v:np.interp(v,px,py)
+    # las crestas y el pie de la sierra serpentean hacia el fondo; la fosa y la cuenca, no
+    w1=np.exp(-((x-300)/70)**2); w2=np.exp(-((x-650)/95)**2); z=P(x+ond(3,45)*18*w1+ond(8,45)*20*w2)
+    fosa=(x>392)&(x<540); lim=np.minimum(sm(392,356,x)+sm(540,575,x),1)
+    # barrancos: bajan por las laderas
+    sub=np.clip((300-z)/120,0,1); pend=np.abs(np.gradient(P(x),x)); pend=gaussian_filter1d(pend,22); W=N_(5,(nt,nx),(16,34)); W/=np.abs(W).max()
+    rid=sum(a*np.abs(np.sin(np.pi*(f*t+fa+W*1.1*f/9+.0006*f*np.abs(x-c)))) for a,f,fa,c in((1,7,.2,300),(.45,15,.6,640)))
+    A=np.where(x<392,1,np.where(x>540,1,0))*np.clip(pend*1.5,.12,1)*np.minimum(sub*2.2,1); z=z+ent*A*(rid-.55)*17*np.where(x<392,sm(392,372,x),sm(540,562,x))
+    f=N_(9,(nt,nx),(5,6)); z=z+ent*f/np.abs(f).max()*5*np.minimum(sub*2,1)*~fosa
+    # la fosa: fondo llano con laderas al pie y un río con meandros
+    rio=466+34*np.sin(t*9.5+.4)*(.55+.45*(1-t)); dr=np.abs(x-rio); z=np.where(fosa,238-13*np.exp(-(x-392)/13)*ent-16*np.exp(-(540-x)/15)*ent,z)
+    # el páramo: cornisa con entrantes sobre la campiña
+    esc=1128+ent*(ond(21,13)*15+ond(4,50)*16); cap=sm(-15,0,x-esc); tal=sm(-46,-10,x-esc); z=z-9*tal-17*cap; z=np.where(x>esc,295,z)
+    PF=z[0].copy()
+    # color: roca aclarada, sombreado y manchas de la cubierta
+    col=lambda h:np.array([int(h[i:i+2],16) for i in(1,3,5)],float)
+    C=np.empty((nt,nx,3)); C[:]=col('#e9bdb0'); foot=ond(31,30)*9*ent
+    C[(x>688+foot)]=col('#cfa5bb'); cre=(x>774+foot)&(x<=842+foot); C[cre]=col('#a9cd8c'); C[x>842+foot]=col('#f2dc9c'); C[x>940+foot*1.4]=col('#e2d3b0'); C[x>esc-12]=col('#aebbc3'); C[x>esc]=col('#dfe3da')
+    C[np.broadcast_to(fosa,(nt,nx))]=col('#b9d3a6'); m=fosa&(z>232); C[m]=col('#cfe6d2')
+    gx=np.gradient(z,x,axis=1); gt=np.gradient(z,axis=0)*(nt-1)/PROF; n=np.sqrt(gx**2+gt**2+1); luz=np.array([-.62,.30,.72]); luz/=np.linalg.norm(luz)
+    s=(gx*luz[0]+gt*-luz[1]+luz[2])/n; s=gaussian_filter(s,(.8,1)); C=C*(np.clip(.52+.68*s,.56,1.1))[...,None]
+    C[np.broadcast_to(fosa,(nt,nx))&(dr<4.2)]=col('#3f86b5')
+    Wp,Hp=int((X1-X0+KX)*E)+2,int((YB-15)*E); I=np.zeros((Hp,Wp,4),np.uint8); filas=np.arange(Hp)[:,None]; C=np.clip(C,0,255).astype(np.uint8)
+    F=1400
+    for k in np.linspace(nt-1,0,F).round().astype(int):   # del fondo al frente
+        dx=int(round(KX*t[k,0]*E)); top=((z[k]-KY*t[k,0]*.62-15)*E).round().astype(int); sl=slice(dx,dx+nx); M=(filas>=top)&(filas<top+60); I[:,sl][M]=np.concatenate([np.broadcast_to(C[k],(Hp,nx,3))[M],np.full((M.sum(),1),255,np.uint8)],1)
+    dy=KY*.62; op=I[...,3]>0; cie=[(X0+c/E,15+op[:,c].argmax()/E) for c in range(0,Wp,4) if op[:,c].any()]   # la línea del horizonte
+    # la imagen empieza en y=15; se dibuja todo con 1 unidad = 1 píxel del examen
+    q=io.BytesIO(); Image.fromarray(I).save(q,'PNG'); ox,oy=-118,-8
     def pat(i,bg,d,w=26,h=20): return f'<pattern id="{i}" width="{w}" height="{h}" patternUnits="userSpaceOnUse"><rect width="{w}" height="{h}" fill="{bg}"/>{d}</pattern>'
-    b='<defs>'+pat('gr','#c98aa8','<path d="M6 3v8M2 7h8M19 12v7M15.500 15.500h7" stroke="#5a2a45" stroke-width="1.4"/>')+pat('gn','#e7a79b','<path d="M2 6q3 -4 6 0t6 0M13 15q3 -4 6 0t6 0" fill="none" stroke="#8a3f36" stroke-width="1.4"/>')+pat('cr','#8cb96a','<path d="M0 6h26M0 16h26M8 6v10M20 16v4M20 0v6" stroke="#3f6b2a" stroke-width="1.2"/>')+pat('de','#f0cf7a','<circle cx="6" cy="6" r="2.200" fill="#94700f"/><circle cx="18" cy="14" r="3" fill="#94700f"/>')+pat('ev','#e8b9d6','<path d="M3 12l4 -8l4 8M15 18l4 -8l4 8" fill="none" stroke="#8a4a78" stroke-width="1.3"/>')+pat('ar','#dcc7a2','<path d="M2 5h9M14 5h6M6 14h9M19 14h6" stroke="#7a6238" stroke-width="1.5"/>')+pat('pa','#cfd8dd','<path d="M0 .5h26M0 10h26M7 0v10M19 10v10" stroke="#55656e" stroke-width="1.3"/>',26,20)+pat('al','#9fc6de','<circle cx="5" cy="5" r="1.600" fill="#2b5f80"/><circle cx="14" cy="13" r="1.600" fill="#2b5f80"/><circle cx="22" cy="6" r="1.600" fill="#2b5f80"/>')+'</defs>'
-    P_=lambda d,c,e='':f'<path d="{d}" fill="{c}" stroke="#333" stroke-width="2" stroke-linejoin="round"{e}/>'
-    b+=rect(0,0,1000,560,'#f4f8fa')
-    b+=P_('M20 560V330L120 300L200 290L330 250V360L440 380V270L540 260L600 300L660 380L720 420Q800 455 880 425T980 445V560z','url(#gr)')
-    b+=P_('M20 330V215Q90 150 150 120Q205 105 240 160L300 235L330 262V250L200 290L120 300z','url(#gn)')+P_('M330 360V292H440V380z','url(#gn)')+P_('M440 270V210Q470 150 510 146Q550 150 575 215L600 300L540 260z','url(#gn)')
-    b+=P_('M330 292V262Q385 285 440 262V292z','url(#cr)')+P_('M510 146Q550 150 575 215L640 300L690 372L735 418Q800 455 880 425T980 445V470Q930 440 880 450T720 440L660 380L600 300L575 215z','url(#cr)')
-    b+=P_('M640 300L690 372L735 418Q790 452 850 432L800 372L735 330L690 312z','url(#de)')+P_('M735 330L800 372L850 432Q900 425 980 445V408Q880 400 800 372z','url(#ev)')+P_('M690 312L735 330L800 372Q880 400 980 408V318H860L840 330H740z','url(#ar)')+P_('M860 318L872 290H980V318z','url(#pa)')+P_('M742 330Q790 352 838 330L828 322H750z','url(#al)')
-    for d in ('M300 235L255 420','M330 250V470','M440 262V470','M600 300L560 470','M690 420L660 540'): b+=f'<path d="{d}" fill="none" stroke="#b3202a" stroke-width="3"/>'
-    for x,y,t in((110,430,'1'),(130,210,'1'),(505,205,'1'),(385,281,'2'),(655,352,'2'),(735,372,'3'),(900,414,'4'),(890,362,'5'),(935,305,'6'),(790,338,'7')): b+=f'<circle cx="{x}" cy="{y}" r="14" fill="#fff" stroke="#222" stroke-width="1.6"/>'+tx(x,y+7,t,20,'#222','middle',700)
-    for i,(p,t) in enumerate((('gr','1. Granito'),('gn','1. Gneis'),('cr','2. Cretácico'),('de','3. Mioceno detrítico'),('ev','4. Evaporitas'),('ar','5. Arcillas y margas'),('pa','6. Caliza del páramo'),('al','7. Aluvial'))): x=16+(i%4)*246; y=582+(i//4)*44; b+=rect(x,y,44,30,f'url(#{p})',' stroke="#333"')+tx(x+54,y+22,t,19)
-    b+=linea([(16,686),(60,686)],'#b3202a',3)+tx(70,692,'Falla',19); guarda('ri-2015-1b-geografia-1',1000,708,b,'')
+    b='<defs>'+pat('gr','#c98aa8','<path d="M6 3v8M2 7h8M19 12v7M15.500 15.500h7" stroke="#5a2a45" stroke-width="1.4"/>')+pat('gn','#e7a79b','<path d="M2 6q3 -4 6 0t6 0M13 15q3 -4 6 0t6 0" fill="none" stroke="#8a3f36" stroke-width="1.4"/>')+pat('cr','#8cb96a','<path d="M0 3h22M0 11h22M7 3v8M18 11v5M18 0v3" stroke="#3f6b2a" stroke-width="1.1"/>',22,16)+pat('de','#f0cf7a','<circle cx="6" cy="6" r="2.200" fill="#94700f"/><circle cx="18" cy="14" r="3" fill="#94700f"/>')+pat('ev','#e8b9d6','<path d="M3 9l3.500 -6l3.500 6M15 18l3.500 -6l3.500 6" fill="none" stroke="#8a4a78" stroke-width="1.3"/>')+pat('ar','#dcc7a2','<path d="M2 5h9M14 5h6M6 14h9M19 14h6" stroke="#7a6238" stroke-width="1.5"/>')+pat('pa','#cfd8dd','<path d="M0 .5h24M0 8.500h24M6 0v8M18 8v8" stroke="#55656e" stroke-width="1.2"/>',24,16)+pat('al','#9fc6de','<circle cx="4" cy="3" r="1.400" fill="#2b5f80"/><circle cx="11" cy="8" r="1.400" fill="#2b5f80"/><circle cx="18" cy="3" r="1.400" fill="#2b5f80"/>',20,11)+'</defs>'
+    pun=lambda p:'L'.join(f'{a:.1f} {c:.1f}' for a,c in p); ter=lambda a,c:[(u,v) for u,v in zip(x[::3],PF[::3]) if a<u<c]; Pf=lambda a:(a,float(np.interp(a,x,PF)))
+    def P_(p,c): return f'<path d="M{pun(p)}z" fill="url(#{c})" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>'
+    L=lambda p,w=2:f'<path d="M{pun(p)}" fill="none" stroke="#222" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
+    ct=[(892,438),(940,444),(980,459),(1020,471),(1072,463),(1120,441),(1160,436),(1220,446),(1292,459),(X1,464)]; cb=[(a,c+27) for a,c in ct]; cb[0]=(881,466)
+    d5=[(940,319),(956,344),(976,361)]; d4=d5+[(980,374),(996,396),(1028,414),(1068,429),(1128,439)]; e5=[(976,361),(1028,381),(1120,399),(1220,411),(X1,420)]
+    cara=P_([(X0,YB)]+[Pf(X0)]+ter(X0,X1)+[Pf(X1),(X1,YB)],'gr')
+    cara+=P_([Pf(X0)]+ter(X0,357)+[Pf(357),(296,312),(262,314),(208,321),(190,334),(X0,362)],'gn')+P_([Pf(357)]+ter(357,391.5)+[(392,238),(392,272),(345,273),(316,276)],'gn')
+    cara+=P_([(392,268),(440,276),(540,282),(540,364),(500,345),(470,346),(440,354),(396,347),(392,346)],'gn')+P_([(392,249),(540,249),(540,282),(440,276),(392,268)],'cr')+P_([(392,238),(540,238),(540,249),(392,249)],'al')
+    cara+=P_([(540,214)]+ter(540.5,687)+[Pf(687),(652,302),(600,318),(592,310),(544,338),(540,340)],'gn')
+    cara+=P_([Pf(842),Pf(842)]+ter(842,940)+[(940,319)]+d4[1:]+[(1120,441),(1072,463),(1020,471),(980,459),(940,444),(892,438),(908,397),(839,364),(853,334)],'de')
+    cara+=P_([Pf(774)]+ter(774,842)+[Pf(842),(853,334),(842,356),(768,306)],'cr')+P_([(839,364),(908,397),(898,423),(829,389)],'cr')+P_(ct+cb[::-1],'cr')
+    cara+=P_(d4[2:]+[(1160,436),(1220,446),(1292,459),(X1,464)]+e5[::-1],'ev')
+    cb5=[Pf(1113),(X1,318)]; cara+=P_([(940,319)]+ter(940,1113)+cb5+[(X1,420)]+e5[::-1][1:]+d5[::-1],'ar')+P_([Pf(1113)]+ter(1113,X1)+[Pf(X1),(X1,318)],'pa')
+    for p in ([(357,168),(268,388)],[(392,232),(392,420)],[(540,216),(540,424)],[(687,222),(616,408)],[(756,277),(712,424)],[(853,334),(842,358),(786,492)],[(908,397),(892,438),(852,538)],[(960,482),(956,540)],[(1104,476),(1100,540)],[(1224,475),(1208,540)]): cara+=L(p,2.6)
+    # cara lateral: las mismas capas, hacia el fondo
+    k=[295,318,420,464,491,YB]; lado=''
+    for a,c,p in zip(k,k[1:],('pa','ar','ev','cr','gr')): lado+=P_([(X1,a),(X1+KX,a-dy),(X1+KX,c-dy),(X1,c)],p)
+    lado+=f'<path d="M{X1} 295L{X1+KX} {295-dy:.1f}V{YB-dy:.1f}L{X1} {YB}z" fill="#1d2730" fill-opacity=".26"/>'
+    perfil=L(cie,1.8)
+    im=f'<image x="{X0}" y="15" width="{Wp/E:.1f}" height="{Hp/E:.1f}" href="data:image/png;base64,{base64.b64encode(q.getvalue()).decode()}"/>'
+    g=im+perfil+lado+cara
+    for X,Y,n_ in((330,300,'1'),(922,362,'3'),(1122,360,'5'),(1265,436,'4'),(1290,307,'6'),(1290,473,'2')): g+=f'<circle cx="{X}" cy="{Y}" r="{13 if n_=="5" else 11.5}" fill="#fff" stroke="#222" stroke-width="1.6"/>'+tx(X,Y+6,n_,17,'#222','middle',700)
+    W_=X1+KX-X0+40; b+=rect(0,0,W_,YB+3,'#f4f8fa')+f'<g transform="translate({ox},{oy})">{g}</g>'
+    for i,(p,s_) in enumerate((('gr','1. Granito'),('gn','1. Gneis'),('cr','2. Cretácico'),('de','3. Mioceno detrítico'),('ev','4. Evaporitas'),('ar','5. Arcillas y margas'),('pa','6. Caliza del páramo'),('al','Aluvial'))): X=20+(i%4)*330; Y=YB+14+(i//4)*52; b+=rect(X,Y,54,36,f'url(#{p})',' stroke="#333"')+tx(X+66,Y+26,s_,24)
+    guarda('ri-2015-1b-geografia-1',W_,YB+112,b,'')
 if __name__=='__main__':
     for n in sys.argv[1:] or 'africa industria agrario tren roma sil ue valencia corte'.split():
         globals()[n]()

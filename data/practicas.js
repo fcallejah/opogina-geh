@@ -8670,7 +8670,7 @@ const practicas = [
     examen: "ri-2015",
     parte: "Supuesto de Geografía, opción 1.A",
     disciplina: "Geografía",
-    titulo: "Una montaña al revés y un clima con letras",
+    titulo: "La cima que fue el fondo y un clima con letras",
     apartados: [
       "Análisis y comentario de la imagen y resolución de la cuestión planteada.",
       "Determine la clasificación climática de este lugar según la clasificación de Thornthwaite, con base en los datos climatológicos siguientes."
@@ -8709,14 +8709,14 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Corte geológico",
+        nombre: "Bloque geológico",
         tipo: "Gráfico",
         imagen: "assets/practicas/ri-2015-1b-geografia-1.jpg",
-        ancho: 1600,
-        alto: 1133,
-        alt: "Corte de una sierra a un valle, con números en cada tipo de roca",
-        solucion: "Sierra de zócalo y cobertera, y cuenca sedimentaria de la Meseta. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
-        credito: "Corte del examen redibujado por OPÓgina, con el relieve simplificado."
+        ancho: 1659,
+        alto: 821,
+        alt: "Bloque en perspectiva, de una sierra con un río encajado a una llanura y una meseta, con números en cada tipo de roca",
+        solucion: "Sierra de bloques fallados, con una fosa en medio, y cuenca sedimentaria de la Meseta. B₄, húmedo; r, poca o nula falta de agua; A’, megatérmico; a’, baja concentración en verano.",
+        credito: "Bloque del examen redibujado por OPÓgina a partir de la copia, con las mismas rocas, fallas y números; el relieve del fondo es aproximado."
       }
     ]
   },

@@ -3808,7 +3808,7 @@ const pautas = {
     error: "Hablar solo de las Vírgenes con Niño. El detalle es de otro tema."
   },
   "ri-2015-1a-geografia": {
-    pista: "Los estratos de la cima forman una cuna. Eso era un valle, no una montaña.",
+    pista: "Los estratos de la cima forman una cuna. Esa cima fue el fondo de un pliegue.",
     pasos: [
       "Describe: cima en forma de barco, estratos que se hunden hacia el centro, paredes calizas y laderas blandas con bosque.",
       "Explica: sinclinal colgado. La erosión vacía los anticlinales vecinos, y lo que era fondo queda arriba. Relieve invertido y modelado glaciar.",
@@ -3823,10 +3823,10 @@ const pautas = {
     pista: "Lo más joven está arriba en la cuenca y lo más viejo, arriba en la sierra.",
     pasos: [
       "Ordena en el tiempo: zócalo hercínico, mares del Mesozoico, orogenia alpina, relleno de la cuenca en el Mioceno y ríos del Cuaternario.",
-      "Describe las formas: sierra en bloque con fallas, cuestas en el borde, páramo, laderas y campiña, y terrazas con vega.",
+      "Describe las formas: dos bloques levantados y, entre ellos, una fosa hundida con su río; cuestas al pie de la sierra; campiña, y páramo.",
       "Explica: rocas duras arriba y blandas debajo dan relieve en mesas. La caliza protege.",
       "Resuelve B₄rA’a’: índice hídrico entre 80 y 100, muy húmedo; sin falta de agua; calor todo el año; verano con menos del 48 % de la eficacia térmica. Es un clima ecuatorial o tropical lluvioso.",
-      "Relaciona usos: pastos en la sierra, cereal en páramo y campiña, regadío en la vega. Impacto: yeseras, erosión y acuíferos. Medidas: restaurar canteras y conservar suelos."
+      "Relaciona usos: pastos en la sierra, prados y huerta en la vega de la fosa, cereal en páramo y campiña. Impacto: yeseras, erosión y acuíferos. Medidas: restaurar canteras y conservar suelos."
     ],
     terminos: [["Cobertera", "capas de sedimentos sobre el zócalo."], ["Evaporitas", "rocas formadas al secarse agua salada, como el yeso."], ["Páramo", "superficie alta y llana coronada por caliza."]],
     error: "Leer cada letra sin decir dónde se da ese clima."
