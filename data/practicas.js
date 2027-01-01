@@ -6018,11 +6018,12 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ib-2018-m-b-arte-1.jpg",
-        ancho: 336,
-        alto: 537,
+        ancho: 791,
+        alto: 1250,
         alt: "Joven de mármol que gira el cuerpo y tensa una honda",
         solucion: "Gian Lorenzo Bernini, _David_, 1623-1624. Mármol. Galería Borghese, Roma.",
-        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+        credito: "La misma fotografía del examen, con más calidad; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
+        enlaces: [["Dónde se publicó", "https://www.vogue.com/article/hamish-bowles-bernini-borghese-rome"]]
       }
     ]
   },

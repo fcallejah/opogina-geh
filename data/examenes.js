@@ -953,7 +953,7 @@ const examenes = [
     id: "ib-2018",
     ccaa: "ES-IB", ano: 2018, titulo: "Práctico, opciones A y B de cada isla",
     convocatoria: "Proceso selectivo 2018 · Mallorca e Ibiza", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1x6d1_bUJJzOeO4IF557s-Y2tqCafOSVV/view",
+    drive: "https://drive.google.com/file/d/12kQVuxMZ_fWM5T654VzrJ9dyu7qeFyh5/view",
     pdf: "examenes/2018-illes-balears-practico-opciones-a-y-b-de-cada-isla.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14029" },
