@@ -167,3 +167,14 @@
 }
 
 .topic-ediciones { margin: 0 0 14px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+
+/* Obras que se abren al tocarlas (herramientas/obras.py) */
+.topic-content .work-link, .work-link { color: inherit; text-decoration: underline dotted 1.5px var(--green); text-underline-offset: 4px; cursor: zoom-in; }
+.work-link::after { content: ""; display: inline-block; width: .82em; height: .82em; margin-left: .22em; vertical-align: -.06em; background: var(--green); -webkit-mask: var(--marco) center / contain no-repeat; mask: var(--marco) center / contain no-repeat; --marco: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.400' stroke-linejoin='round' stroke-linecap='round'%3E%3Crect x='2.500' y='3.500' width='19' height='17'/%3E%3Cpath d='M3 17.500l5.500-6 4.500 5 3-3 5 5'/%3E%3Ccircle cx='15.500' cy='8.500' r='1.200'/%3E%3C/svg%3E"); }
+.work-link:hover { text-decoration-style: solid; }
+.figure-viewer p small { display: block; margin-top: 4px; font-size: 12px; opacity: .8; }
+.figure-viewer p a { color: #fff; }
+.figure-viewer .work-nav { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 0 16px max(14px, env(safe-area-inset-bottom)); overflow: visible; }
+.figure-viewer .work-nav[hidden] { display: none; }
+.figure-viewer .work-nav button { position: static; }
+@media print { .work-link { text-decoration: none; } .work-link::after { content: none; } }

@@ -23,7 +23,8 @@
 
   // Las imágenes comentadas se amplían al tocarlas; otro toque las acerca más.
   const figuras = [...document.querySelectorAll(".art-figure img")];
-  if (figuras.length) {
+  const enlacesObra = [...document.querySelectorAll(".work-link")];
+  if (figuras.length || enlacesObra.length) {
     const lupa = crear("dialog", "figure-viewer");
     const lienzo = crear("div"), ampliada = crear("img"), pie = crear("p"), salir = crear("button", "with-x", "Cerrar");
     salir.type = "button";
@@ -34,8 +35,50 @@
       lupa.classList.toggle("is-zoomed", si);
       if (si) lienzo.scrollTo(ampliada.offsetWidth * x - lienzo.clientWidth / 2, ampliada.offsetHeight * y - lienzo.clientHeight / 2);
     };
+    // Las obras nombradas en el texto abren su imagen aquí mismo; si son varias, se pasa de una a otra.
+    const mandos = crear("div", "work-nav"), anterior = crear("button", "", "Anterior"), cuenta = crear("span"), siguiente = crear("button", "", "Siguiente");
+    anterior.type = siguiente.type = "button";
+    mandos.append(anterior, cuenta, siguiente);
+    mandos.hidden = true;
+    lupa.append(mandos);
+    let obras = null, lista = [], cual = 0;
+    const verObra = () => {
+      const { imagen, alt, pie: titulo, credito, practica, donde } = obras[lista[cual]];
+      ampliada.src = `../${imagen}`;
+      ampliada.alt = alt;
+      pie.innerHTML = `<strong>${titulo}</strong>`;
+      if (practica) {
+        const enlace = crear("a", "", donde);
+        enlace.href = `../compartir/${practica}.html`;
+        pie.append(" Cayó en ", enlace, ".");
+      }
+      if (credito) pie.append(crear("small", "", credito));
+      mandos.hidden = lista.length < 2;
+      cuenta.textContent = `${cual + 1} de ${lista.length}`;
+      acercar(false);
+    };
+    const pasar = salto => { cual = (cual + salto + lista.length) % lista.length; verObra(); };
+    anterior.addEventListener("click", () => pasar(-1));
+    siguiente.addEventListener("click", () => pasar(1));
+    lupa.addEventListener("keydown", evento => {
+      if (mandos.hidden) return;
+      if (evento.key === "ArrowLeft") pasar(-1);
+      if (evento.key === "ArrowRight") pasar(1);
+    });
+    for (const enlace of enlacesObra) enlace.addEventListener("click", async evento => {
+      if (evento.ctrlKey || evento.metaKey || evento.shiftKey) return;
+      evento.preventDefault();
+      try {
+        obras ||= await (await fetch("../data/obras.json", { cache: "no-cache" })).json();
+        lista = enlace.dataset.obras.split(" ").filter(clave => obras[clave]);
+        cual = 0;
+        verObra();
+        lupa.showModal();
+      } catch (error) { location.href = enlace.href; } // Sin los datos, se abre la imagen sola.
+    });
     for (const imagen of figuras) {
       const ver = () => {
+        mandos.hidden = true;
         ampliada.src = imagen.src;
         ampliada.alt = imagen.alt;
         pie.textContent = imagen.parentElement.querySelector("strong").textContent;

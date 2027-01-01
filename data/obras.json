@@ -1,0 +1,310 @@
+{
+ "bernini-david": {
+  "imagen": "assets/practicas/ib-2018-m-b-arte-1.jpg",
+  "alt": "Joven de mármol que gira el cuerpo y tensa una honda",
+  "pie": "Gian Lorenzo Bernini, <em>David</em>, 1623-1624. Mármol. Galería Borghese, Roma.",
+  "credito": "La misma fotografía del examen, con más calidad; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
+  "practica": "ib-2018-m-b-arte",
+  "donde": "Illes Balears, 2018"
+ },
+ "bernini-proserpina": {
+  "imagen": "assets/practicas/ga-2021-a-arte-3.jpg",
+  "alt": "Hombre que levanta a una mujer que se resiste",
+  "pie": "Gian Lorenzo Bernini, <em>El rapto de Proserpina</em>, 1621-1622. Galería Borghese, Roma.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "ga-2021-a-arte",
+  "donde": "Galicia, 2021"
+ },
+ "bernini-ludovica": {
+  "imagen": "assets/practicas/ce-2018-3d-arte-1.jpg",
+  "alt": "Figura femenina de mármol blanco tendida sobre un lecho, con la mano en el pecho",
+  "pie": "Gian Lorenzo Bernini, <em>La beata Ludovica Albertoni</em>, 1671-1674. San Francesco a Ripa, Roma.",
+  "credito": "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
+  "practica": "ce-2018-3d-arte",
+  "donde": "Ceuta, 2018"
+ },
+ "bernini-alma": {
+  "imagen": "assets/practicas/cl-2026-t5-arte-1.jpg",
+  "alt": "Busto de mármol de un hombre que grita",
+  "pie": "Gian Lorenzo Bernini, <em>Alma condenada</em>, hacia 1619. Embajada de España ante la Santa Sede, Roma.",
+  "credito": "Foto de Sailko; no es la misma toma del examen.",
+  "practica": "cl-2026-t5-arte",
+  "donde": "Castilla y León, 2026"
+ },
+ "bernini-costanza": {
+  "imagen": "assets/practicas/cl-2021-t12-arte-3.jpg",
+  "alt": "Busto femenino de cabello suelto y camisa entreabierta",
+  "pie": "Gian Lorenzo Bernini, <em>Costanza Bonarelli</em>, hacia 1636-1638. Museo del Bargello, Florencia.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "cl-2021-t12-arte",
+  "donde": "Castilla y León, 2021"
+ },
+ "bernini-apolo": {
+  "imagen": "assets/figuras/61-apol.jpg",
+  "alt": "Apolo alcanza a Dafne, cuyos dedos se convierten en hojas",
+  "pie": "Bernini, <em>Apolo y Dafne</em>, 1622-1625. Galería Borghese, Roma.",
+  "credito": "Dominio público, Wikimedia Commons."
+ },
+ "bernini-plaza": {
+  "imagen": "assets/figuras/61-plaza.jpg",
+  "alt": "La plaza de San Pedro vista desde lo alto, con la columnata y el obelisco",
+  "pie": "Gian Lorenzo Bernini, plaza de San Pedro, Vaticano, 1656-1667.",
+  "credito": "Foto: Diliff, Wikimedia Commons, CC BY-SA 3.0."
+ },
+ "sant-ivo": {
+  "imagen": "assets/practicas/an-2004-2-arte-1.jpg",
+  "alt": "Planta de una iglesia que combina triángulos y semicírculos",
+  "pie": "Francesco Borromini, planta de Sant’Ivo alla Sapienza, Roma, 1642-1660.",
+  "credito": "Grabado de Sebastiano Giannini, 1720, Getty Research Institute, dominio público. No se sabe qué dibujo de la planta se usó en el examen.",
+  "practica": "an-2004-2-arte",
+  "donde": "Andalucía, 2004"
+ },
+ "guarini": {
+  "imagen": "assets/practicas/cl-2006-1-arte-1.jpg",
+  "alt": "Cúpula vista desde abajo, con nervios que se cruzan y forman una estrella",
+  "pie": "Guarino Guarini, cúpula de San Lorenzo, Turín, 1668-1687.",
+  "credito": "La misma obra que recordaron los opositores: Elisa Marianini, CC BY-SA 4.0, Wikimedia Commons.",
+  "practica": "cl-2006-1-arte",
+  "donde": "Castilla y León, 2006"
+ },
+ "caravaggio-mateo": {
+  "imagen": "assets/figuras/61-voca.jpg",
+  "alt": "Cristo señala a Mateo, sentado a una mesa con otros hombres",
+  "pie": "Caravaggio, <em>La vocación de san Mateo</em>, 1599-1600. San Luis de los Franceses, Roma.",
+  "credito": "Dominio público, Wikimedia Commons."
+ },
+ "caravaggio-tomas": {
+  "imagen": "assets/practicas/nc-2021-b-arte-1.jpg",
+  "alt": "Un hombre mete el dedo en la herida del costado de otro ante dos testigos",
+  "pie": "Caravaggio, <em>La incredulidad de santo Tomás</em>, hacia 1601-1602. Palacio de Sanssouci, Potsdam.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "nc-2021-b-arte",
+  "donde": "Comunidad Foral de Navarra, 2021"
+ },
+ "caravaggio-pablo": {
+  "imagen": "assets/practicas/cm-2006-arte-1.jpg",
+  "alt": "Hombre caído en el suelo con los brazos abiertos, bajo un caballo",
+  "pie": "Caravaggio, <em>La conversión de san Pablo</em>, 1600-1601. Capilla Cerasi, Santa Maria del Popolo, Roma.",
+  "credito": "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público.",
+  "practica": "cm-2006-arte",
+  "donde": "Castilla-La Mancha, 2006"
+ },
+ "caravaggio-judit": {
+  "imagen": "assets/practicas/ib-2021-n-b-arte-1.jpg",
+  "alt": "Una joven con camisa blanca corta el cuello a un hombre en la cama; una anciana espera al lado",
+  "pie": "Caravaggio, <em>Judit y Holofernes</em>, hacia 1599. Galería Nacional de Arte Antiguo, Palacio Barberini, Roma.",
+  "credito": "Imagen tomada del examen, puesta derecha.",
+  "practica": "ib-2021-n-b-arte",
+  "donde": "Illes Balears, 2021"
+ },
+ "artemisia-judit": {
+  "imagen": "assets/practicas/ib-2021-m-a-arte-1.jpg",
+  "alt": "Dos mujeres sujetan a un hombre sobre una cama y una de ellas le corta el cuello",
+  "pie": "Artemisia Gentileschi, <em>Judit decapitando a Holofernes</em>, hacia 1620. Galería de los Uffizi, Florencia.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "ib-2021-m-a-arte",
+  "donde": "Illes Balears, 2021"
+ },
+ "artemisia-laud": {
+  "imagen": "assets/practicas/ib-2026-m-b-arte-1.jpg",
+  "alt": "Mujer con turbante y vestido azul que toca un laúd y mira de frente",
+  "pie": "Artemisia Gentileschi, <em>Autorretrato como tañedora de laúd</em>, hacia 1615-1618. Wadsworth Atheneum, Hartford.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "ib-2026-m-b-arte",
+  "donde": "Illes Balears, 2026"
+ },
+ "latour-magdalena": {
+  "imagen": "assets/practicas/ce-2021-arte-6.jpg",
+  "alt": "Mujer sentada de noche ante un espejo y una calavera, con una sola vela",
+  "pie": "Georges de La Tour, <em>La Magdalena penitente</em>, hacia 1635-1640. National Gallery of Art, Washington.",
+  "credito": "Dominio público, Wikimedia Commons.",
+  "practica": "ce-2021-arte",
+  "donde": "Ceuta, 2021"
+ },
+ "latour-pulga": {
+  "imagen": "assets/practicas/cb-2016-c1-arte-1.jpg",
+  "alt": "Mujer sentada a la luz de una vela, con la camisa abierta, que aprieta algo entre los dedos",
+  "pie": "Georges de La Tour, <em>La mujer de la pulga</em>, hacia 1638. Musée Lorrain, Nancy.",
+  "credito": "Dominio público, Wikimedia Commons.",
+  "practica": "cb-2016-c1-arte",
+  "donde": "Cantabria, 2016"
+ },
+ "versalles": {
+  "imagen": "assets/figuras/61-vers.jpg",
+  "alt": "La Galería de los Espejos de Versalles",
+  "pie": "Jules Hardouin-Mansart y Charles Le Brun, Galería de los Espejos, Versalles, 1678-1684.",
+  "credito": "Foto: Myrabella, Wikimedia Commons, CC BY-SA 3.0."
+ },
+ "rubens-cristo": {
+  "imagen": "assets/practicas/ri-2025-arte-1.jpg",
+  "alt": "Cristo solo en la cruz, con la cabeza alzada, sobre un cielo casi negro",
+  "pie": "Peter Paul Rubens, <em>Cristo en la cruz</em>, hacia 1610-1611. Museo Real de Bellas Artes de Amberes.",
+  "credito": "Dominio público. Imagen tomada del examen.",
+  "practica": "ri-2025-arte",
+  "donde": "La Rioja, 2025"
+ },
+ "rubens-magos": {
+  "imagen": "assets/practicas/ib-2024-e-a-arte-2.jpg",
+  "alt": "Escena agitada con reyes, criados musculosos y caballos ante la Virgen y el Niño",
+  "pie": "Peter Paul Rubens, <em>La Adoración de los Magos</em>, 1609 y 1628-1629. Museo del Prado, Madrid.",
+  "credito": "Imagen tomada del examen, girada: allí salía tumbada.",
+  "practica": "ib-2024-e-a-arte",
+  "donde": "Illes Balears, 2024"
+ },
+ "rembrandt-ronda": {
+  "imagen": "assets/figuras/61-rond.jpg",
+  "alt": "Compañía de milicianos que se pone en marcha, con dos oficiales iluminados al frente",
+  "pie": "Rembrandt, <em>La ronda de noche</em>, 1642. Rijksmuseum, Ámsterdam.",
+  "credito": "Dominio público, Wikimedia Commons."
+ },
+ "rembrandt-tormenta": {
+  "imagen": "assets/practicas/ib-2021-e-a-arte-1.jpg",
+  "alt": "Barca con vela que se levanta entre olas, con figuras asustadas y una luz a la izquierda",
+  "pie": "Rembrandt, <em>La tormenta en el mar de Galilea</em>, 1633. Óleo sobre lienzo, 160 × 127 cm. Robada en 1990 del museo Isabella Stewart Gardner, de Boston.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "ib-2021-e-a-arte",
+  "donde": "Illes Balears, 2021"
+ },
+ "vermeer-delft": {
+  "imagen": "assets/practicas/ib-2023-a-arte-1.jpg",
+  "alt": "Vista de una ciudad con torres y puertas junto al agua, bajo un cielo de nubes",
+  "pie": "Johannes Vermeer, <em>Vista de Delft</em>, hacia 1660-1661. Óleo sobre lienzo, 96,5 × 115,7 cm. Mauritshuis, La Haya.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "ib-2023-a-arte",
+  "donde": "Illes Balears, 2023"
+ },
+ "vermeer-carta": {
+  "imagen": "assets/practicas/ar-2018-c2-arte-1.jpg",
+  "alt": "Interior visto a través de una puerta: una dama con laúd recibe una carta de su criada",
+  "pie": "Johannes Vermeer, <em>La carta de amor</em>, hacia 1669-1670. Rijksmuseum, Ámsterdam.",
+  "credito": "Dominio público, Wikimedia Commons.",
+  "practica": "ar-2018-c2-arte",
+  "donde": "Aragón, 2018"
+ },
+ "peeters": {
+  "imagen": "assets/practicas/cb-2026-a-arte-2.jpg",
+  "alt": "Mesa con jarrón de flores, copa dorada, frutos secos, rosquillas y jarra de metal",
+  "pie": "Clara Peeters, <em>Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre</em>, 1611. Museo del Prado, Madrid.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "cb-2026-a-arte",
+  "donde": "Cantabria, 2026"
+ },
+ "obradoiro": {
+  "imagen": "assets/figuras/61-obra.jpg",
+  "alt": "Fachada del Obradoiro de la catedral de Santiago",
+  "pie": "Fernando de Casas Novoa, fachada del Obradoiro, Santiago de Compostela, 1738-1750.",
+  "credito": "Foto: Joseolgon, Wikimedia Commons, CC BY 4.0."
+ },
+ "mena": {
+  "imagen": "assets/figuras/61-mena.jpg",
+  "alt": "Magdalena de madera policromada que contempla un crucifijo",
+  "pie": "Pedro de Mena, <em>Magdalena penitente</em>, 1664. Museo Nacional de Escultura, Valladolid (depósito del Prado).",
+  "credito": "Foto: Nicolás Pérez, Wikimedia Commons, CC BY-SA 4.0."
+ },
+ "roldana-ecce": {
+  "imagen": "assets/practicas/cm-2021-arte-1.jpg",
+  "alt": "Escultura de un hombre con corona de espinas, manto rojo y una caña en la mano",
+  "pie": "Luisa Roldán, la Roldana, <em>Ecce Homo</em>, 1684. Catedral de Cádiz.",
+  "credito": "Imagen de la copia de un preparador; coincide con la de otra copia.",
+  "practica": "cm-2021-arte",
+  "donde": "Castilla-La Mancha, 2021"
+ },
+ "roldana-desposorios": {
+  "imagen": "assets/practicas/an-2023-a-arte-1.jpg",
+  "alt": "Grupo de barro policromado con la Virgen, el Niño, santas y ángeles",
+  "pie": "Luisa Roldán, la Roldana, <em>Los desposorios místicos de santa Catalina</em>, finales del siglo XVII. Hispanic Society, Nueva York.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "an-2023-a-arte",
+  "donde": "Andalucía, 2023"
+ },
+ "salzillo": {
+  "imagen": "assets/practicas/vc-2019-arte-2.jpg",
+  "alt": "Grupo de madera policromada en un retablo dorado: la Virgen, el Niño y san José, con dos santos a los lados",
+  "pie": "Francisco Salzillo, <em>Sagrada Familia</em>, hacia 1765. Iglesia de Santiago, Orihuela.",
+  "credito": "Fotografía: Vicente Moreno, en Alcantarilla Digital. Se incluye como cita, con fines docentes.",
+  "practica": "vc-2019-arte",
+  "donde": "Comunitat Valenciana, 2019"
+ },
+ "zurbaran-cacharros": {
+  "imagen": "assets/practicas/cb-2026-a-arte-1.jpg",
+  "alt": "Cuatro recipientes alineados sobre una repisa y fondo negro",
+  "pie": "Francisco de Zurbarán, <em>Bodegón con cacharros</em>, hacia 1650. Museo del Prado, Madrid.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "cb-2026-a-arte",
+  "donde": "Cantabria, 2026"
+ },
+ "zurbaran-virgen": {
+  "imagen": "assets/practicas/ex-2021-a-arte-1.jpg",
+  "alt": "Niña vestida de rojo dormida con la cabeza en la mano y un libro en el regazo",
+  "pie": "Francisco de Zurbarán, <em>La Virgen niña dormida</em>, hacia 1655. Catedral de Jerez de la Frontera.",
+  "credito": "Dominio público; imagen tomada del examen.",
+  "practica": "ex-2021-a-arte",
+  "donde": "Extremadura, 2021"
+ },
+ "velazquez-meninas": {
+  "imagen": "assets/figuras/55-meninas.jpg",
+  "alt": "La infanta Margarita rodeada de sus damas; a la izquierda, el pintor ante un gran lienzo",
+  "pie": "Diego Velázquez, <em>Las meninas</em>, 1656. Museo del Prado, Madrid.",
+  "credito": "Dominio público, Wikimedia Commons."
+ },
+ "velazquez-breda": {
+  "imagen": "assets/figuras/62-bred.jpg",
+  "alt": "Spínola recibe las llaves de Breda; detrás, un bosque de lanzas",
+  "pie": "Velázquez, <em>La rendición de Breda</em>, h. 1635. Museo del Prado, Madrid.",
+  "credito": "Dominio público, Wikimedia Commons."
+ },
+ "velazquez-inocencio": {
+  "imagen": "assets/practicas/an-2006-1-arte-1.jpg",
+  "alt": "Hombre maduro sentado en un sillón, con manto rojo y mirada desconfiada",
+  "pie": "Diego Velázquez, <em>Retrato de Inocencio X</em>, 1650. Galería Doria Pamphilj, Roma.",
+  "credito": "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público.",
+  "practica": "an-2006-1-arte",
+  "donde": "Andalucía, 2006"
+ },
+ "velazquez-medici": {
+  "imagen": "assets/practicas/as-2025-arte-1.jpg",
+  "alt": "Fachada de un jardín con arco tapiado por tablones, balaustrada y cipreses",
+  "pie": "Diego Velázquez, <em>Vista del jardín de la Villa Medici en Roma</em> (<em>La tarde</em>). Museo del Prado, Madrid.",
+  "credito": "Imagen tomada del examen.",
+  "practica": "as-2025-arte",
+  "donde": "Principado de Asturias, 2025"
+ },
+ "murillo": {
+  "imagen": "assets/practicas/ml-2025-a-arte-3.jpg",
+  "alt": "Niño sentado con un cayado que apoya la mano en una oveja",
+  "pie": "Bartolomé Esteban Murillo, <em>El buen pastor</em>, hacia 1660. Museo del Prado, Madrid.",
+  "credito": "Dominio público. Imagen tomada del examen.",
+  "practica": "ml-2025-a-arte",
+  "donde": "Melilla, 2025"
+ },
+ "valdes-leal": {
+  "imagen": "assets/practicas/cl-2026-t12-arte-3.jpg",
+  "alt": "Esqueleto que apaga una vela sobre un montón de libros, ropajes y objetos de poder",
+  "pie": "Juan de Valdés Leal, <em>In ictu oculi</em>, 1670-1672. Hospital de la Caridad, Sevilla.",
+  "credito": "Dominio público.",
+  "practica": "cl-2026-t12-arte",
+  "donde": "Castilla y León, 2026"
+ },
+ "tiziano-urbino": {
+  "imagen": "assets/practicas/cl-2024-t12-arte-3.jpg",
+  "alt": "Mujer desnuda recostada con un ramillete y un perro a los pies",
+  "pie": "Tiziano, <em>Venus de Urbino</em>, 1538. Galería Uffizi, Florencia.",
+  "credito": "Dominio público; imagen tomada del examen.",
+  "practica": "cl-2024-t12-arte",
+  "donde": "Castilla y León, 2024"
+ },
+ "tiziano-amor": {
+  "imagen": "assets/practicas/ce-2025-arte-1-1.jpg",
+  "alt": "Una mujer vestida de blanco y otra casi desnuda, sentadas en un sarcófago que sirve de fuente; un niño mete la mano en el agua",
+  "pie": "Tiziano, <em>Amor sagrado y amor profano</em>, hacia 1514. Galería Borghese, Roma.",
+  "credito": "Dominio público. Imagen tomada del examen.",
+  "practica": "ce-2025-arte-1",
+  "donde": "Ceuta, 2025"
+ },
+ "tiziano-muhlberg": {
+  "imagen": "assets/figuras/60-muhl.jpg",
+  "alt": "Carlos V a caballo, con armadura y lanza, ante un paisaje al atardecer",
+  "pie": "Tiziano, <em>Carlos V en la batalla de Mühlberg</em>, 1548. Museo del Prado, Madrid.",
+  "credito": "Dominio público, Wikimedia Commons."
+ }
+}
