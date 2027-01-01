@@ -420,6 +420,36 @@ const examenes = [
     nota: "Reconstrucción no oficial en PDF, con marca de agua; su última página dice qué falta por confirmar. La fuente es la copia de un preparador, con comentarios para la solución."
   },
   {
+    id: "ri-2025",
+    ccaa: "ES-RI", ano: 2025, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1zkkjpvGj3LbmOGAyCvdusvPt9p-QHlgB/view",
+    pdf: "examenes/2025-la-rioja-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14013" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+  },
+  {
+    id: "ce-2025",
+    ccaa: "ES-CE", ano: 2025, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1RPj1MCeq5ROh_ZY67fOs2xW0mNP7Apt0/view",
+    pdf: "examenes/2025-ceuta-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14028" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El mapa del tiempo puede no ser el exacto."
+  },
+  {
+    id: "ml-2025",
+    ccaa: "ES-ML", ano: 2025, titulo: "Tema y práctico",
+    convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
+    drive: "https://drive.google.com/file/d/1GZ72TfnX7RC9uxGnmhWLThyxXfHT6KU-/view",
+    pdf: "examenes/2025-melilla-tema-y-practico.pdf",
+    reconstruccion: true,
+    fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14014" },
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Arte es lo que cayó; en Historia y Geografía se conoce el asunto, no el documento exacto."
+  },
+  {
     id: "mc-2025",
     ccaa: "ES-MC", ano: 2025, titulo: "Prueba práctica",
     convocatoria: "Orden de 20/11/2024", tipo: "Práctico",
@@ -1349,7 +1379,7 @@ const examenes = [
     ccaa: "ES-CE", ano: 2025, titulo: "Mapa del tiempo del práctico (comentario)",
     convocatoria: "Proceso selectivo 2025", tipo: "Práctico",
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, preparador", url: "https://rafaelmontes.net/blog/como-comentar-un-mapa-del-tiempo-en-las-oposiciones-de-geografia-e-historia/" },
-    nota: "Vídeo que resuelve uno de los ejercicios de Ceuta 2025; no reproduce el resto del examen."
+    nota: "Vídeo que resuelve uno de los ejercicios de Ceuta 2025; el resto del examen está en su propia ficha."
   },
   {
     ccaa: "ES-AS", ano: 2021, titulo: "Criterios de valoración",

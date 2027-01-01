@@ -5091,6 +5091,186 @@ const pautas = {
     terminos: [["Aprendizaje basado en proyectos", "el que parte de un reto y acaba en un producto real."], ["Historia oral", "la que usa entrevistas como fuente."], ["Codocencia", "dos docentes que trabajan juntos en un grupo."]],
     error: "Dejar el producto para la última semana."
   },
+  "ri-2025-historia": {
+    pista: "Fíjate en la fórmula que cierra cada punto: nadie la escribiría en un sermón.",
+    pasos: [
+      "Clasifica: decreto dogmático, fuente primaria de carácter religioso y jurídico. Lo aprueba una asamblea de obispos presidida por tres legados del papa.",
+      "Resume: el preámbulo dice que hay errores nuevos; el primer canon afirma que Adán perdió la gracia; el segundo, que esa culpa pasa a todos sus descendientes.",
+      "Identifica al rival: Lutero cree que el pecado original corrompe del todo al ser humano y que solo salva la fe. Otros lo rebajaban a un mal ejemplo. Trento busca un punto medio: el bautismo lo borra, y la voluntad queda débil, pero libre.",
+      "Contextualiza: convocatoria de Paulo III, apertura en diciembre de 1545, presión de Carlos V para pacificar Alemania y guerra de Esmalcalda en 1546.",
+      "Cierra: tres etapas hasta 1563; siete sacramentos, seminarios, obispos residentes, catecismo. Discute los nombres: ¿Contrarreforma o Reforma católica? Jedin propuso usar los dos."
+    ],
+    terminos: [["Anatema", "condena que aparta de la Iglesia."], ["Canon", "cada norma breve de un concilio."], ["Legado", "enviado que representa al papa."]],
+    error: "Explicar solo la doctrina y olvidar a Lutero, que es a quien se responde."
+  },
+  "ri-2025-geografia": {
+    pista: "Los dos dibujos cuentan el mismo dato. Pregúntate qué mide la superficie en cada uno.",
+    pasos: [
+      "Clasifica: arriba, mapa de coropletas por condados; debajo, cartograma o anamorfosis, que cambia el tamaño de cada lugar según su población.",
+      "Lee el color: rojo, victoria republicana; azul, demócrata. Cuanto más intenso, mayor porcentaje.",
+      "Compara: el primero parece casi todo rojo porque el interior es extenso y está poco poblado. En el segundo crecen Nueva York, Los Ángeles, Chicago o Miami, y los colores se equilibran.",
+      "Explica: el voto sigue la división entre ciudad y campo, con matices de renta, estudios, origen y religión. Señala los suburbios y los estados decisivos.",
+      "Relaciona: el presidente se elige por votos electorales, 538 en total, y casi todos los estados los dan enteros al ganador. En 2024 Trump ganó 312 a 226, con una diferencia de punto y medio en votos."
+    ],
+    terminos: [["Cartograma", "mapa deformado en proporción a un dato."], ["Condado", "división administrativa menor que el estado."], ["Colegio Electoral", "los 538 compromisarios que eligen al presidente."]],
+    error: "Decir que el mapa de abajo está mal hecho, o deducir del de arriba una victoria aplastante."
+  },
+  "ri-2025-arte": {
+    pista: "El tema es idéntico. Mira qué hace cada uno con la luz y con la línea.",
+    pasos: [
+      "Identifica: Rubens, recién llegado de Italia, en el Amberes católico; Gauguin, en Pont-Aven, Bretaña.",
+      "Analiza el primero: cuerpo atlético, luz lateral, fondo oscuro, diagonal de los brazos y mirada al cielo. Ecos de Miguel Ángel, Tiziano y Caravaggio.",
+      "Analiza el segundo: colores planos sin sombra, contorno oscuro, cruz cortada por el marco y campesinas que rezan. Es el cloisonismo, que recuerda a los esmaltes y vidrieras.",
+      "Interpreta: Rubens busca conmover al fiel, como pide Trento. Gauguin pinta la visión de unas mujeres; se inspira en una talla de la capilla de Trémalo.",
+      "Compara: ilusión de volumen frente a superficie; un encargo devoto frente a una búsqueda personal. De aquí salen el simbolismo, los nabis y el fauvismo."
+    ],
+    terminos: [["Cloisonismo", "pintura de colores planos cercados por una línea oscura."], ["Sintetismo", "simplificar forma y color para expresar una idea."], ["Primitivismo", "buscar modelos fuera de la tradición académica."]],
+    error: "Hacer dos comentarios seguidos sin compararlos."
+  },
+  "ce-2025-historia-1": {
+    pista: "Son dos autores. Busca en qué se contradicen: uno nombra una ciudad y el otro dice que se calló sobre lo demás.",
+    pasos: [
+      "Clasifica: dos fuentes historiográficas favorables a Roma. Polibio escribe en griego en el siglo II a. C.; Livio, en latín, en época de Augusto.",
+      "Resume: Asdrúbal, yerno de Amílcar y fundador de Cartagena, acepta no cruzar el Ebro en armas. Livio añade la libertad de Sagunto.",
+      "Explica las causas: tras perder la primera guerra púnica (241 a. C.), Cartago se rehace con la plata y los soldados de Hispania. Roma teme a los galos y quiere ganar tiempo.",
+      "Plantea el debate: Sagunto está al sur del Ebro. ¿Tenía Roma un acuerdo aparte? ¿Inventó Livio la cláusula para culpar a Aníbal? Algunos historiadores han llegado a proponer otro río, como el Júcar.",
+      "Cierra: Aníbal toma Sagunto en 219 a. C.; segunda guerra púnica (218-201 a. C.); desembarco en Ampurias y comienzo de la conquista romana."
+    ],
+    terminos: [["Bárcidas", "familia de Amílcar, Asdrúbal y Aníbal."], ["_Casus belli_", "hecho que justifica una guerra."], ["Analística", "historia romana contada año a año."]],
+    error: "Dar la versión de Livio por segura sin contrastarla con la de Polibio."
+  },
+  "ce-2025-historia-2": {
+    pista: "El autor es un obispo galo que nunca estuvo allí. ¿A quién presenta como víctima?",
+    pasos: [
+      "Clasifica: texto narrativo de un obispo católico del reino franco, contemporáneo de los hechos. Ingunda era una princesa franca.",
+      "Resume: conversión de Hermenegildo, ruptura con su padre, alianza con Bizancio, soborno de Leovigildo y derrota.",
+      "Contextualiza: Leovigildo (568-586) unifica el territorio y refuerza la corona. Asocia a sus hijos al trono en 573. El sur está en parte en manos bizantinas desde 552.",
+      "Matiza: fue un conflicto político además de religioso. Juan de Bíclaro, católico y godo, lo llama tirano, es decir, usurpador. Hermenegildo se rebeló en 579 y cayó en 584; murió en 585.",
+      "Cierra: Recaredo se convierte al catolicismo y el III Concilio de Toledo (589) lo hace oficial. El silencio sobre Hermenegildo duró siglos, hasta su canonización en 1585, con Felipe II."
+    ],
+    terminos: [["Arrianismo", "doctrina cristiana que niega que el Hijo sea igual al Padre."], ["Tirano", "en la época, el que se alza contra el rey legítimo."], ["Sueldo", "moneda de oro; en latín, _solidus_."]],
+    error: "Contarlo solo como la historia de un mártir."
+  },
+  "ce-2025-arte-1": {
+    pista: "La fuente es un sarcófago antiguo. Y cuidado: la mujer desnuda no es la menos noble.",
+    pasos: [
+      "Identifica: óleo sobre lienzo del joven Tiziano, aún cerca de Giorgione. Encargo ligado a la boda del veneciano Niccolò Aurelio con Laura Bagarotto, en 1514.",
+      "Describe: dos mujeres de rostro parecido, Cupido en el centro, sarcófago con relieves y paisaje partido: fortaleza a la izquierda, lago e iglesia a la derecha.",
+      "Analiza: el color construye la forma; luz cálida, pincelada suelta, formato apaisado y equilibrio entre vestido y desnudo, rojo y blanco.",
+      "Interpreta: el título es posterior. Panofsky vio las dos Venus del neoplatonismo: la celeste, desnuda, y la terrenal, vestida. Otros leen un cuadro de bodas en el que Venus aconseja a la novia.",
+      "Relaciona: _Concierto campestre_, la _Venus dormida_ y la posterior _Venus de Urbino_. Influye en Rubens y Velázquez."
+    ],
+    terminos: [["Neoplatonismo", "filosofía que ve en la belleza un camino hacia lo divino."], ["Tonalismo", "unificar el cuadro con una luz y un color dominantes."], ["Colorido", "en Venecia, construir con el color antes que con el dibujo."]],
+    error: "Llamar «amor profano» a la figura desnuda porque va desnuda."
+  },
+  "ce-2025-arte-2": {
+    pista: "No busques a quién representa. Busca qué le hace el aire.",
+    pasos: [
+      "Identifica: escultura futurista. Boccioni la modeló en yeso en 1913; los bronces se fundieron después de su muerte, en 1916.",
+      "Describe: figura que avanza, sin brazos y con la cara borrada, sobre dos bloques que la frenan.",
+      "Analiza: planos curvos, huecos y aristas que prolongan el músculo en el espacio; superficie pulida que refleja la luz. Está hecha para rodearla.",
+      "Interpreta: representa la continuidad del movimiento, no un instante. Es el hombre nuevo de la máquina y la velocidad que pedían Marinetti y sus manifiestos.",
+      "Relaciona: cubismo, Rodin, cronofotografía de Marey y, pese a su desprecio por los museos, la _Victoria de Samotracia_. Señala el lado nacionalista y belicista del futurismo. Aparece en la moneda italiana de 20 céntimos."
+    ],
+    terminos: [["Líneas de fuerza", "las que prolongan un cuerpo en movimiento."], ["Compenetración", "fusión de la figura con el espacio que la rodea."], ["Cronofotografía", "serie de fotos de un movimiento."]],
+    error: "Decir que es cubista sin más. El cubismo descompone; aquí importa la velocidad."
+  },
+  "ce-2025-geografia-1": {
+    pista: "Dos letras en los extremos, S y N, explican casi todo.",
+    pasos: [
+      "Clasifica: cliserie, perfil con los pisos de vegetación de dos vertientes.",
+      "Describe: en la solana, encinar hasta la cumbre; en la umbría, encinar con quejigo abajo y pinsapar arriba.",
+      "Explica: la orientación cambia la luz y la humedad. Las nubes del Atlántico chocan con la primera gran sierra y dejan más de 2 000 mm al año, lo que sorprende en el sur.",
+      "Añade el suelo: caliza, con karst; el agua se filtra, y en la solana la sequía se nota más.",
+      "Cierra: el pinsapo es un abeto relicto de épocas frías. Lo protegen el parque natural de Grazalema y, en Málaga, el parque nacional de la Sierra de las Nieves. Amenazas: fuego, calentamiento y hongos."
+    ],
+    terminos: [["Solana y umbría", "la ladera con más sol y la que queda en sombra."], ["Relicto", "resto de una vegetación antes más extendida."], ["Lluvia orográfica", "la que cae cuando el relieve obliga al aire a subir."]],
+    error: "Explicarla solo por la altitud. Las dos laderas tienen la misma."
+  },
+  "ce-2025-geografia-2": {
+    pista: "Hay dos ingredientes: aire muy frío que ya estaba y una borrasca templada que llega desde Canarias.",
+    pasos: [
+      "Clasifica: mapa de análisis en superficie, con isobaras cada 4 hPa y frentes. Fecha: 8 de enero de 2021.",
+      "Describe: anticiclón al noroeste, borrasca profunda al suroeste de la península, frentes que entran por el sur.",
+      "Explica: el anticiclón había traído aire ártico. La borrasca empuja aire húmedo y templado, que sube por encima del frío: nieva a cotas muy bajas.",
+      "Deduce el tiempo: lluvia fuerte en el sur y nieve en el centro y el este. En Madrid se acumuló cerca de medio metro. Después, el anticiclón dejó la ola de frío, con mínimas de −25 °C en zonas de Teruel y Guadalajara.",
+      "Cierra: el mapa de superficie no basta; pide el de 500 hPa. Comenta los efectos en transporte, agricultura y arbolado, y los avisos de AEMET. Un episodio aislado no niega el calentamiento."
+    ],
+    terminos: [["Isobara", "línea que une puntos con la misma presión."], ["Frente cálido", "límite en el que el aire templado sube sobre el frío."], ["Borrasca con nombre", "la que puede causar daños; los servicios europeos la bautizan."]],
+    error: "Atribuir toda la nieve a la borrasca y olvidar el aire frío previo."
+  },
+  "ml-2025-a-arte": {
+    pista: "El gesto casi no cambia. Lo que cambia es para qué sirve el animal.",
+    pasos: [
+      "Sitúa las tres: Grecia arcaica, Roma paleocristiana y Sevilla barroca.",
+      "_Moscóforo_: ofrenda en la Acrópolis. Un hombre lleva un ternero al sacrificio en honor de Atenea. Rigidez, sonrisa arcaica y piernas unidas al animal en una equis.",
+      "Catacumba: el pastor salva a la oveja. Se toma la figura pagana del que lleva un cordero y se le da el sentido del Evangelio de Juan y de la parábola de la oveja perdida. Dibujo rápido y simbólico.",
+      "Murillo: Jesús es un niño y ya no carga con el animal, sino que lo acompaña. Devoción cercana, luz suave y piedad de la Contrarreforma.",
+      "Concluye con el hilo: de ofrecer el animal a cuidarlo; del rito, al símbolo, y de él, al sentimiento. Separa iconografía, que describe, e iconología, que interpreta. Cita a Panofsky."
+    ],
+    terminos: [["Crióforo", "figura que lleva un carnero a hombros."], ["Iconografía", "identifica temas y símbolos."], ["Iconología", "explica qué significaban en su época."]],
+    error: "Llamar «buen pastor» al _Moscóforo_: lleva un ternero al sacrificio."
+  },
+  "ml-2025-b-arte": {
+    pista: "No te dan el hilo conductor: tienes que ponerlo tú. Mira quién protagoniza las tres.",
+    pasos: [
+      "Propón un hilo: lo femenino como fuerza, sea fertilidad, triunfo o madre. Otro posible: la relación de la escultura con el espacio.",
+      "Venus de Laussel: relieve en un bloque de un abrigo de la Dordoña, con restos de ocre y un cuerno con trece marcas. Su sentido se discute: fertilidad, rito o calendario.",
+      "Victoria: Niké que se posa en la proa de un barco. Paño mojado, viento y giro. Exvoto helenístico en un santuario de Samotracia.",
+      "_Maman_: araña de nueve metros con huevos de mármol. Bourgeois recuerda a su madre, tejedora: protege y a la vez asusta. Arte ligado a la biografía.",
+      "Compara: del relieve al bulto y al espacio que se atraviesa; de una función ritual a una íntima; de autor desconocido a mujer artista reconocida tarde. Evita leer la prehistoria con ideas de hoy."
+    ],
+    terminos: [["Paño mojado", "tela tallada que se pega al cuerpo."], ["Exvoto", "ofrenda por un favor recibido."], ["Arte confesional", "el que nace de la experiencia íntima del artista."]],
+    error: "Forzar una evolución directa de una obra a la siguiente."
+  },
+  "ml-2025-a-historia": {
+    pista: "Mira la fecha y cuenta los reinos. Después pregúntate cuántos quedarán en treinta años.",
+    pasos: [
+      "Clasifica: mapa histórico político, fuente secundaria. Localiza el norte cristiano y el sur dividido.",
+      "Explica el origen: guerra civil o fitna desde 1009 y fin del califato en 1031. Las familias locales se quedan con el poder.",
+      "Agrupa: taifas andalusíes, como Sevilla, Zaragoza, Toledo o Badajoz; bereberes, como Granada; y eslavas, como Denia o Almería.",
+      "Comenta la evolución: las grandes absorben a las pequeñas. Pagan parias a los cristianos, lo que las debilita. Hay gran vida cultural: poesía, ciencia, la Aljafería.",
+      "Cierra: Alfonso VI toma Toledo en 1085; los reyes de taifas llaman a los almorávides, que vencen en Sagrajas (1086) y las someten. Habrá otras taifas en los siglos XII y XIII. Debate: crisis política no significa decadencia."
+    ],
+    terminos: [["Taifa", "en árabe, bando o grupo; cada reino salido del califato."], ["Parias", "tributo pagado a un rey a cambio de paz."], ["Fitna", "guerra civil entre musulmanes."]],
+    error: "Describir las fronteras como fijas."
+  },
+  "ml-2025-b-historia": {
+    pista: "El autor critica a España, pero lo que de verdad le preocupa es qué hacer al día siguiente.",
+    pasos: [
+      "Clasifica: discurso político ante el congreso que debe dar una constitución a Venezuela. Autor: militar y político criollo.",
+      "Resume: América no aprendió a gobernarse; un pueblo ignorante es fácil de dominar; la salida es una república con soberanía popular y división de poderes.",
+      "Contextualiza: crisis de 1808, juntas de 1810, fracaso de las dos primeras repúblicas, _Carta de Jamaica_ (1815) y guerra aún abierta. Ese año vence en Boyacá.",
+      "Relaciona ideas: Montesquieu, Rousseau, Estados Unidos y Gran Bretaña. Propone también senado hereditario y un poder moral: su república es prudente y elitista.",
+      "Cierra: Gran Colombia (1819-1831), Carabobo (1821), Ayacucho (1824) y fragmentación. Debate: ¿revolución o guerra civil entre americanos? La esclavitud no se abolió en Venezuela hasta 1854."
+    ],
+    terminos: [["Criollo", "descendiente de españoles nacido en América."], ["Tiranía activa", "para Bolívar, la parte del poder que los americanos ni siquiera ejercían."], ["Soberanía popular", "el poder reside en el pueblo."]],
+    error: "Presentarlo como un demócrata actual. Limita el voto y teme la anarquía."
+  },
+  "ml-2025-a-geografia": {
+    pista: "Los tocones y el suelo negro no son de un incendio casual.",
+    pasos: [
+      "Clasifica: fotografía a ras de suelo de un paisaje agrario. Primer plano quemado, bosque al fondo.",
+      "Describe: tocones, ramas secas, ceniza, senderos y ninguna cerca ni máquina.",
+      "Explica el sistema: se corta el bosque en la estación seca, se quema, y la ceniza abona. Se siembra con palo cavador. A los dos o tres años baja el rendimiento y se abre otro claro; el suelo descansa muchos años.",
+      "Localiza: zonas tropicales de África, la Amazonia y el sudeste asiático. Cultivos de mandioca, mijo, ñame o arroz de montaña, sobre todo para el consumo propio.",
+      "Valora: con poca población y barbecho largo, el bosque se recupera. Si el barbecho se acorta, hay erosión y pérdida de selva. No confundas esta práctica con la quema masiva para pastos, soja o palma."
+    ],
+    terminos: [["Roza", "corte y quema de la vegetación para cultivar."], ["Barbecho", "tiempo en que la tierra descansa."], ["Lateritización", "endurecimiento del suelo tropical al perder el bosque."]],
+    error: "Culpar a esta agricultura de toda la deforestación."
+  },
+  "ml-2025-b-geografia": {
+    pista: "Separa tres plazos: lo que ya pasa, lo que pasará en este siglo y lo que tardará milenios.",
+    pasos: [
+      "Clasifica: artículo de divulgación en una revista municipal. Usa datos de la ONU y de una organización científica.",
+      "Resume: el mar sube sin remedio, pero cuánto y cuándo depende de las emisiones. La costa catalana ya lo nota.",
+      "Explica las causas: el agua se dilata al calentarse y se funden los glaciares y los mantos de Groenlandia y la Antártida. El hielo que ya flota apenas cuenta.",
+      "Actualiza y mide: el texto habla de 3 mm al año; hoy el ritmo supera los 4. El litoral sufre además por los embalses, que retienen arena, por los puertos y por las casas levantadas sobre las dunas. El delta del Ebro también se hunde.",
+      "Propón: reducir emisiones y adaptarse. Compara diques, aporte de arena y retirada planificada. Menciona la Ley de Costas, el Acuerdo de París y a quién le toca pagar."
+    ],
+    terminos: [["Dilatación térmica", "aumento de volumen del agua al calentarse."], ["Subsidencia", "hundimiento del terreno."], ["Adaptación", "cambios para vivir con un riesgo que ya no se evita."]],
+    error: "Mezclar los metros de dentro de dos mil años con lo previsto para 2100."
+  },
   "ri-2023-historia": {
     pista: "Lo normal era culpar a los que se iban. ¿A quién señala él?",
     pasos: [

@@ -11511,6 +11511,377 @@ const practicas = [
     ]
   },
   {
+    id: "ri-2025-historia",
+    examen: "ri-2025",
+    parte: "Supuesto práctico de Historia",
+    disciplina: "Historia",
+    titulo: "El pecado de Adán, por decreto",
+    apartados: [
+      "Comente el siguiente documento histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Para que nuestra fe católica, “sin la cual es imposible agradar a Dios” (Heb 11, 6), limpia de errores, se mantenga íntegra y sin mancha en su pureza, y para que el pueblo cristiano no “sea llevado de un lado a otro por cualquier viento de doctrina” (Ef 4, 14); como aquella antigua serpiente, enemiga perpetua del género humano, entre los muchísimos males que perturban a la Iglesia de Dios en estos tiempos nuestros, ha levantado discordias nuevas, y también viejas, sobre el pecado original y su remedio; el sacrosanto, ecuménico y universal (…), reunido legítimamente en el Espíritu Santo y presidido por los mismos tres legados de la Sede Apostólica, con el deseo de hacer volver a los que yerran y de afianzar a los que dudan, siguiendo los testimonios de las Sagradas Escrituras, de los Santos Padres (…), y el juicio y el sentir de la propia Iglesia, establece, confiesa y declara lo siguiente sobre el pecado original.",
+          "1. Si alguno no confiesa que el primer hombre, Adán, al desobedecer en el paraíso el mandato de Dios, perdió al instante la santidad y la justicia en que había sido puesto, y que por la ofensa de esa falta incurrió en la ira y la indignación de Dios y, por ello, en la muerte con que Dios lo había amenazado antes, y con la muerte, en el cautiverio bajo el poder de aquel “que tuvo el imperio de la muerte” (Heb 2, 14), es decir, del diablo; y que todo Adán, por la ofensa de aquella falta, cambió a peor en el cuerpo y en el alma: sea anatema.",
+          "2. Si alguno afirma que la falta de Adán le dañó solo a él, y no a su descendencia; que la santidad y la justicia que había recibido de Dios, y que perdió, las perdió solo para sí y no también para nosotros; o que, manchado él por el pecado de desobediencia, pasó a todo el género humano “solo la muerte” y las penas “del cuerpo, pero no el pecado, que es la muerte del alma”: sea anatema, pues contradice al Apóstol, que dice: “Por un solo hombre entró el pecado en el mundo, y por el pecado la muerte, y así la muerte pasó a todos los hombres, pues todos pecaron en él” (Rom 5, 12) (…)."
+        ],
+        solucion: "Concilio de Trento, sesión V, 17 de junio de 1546: decreto sobre el pecado original. Preámbulo y cánones 1 y 2. El mismo pasaje que cayó, en traducción propia del latín.",
+        enlaces: [["Ver la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=14013"]]
+      }
+    ]
+  },
+  {
+    id: "ri-2025-geografia",
+    examen: "ri-2025",
+    parte: "Supuesto práctico de Geografía",
+    disciplina: "Geografía",
+    titulo: "Un país que engorda por las costas",
+    apartados: [
+      "Comente el siguiente documento geográfico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ri-2025-geografia-1.jpg",
+        ancho: 1200,
+        alto: 904,
+        alt: "Arriba, mapa de Estados Unidos por condados en rojos y azules; debajo, el mismo mapa muy deformado, con las zonas azules hinchadas",
+        solucion: "Elecciones presidenciales de Estados Unidos de 2024, por condados. Arriba, mapa de coropletas: el color indica quién ganó y con qué porcentaje. Debajo, cartograma: cada lugar ocupa según su población. Trump, 312 votos electorales y el 49,8 %; Harris, 226 y el 48,3 %.",
+        credito: "Mapa del examen, que iba sin título ni leyenda: © Worldmapper.org, CC BY-NC-SA 4.0.",
+        enlaces: [["Ver el mapa completo en Worldmapper", "https://worldmapper.org/maps/us-presidential-election-2024-results/"]]
+      }
+    ]
+  },
+  {
+    id: "ri-2025-arte",
+    examen: "ri-2025",
+    parte: "Supuesto práctico de Historia del Arte",
+    disciplina: "Historia del Arte",
+    titulo: "La misma cruz, casi tres siglos después",
+    apartados: [
+      "Comente las siguientes obras."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ri-2025-arte-1.jpg",
+        ancho: 426,
+        alto: 741,
+        alt: "Cristo solo en la cruz, con la cabeza alzada, sobre un cielo casi negro",
+        solucion: "Peter Paul Rubens, _Cristo en la cruz_, hacia 1610-1611. Museo Real de Bellas Artes de Amberes.",
+        credito: "Dominio público. Imagen tomada del examen."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ri-2025-arte-2.jpg",
+        ancho: 643,
+        alto: 817,
+        alt: "Cristo de color amarillo en la cruz, tres mujeres con cofia al pie y un paisaje de otoño",
+        solucion: "Paul Gauguin, _El Cristo amarillo_, 1889. Buffalo AKG Art Museum, antes Albright-Knox.",
+        credito: "Dominio público. Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ce-2025-historia-1",
+    examen: "ce-2025",
+    parte: "Ejercicio 1, texto 1. Se elige uno de los dos",
+    disciplina: "Historia",
+    titulo: "Un río para dos imperios",
+    apartados: [
+      "Realice el comentario histórico del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "[Los romanos] enviaron embajadores a Asdrúbal e hicieron con él un tratado en el que no se hablaba del resto de Iberia, pero se disponía que los cartagineses no cruzarían en son de guerra el río llamado Íber.",
+          "Como este Asdrúbal había mostrado una habilidad admirable para atraerse a los pueblos y unirlos a su dominio, el pueblo romano había renovado con él el tratado, de modo que el río Hiberus fuera el límite de ambos imperios y que los saguntinos, situados en medio de los dominios de los dos pueblos, conservaran la libertad."
+        ],
+        solucion: "Tratado del Ebro, 226 a. C. El primer párrafo es de Polibio, _Historias_, II, 13; el segundo, de Tito Livio, _Historia de Roma desde su fundación_, XXI, 2. Los mismos pasajes que cayeron, en traducción propia del griego y del latín.",
+        enlaces: [["Ver la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=14028"]]
+      }
+    ]
+  },
+  {
+    id: "ce-2025-historia-2",
+    examen: "ce-2025",
+    parte: "Ejercicio 1, texto 2. Se elige uno de los dos",
+    disciplina: "Historia",
+    titulo: "No iré, porque eres mi enemigo",
+    apartados: [
+      "Realice el comentario histórico del siguiente texto."
+    ],
+    documentos: [
+      {
+        tipo: "Texto",
+        lectura: [
+          "Leovigildo les dio [a Hermenegildo y a su esposa Ingunda] una de sus ciudades, para que residieran en ella y reinaran. Cuando llegaron, Ingunda empezó a predicar a su marido que dejara el engaño de la herejía y reconociera la verdad de la ley católica. Él se negó durante mucho tiempo, pero al final, conmovido por su predicación, se convirtió a la ley católica y, al ser ungido, recibió el nombre de Juan. Cuando Leovigildo lo supo, empezó a buscar motivos para perderlo.",
+          "Él se dio cuenta y se unió al partido del emperador: trabó amistad con su prefecto, que entonces atacaba Hispania. Leovigildo le envió mensajeros a decirle: “Ven a mí, que hay asuntos que debemos tratar juntos”. Y él: “No iré, porque eres mi enemigo por ser yo católico”. Entonces el padre dio al prefecto del emperador treinta mil sueldos para que dejara de ayudarlo, reunió el ejército y marchó contra él. Hermenegildo llamó a los griegos y salió contra su padre, tras dejar a su esposa en la ciudad. Cuando Leovigildo avanzó contra él, se vio abandonado por sus aliados y comprendió que no podía vencer. Se refugió en una iglesia cercana y dijo: “Que no venga mi padre contra mí, pues es un crimen que un padre muera a manos de su hijo o un hijo a manos de su padre”."
+        ],
+        solucion: "Gregorio de Tours, _Historias_, V, 38, finales del siglo VI: la conversión y la rebelión de Hermenegildo. El mismo pasaje que cayó, en traducción propia del latín.",
+        enlaces: [["Ver la copia del preparador, página 2", "https://rafaelmontes.net/?descargar_pdf=14028"]]
+      }
+    ]
+  },
+  {
+    id: "ce-2025-arte-1",
+    examen: "ce-2025",
+    parte: "Ejercicio 2, arte 1. Se elige una de las dos",
+    disciplina: "Historia del Arte",
+    titulo: "Dos mujeres junto a una fuente",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Pintura",
+        imagen: "assets/practicas/ce-2025-arte-1-1.jpg",
+        ancho: 800,
+        alto: 318,
+        alt: "Una mujer vestida de blanco y otra casi desnuda, sentadas en un sarcófago que sirve de fuente; un niño mete la mano en el agua",
+        solucion: "Tiziano, _Amor sagrado y amor profano_, hacia 1514. Galería Borghese, Roma.",
+        credito: "Dominio público. Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ce-2025-arte-2",
+    examen: "ce-2025",
+    parte: "Ejercicio 2, arte 2. Se elige una de las dos",
+    disciplina: "Historia del Arte",
+    titulo: "Un cuerpo contra el viento",
+    apartados: [
+      "Realice el comentario artístico de la siguiente obra."
+    ],
+    documentos: [
+      {
+        tipo: "Escultura",
+        imagen: "assets/practicas/ce-2025-arte-2-1.jpg",
+        ancho: 800,
+        alto: 997,
+        alt: "Figura de bronce que camina, sin brazos, con volúmenes que se prolongan hacia atrás como llamas",
+        solucion: "Umberto Boccioni, _Formas únicas de continuidad en el espacio_, 1913; bronce fundido en 1931. MoMA, Nueva York.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      }
+    ]
+  },
+  {
+    id: "ce-2025-geografia-1",
+    examen: "ce-2025",
+    parte: "Ejercicio 3, geografía 1. Se elige una de las dos",
+    disciplina: "Geografía",
+    titulo: "Una ladera al sol y otra a la sombra",
+    apartados: [
+      "Realice el comentario geográfico del siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Gráfico",
+        imagen: "assets/practicas/ga-2022-b-geografia-1.jpg",
+        ancho: 1400,
+        alto: 627,
+        alt: "Perfil de una montaña con vegetación distinta en la ladera sur y la norte",
+        solucion: "Cliserie de la sierra de Grazalema (Cádiz): encinar en la solana; encinar con quejigo y pinsapar en la umbría. Es la misma imagen que había caído en Galicia en 2022.",
+        credito: "Imagen tomada del examen. IGN (2019), España en mapas."
+      }
+    ]
+  },
+  {
+    id: "ce-2025-geografia-2",
+    examen: "ce-2025",
+    parte: "Ejercicio 3, geografía 2. Se elige una de las dos",
+    disciplina: "Geografía",
+    titulo: "Dos aires que se encuentran",
+    apartados: [
+      "Realice el comentario geográfico del siguiente documento."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/ce-2025-geografia-2-1.jpg",
+        ancho: 985,
+        alto: 676,
+        alt: "Mapa de isobaras del Atlántico y Europa, con un anticiclón cerca de las islas Británicas y una borrasca al suroeste de la península",
+        solucion: "Análisis en superficie del 8 de enero de 2021: borrasca Filomena.",
+        credito: "Mapa de la misma situación; la copia no asegura que sea el exacto. © AEMET.",
+        enlaces: [["Vídeo del preparador que lo resuelve", "https://rafaelmontes.net/blog/como-comentar-un-mapa-del-tiempo-en-las-oposiciones-de-geografia-e-historia/"]]
+      }
+    ]
+  },
+  {
+    id: "ml-2025-a-arte",
+    examen: "ml-2025",
+    parte: "Arte, opción A. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Veintidós siglos con un animal a cuestas",
+    apartados: [
+      "Comentario comparativo de las siguientes obras tomando como hilo conductor la evolución iconográfica e iconológica del buen pastor."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ml-2025-a-arte-1.jpg",
+        ancho: 250,
+        alto: 425,
+        alt: "Hombre barbado de mármol que lleva un ternero sobre los hombros",
+        solucion: "_Moscóforo_, hacia 570 a. C. Mármol. Museo de la Acrópolis, Atenas.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ml-2025-a-arte-2.jpg",
+        ancho: 540,
+        alto: 541,
+        alt: "Pastor joven con una cabra a hombros, entre dos ovejas y dos árboles, dentro de un círculo",
+        solucion: "_Buen pastor_, siglo III. Pintura mural. Catacumba de Priscila, Roma.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      },
+      {
+        nombre: "Obra 3",
+        tipo: "Pintura",
+        imagen: "assets/practicas/ml-2025-a-arte-3.jpg",
+        ancho: 330,
+        alto: 411,
+        alt: "Niño sentado con un cayado que apoya la mano en una oveja",
+        solucion: "Bartolomé Esteban Murillo, _El buen pastor_, hacia 1660. Museo del Prado, Madrid.",
+        credito: "Dominio público. Imagen tomada del examen."
+      }
+    ]
+  },
+  {
+    id: "ml-2025-b-arte",
+    examen: "ml-2025",
+    parte: "Arte, opción B. Se elige A o B",
+    disciplina: "Historia del Arte",
+    titulo: "Un cuerno, unas alas y ocho patas",
+    apartados: [
+      "Comentario comparativo de las siguientes obras."
+    ],
+    documentos: [
+      {
+        nombre: "Obra 1",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ml-2025-b-arte-1.jpg",
+        ancho: 387,
+        alto: 533,
+        alt: "Relieve en piedra de una mujer de caderas anchas que sostiene un cuerno",
+        solucion: "_Venus de Laussel_, Gravetiense, hace unos 25 000 años. Relieve en caliza. Musée d’Aquitaine, Burdeos.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      },
+      {
+        nombre: "Obra 2",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ml-2025-b-arte-2.jpg",
+        ancho: 399,
+        alto: 530,
+        alt: "Mujer alada sin cabeza ni brazos sobre la proa de un barco de piedra",
+        solucion: "_Victoria de Samotracia_, hacia 190 a. C. Mármol. Museo del Louvre, París. Se ha atribuido a Pitócrito de Rodas.",
+        credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
+      },
+      {
+        nombre: "Obra 3",
+        tipo: "Escultura",
+        imagen: "assets/practicas/ml-2025-b-arte-3.jpg",
+        ancho: 598,
+        alto: 528,
+        alt: "Araña gigante de metal junto a un edificio de titanio",
+        solucion: "Louise Bourgeois, _Maman_, 1999. Bronce, acero y mármol. Museo Guggenheim Bilbao.",
+        credito: "© The Easton Foundation, VEGAP. Imagen tomada del examen. Se incluye como cita, para su análisis y comentario con fines docentes."
+      }
+    ]
+  },
+  {
+    id: "ml-2025-a-historia",
+    examen: "ml-2025",
+    parte: "Historia, opción A. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un mapa hecho añicos",
+    apartados: [
+      "Comente el siguiente mapa histórico."
+    ],
+    documentos: [
+      {
+        tipo: "Mapa",
+        imagen: "assets/practicas/an-2014-1b-historia-1.jpg",
+        ancho: 1100,
+        alto: 858,
+        alt: "Mapa de la península en 1080 con reinos cristianos al norte y numerosas taifas al sur",
+        solucion: "Reinos de taifas. Este mapa es de 1080; el del examen mostraba los primeros, hacia 1031.",
+        credito: "Mapa equivalente, no el del examen: Tyk, CC BY-SA 3.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2025-b-historia",
+    examen: "ml-2025",
+    parte: "Historia, opción B. Se elige A o B",
+    disciplina: "Historia",
+    titulo: "Un continente sin práctica de gobernarse",
+    apartados: [
+      "Comente el siguiente texto histórico."
+    ],
+    documentos: [
+      {
+        nombre: "Texto sobre el mismo asunto; puede no ser el exacto",
+        tipo: "Texto",
+        lectura: [
+          "[…] Por el contrario, la América todo lo recibía de España, que realmente la había privado del goce y ejercicio de la tiranía activa, no permitiéndonos sus funciones en nuestros asuntos domésticos y administración interior. Esta abnegación nos había puesto en la imposibilidad de conocer el curso de los negocios públicos; tampoco gozábamos de la consideración personal que inspira el brillo del poder a los ojos de la multitud, y que es de tanta importancia en las grandes revoluciones. Lo diré de una vez: estábamos abstraídos, ausentes del universo en cuanto era relativo a la ciencia del Gobierno.",
+          "Uncido el pueblo americano al triple yugo de la ignorancia, de la tiranía y del vicio, no hemos podido adquirir ni saber, ni poder, ni virtud. Discípulos de tan perniciosos maestros, las lecciones que hemos recibido y los ejemplos que hemos estudiado son los más destructores. Por el engaño se nos ha dominado más que por la fuerza, y por el vicio se nos ha degradado más bien que por la superstición. La esclavitud es la hija de las tinieblas; un pueblo ignorante es un instrumento ciego de su propia destrucción. […]",
+          "[…] Un Gobierno republicano ha sido, es y debe ser el de Venezuela; sus bases deben ser la soberanía del pueblo, la división de los poderes, la libertad civil, la proscripción de la esclavitud, la abolición de la monarquía y de los privilegios."
+        ],
+        solucion: "Simón Bolívar, _Discurso de Angostura_, 15 de febrero de 1819. El preparador avisa de que cayó un texto sobre la independencia de América y de que no sabe si fue este.",
+        enlaces: [["Ver la copia del preparador, página 5", "https://rafaelmontes.net/?descargar_pdf=14014"]]
+      }
+    ]
+  },
+  {
+    id: "ml-2025-a-geografia",
+    examen: "ml-2025",
+    parte: "Geografía, opción A. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "Ceniza para sembrar",
+    apartados: [
+      "Comente la siguiente imagen."
+    ],
+    documentos: [
+      {
+        tipo: "Paisaje",
+        imagen: "assets/practicas/ml-2025-a-geografia-1.jpg",
+        ancho: 1400,
+        alto: 1050,
+        alt: "Claro quemado en un bosque, con tocones negros, dos personas que caminan y una vaca",
+        solucion: "Agricultura itinerante de roza, tumba y quema, en el norte de Tailandia.",
+        credito: "Imagen equivalente, no la del examen: mattmangum, CC BY 2.0, Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    id: "ml-2025-b-geografia",
+    examen: "ml-2025",
+    parte: "Geografía, opción B. Se elige A o B",
+    disciplina: "Geografía",
+    titulo: "El mar sube despacio, pero no para",
+    apartados: [
+      "Comente el siguiente texto."
+    ],
+    documentos: [
+      {
+        nombre: "Resumen del texto; puede no ser el exacto",
+        tipo: "Texto",
+        texto: "Una organización de científicos ha hecho un mapa interactivo de las zonas que pueden quedar bajo el mar. La costa catalana está al límite: pierde playas, dunas y hábitats. La subida es inevitable; lo que se discute es cuánto. Un informe de la ONU calcula de dos a tres metros en los próximos dos mil años si el calentamiento se queda en 1,5 °C, y hasta seis si llega a 2 °C. Una reducción profunda y rápida de las emisiones la frenaría. Cierra con los objetivos del Acuerdo de París.",
+        solucion: "Artículo «Los litorales se hunden», _Barcelona Metròpolis_, sobre la subida del nivel del mar. El preparador avisa de que no sabe si fue este el texto.",
+        enlaces: [["Leer el artículo", "https://www.barcelona.cat/metropolis/es/contenidos/los-litorales-se-hunden"], ["Ver el fragmento en la copia, página 7", "https://rafaelmontes.net/?descargar_pdf=14014"]]
+      }
+    ]
+  },
+  {
     id: "ri-2023-historia",
     examen: "ri-2023",
     parte: "Supuesto práctico de Historia",
