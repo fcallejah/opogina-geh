@@ -21,11 +21,18 @@
 .dice[aria-disabled="true"] { cursor: progress; }
 .dice-text { padding: 11px 17px; background: var(--accent); color: #18211d; font-size: 14px; font-weight: 700; }
 @media print { .dice-box { display: none; } }
-.draw-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 18px; }
-.draw-action { min-height: 44px; padding: 10px 17px; border: 0; background: var(--accent); color: #18211d; font-size: 14px; font-weight: 700; cursor: pointer; }
-.draw-action:hover { text-decoration: underline; }
-.draw-history { display: flex; flex-wrap: wrap; min-width: 0; max-width: 100%; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; }
-.draw-history select { min-width: 0; max-width: 100%; text-overflow: ellipsis; min-height: 44px; padding: 0 10px; border: 1px solid #ffffff70; background: var(--surface); color: var(--ink); font-size: 14px; }
+.dice-box > .dice-column { flex: none; display: grid; justify-items: center; gap: 12px; }
+.draw-pdf { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 17px 8px 12px; border: 0; background: #fff; color: #17302a; font-size: 14px; font-weight: 700; cursor: pointer; }
+.draw-pdf:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.draw-pdf svg { width: 26px; height: 26px; }
+.draw-confirm { width: min(440px, calc(100vw - 32px)); padding: 26px; border: 1px solid var(--line, #ccc); background: var(--surface); color: var(--ink); }
+.draw-confirm::backdrop { background: #0009; }
+.draw-confirm h2 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+.draw-confirm p { margin: 0 0 22px; }
+.draw-confirm div { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+.draw-confirm button { min-height: 46px; padding: 10px 17px; border: 1px solid currentColor; background: transparent; color: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.draw-confirm .is-danger { border-color: #a32a1e; background: #a32a1e; color: #fff; }
+.draw-confirm .is-danger:hover { background: #c0392b; }
 .draw-result.is-restored .ball::before, .draw-result.is-restored :is(.ball b, .draw-name, .draw-topic) { animation: none !important; }
 /* Hoja de examen: solo existe al imprimir. */
 .exam-sheet { display: none; }
@@ -109,6 +116,7 @@
   .dice-text { padding-inline: 12px; }
   .dice-box { flex-direction: column; align-items: stretch; }
   .dice-box .dice { justify-self: center; align-self: center; width: auto; }
+  .draw-confirm button { flex: 1; }
   .draw-modes { display: grid; grid-template-columns: 1fr 1.25fr 1.1fr; gap: 6px; }
   .draw-modes button { padding: 8px 4px; font-size: 14px; }
   .draw-options { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; }

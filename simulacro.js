@@ -47,12 +47,12 @@
     if (!sacando) {
       const nombre = { bombo: "Girar el bombo", dado: "Tirar el dado", saco: "Meter la mano" }[animacion];
       mostrarAparato(animacion);
-      $(".dice-text").textContent = nombre;
+      $(".dice-text").textContent = actual ? "Sortear otra vez" : nombre;
     }
   }
   for (const opcion of caja.querySelectorAll("[data-bolas]")) opcion.addEventListener("click", () => { bolas = Number(opcion.dataset.bolas); recordar(); pintar(); });
   for (const opcion of caja.querySelectorAll("[data-modo]")) opcion.addEventListener("click", () => { modo = opcion.dataset.modo; recordar(); pintar(); });
-  $("#animacion").addEventListener("change", evento => { animacion = evento.target.value; recordar(); resultado.replaceChildren(); pintar(); });
+  $("#animacion").addEventListener("change", evento => { animacion = evento.target.value; recordar(); resultado.classList.add("is-restored"); pintar(); });
 
   function bomboTemas() {
     const todos = temas.map((_, i) => i + 1);
@@ -133,10 +133,12 @@
     const temasPosibles = pide("tema") ? bomboTemas() : [];
     const practicasPosibles = pide("practica") ? bomboPracticas() : [];
     const falta = pide("tema") && !temasPosibles.length ? vacios[`tema:${$("#bombo").value}`] : pide("practica") && !practicasPosibles.length ? vacios[`practica:${$("#bombo-practicas").value}`] : "";
+    if (falta) { aviso.textContent = falta; return; }
+    if (actual && !await confirmar()) return;
+    borrarSimulacro();
     resultado.replaceChildren();
     hoja.hidden = true;
-    aviso.textContent = falta;
-    if (falta) return;
+    aviso.textContent = "";
     sacando = true;
     boton.setAttribute("aria-disabled", "true");
     const [conTemas, conPractica, cuantas] = [pide("tema"), pide("practica"), bolas]; // Por si se cambia algo mientras rueda.
@@ -144,7 +146,6 @@
     const partes = [];
     let sorteados = [], practicasSorteadas = [];
     resultado.classList.remove("is-restored");
-    acciones.hidden = true;
     if (conTemas) {
       const salen = [];
       const total = Math.min(cuantas, temasPosibles.length);
@@ -176,56 +177,59 @@
   }
   boton.addEventListener("click", sortear);
 
-  // Los últimos diez simulacros se guardan en este navegador: al volver, aparece el último que se vio.
-  const claveHechos = "opogina-geh:simulacros";
-  let hechos = [], actual = null;
+  // El simulacro se guarda en este navegador hasta que se sortea otro.
+  const claveActual = "opogina-geh:simulacros";
+  let actual = null;
   try {
-    hechos = (JSON.parse(localStorage.getItem(claveHechos)) || []).filter(s => s && Array.isArray(s.temas) && Array.isArray(s.practicas));
+    const [guardado] = JSON.parse(localStorage.getItem(claveActual)) || [];
+    if (Array.isArray(guardado?.temas) && Array.isArray(guardado.practicas)) actual = guardado;
   } catch (error) { /* Se empieza sin ninguno. */ }
-  const anotar = () => { try { localStorage.setItem(claveHechos, JSON.stringify(hechos)); } catch (error) { /* Solo no se recuerda. */ } };
-  const acciones = crear("div", "draw-actions");
-  const botonPdf = crear("button", "draw-action", "Guardar en PDF o imprimir");
-  const anteriores = crear("select");
-  const rotuloAnteriores = crear("label", "draw-history", "Mis simulacros ");
+  const botonPdf = crear("button", "draw-pdf");
   botonPdf.type = "button";
-  rotuloAnteriores.append(anteriores);
-  acciones.append(botonPdf, rotuloAnteriores);
-  acciones.hidden = true;
-  resultado.after(acciones);
+  botonPdf.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M14 2.5H5.5v19h13V7zM14 2.5V7h4.5"/><rect x="2" y="11" width="16" height="7" fill="#b3261e" stroke="none"/><text x="10" y="16.4" fill="#fff" stroke="none" font-family="Arial, sans-serif" font-size="5.6" font-weight="700" text-anchor="middle">PDF</text></svg><span>Guardar en PDF</span>';
+  botonPdf.hidden = true;
+  boton.after(botonPdf);
+
+  const pregunta = crear("dialog", "draw-confirm");
+  const cancelar = crear("button", "", "Cancelar"), eliminar = crear("button", "is-danger", "Eliminar y sortear");
+  const textoPregunta = crear("h2", "", "¿Quieres eliminar el sorteo actual?");
+  textoPregunta.id = "pregunta-sorteo";
+  pregunta.setAttribute("aria-labelledby", textoPregunta.id);
+  const respuestas = crear("div");
+  respuestas.append(cancelar, eliminar);
+  pregunta.append(textoPregunta, crear("p", "", "Esta acción no se puede deshacer."), respuestas);
+  document.body.append(pregunta);
+  cancelar.addEventListener("click", () => pregunta.close("no"));
+  eliminar.addEventListener("click", () => pregunta.close("si"));
+  pregunta.addEventListener("click", evento => { if (evento.target === pregunta) pregunta.close("no"); });
+  const confirmar = () => new Promise(resolver => {
+    if (pregunta.open) return resolver(false);
+    pregunta.returnValue = "no";
+    pregunta.addEventListener("close", () => resolver(pregunta.returnValue === "si"), { once: true });
+    pregunta.showModal();
+  });
 
   const fechaDe = ({ fecha }) => new Date(fecha).toLocaleString("es-ES", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
-  function pintarAcciones() {
-    acciones.hidden = !actual;
-    document.body.classList.remove("is-exam"); // La hoja preparada era de otro simulacro.
-    rotuloAnteriores.hidden = hechos.length < 2;
-    anteriores.replaceChildren(...hechos.map((simulacro, i) => new Option(`${fechaDe(simulacro)}${simulacro.temas.length ? ` · temas ${simulacro.temas.join(", ")}` : " · solo prácticas"}`, i)));
-    anteriores.value = String(hechos.indexOf(actual));
+  function borrarSimulacro() {
+    actual = null;
+    botonPdf.hidden = true;
+    document.body.classList.remove("is-exam"); // La hoja preparada era de este simulacro.
+    try { localStorage.removeItem(claveActual); } catch (error) { /* No había nada guardado. */ }
   }
   function guardarSimulacro(temasSorteados, practicasElegidas, texto) {
     actual = { fecha: Date.now(), temas: temasSorteados, practicas: practicasElegidas.map(({ id }) => id), texto };
-    hechos = [actual, ...hechos].slice(0, 10);
-    anotar();
-    pintarAcciones();
+    botonPdf.hidden = false;
+    try { localStorage.setItem(claveActual, JSON.stringify([actual])); } catch (error) { /* Solo no se recuerda. */ }
   }
   const practicasDe = simulacro => simulacro.practicas.map(id => fichas.find(ficha => ficha.id === id)).filter(Boolean);
   function verSimulacro(simulacro) {
-    actual = simulacro;
     resultado.classList.add("is-restored"); // Sin volver a lanzar las bolas.
     resultado.replaceChildren(...simulacro.temas.filter(n => temas[n - 1]).map(crearBola));
     const salen = practicasDe(simulacro);
     if (salen.length) mostrarHoja(salen);
-    else hoja.hidden = true;
     aviso.textContent = `Simulacro del ${fechaDe(simulacro)}. ${simulacro.texto || ""}`;
-    $(".dice-text").textContent = "Sortear otra vez";
-    pintarAcciones();
+    botonPdf.hidden = false;
   }
-  anteriores.addEventListener("change", () => {
-    if (sacando) return;
-    const elegido = hechos[Number(anteriores.value)];
-    hechos = [elegido, ...hechos.filter(s => s !== elegido)]; // El último que se mira es el que vuelve a salir.
-    anotar();
-    verSimulacro(elegido);
-  });
 
   // Hoja de examen para imprimir o guardar en PDF: sin pistas; las soluciones y los créditos, en la última página.
   const impreso = crear("section", "exam-sheet");
@@ -318,5 +322,5 @@
     setTimeout(sortear, 400);
   }
   pintar();
-  if (hechos[0] && !pedido) verSimulacro(hechos[0]);
+  if (actual) verSimulacro(actual);
 })();
