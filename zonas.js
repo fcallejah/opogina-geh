@@ -1,4 +1,4 @@
-// Elegir varias comunidades a la vez, con cada isla balear por separado. Lo usan el almacén y el banco.
+// Elegir comunidades, con cada isla balear por separado: en el banco, varias a la vez; en el almacén (unica), solo una.
 function islasDe(examen) {
   if (examen.ccaa !== "ES-IB") return [];
   const propias = islas.filter(([, , nombre]) => nombre.test(examen.convocatoria || ""));
@@ -6,7 +6,7 @@ function islasDe(examen) {
 }
 const zonasDe = examen => examen.ccaa === "ES-IB" ? islasDe(examen) : [examen.ccaa];
 
-function crearZonas({ selector, contar, alCambiar }) {
+function crearZonas({ selector, contar, alCambiar, unica = false }) {
   const elegidas = new Set();
   const nombreDe = codigo => [...territorios, ...islas].find(([id]) => id === codigo)[1];
   const codigosDe = codigo => codigo === "ES-IB" ? islas.map(([id]) => id) : [codigo]; // Baleares son sus islas.
@@ -32,10 +32,16 @@ function crearZonas({ selector, contar, alCambiar }) {
     incluye: examen => !elegidas.size || zonasDe(examen).some(codigo => elegidas.has(codigo)),
     poner(codigos) {
       elegidas.clear();
-      for (const codigo of codigos.filter(conocido)) for (const id of codigosDe(codigo)) elegidas.add(id);
+      const validos = codigos.filter(conocido);
+      for (const codigo of unica ? validos.slice(0, 1) : validos) for (const id of codigosDe(codigo)) elegidas.add(id);
       zonas.pintar();
     },
     alternar(codigo) {
+      if (unica) { // Pulsar la elegida la quita; pulsar otra la cambia.
+        zonas.poner(zonas.unidades()[0]?.codigo === codigo ? [] : [codigo]);
+        alCambiar();
+        return;
+      }
       const quitar = zonas.tiene(codigo);
       for (const id of codigosDe(codigo)) elegidas[quitar ? "delete" : "add"](id);
       zonas.pintar();
@@ -45,13 +51,17 @@ function crearZonas({ selector, contar, alCambiar }) {
       const opcion = (codigo, nombre, sangria = "") => {
         const total = contar(codigo);
         const nueva = new Option(`${sangria}${nombre}${total ? ` (${total})` : ""}`, codigo);
-        nueva.disabled = zonas.tiene(codigo);
+        nueva.disabled = !unica && zonas.tiene(codigo);
         return nueva;
       };
-      selector.replaceChildren(new Option(elegidas.size ? "Añadir otra…" : "Todas", ""));
+      selector.replaceChildren(new Option(elegidas.size && !unica ? "Añadir otra…" : "Todas", ""));
       for (const [codigo, nombre] of territorios) {
         selector.append(opcion(codigo, nombre));
         if (codigo === "ES-IB") selector.append(...islas.map(([id, isla]) => opcion(id, isla, "\u2003")));
+      }
+      if (unica) {
+        selector.value = zonas.unidades()[0]?.codigo || "";
+        return;
       }
       fichas.replaceChildren(...zonas.unidades().map(({ codigo, nombre }) => {
         const boton = document.createElement("button");
@@ -65,6 +75,10 @@ function crearZonas({ selector, contar, alCambiar }) {
       fichas.hidden = !elegidas.size;
     }
   };
-  selector.addEventListener("change", () => { if (selector.value) zonas.alternar(selector.value); });
+  selector.addEventListener("change", () => {
+    if (!unica) return selector.value && zonas.alternar(selector.value);
+    zonas.poner([selector.value]);
+    alCambiar();
+  });
   return zonas;
 }

@@ -11,6 +11,7 @@ let anoSeleccionado = 0; // 0: ningún año elegido.
 
 const zonas = crearZonas({
   selector,
+  unica: true,
   contar: codigo => buscar(codigo).length,
   // Si lo elegido no tiene nada en ese año, se muestran todos los años.
   alCambiar() {
@@ -19,7 +20,6 @@ const zonas = crearZonas({
     actualizar();
   }
 });
-document.querySelector(".finder-place").after(zonas.fichas);
 
 for (let ano = 2026; ano >= 1994; ano--) {
   const button = document.createElement("button");
@@ -156,7 +156,7 @@ function actualizar() {
   });
 
   // Con una comunidad y un año, la tarjeta ya lo dice todo: no se repite encima.
-  titulo.textContent = sinElegir ? "Elige comunidades o un año" : territorio && anoSeleccionado ? `${ambito} ${anoSeleccionado}` : territorio ? ambito : `${anoSeleccionado}`;
+  titulo.textContent = sinElegir ? "Elige una comunidad o un año" : territorio && anoSeleccionado ? `${ambito} ${anoSeleccionado}` : territorio ? ambito : `${anoSeleccionado}`;
   titulo.classList.toggle("only-readers", Boolean(unidades.length === 1 && anoSeleccionado && encontrados.length));
   documentos.replaceChildren();
   bajar.hidden = true;
@@ -216,7 +216,7 @@ async function cargarMapa() {
       throw new Error("SVG no válido");
     }
     const svg = document.importNode(parsed.documentElement, true);
-    svg.setAttribute("aria-label", "Selecciona una o varias comunidades");
+    svg.setAttribute("aria-label", "Elige una comunidad, ciudad autónoma o isla");
     svg.querySelectorAll("path[id]").forEach(path => {
       const region = [...territorios, ...islas].find(item => item[0] === path.id);
       if (!region) return;
