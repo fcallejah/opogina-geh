@@ -207,23 +207,36 @@
   botonPdf.hidden = true;
   boton.after(botonPdf);
 
-  const pregunta = crear("dialog", "draw-confirm");
-  const cancelar = crear("button", "", "Cancelar"), eliminar = crear("button", "is-danger", "Eliminar y sortear");
-  const textoPregunta = crear("h2", "", "¿Quieres eliminar el sorteo actual?");
-  textoPregunta.id = "pregunta-sorteo";
-  pregunta.setAttribute("aria-labelledby", textoPregunta.id);
+  // La pregunta sale justo debajo del botón, sin tapar la página.
+  const pregunta = crear("div", "draw-ask");
+  const cancelar = crear("button", "", "Cancelar"), eliminar = crear("button", "is-danger", "Sí, sortear");
+  const textoPregunta = crear("p");
   const respuestas = crear("div");
+  let responder = null;
+  textoPregunta.append(crear("strong", "", "¿Seguro?"), " Esto borrará el simulacro actual.");
+  textoPregunta.id = "pregunta-sorteo";
+  pregunta.setAttribute("role", "group");
+  pregunta.setAttribute("aria-labelledby", textoPregunta.id);
+  cancelar.type = eliminar.type = "button";
+  pregunta.hidden = true;
   respuestas.append(cancelar, eliminar);
-  pregunta.append(textoPregunta, crear("p", "", "Esta acción no se puede deshacer."), respuestas);
-  document.body.append(pregunta);
-  cancelar.addEventListener("click", () => pregunta.close("no"));
-  eliminar.addEventListener("click", () => pregunta.close("si"));
-  pregunta.addEventListener("click", evento => { if (evento.target === pregunta) pregunta.close("no"); });
+  pregunta.append(textoPregunta, respuestas);
+  boton.after(pregunta);
+  const contestar = si => {
+    pregunta.hidden = true;
+    boton.focus({ preventScroll: true });
+    responder?.(si);
+    responder = null;
+  };
+  cancelar.addEventListener("click", () => contestar(false));
+  eliminar.addEventListener("click", () => contestar(true));
+  pregunta.addEventListener("keydown", evento => { if (evento.key === "Escape") contestar(false); });
   const confirmar = () => new Promise(resolver => {
-    if (pregunta.open) return resolver(false);
-    pregunta.returnValue = "no";
-    pregunta.addEventListener("close", () => resolver(pregunta.returnValue === "si"), { once: true });
-    pregunta.showModal();
+    if (responder) { contestar(false); return resolver(false); } // Pulsar otra vez el botón cierra la pregunta.
+    responder = resolver;
+    pregunta.hidden = false;
+    cancelar.focus({ preventScroll: true });
+    pregunta.scrollIntoView({ block: "nearest" });
   });
 
   const fechaDe = ({ fecha }) => new Date(fecha).toLocaleString("es-ES", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
