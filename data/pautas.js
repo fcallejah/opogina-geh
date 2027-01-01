@@ -2464,12 +2464,12 @@ const pautas = {
     error: "Contar la conquista y no decir nada de las fuentes."
   },
   "ib-2018-m-a-geografia": {
-    pista: "Saldo no es lo mismo que llegadas: un país puede recibir mucha gente y perder aún más.",
+    pista: "Sigue las flechas: casi todas van de verde a rojo. Busca las que no llegan a Europa ni a Norteamérica.",
     pasos: [
-      "Clasifica: mapa temático de coropletas a escala mundial. Variable: saldo migratorio acumulado entre 1995 y 2010.",
-      "Describe: ganan Norteamérica, Europa occidental, Australia, Rusia y el Golfo. Pierden México, China, el sur de Asia y buena parte de África y Sudamérica.",
+      "Clasifica: mapa temático a escala mundial. Combina color, para receptores y zonas de salida, y flechas para los flujos.",
+      "Describe: reciben Norteamérica, Europa occidental, el Golfo, Japón, Australia, Argentina y Sudáfrica. Salen de México, Centroamérica, los Andes, el norte de África, el Indostán y el sudeste asiático.",
       "Explica: diferencias de renta, demanda de trabajo, demografía envejecida, guerras y redes familiares. España pasa de emigrar a recibir.",
-      "Matiza: el mapa oculta los flujos entre países del sur, a los refugiados, la migración interna y las diferencias dentro de cada país.",
+      "Matiza: las flechas no dicen cuánta gente se mueve, y el mapa no distingue a los refugiados ni la migración interna.",
       "Cierra: efectos en origen (remesas, pérdida de jóvenes formados) y en destino (rejuvenecimiento, debate político). Usa teorías: factores de expulsión y atracción, sistema mundial, redes."
     ],
     terminos: [["Saldo migratorio", "entradas menos salidas."], ["Remesas", "dinero que los emigrantes envían a casa."], ["Fuga de cerebros", "salida de población con estudios."]],
@@ -5467,7 +5467,7 @@ const pautas = {
     pista: "Los tocones y el suelo negro no son de un incendio casual.",
     pasos: [
       "Clasifica: fotografía a ras de suelo de un paisaje agrario. Primer plano quemado, bosque al fondo.",
-      "Describe: tocones, ramas secas, ceniza, senderos y ninguna cerca ni máquina.",
+      "Describe: tocones, ramas secas, ceniza, humo y ninguna cerca ni máquina.",
       "Explica el sistema: se corta el bosque en la estación seca, se quema, y la ceniza abona. Se siembra con palo cavador. A los dos o tres años baja el rendimiento y se abre otro claro; el suelo descansa muchos años.",
       "Localiza: zonas tropicales de África, la Amazonia y el sudeste asiático. Cultivos de mandioca, mijo, ñame o arroz de montaña, sobre todo para el consumo propio.",
       "Valora: con poca población y barbecho largo, el bosque se recupera. Si el barbecho se acorta, hay erosión y pérdida de selva. No confundas esta práctica con la quema masiva para pastos, soja o palma."

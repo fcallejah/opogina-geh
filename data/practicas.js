@@ -5910,10 +5910,12 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Resumen del texto; puede no ser el exacto",
+        nombre: "El texto de la copia; puede no ser el exacto",
         tipo: "Texto",
-        texto: "Un historiador explica cómo se estudió la Mallorca del siglo XIII. Como faltaban fuentes directas, recurrió a las indirectas. La principal es un libro que anota el reparto de la isla tras la conquista, muy útil para conocer la sociedad y la economía. Sus huecos se completan con los registros del Archivo del Reino de Mallorca.",
-        solucion: "Ricard Soto Company, _Còdex català del Llibre del repartiment de Mallorca_, 1984. El preparador avisa de que puede no ser el texto exacto.",
+        lectura: [
+          "Las hipótesis fueron bien planteadas, y abrieron caminos innovadores. El único problema era encontrar las fuentes de estudio (…) se hizo indispensable estudiar fuentes documentales «indirectas», como toda la documentación catalana más o menos cercana a la conquista. En primer lugar, las diferentes versiones del Llibre del Repartiment de Mallorca se revelaron como una fuente espléndida para el análisis socioeconómico de Mallorca. En segundo lugar, los registros del siglo XIII contenidos en el Archivo del Reino de Mallorca, sirvieron inicialmente de un buen complemento a las deficiencias y omisiones del Llibre del Repartiment de Mallorca."
+        ],
+        solucion: "Ricard Soto Company, _Còdex català del Llibre del repartiment de Mallorca_, 1984. Se incluye como cita, con fines docentes. El preparador avisa de que puede no ser el texto exacto.",
         enlaces: [["Leer el fragmento en la copia, página 2", "https://rafaelmontes.net/?descargar_pdf=14029"]]
       }
     ]
@@ -5923,7 +5925,7 @@ const practicas = [
     examen: "ib-2018",
     parte: "Mallorca, opción A. Ejercicio 2 de 3",
     disciplina: "Geografía",
-    titulo: "Unos ganan gente y otros la pierden",
+    titulo: "Flechas que cruzan el mundo",
     apartados: [
       "Analice y comente el siguiente ejercicio de Geografía."
     ],
@@ -5931,11 +5933,11 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ib-2018-m-a-geografia-1.jpg",
-        ancho: 1400,
-        alto: 678,
-        alt: "Mapamundi en rojos y verdes según el saldo migratorio de cada país",
-        solucion: "Saldo migratorio acumulado por países, 1995-2010.",
-        credito: "Mapa equivalente, no el del examen: cayó uno de migraciones mundiales entre los siglos XX y XXI. Elaboración propia con datos del Banco Mundial, CC BY 4.0, y base de Natural Earth."
+        ancho: 1391,
+        alto: 742,
+        alt: "Mapamundi con países receptores en rojo, zonas de salida en verde y flechas de los flujos",
+        solucion: "Principales flujos migratorios a fines del siglo XX y principios del XXI.",
+        credito: "Imagen de la copia del preparador, que avisa de que no es la exacta del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -5971,10 +5973,13 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Resumen del texto; puede no ser el exacto",
+        nombre: "El texto de la copia; puede no ser el exacto",
         tipo: "Texto",
-        texto: "La Primera Guerra Mundial fue una matanza que no resolvió nada. Alemania no quedó aplastada y, al no pagar sus deudas, salió relativamente más fuerte que en 1913. Los países nacidos de los viejos imperios eran pobres, inestables y desconfiaban unos de otros. Varios Estados querían revisar las fronteras. Desde 1918 no volvió el equilibrio: fue un descanso por agotamiento. La violencia siguió dentro de cada país, con nacionalismo, racismo, lucha de clases y guerras civiles.",
-        solucion: "Tony Judt, _Postguerra. Una historia de Europa desde 1945_, 2005. El preparador avisa de que puede no ser el texto exacto.",
+        lectura: [
+          "La Primera Guerra Mundial fue en sí misma un traumático campo de exterminio para todos los que participaron en ella (la mitad de la población masculina de Serbia entre 18 y 55 años murió en el campo de batalla) pero no resolvió nada. Alemania (contrariamente a lo que entonces se creía mayoritariamente) no fue aplastada por la guerra ni por los acuerdos posteriores a ella: en tal caso, su ascenso hacia el dominio total de Europa alcanzado sólo veinte años más tarde hubiera resultado difícil de explicar. De hecho, debido a que Alemania no pagó sus deudas contraídas en la Primera Guerra Mundial, el coste que tuvo la victoria para los aliados superó el coste de la derrota para Alemania, que, de este modo, emergió relativamente más fuerte que en 1913. El «problema alemán» surgido en Europa con el auge de Prusia una generación antes seguía sin resolverse.",
+          "Los pequeños países que emergieron del derrumbamiento de los viejos imperios territoriales en 1918 eran pobres, inestables, inseguros y estaban resentidos hacia sus vecinos. Entre ambas guerras, Europa estaba llena de Estados «revisionistas»: Rusia, Alemania, Austria, Hungría y Bulgaria, todos ellos habían sido derrotados en la Gran Guerra y esperaban a que llegara la ocasión para encontrar un resarcimiento territorial. Después de 1918 la estabilidad internacional no llegó a restaurarse, ni se recuperó el equilibrio entre las potencias: no fue más que un interludio debido al agotamiento. La violencia de la guerra no amainó, sino que se metamorfoseó en conflictos domésticos como polémicas nacionalistas, prejuicios raciales, enfrentamientos de clase y guerras civiles. En los años veinte, y especialmente en los treinta, Europa entró en una zona nebulosa a medio camino entre la vida posterior a una guerra y la amenazadora perspectiva de otra."
+        ],
+        solucion: "Tony Judt, _Postguerra. Una historia de Europa desde 1945_, 2005. Se incluye como cita, con fines docentes. El preparador avisa de que puede no ser el texto exacto.",
         enlaces: [["Leer el fragmento en la copia, página 5", "https://rafaelmontes.net/?descargar_pdf=14029"]]
       }
     ]
@@ -6034,12 +6039,16 @@ const practicas = [
       {
         tipo: "Texto",
         lectura: [
-          "¡Camaradas, proletarios y trabajadores de todos los países! Nosotros, obreros y soldados rusos unidos en el Sóviet de Diputados Obreros y Soldados de Petrogrado, os enviamos nuestro saludo más caluroso y os anunciamos un gran acontecimiento. La democracia rusa ha derribado el despotismo secular de los zares y entra en vuestra familia como miembro de pleno derecho y como una fuerza temible en la lucha por la liberación de todos. Nuestra victoria es una gran victoria de la libertad y de la democracia en el mundo. Ya no existe el principal pilar de la reacción mundial, el “gendarme de Europa”. Que pese sobre su tumba una losa de granito. ¡Viva la libertad! ¡Viva la solidaridad internacional del proletariado y su lucha por la victoria final!",
-          "Nuestra obra no está terminada. Aún no se han disipado las sombras del viejo orden y no son pocos los enemigos que reúnen fuerzas contra la revolución rusa. Pero lo conseguido es enorme. Los pueblos de Rusia expresarán su voluntad en la Asamblea Constituyente, que se convocará pronto por sufragio universal, igual, directo y secreto. Ya puede anunciarse con seguridad que en Rusia triunfará la república democrática. El pueblo ruso posee plena libertad política y puede hacer oír su voz dentro y fuera del país. Y, al dirigirnos a todos los pueblos arruinados y destruidos por esta guerra monstruosa, decimos que ha llegado la hora de luchar con decisión contra las ambiciones de conquista de los gobiernos de todos los países; ha llegado la hora de que los pueblos tomen en sus manos la cuestión de la guerra y de la paz.",
-          "Consciente de su fuerza revolucionaria, la democracia rusa declara que se opondrá por todos los medios a la política de conquista de sus clases dominantes, y llama a los pueblos de Europa a una acción común y decidida en favor de la paz. Nos dirigimos a nuestros hermanos proletarios de la coalición austroalemana y, ante todo, al proletariado alemán. Desde los primeros días de la guerra os convencieron de que, al tomar las armas contra la Rusia autocrática, defendíais la cultura de Europa del despotismo asiático. Muchos visteis en ello una justificación de la guerra. Esa justificación ya no existe: la Rusia democrática no puede ser una amenaza para la libertad ni para la civilización.",
-          "Defenderemos con firmeza nuestra libertad de cualquier ataque reaccionario, de dentro o de fuera. La revolución rusa no retrocederá ante las bayonetas de los conquistadores ni se dejará aplastar por una fuerza militar extranjera. Pero os llamamos a sacudiros el yugo de vuestro régimen semiautocrático, como el pueblo ruso se ha sacudido la autocracia del zar. Negaos a servir de instrumento de conquista y violencia en manos de reyes, terratenientes y banqueros; y, con nuestro esfuerzo unido, pondremos fin a la horrible matanza que deshonra a la humanidad y ensombrece los grandes días en que nace la libertad rusa. ¡Trabajadores de todos los países! Os tendemos la mano de hermanos por encima de las montañas de cadáveres, de los ríos de sangre y lágrimas inocentes, de las ruinas humeantes de ciudades y aldeas y de los tesoros perdidos de la cultura. ¡Proletarios de todos los países, uníos!"
+          "¡Camaradas, proletarios y trabajadores de todos los países!",
+          "Nosotros, obreros y soldados rusos, unidos en el Soviet de Diputados Obreros y Soldados de Petrogrado, les enviamos nuestros más sinceros saludos al anunciar un gran evento. Nuestra democracia rusa ha terminado con el centenario despotismo zarista. Ahora nos unimos a vuestra familia como un miembro con plenos derechos y como una fuerza formidable en la lucha por nuestra emancipación mutua. La nuestra es una gran victoria de la libertad y la democracia mundiales. El «policía de Europa» y el principal baluarte de la reacción mundial ya no existe. Está enterrado y nunca más se levantará. ¡Larga vida a la libertad! ¡Viva la solidaridad internacional del proletariado y su lucha por la victoria final!",
+          "Nuestra causa aún no ha triunfado completamente. Los vestigios del viejo orden todavía no se han dispersado. Los enemigos de la Revolución Rusa están reuniendo sus fuerzas contra ella. Sin embargo, nuestras conquistas son enormes. Los pueblos de Rusia expresarán su voluntad en la Asamblea Constituyente, que se reunirá muy pronto basándose en el sufragio universal, igual, directo y secreto. Ya podemos predecir con confianza que en Rusia triunfará una república democrática.",
+          "El pueblo ruso posee plena libertad política. Ahora se puede hablar con autoridad sobre la política interior y exterior del país. Apelando a todos los pueblos que han sido arruinados y destruidos en esta terrible guerra, declaramos que ha llegado el momento de luchar decididamente contra la agresión de los gobiernos de todos los países. Ha llegado el momento de que todos los pueblos resuelvan la cuestión de la guerra y la paz.",
+          "Consciente de su fuerza revolucionaria, la democracia rusa declara que se opondrá por todos los medios a la política agresiva de las clases dominantes. Llama a los pueblos de Europa a que se manifiesten y actúen conjunta y decididamente para fomentar la paz.",
+          "Apelamos a nuestros hermanos, a los proletarios de la coalición austro-alemana, y sobre todo al proletariado alemán. Desde el principio de la guerra estábamos convencidos de que ustedes creían que, al tomar las armas contra la autocracia rusa, defendían la cultura europea del despotismo asiático. Muchos de ustedes creyeron que esto justificaba su apoyo a la guerra. Ahora bien, esta justificación ya no existe. La Rusia democrática no puede amenazar la libertad y la civilización.",
+          "Defendemos firmemente nuestra propia libertad contra toda clase de ataques reaccionarios, ya sean internos o externos. La Revolución Rusa no emprenderá la retirada ante las bayonetas de los conquistadores y no será aplastada por la fuerza militar extranjera. Los llamamos a que se liberen del yugo de su régimen semi-autocrático al igual que el pueblo ruso se sacó de encima el despotismo zarista. Deben negarse a servir como arma de invasión y violencia en manos de reyes, terratenientes y banqueros. Juntos, unidos por la amistad, pondremos fin a la terrible matanza, que deshonra a la humanidad y proyecta una sombra sobre los grandes días del nacimiento de la libertad rusa.",
+          "¡Trabajadores de todos los países! Por sobre las montañas de cadáveres de nuestros hermanos, cruzando ríos de sangre inocente y de lágrimas, a través de ruinas humeantes de pueblos y aldeas y de tesoros culturales perdidos, les extendemos una mano fraterna y los convocamos a una unidad internacional renovada y fortalecida. Esto asegurará nuestras victorias futuras y la plena emancipación de la humanidad. ¡Proletarios de todos los países, uníos!"
         ],
-        solucion: "Manifiesto del Sóviet de Petrogrado a los pueblos del mundo, 14 de marzo de 1917 (27 en el calendario actual). El mismo texto que cayó, en versión propia.",
+        solucion: "Manifiesto del Sóviet de Petrogrado a los pueblos del mundo, 14 de marzo de 1917 (27 en el calendario actual). Texto de la copia, palabra por palabra.",
         enlaces: [["Ver la copia del preparador, página 8", "https://rafaelmontes.net/?descargar_pdf=14029"]]
       }
     ]
@@ -6129,14 +6138,15 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "El pasaje de la copia; puede no ser el exacto",
+        nombre: "El texto de la copia; puede no ser el exacto",
         tipo: "Texto",
         lectura: [
-          "Digo, pues, que en los principados del todo nuevos, donde hay un príncipe nuevo, se encuentra más o menos dificultad para conservarlos según sea más o menos virtuoso quien los adquiere. Y como pasar de particular a príncipe supone virtud o fortuna, parece que una u otra de estas dos cosas mitiga en parte muchas dificultades. Sin embargo, quien ha dependido menos de la fortuna se ha mantenido mejor. También lo facilita que el príncipe, por no tener otros Estados, se vea obligado a vivir en él en persona. […]",
-          "Los que por caminos de virtud, como estos, llegan a ser príncipes adquieren el principado con dificultad, pero lo conservan con facilidad. Las dificultades que encuentran nacen en parte de las nuevas leyes y costumbres que se ven forzados a introducir para fundar su Estado y su seguridad. Y debe considerarse que no hay cosa más difícil de tratar, ni más dudosa de conseguir, ni más peligrosa de manejar que ponerse al frente para introducir un orden nuevo. Porque quien lo introduce tiene por enemigos a todos los que se benefician del orden antiguo, y solo encuentra defensores tibios en todos los que se beneficiarían del nuevo. Esa tibieza nace, en parte, del miedo a los adversarios, que tienen las leyes de su lado, y, en parte, de la incredulidad de los hombres, que no creen de verdad en las cosas nuevas si no las ven nacidas de una experiencia firme. […]",
-          "Es necesario, por tanto, si se quiere examinar bien este punto, ver si estos innovadores se valen por sí mismos o dependen de otros; es decir, si para llevar a cabo su obra necesitan rogar o pueden forzar. En el primer caso acaban siempre mal y no consiguen nada; pero cuando dependen de sí mismos y pueden forzar, rara vez corren peligro. De ahí nace que todos los profetas armados vencieran y los desarmados se arruinaran. Porque, además de lo dicho, la naturaleza de los pueblos es cambiante: es fácil persuadirlos de una cosa, pero difícil mantenerlos en esa persuasión. Por eso conviene estar organizado de modo que, cuando ya no crean, se les pueda hacer creer por la fuerza."
+          "Digo, pues, que en los principados completamente nuevos tropieza el príncipe con más o menos dificultades para conservar su poder, según el mérito mayor o menor del conquistador; y como el llegar de particular a príncipe supone ya virtud o fortuna, parece natural que una u otra de estas condiciones anulen muchas dificultades. Sin embargo, los que han contado menos con la fortuna conservaron más tiempo su poder. Aumenta la facilidad de conseguirlo que el príncipe esté obligado, por no tener otros Estados, a habitar en el recién adquirido (…).",
+          "Los que por tales caminos llegan a ser príncipes, conquistan el principado con dificultad, pero con facilidad lo conservan. Lo primero nace en parte de los cambios y nuevas leyes que se ven precisados a establecer para fundar y afianzar su dominación. Debe tenerse en cuenta que no hay cosa más difícil de realizar, ni de más dudoso éxito, ni de mayor peligro para manejarla, que el introducir un nuevo orden político, porque el legislador tiene por enemigos a cuantos vivían bien con el régimen anterior, y sólo encuentra tímidos defensores entre los favorecidos con el nuevo, timidez producida en parte por miedo a los adversarios, a quienes son útiles las antiguas leyes, y en parte por la natural incredulidad de los hombres, que no se convencen de que una cosa nueva es buena hasta que no se lo demuestra una firme experiencia. De aquí procede que los adversarios de las innovaciones forman partido para combatirlas en ocasión propicia, y los que las defienden lo hacen flojamente; de suerte que unos y otros ponen en peligro el nuevo régimen.",
+          "Preciso es, para tratar la cuestión a fondo, examinar si los innovadores lo son por propia iniciativa o tienen quien les apoye; es decir, si para ejecutar su empresa necesitan apelar a la persuasión o pueden emplear la fuerza, porque en el primer caso fracasarán siempre sin conseguir cosa alguna; pero si son independientes y pueden apelar a la fuerza, rara vez peligrarán. De esto nace que todos los profetas armados hayan triunfado, y fracasado todos los inermes.",
+          "Además de las razones expuestas, el carácter de los pueblos es tan voluble, que fácilmente se les persuade de una cosa; pero difícilmente persisten en ella, conviniendo organizar el régimen de modo que, cuando no la crean, se les pueda hacer creer por fuerza (…)."
         ],
-        solucion: "Nicolás Maquiavelo, _El príncipe_, 1513, capítulo VI. Traducción propia del italiano.",
+        solucion: "Nicolás Maquiavelo, _El príncipe_, 1513, capítulo VI. Texto de la copia, palabra por palabra.",
         enlaces: [["Ver la copia del preparador, página 12", "https://rafaelmontes.net/?descargar_pdf=14029"]]
       }
     ]
@@ -6152,10 +6162,14 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Resumen del texto; según el preparador, el del examen era parecido",
+        nombre: "El texto de la copia; el del examen era parecido",
         tipo: "Texto",
-        texto: "Una encuesta anual sobre medio ambiente, hecha a los mayores de 18 años de Baleares, dice que el 52,5 % ve excesivo el número de turistas en verano. En Ibiza llega al 64,4 %, el porcentaje más alto. También preocupan la energía, el derroche y la calidad del agua, los incendios, los residuos y la pérdida de biodiversidad. Su director explica que el estudio busca adelantarse a los riesgos.",
-        solucion: "Artículo de Elena Soto sobre el Ecobarómetro 2016, _El Mundo_, edición de Baleares, 2016.",
+        lectura: [
+          "La masificación turística aparece como uno de los principales problemas medioambientales de Baleares, al menos así lo percibe el 52,5% de los encuestados que considera excesiva la cantidad de turistas que llegan a las Islas en verano. Un porcentaje que se dispara hasta el 64,40% en Ibiza, lugar con la cifra más alta de descontento. Este es uno de los resultados obtenidos en el Ecobarómetro 2016, un estudio de opinión pública sobre distintos aspectos ambientales de las Islas Baleares, desarrollado por el Instituto Balear de Estudios Sociales (IBES), en colaboración con las empresas TIRME e HIDROBAL y la Obra Social «La Caixa», que busca convertir la opinión de la sociedad en decisiones que ayuden al progreso social y económico, bajo la perspectiva de la sostenibilidad ambiental.",
+          "«Por primera vez se ha planteado el estudio desde el punto de vista confirmatorio, es decir, dábamos por hecho que existían unos problemas emergentes que ya conocíamos de oleadas anteriores y hemos querido anticiparnos», explicó Gonzalo Adán, director del IBES y máximo responsable del Ecobarómetro. «Este informe no es una descripción de lo que se piensa, sino una especie de prospectiva de los riesgos que puede tener el medio ambiente, y pretende adelantarse. Propusimos como hipótesis que la masificación turística, los problemas energéticos, de agua (derroche, baja calidad y contaminación de las aguas marítimas), pérdida de biodiversidad, incendios forestales y de reciclaje, serían probablemente los que estuvieran encima de la mesa como temas de interés después del verano y el estudio lo ha confirmado».",
+          "El Ecobarómetro es un estudio de opinión pública pionero en España que analiza las diversas dimensiones de la conciencia ambiental mediante una encuesta anual dirigida a la población balear mayor de 18 años. Se lleva a cabo a través de un amplio sistema de indicadores que miden los puntos fuertes, los puntos débiles, las actitudes, conocimientos, opiniones, valores y comportamientos sobre el medio ambiente, así como su relación con la calidad de vida."
+        ],
+        solucion: "Artículo de Elena Soto sobre el Ecobarómetro 2016, _El Mundo_, edición de Baleares, 2016. Se incluye como cita, con fines docentes.",
         enlaces: [["Leer el artículo en la copia, página 13", "https://rafaelmontes.net/?descargar_pdf=14029"]]
       }
     ]
@@ -11921,10 +11935,14 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Resumen del texto; puede no ser el exacto",
+        nombre: "El texto de la copia; puede no ser el exacto",
         tipo: "Texto",
-        texto: "Dos amigos miran el asedio de su ciudad desde debajo de un tejadillo. Los morteros aliados llevan días disparando y los vecinos ya se han acostumbrado al ruido. En la muralla se ha abierto una brecha por la que cabría un ejército. Miles de casacas rojas cruzan el río por un puente de barcazas y otros llegan por el istmo con la marea baja. Dentro, los soldados franceses esperan con los cañones callados y la pólvora amontonada.",
-        solucion: "Fragmento adaptado de _La brecha_, novela de Toti Martínez de Lezea, 2006: asedio de San Sebastián, 1813.",
+        lectura: [
+          "Escucharon en silencio el sonido de los morteros que los aliados disparaban sin descanso desde hacía días y al que, curiosamente, los vecinos de alguna manera habían acabado por acostumbrarse. (…)",
+          "Los dos boquetes que ellos recordaban se habían convertido en uno por el que podía pasar un ejército, de manera similar a como lo había hecho otro cien años atrás, por más que dicho ejército tendría primero que superar el profundo escarpe situado a los pies de la muralla. No hacían falta los catalejos para detectar movimientos al otro lado del Urumea. Cientos, miles de casacas rojas cruzaban el río por un puente de barcazas que sustituía al de Santa Catalina, destruido por orden del general Rey; muchos más se aproximaban a través del istmo aprovechando la marea baja al tiempo que las baterías aliadas disparaban sin cesar desde San Bartolomé, el Txofre y la isla de Santa Clara. (…)",
+          "Toda la zona de la Zurriola y las calles adyacentes, hasta donde ellos podían ver, estaban ocupadas por soldados franceses y las bocas de sus cañones colocados en lugares estratégicos permanecían mudas, a la espera para descargar a que el objetivo estuviera a tiro fijo. Los atacantes habían inutilizado la mayoría de sus piezas de artillería y las baterías enemigas se hallaban a demasiada distancia; no era cuestión de malgastar proyectiles. Debajo del tejadillo, los dos amigos mantenían el aliento. Podían ver, amontonados, un gran número de barriles de pólvora y cajones repletos de municiones, granadas y bombas cerca de la brecha. (…)"
+        ],
+        solucion: "Fragmento adaptado de _La brecha_, novela de Toti Martínez de Lezea, 2006: asedio de San Sebastián, 1813. Se incluye como cita, con fines docentes. El preparador avisa de que puede no ser el texto exacto.",
         enlaces: [["Leer el fragmento en la copia, página 4", "https://rafaelmontes.net/?descargar_pdf=13363"]]
       }
     ]
@@ -12229,11 +12247,11 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ml-2025-a-historia-1.jpg",
-        ancho: 1100,
-        alto: 858,
-        alt: "Mapa de la península en 1080 con reinos cristianos al norte y numerosas taifas al sur",
-        solucion: "Reinos de taifas. Este mapa es de 1080; el del examen mostraba los primeros, hacia 1031.",
-        credito: "Mapa equivalente, no el del examen: Tyk, CC BY-SA 3.0, Wikimedia Commons."
+        ancho: 1108,
+        alto: 863,
+        alt: "Mapa de la península con los reinos cristianos en gris y más de veinte taifas en tonos verdes",
+        solucion: "Primeros reinos de taifas, tras el fin del califato en 1031.",
+        credito: "Imagen de la copia del preparador, que avisa de que no es la exacta del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -12273,11 +12291,11 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/ml-2025-a-geografia-1.jpg",
-        ancho: 1400,
-        alto: 1050,
-        alt: "Claro quemado en un bosque, con tocones negros, dos personas que caminan y una vaca",
-        solucion: "Agricultura itinerante de roza, tumba y quema, en el norte de Tailandia.",
-        credito: "Imagen equivalente, no la del examen: mattmangum, CC BY 2.0, Wikimedia Commons."
+        ancho: 1377,
+        alto: 771,
+        alt: "Claro recién quemado en un bosque, con tocones, humo y una persona que trabaja",
+        solucion: "Agricultura itinerante de roza, tumba y quema en la zona tropical.",
+        credito: "Imagen de la copia del preparador, que avisa de que no es la exacta del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },

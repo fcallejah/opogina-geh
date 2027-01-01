@@ -426,11 +426,11 @@ const examenes = [
     id: "pv-2025",
     ccaa: "ES-PV", ano: 2025, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/18m4wDtXkI0Mw1dP9SijhlONoJjqFRthv/view",
+    drive: "https://drive.google.com/file/d/1BrvLjZwLZC3wWQzY6K1x7FhzWlkCuo0S/view",
     pdf: "examenes/2025-pais-vasco-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=13363" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El texto de Historia puede no ser el exacto: se resume y se enlaza."
+    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El texto de Historia puede no ser el exacto."
   },
   {
     id: "ri-2025",
@@ -456,7 +456,7 @@ const examenes = [
     id: "ml-2025",
     ccaa: "ES-ML", ano: 2025, titulo: "Tema y práctico",
     convocatoria: "Proceso selectivo 2025", tipo: "Tema y práctico",
-    drive: "https://drive.google.com/file/d/1-hsmmPT2-bYYWRxKS2ZAyleQyLKLibyf/view",
+    drive: "https://drive.google.com/file/d/163jtimPs_SWWjtCW65TE_avEDkKwkOa5/view",
     pdf: "examenes/2025-melilla-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14014" },
@@ -953,7 +953,7 @@ const examenes = [
     id: "ib-2018",
     ccaa: "ES-IB", ano: 2018, titulo: "Práctico, opciones A y B de cada isla",
     convocatoria: "Proceso selectivo 2018 · Mallorca e Ibiza", tipo: "Práctico",
-    drive: "https://drive.google.com/file/d/1drWQvRjJFXOCEIsl3fOYrot6wo2DprHU/view",
+    drive: "https://drive.google.com/file/d/1x6d1_bUJJzOeO4IF557s-Y2tqCafOSVV/view",
     pdf: "examenes/2018-illes-balears-practico-opciones-a-y-b-de-cada-isla.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14029" },
