@@ -4976,8 +4976,8 @@ const practicas = [
       {
         tipo: "Fotografía",
         imagen: "assets/practicas/ce-2021-a-geografia-1.jpg",
-        ancho: 1100,
-        alto: 619,
+        ancho: 1091,
+        alto: 612,
         alt: "Torres de roca gris en capas horizontales, con matorral al pie",
         solucion: "Torcal de Antequera (Málaga): modelado kárstico.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5021,8 +5021,8 @@ const practicas = [
         nombre: "Arquitectura 1",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ce-2021-arte-1.jpg",
-        ancho: 1100,
-        alto: 707,
+        ancho: 1091,
+        alto: 700,
         alt: "Pórtico de arcos entrecruzados muy decorados",
         solucion: "Palacio de la Aljafería, Zaragoza, siglo XI.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5031,8 +5031,8 @@ const practicas = [
         nombre: "Arquitectura 2",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ce-2021-arte-2.jpg",
-        ancho: 1100,
-        alto: 826,
+        ancho: 1092,
+        alto: 817,
         alt: "Fachada urbana cubierta de azulejos con motivos florales",
         solucion: "Otto Wagner, Majolikahaus, Viena, 1898.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5041,8 +5041,8 @@ const practicas = [
         nombre: "Escultura 1",
         tipo: "Escultura",
         imagen: "assets/practicas/ce-2021-arte-3.jpg",
-        ancho: 734,
-        alto: 1100,
+        ancho: 726,
+        alto: 1092,
         alt: "Figura masculina desnuda, recostada y dormida, de mármol",
         solucion: "_Fauno Barberini_, hacia 220 a. C. Gliptoteca de Múnich.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5117,8 +5117,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ml-2021-b-historia-1.jpg",
-        ancho: 979,
-        alto: 1100,
+        ancho: 948,
+        alto: 1077,
         alt: "Mapa de África con los países coloreados según el periodo de su independencia y la fecha de cada uno",
         solucion: "La descolonización de África.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5139,8 +5139,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ml-2021-a-geografia-1.jpg",
-        ancho: 792,
-        alto: 1100,
+        ancho: 783,
+        alto: 1052,
         alt: "Mapa de Europa con el crecimiento económico por regiones y las ciudades por categorías",
         solucion: "Jerarquía urbana y crecimiento económico en la Unión Europea, 2006.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5184,8 +5184,8 @@ const practicas = [
         nombre: "Obra 1",
         tipo: "Relieve",
         imagen: "assets/practicas/ml-2021-a-arte-1.jpg",
-        ancho: 1100,
-        alto: 704,
+        ancho: 1089,
+        alto: 692,
         alt: "Relieve de mármol: dos figuras ayudan a otra que emerge entre paños mojados",
         solucion: "_Trono Ludovisi_, hacia 460 a. C. Museo Nacional Romano.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5217,8 +5217,8 @@ const practicas = [
         nombre: "Obra 1",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ml-2021-b-arte-1.jpg",
-        ancho: 1100,
-        alto: 812,
+        ancho: 1090,
+        alto: 802,
         alt: "Edificio con forma de templo clásico rodeado de columnas corintias",
         solucion: "Pierre-Alexandre Vignon y Jean-Jacques-Marie Huvé, iglesia de la Madeleine, París, 1806-1842.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5227,8 +5227,8 @@ const practicas = [
         nombre: "Obra 2",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ml-2021-b-arte-2.jpg",
-        ancho: 1100,
-        alto: 686,
+        ancho: 1088,
+        alto: 678,
         alt: "Capilla blanca de muros curvos con una gran cubierta oscura de hormigón",
         solucion: "Le Corbusier, Notre-Dame du Haut, Ronchamp, 1950-1955.",
         credito: "© Fondation Le Corbusier, VEGAP. Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5249,8 +5249,8 @@ const practicas = [
         nombre: "La pieza",
         tipo: "Inscripción",
         imagen: "assets/practicas/ga-2019-a-historia-1.jpg",
-        ancho: 727,
-        alto: 977,
+        ancho: 716,
+        alto: 967,
         alt: "Placa rectangular de bronce con marco moldurado, un remate circular arriba y un texto grabado en capitales latinas",
         solucion: "Tabla de Castromao. Museo Arqueolóxico Provincial de Ourense.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5445,8 +5445,8 @@ const practicas = [
         nombre: "Imagen 1",
         tipo: "Arquitectura",
         imagen: "assets/practicas/vc-2019-arte-1.jpg",
-        ancho: 1100,
-        alto: 710,
+        ancho: 1091,
+        alto: 702,
         alt: "Interior de una iglesia de una sola nave con bóveda de crucería y rosetón",
         solucion: "Iglesia arciprestal de Sant Mateu (Castelló), siglos XIV-XV: gótico.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5528,8 +5528,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ga-2018-a-arte-1.jpg",
-        ancho: 1100,
-        alto: 826,
+        ancho: 1091,
+        alto: 818,
         alt: "Tímpano semicircular de piedra con tres escenas talladas",
         solucion: "Puerta del Perdón, San Isidoro de León, siglo XII: Descendimiento, las Marías ante el sepulcro y Ascensión.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5571,8 +5571,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ga-2018-b-geografia-1.jpg",
-        ancho: 749,
-        alto: 1100,
+        ancho: 741,
+        alto: 1093,
         alt: "Mapa físico mudo de Norteamérica con una línea negra que lo cruza del noroeste al sureste",
         solucion: "Norteamérica, de Alaska a Florida.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5592,8 +5592,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ga-2018-b-arte-1.jpg",
-        ancho: 748,
-        alto: 992,
+        ancho: 737,
+        alto: 982,
         alt: "Fachada barroca de granito con volúmenes geométricos y una hornacina con una santa",
         solucion: "Simón Rodríguez, fachada del convento de Santa Clara, Santiago de Compostela, siglo XVIII. Barroco compostelano.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5615,8 +5615,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ex-2018-1a-arte-1.jpg",
-        ancho: 976,
-        alto: 549,
+        ancho: 953,
+        alto: 534,
         alt: "Planta de un sepulcro con corredor y cámara circular, junto a una fotografía de la cámara",
         solucion: "Dolmen del Toriñuelo, Jerez de los Caballeros (Badajoz), III milenio a. C.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5661,8 +5661,8 @@ const practicas = [
       {
         tipo: "Pintura",
         imagen: "assets/practicas/ex-2018-1c-arte-1.jpg",
-        ancho: 784,
-        alto: 1100,
+        ancho: 775,
+        alto: 1090,
         alt: "Una mujer con manto verde sostiene sobre su regazo el cuerpo de un hombre muerto; detrás, ruinas y pequeñas figuras",
         solucion: "Luis de Morales, _La Piedad_, hacia 1553-1554. Catedral de Badajoz.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5707,8 +5707,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ex-2018-2a-historia-1.jpg",
-        ancho: 674,
-        alto: 1100,
+        ancho: 667,
+        alto: 1093,
         alt: "Mapa de Indochina con Vietnam dividido, bases militares, ataques aéreos y territorios ocupados",
         solucion: "Guerra de Vietnam.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -5832,8 +5832,8 @@ const practicas = [
         nombre: "Obra 1",
         tipo: "Plano",
         imagen: "assets/practicas/mc-2018-arte-1.jpg",
-        ancho: 832,
-        alto: 833,
+        ancho: 812,
+        alto: 810,
         alt: "Axonometría, sección longitudinal, planta y sección transversal de una iglesia de tres naves",
         solucion: "San Salvador de Valdediós (Asturias), consagrada en 893: arte asturiano.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6337,8 +6337,8 @@ const practicas = [
         nombre: "Imagen",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ar-2018-c1-arte-1.jpg",
-        ancho: 1100,
-        alto: 1027,
+        ancho: 1041,
+        alto: 1007,
         alt: "Sección, alzado y planta de una torre de remate redondeado",
         solucion: "Jean Nouvel y b720, torre Agbar (hoy Glòries), Barcelona, 2005.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6421,8 +6421,8 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Gráfico",
         imagen: "assets/practicas/an-2018-1b-historia-1.jpg",
-        ancho: 1100,
-        alto: 549,
+        ancho: 1092,
+        alto: 540,
         alt: "Mapa de Europa con Berlín, Viena, Moscú y Roma unidas por líneas; París queda fuera",
         solucion: "Los sistemas de alianzas de Bismarck, 1873-1890.",
         credito: "© Apuntes de Historia Universal. Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6581,8 +6581,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/cb-2018-a3a-arte-1.jpg",
-        ancho: 1100,
-        alto: 730,
+        ancho: 1091,
+        alto: 721,
         alt: "Casa de una planta con paredes de vidrio, elevada sobre pilares blancos de acero en un prado",
         solucion: "Ludwig Mies van der Rohe, casa Farnsworth, Plano (Illinois), 1945-1951.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6659,8 +6659,8 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/cb-2018-b2-geografia-1.jpg",
-        ancho: 1100,
-        alto: 487,
+        ancho: 1093,
+        alto: 479,
         alt: "Panorámica de sierras alargadas y paralelas, con rocas en primer término y cielo nublado",
         solucion: "Relieve apalachense.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6752,8 +6752,8 @@ const practicas = [
         nombre: "Mapa mudo",
         tipo: "Mapa",
         imagen: "assets/practicas/ce-2018-2a-geografia-1.jpg",
-        ancho: 783,
-        alto: 1100,
+        ancho: 773,
+        alto: 1091,
         alt: "Mapa de África con los colores del relieve y los ríos, sin rótulos",
         solucion: "África física.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6796,8 +6796,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ce-2018-3a-arte-1.jpg",
-        ancho: 886,
-        alto: 664,
+        ancho: 874,
+        alto: 654,
         alt: "Baluarte de piedra de muros en talud sobre el agua, con una bandera en lo alto",
         solucion: "Murallas Reales de Ceuta, baluarte de la Bandera, siglo XVI.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6818,8 +6818,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ce-2018-3b-arte-1.jpg",
-        ancho: 889,
-        alto: 734,
+        ancho: 877,
+        alto: 724,
         alt: "Fachada de tres pisos con sillares marcados, pilastras y ventanas de doble arco",
         solucion: "Leon Battista Alberti, palacio Rucellai, Florencia, hacia 1446-1451.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6840,8 +6840,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ce-2018-3c-arte-1.jpg",
-        ancho: 1100,
-        alto: 735,
+        ancho: 1089,
+        alto: 726,
         alt: "Relieve de mármol con hombres, mujeres y un niño que caminan en fila, cubiertos con mantos",
         solucion: "Ara Pacis, Roma, 13-9 a. C.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6862,8 +6862,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ce-2018-3d-arte-1.jpg",
-        ancho: 1100,
-        alto: 802,
+        ancho: 1090,
+        alto: 791,
         alt: "Figura femenina de mármol blanco tendida sobre un lecho, con la mano en el pecho",
         solucion: "Gian Lorenzo Bernini, _La beata Ludovica Albertoni_, 1671-1674. San Francesco a Ripa, Roma.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -6950,8 +6950,8 @@ const practicas = [
         nombre: "Paisaje urbano",
         tipo: "Paisaje",
         imagen: "assets/practicas/ml-2018-2a-geografia-1.jpg",
-        ancho: 1100,
-        alto: 555,
+        ancho: 1090,
+        alto: 545,
         alt: "Cuatro rascacielos muy altos que sobresalen por encima de una ciudad",
         solucion: "Cuatro Torres Business Area, Madrid.",
         credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7017,8 +7017,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ml-2018-3b-arte-1.jpg",
-        ancho: 887,
-        alto: 694,
+        ancho: 866,
+        alto: 673,
         alt: "Dos estatuas de bronce de hombres desnudos y barbados, de pie, con una pierna adelantada",
         solucion: "Bronces de Riace, hacia 460-430 a. C. Museo Archeologico Nazionale, Regio de Calabria.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7258,8 +7258,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ga-2017-c1-arte-1.jpg",
-        ancho: 993,
-        alto: 680,
+        ancho: 982,
+        alto: 669,
         alt: "Relieve dorado con una multitud de guerreros, un gigante caído en primer término y una ciudad al fondo",
         solucion: "Lorenzo Ghiberti, _David y Goliat_, puerta del Paraíso, Baptisterio de Florencia, 1425-1452.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7325,8 +7325,8 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/ga-2016-a2-historia-1.jpg",
-        ancho: 1100,
-        alto: 877,
+        ancho: 1090,
+        alto: 867,
         alt: "Mapa de Cuba y Florida con bases, misiles, barcos y un arco de bloqueo naval",
         solucion: "La crisis de los misiles de Cuba, octubre de 1962.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7390,8 +7390,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ga-2016-c-arte-1.jpg",
-        ancho: 1100,
-        alto: 787,
+        ancho: 1090,
+        alto: 776,
         alt: "Fachada de iglesia de mármol blanco y verde, con frontón y grandes volutas a los lados",
         solucion: "Leon Battista Alberti, fachada de Santa Maria Novella, Florencia, terminada en 1470.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7399,8 +7399,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ga-2016-c-arte-2.jpg",
-        ancho: 1090,
-        alto: 758,
+        ancho: 1069,
+        alto: 743,
         alt: "Casa blanca de volúmenes cúbicos, con grandes ventanales y cubierta plana, entre árboles",
         solucion: "Walter Gropius, casa del director de la Bauhaus, Dessau, 1925-1926.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7441,8 +7441,8 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/an-2016-1b-historia-1.jpg",
-        ancho: 842,
-        alto: 554,
+        ancho: 836,
+        alto: 548,
         alt: "Mapa del Imperio romano dividido en cuatro zonas de color y en diócesis",
         solucion: "El Imperio romano tras la reforma administrativa de Diocleciano (284-305).",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7462,8 +7462,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/an-2016-2a-geografia-1.jpg",
-        ancho: 1040,
-        alto: 509,
+        ancho: 1019,
+        alto: 486,
         alt: "Mapa del mundo con los desiertos cálidos en rojo y los fríos en rosa",
         solucion: "Climas desérticos cálido (BWh) y frío (BWk) de la clasificación de Köppen.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7505,8 +7505,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/an-2016-3a-arte-1.jpg",
-        ancho: 720,
-        alto: 885,
+        ancho: 709,
+        alto: 873,
         alt: "Fachada renacentista de piedra con portada en arco de triunfo y dos torres cilíndricas a los lados",
         solucion: "Andrés de Vandelvira, Sacra Capilla del Salvador, Úbeda (Jaén), consagrada en 1559.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7526,8 +7526,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/an-2016-3b-arte-1.jpg",
-        ancho: 659,
-        alto: 888,
+        ancho: 648,
+        alto: 877,
         alt: "Grupo de figuras policromadas que depositan el cuerpo de Cristo en un sepulcro, con un paisaje al fondo",
         solucion: "Pedro Roldán, _Entierro de Cristo_, retablo mayor del Hospital de la Caridad, Sevilla, 1670-1673.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7687,8 +7687,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ce-2016-3c-arte-1.jpg",
-        ancho: 1100,
-        alto: 823,
+        ancho: 1089,
+        alto: 813,
         alt: "Escultura de un reptil cubierto de trozos de cerámica de colores, junto a una escalera de piedra",
         solucion: "Antoni Gaudí, dragón de la escalinata del parque Güell, Barcelona, 1900-1914.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -7731,8 +7731,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ml-2016-2-geografia-1.jpg",
-        ancho: 1100,
-        alto: 583,
+        ancho: 1092,
+        alto: 571,
         alt: "Mapa del mundo coloreado según las zonas climáticas, con una leyenda de letras",
         solucion: "Climas del mundo según la clasificación de Köppen.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8097,8 +8097,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/vc-2016-1-geografia-1.jpg",
-        ancho: 1100,
-        alto: 1085,
+        ancho: 1092,
+        alto: 1077,
         alt: "Mapa topográfico de la costa al sur de Valencia, con un espacio protegido en verde y una laguna en azul",
         solucion: "Parque Natural de l’Albufera, Valencia.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8142,8 +8142,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/vc-2016-3a-arte-1.jpg",
-        ancho: 819,
-        alto: 1100,
+        ancho: 810,
+        alto: 1091,
         alt: "Patio de paredes azules con columnas, arcos y ventanas de tres huecos, visto a través de un arco",
         solucion: "Patio del palacio del Embajador Vich, 1525-1527. Museo de Bellas Artes de Valencia.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8342,17 +8342,17 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/cl-2015-3-geografia-1.jpg",
-        ancho: 469,
-        alto: 354,
+        ancho: 750,
+        alto: 563,
         alt: "Pinar aclarado con un pino grande en primer término",
-        solucion: "Pinar.",
-        credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        solucion: "Pinar en Aldeamayor de San Martín (Valladolid), en la Tierra de Pinares.",
+        credito: "La misma foto de la copia del preparador, que no asegura que sea la del examen. Blog «Valladolid, rutas y paisajes», 2009. Se incluye como cita, con fines docentes."
       },
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/cl-2015-3-geografia-2.jpg",
-        ancho: 471,
-        alto: 354,
+        ancho: 460,
+        alto: 343,
         alt: "Limonero cargado de frutos en un huerto",
         solucion: "Limonar, cultivo mediterráneo de regadío.",
         credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8360,20 +8360,20 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/cl-2015-3-geografia-3.jpg",
-        ancho: 461,
-        alto: 309,
+        ancho: 800,
+        alto: 533,
         alt: "Laderas de montaña cubiertas de bosque caducifolio, con nieve en la cumbre",
-        solucion: "Paisaje de montaña con bosque caducifolio.",
-        credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        solucion: "Cordillera Cantábrica: laderas de montaña con bosque caducifolio.",
+        credito: "La misma foto de la copia del preparador, que no asegura que sea la del examen. Antonio Gallego, «El rincón del trotamundos», 2014. Se incluye como cita, con fines docentes."
       },
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/cl-2015-3-geografia-4.jpg",
-        ancho: 475,
-        alto: 318,
+        ancho: 1400,
+        alto: 934,
         alt: "Pradera llana con encinas separadas",
-        solucion: "Dehesa de encinas.",
-        credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        solucion: "Dehesa de encinas, en la ruta de Monleras a Puertas (Salamanca).",
+        credito: "La misma foto de la copia del preparador, que no asegura que sea la del examen. Publicada en Wikiloc. Se incluye como cita, con fines docentes."
       }
     ]
   },
@@ -8399,8 +8399,8 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/cl-2015-4-geografia-2.jpg",
-        ancho: 912,
-        alto: 438,
+        ancho: 900,
+        alto: 427,
         alt: "Imagen nocturna del mundo con las luces de las ciudades",
         solucion: "Contaminación lumínica en el mundo.",
         credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8469,8 +8469,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/cl-2015-6-arte-2.jpg",
-        ancho: 456,
-        alto: 820,
+        ancho: 436,
+        alto: 785,
         alt: "Pequeña estatua de un rey coronado a caballo",
         solucion: "Estatuilla ecuestre de Carlomagno, siglo IX. Museo del Louvre, París.",
         credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8478,8 +8478,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/cl-2015-6-arte-3.jpg",
-        ancho: 444,
-        alto: 662,
+        ancho: 425,
+        alto: 644,
         alt: "Hombre con armadura de pie sobre una figura encadenada",
         solucion: "Leone y Pompeo Leoni, _Carlos V y el Furor_, 1551-1555. Museo del Prado, Madrid.",
         credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8487,8 +8487,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/cl-2015-6-arte-4.jpg",
-        ancho: 494,
-        alto: 652,
+        ancho: 475,
+        alto: 631,
         alt: "Estatua colosal de un hombre desnudo con una pequeña victoria en la mano",
         solucion: "Antonio Canova, _Napoleón como Marte pacificador_, 1802-1806. Apsley House, Londres.",
         credito: "Imagen de la copia del preparador, que no asegura que sea la misma del examen; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8553,8 +8553,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/vc-2015-3a-arte-1.jpg",
-        ancho: 1100,
-        alto: 866,
+        ancho: 1093,
+        alto: 857,
         alt: "Interior circular con columnas pareadas, arcos y cúpula iluminada por ventanas altas",
         solucion: "Mausoleo de Santa Constanza, Roma, siglo IV.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8574,8 +8574,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/vc-2015-3b-arte-1.jpg",
-        ancho: 1100,
-        alto: 826,
+        ancho: 1091,
+        alto: 818,
         alt: "Sepulcro con un yacente, ángeles y una fila de pequeñas figuras encapuchadas bajo arcos",
         solucion: "Claus Sluter y Claus de Werve, sepulcro de Felipe el Atrevido, terminado hacia 1410. Museo de Bellas Artes, Dijon.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8679,8 +8679,8 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/ri-2015-1a-geografia-1.jpg",
-        ancho: 1100,
-        alto: 748,
+        ancho: 1089,
+        alto: 738,
         alt: "Montaña de cima plana y paredes de roca clara sobre un bosque de pinos",
         solucion: "Castillo de Acher, Pirineo aragonés (Huesca): sinclinal colgado.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8811,8 +8811,8 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/ri-2015-3b-arte-1.jpg",
-        ancho: 1100,
-        alto: 661,
+        ancho: 1090,
+        alto: 651,
         alt: "Torre formada por cubos grises con una ventana redonda cada uno",
         solucion: "Kisho Kurokawa, torre de cápsulas Nakagin, Tokio, 1972.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -8958,8 +8958,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/mc-2015-3a-arte-1.jpg",
-        ancho: 655,
-        alto: 986,
+        ancho: 644,
+        alto: 975,
         alt: "Detalle de un grupo de mármol: un joven alcanza a una mujer que alza los brazos y grita",
         solucion: "Gian Lorenzo Bernini, _Apolo y Dafne_, 1622-1625. Galería Borghese, Roma.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -9187,8 +9187,8 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/ar-2014-b1-geografia-1.jpg",
-        ancho: 1100,
-        alto: 649,
+        ancho: 1091,
+        alto: 640,
         alt: "Sierras paralelas de crestas parecidas que se alejan entre la bruma, con rocas en primer término",
         solucion: "Relieve apalachense. Madrid: 26° 10’. Pueblo: 22° 46’ sur.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -9231,8 +9231,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ar-2014-c1-arte-1.jpg",
-        ancho: 877,
-        alto: 1100,
+        ancho: 866,
+        alto: 1088,
         alt: "Dos grandes paneles de vidrio con figuras mecánicas y una red de grietas",
         solucion: "Marcel Duchamp, _La novia desnudada por sus solteros, incluso_ o _El gran vidrio_, 1915-1923. Philadelphia Museum of Art.",
         credito: "© Association Marcel Duchamp / VEGAP. Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -9296,8 +9296,8 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/ga-2014-a2-historia-1.jpg",
-        ancho: 1100,
-        alto: 481,
+        ancho: 1081,
+        alto: 465,
         alt: "Dos mapas de Europa con la red de ferrocarril en 1840 y en 1880",
         solucion: "La red ferroviaria europea en 1840 y en 1880.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -9362,8 +9362,8 @@ const practicas = [
         nombre: "Dibujo",
         tipo: "Arquitectura",
         imagen: "assets/practicas/ga-2014-c-arte-1.jpg",
-        ancho: 710,
-        alto: 756,
+        ancho: 697,
+        alto: 743,
         alt: "Dibujo del proyecto de una torre inclinada de armazón metálico en espiral",
         solucion: "Vladímir Tatlin, _Monumento a la Tercera Internacional_, 1919-1920.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -9371,8 +9371,8 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/ga-2014-c-arte-2.jpg",
-        ancho: 572,
-        alto: 757,
+        ancho: 560,
+        alto: 747,
         alt: "Columna romana cubierta por una banda de relieves en espiral",
         solucion: "Columna de Marco Aurelio, Roma, 176-192.",
         credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
@@ -13366,11 +13366,11 @@ const practicas = [
       {
         tipo: "Escultura",
         imagen: "assets/practicas/mc-2021-arte-1.jpg",
-        ancho: 1433,
-        alto: 706,
+        ancho: 2000,
+        alto: 846,
         alt: "Tres vistas de un pilar con figuras de pie, ángeles y letreros en la base",
         solucion: "Claus Sluter, _Pozo de Moisés_, 1395-1405. Cartuja de Champmol, Dijon. Tres vistas del conjunto.",
-        credito: "Imagen del enunciado oficial."
+        credito: "Las mismas fotografías del enunciado oficial, a mayor resolución: Wikimedia Commons."
       }
     ]
   },

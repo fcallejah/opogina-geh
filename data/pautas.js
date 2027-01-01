@@ -2840,7 +2840,7 @@ const pautas = {
     pasos: [
       "Clasifica: memorial secreto de un valido a su rey, fuente primaria de tipo político.",
       "Resume los tres caminos: matrimonios y cargos, negociar con un ejército cerca, o provocar un tumulto y ocupar.",
-      "Contextualiza: Monarquía compuesta de los Austrias, final de la tregua con Holanda (1621) y Castilla agotada.",
+      "Contextualiza: monarquía compuesta de los Austrias, final de la tregua con Holanda (1621) y Castilla agotada.",
       "Sigue el hilo: Unión de Armas (1626), rebeliones de Cataluña y Portugal (1640) y caída de Olivares (1643).",
       "Relaciona y matiza: la uniformidad llegó con los decretos de Nueva Planta, un siglo después. Los historiadores discuten hasta dónde quiso llegar."
     ],
@@ -3609,7 +3609,7 @@ const pautas = {
       "Clasifica los dos: memorial político reservado y decreto real. Cambian el autor, el destinatario y la fuerza legal.",
       "Encuentra el hilo común: extender las leyes de Castilla a los demás reinos.",
       "Marca la diferencia: Olivares propone caminos y fracasa en 1640; Felipe V aplica el «derecho de conquista» tras Almansa.",
-      "Contextualiza: Monarquía compuesta de los Austrias, guerra de Sucesión y modelo borbónico francés.",
+      "Contextualiza: monarquía compuesta de los Austrias, guerra de Sucesión y modelo borbónico francés.",
       "Matiza: Aragón recuperó su derecho civil en 1711; Mallorca (1715) y Cataluña (1716) tuvieron decretos propios; Navarra y las provincias vascas conservaron sus fueros por su lealtad."
     ],
     terminos: [["Derecho de conquista", "el que alega el vencedor para imponer sus leyes."], ["Nueva Planta", "decretos de Felipe V que reorganizaron la Corona de Aragón."], ["Pactismo", "idea de que el rey gobierna por acuerdo con el reino."]],
@@ -3669,7 +3669,7 @@ const pautas = {
       "Ordena por grado de intervención: pinar, muchas veces repoblado; dehesa, bosque aclarado; bosque de ladera y huerto de limoneros.",
       "Compara el medio: suelo arenoso y frío del interior; litoral sin heladas; montaña húmeda; penillanura silícea.",
       "Compara lo humano: resina y madera, regadío y exportación, pasto y leña en la montaña, ganadería extensiva y gran propiedad.",
-      "Sitúa: Tierra de Pinares, huerta mediterránea, montaña húmeda y suroeste peninsular.",
+      "Sitúa los cuatro: el pinar, en la Tierra de Pinares; el limonero, en la huerta mediterránea; el bosque, en la cordillera Cantábrica, y la dehesa, en el oeste peninsular.",
       "Impacto y medidas: incendios y abandono, falta de agua, abandono de los pueblos de montaña y seca de la encina. Gestión forestal, riego eficiente, turismo medido y relevo generacional."
     ],
     terminos: [["Agrosistema", "ecosistema transformado para producir alimentos."], ["Abancalamiento", "terrazas para cultivar en pendiente."], ["Extensivo", "con poca inversión por hectárea."]],

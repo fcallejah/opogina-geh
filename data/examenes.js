@@ -66,6 +66,7 @@ const examenes = [
     id: "cb-2026",
     ccaa: "ES-CB", ano: 2026, titulo: "Parte B: práctica, opciones A y B",
     convocatoria: "Orden EDU/12/2025", tipo: "Práctico",
+    drive: "https://drive.google.com/file/d/1ON_--GqtMP4xwH1B0xgTxtqJc6eS38i0/view",
     pdf: "examenes/2026-cantabria-practica-opciones-a-y-b.pdf",
     fuente: { tipo: "Enunciado oficial · Gobierno de Cantabria", url: "https://www.educantabria.es/documentos/SUPUESTOS-PRACTICOS_EDU_12_2025.zip" },
     nota: "Este PDF es el enunciado oficial. En el tema, según la copia del preparador Rafael Montes, salieron el 10, el 31, el 32 y el 62. El enlace lleva a un archivo zip con todas las especialidades: busca Geografía e Historia (005)."
