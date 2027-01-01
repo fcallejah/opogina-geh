@@ -2002,11 +2002,11 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/an-2023-historia-1.jpg",
-        ancho: 1300,
-        alto: 891,
+        ancho: 850,
+        alto: 601,
         alt: "Mapa antiguo con castillos marcados en rojo y un recuadro ampliado de la sierra",
         solucion: "Castillos de la Banda Gallega, en la sierra norte de Huelva y Sevilla: defensa de la frontera con Portugal en la Baja Edad Media.",
-        credito: "Imagen tomada del examen, que no indica la fuente."
+        credito: "El mismo mapa del examen, que no indica la fuente y lo recorta un poco. Blog amodelcastillo.blogspot.com, 2013, sobre un mapa de las provincias de Sevilla y Huelva de 1853. Se incluye como cita, con fines docentes."
       }
     ]
   },
