@@ -13324,11 +13324,11 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/mc-2021-historia-1.jpg",
-        ancho: 919,
-        alto: 877,
+        ancho: 1475,
+        alto: 1408,
         alt: "Mapa de Europa con estados nuevos en rojo y antiguos imperios en colores",
         solucion: "Mapa político de Europa en 1923, tras la Primera Guerra Mundial.",
-        credito: "El mismo mapa, con el recorte del examen: allí no llevaba leyenda."
+        credito: "El mismo mapa, en mejor calidad y con el recorte del examen: allí no llevaba leyenda. Mapa: Dove, Wikimedia Commons, CC BY-SA 3.0."
       }
     ]
   },
