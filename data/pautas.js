@@ -2082,14 +2082,14 @@ const pautas = {
   "ml-2021-b-geografia": {
     pista: "Hay un desierto junto al mar más grande del mundo. ¿Por qué no llueve allí?",
     pasos: [
-      "Clasifica: mapa corocromático, de manchas de color, con las claves de Köppen.",
+      "Clasifica: mapa corocromático, de manchas de color, con los climas rotulados.",
       "Describe por conjuntos: selva y sabana en el norte y el centro, templados húmedos en el sureste, desierto costero al oeste y frío en los Andes y el sur.",
       "Explica los factores: latitud, altitud, barrera andina, anticiclón del Pacífico y corriente fría de Humboldt.",
       "Pasa a las consecuencias: poca población en la Amazonia, ciudades de altura en los Andes y agricultura en la Pampa.",
       "Añade impacto y medidas: deforestación, retroceso de glaciares y El Niño."
     ],
     terminos: [["Corriente de Humboldt", "corriente fría que recorre Perú y Chile."], ["Sombra de lluvia", "sequedad del lado de la montaña opuesto al viento húmedo."], ["El Niño", "calentamiento del Pacífico ecuatorial que altera las lluvias."]],
-    error: "Recitar las claves una por una. Agrúpalas y busca la causa."
+    error: "Recitar los climas uno por uno. Agrúpalas y busca la causa."
   },
   "ml-2021-a-arte": {
     pista: "El tema puede ser el mismo, pero entre las dos hay casi dos mil años. ¿Qué busca cada una?",
@@ -2319,10 +2319,10 @@ const pautas = {
     error: "Dar por actual un mapa antiguo. Di la fecha o que no la sabes."
   },
   "ex-2018-1c-arte": {
-    pista: "No hay cruz ni paisaje. ¿Qué consigue el pintor al quitarlos?",
+    pista: "Las figuras lo llenan casi todo y el paisaje queda atrás. ¿Qué consigue el pintor?",
     pasos: [
       "Identifica: Luis de Morales, «el Divino», activo en Badajoz. Manierismo español del siglo XVI.",
-      "Analiza: medias figuras muy cercanas, fondo oscuro, figuras alargadas y acabado liso, casi de esmalte.",
+      "Analiza: figuras muy cercanas que llenan la tabla, fondo con ruinas y figuras pequeñas, cuerpos alargados y acabado liso, casi de esmalte.",
       "Rastrea influencias: detalle flamenco y difuminado que recuerda a Leonardo.",
       "Interpreta: imagen para rezar a solas, en la línea de la devoción personal del momento.",
       "Contextualiza: clientela religiosa extremeña, taller amplio y muchas repeticiones del mismo tema."
@@ -2680,9 +2680,9 @@ const pautas = {
     error: "Llamarlo Sacro Imperio Romano Germánico. Ese nace con Otón I, en 962."
   },
   "an-2018-1b-historia": {
-    pista: "Busca al país que no tiene ninguna línea. Esa es la clave.",
+    pista: "Ninguna línea llega a París. Esa es la clave.",
     pasos: [
-      "Clasifica: esquema de relaciones internacionales, elaborado después de los hechos.",
+      "Clasifica: mapa histórico de relaciones internacionales, fuente secundaria. Su título pone 1789-1887, pero lo que muestra empieza en la década de 1870.",
       "Lee las líneas por orden: Liga de los Tres Emperadores (1873), Doble Alianza (1879), Triple Alianza (1882) y Tratado de Reaseguro (1887).",
       "Explica el objetivo: aislar a Francia, que quería recuperar Alsacia y Lorena, y evitar una guerra en dos frentes.",
       "Señala el punto débil: Austria-Hungría y Rusia rivalizan en los Balcanes y no pueden ser aliadas mucho tiempo.",
@@ -3093,7 +3093,7 @@ const pautas = {
       "Clasifica: mapa corocromático de vegetación potencial. No muestra lo que hay hoy.",
       "Distingue regiones: eurosiberiana al norte, con roble y haya; mediterránea en el resto, con encina, alcornoque, quejigo y sabina. Pirineos con abeto y pino negro.",
       "Explica: lluvia y temperatura, suelo ácido o calizo y altitud. El alcornoque busca suelos silíceos y humedad; la sabina aguanta el frío seco.",
-      "Señala los extremos: centro del valle del Ebro, estepario, y litoral cálido con algarrobo y palmito. Falta Canarias, la región macaronésica.",
+      "Señala los extremos: centro del valle del Ebro, estepario, y litoral cálido con algarrobo y palmito. Canarias, aparte, es la región macaronésica.",
       "Compara con lo real: roturación, pastoreo, incendios, eucalipto y pino. Medidas: repoblar con especies propias, prevenir incendios y conservar la dehesa."
     ],
     terminos: [["Vegetación climácica", "la que corresponde al clima y al suelo sin intervención humana."], ["Planta esclerófila", "la de hoja dura que resiste la sequía."], ["Dehesa", "monte aclarado para combinar árboles, pasto y cultivo."]],
@@ -3544,7 +3544,7 @@ const pautas = {
     error: "Llamarlo dadaísta. Dadá nace en 1916."
   },
   "vc-2016-1-geografia": {
-    pista: "Cuenta las carreteras y las manchas rosas que rodean lo verde.",
+    pista: "Cuenta las carreteras y los pueblos que rodean lo verde.",
     pasos: [
       "Clasifica: mapa topográfico y temático. Localiza al sur de Valencia, entre el Turia y el Júcar.",
       "Explica la formación: restinga que cierra un antiguo golfo y laguna que se rellena con sedimentos de ríos y barrancos.",
@@ -3640,7 +3640,7 @@ const pautas = {
     error: "Suponer que está completo. Probablemente se perdió la parte central."
   },
   "cl-2015-1-historia": {
-    pista: "Busca Belgrado en los tres. ¿De qué país es capital cada vez?",
+    pista: "Busca Serbia en los tres. ¿De qué Estado forma parte cada vez?",
     pasos: [
       "Clasifica: tres mapas políticos de fechas distintas. El asunto es el cambio de fronteras en los Balcanes.",
       "Explica el primero: imperio multinacional en retroceso. Congreso de Berlín (1878) y guerras balcánicas (1912-1913).",
@@ -3666,11 +3666,11 @@ const pautas = {
   "cl-2015-3-geografia": {
     pista: "Los cuatro tienen árboles. ¿En cuáles los ha puesto o colocado alguien?",
     pasos: [
-      "Ordena por grado de intervención: pinar, muchas veces repoblado; dehesa, bosque aclarado; ladera en terrazas y huerto de limoneros.",
+      "Ordena por grado de intervención: pinar, muchas veces repoblado; dehesa, bosque aclarado; bosque de ladera y huerto de limoneros.",
       "Compara el medio: suelo arenoso y frío del interior; litoral sin heladas; montaña húmeda; penillanura silícea.",
-      "Compara lo humano: resina y madera, regadío y exportación, cerezo y minifundio, ganadería extensiva y gran propiedad.",
-      "Sitúa: Tierra de Pinares, huerta murciana, norte de Cáceres y suroeste peninsular.",
-      "Impacto y medidas: incendios y abandono, falta de agua, erosión de terrazas y seca de la encina. Gestión forestal, riego eficiente, turismo medido y relevo generacional."
+      "Compara lo humano: resina y madera, regadío y exportación, pasto y leña en la montaña, ganadería extensiva y gran propiedad.",
+      "Sitúa: Tierra de Pinares, huerta mediterránea, montaña húmeda y suroeste peninsular.",
+      "Impacto y medidas: incendios y abandono, falta de agua, abandono de los pueblos de montaña y seca de la encina. Gestión forestal, riego eficiente, turismo medido y relevo generacional."
     ],
     terminos: [["Agrosistema", "ecosistema transformado para producir alimentos."], ["Abancalamiento", "terrazas para cultivar en pendiente."], ["Extensivo", "con poca inversión por hectárea."]],
     error: "Describir plantas. Se piden los factores que explican el paisaje."
@@ -4105,7 +4105,7 @@ const pautas = {
       "Enumera: santuario de Arantzazu, Banco de Bilbao en Madrid y viviendas de la M-30. Contextualiza en el desarrollismo."
     ],
     terminos: [["Organicismo", "arquitectura inspirada en formas naturales."], ["Brutalismo", "la que deja el hormigón a la vista."], ["Desarrollismo", "crecimiento económico rápido de los años sesenta."]],
-    error: "Olvidar que el examen daba la planta. Practica también leyéndola."
+    error: "Describir la torre y no leer la planta, que es lo que se ve."
   },
   "ga-2014-a1-historia": {
     pista: "El mismo texto cayó cuatro años después en Cantabria, sin el nombre del autor.",
@@ -4122,7 +4122,7 @@ const pautas = {
   "ga-2014-a2-historia": {
     pista: "¿Dónde se juntan las líneas? Compara con las minas de carbón.",
     pasos: [
-      "Clasifica: mapa de redes. En el examen, la clave era comparar dos fechas.",
+      "Clasifica: mapa de redes. La clave es comparar las dos fechas.",
       "Describe: hacia 1840 solo hay red en Gran Bretaña, Bélgica y puntos de Francia y Alemania; en 1880 cubre casi toda Europa, más rala al sur y al este.",
       "Explica: carbón, hierro, capital, llanura y apoyo del Estado. Primera línea de viajeros con locomotora entre Liverpool y Mánchester, en 1830.",
       "Consecuencias: mercado nacional, siderurgia, banca, ciudades, emigración, horarios comunes y uso militar.",
