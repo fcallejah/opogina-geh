@@ -125,7 +125,9 @@
   /* Safari de iPhone y iPad agranda la letra impresa una cuarta parte: --pt lo compensa para que 14 puntos sean 14. */
   :root { --pt: 1pt; }
   @supports (-webkit-touch-callout: none) { :root { --pt: .8pt; } }
-  @page { margin: 18mm; }
+  /* Número de página al pie. Lo ponen Chrome, Edge y Samsung; Safari y Firefox aún no lo admiten. */
+  @page { margin: 18mm; @bottom-center { content: "OPÓgina GEH · Página " counter(page) " de " counter(pages); color: #555; font: 9pt Arial, sans-serif; } }
+  @page :first { @bottom-center { content: none; } }
   body { background: white; color: black; }
   .audio-start, .audio-bar, .topbar, .back-link, .topic-download, .topic-progress, .cover-open > span:last-child, .cover-viewer, .topic-back, .site-footer, .topic-notice + .marks, dialog { display: none !important; }
   .topic-hero { background: none; }
