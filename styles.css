@@ -87,10 +87,11 @@ a { color: inherit; }
 
 .appearance { position: relative; flex: none; display: flex; gap: 8px; font-size: 13px; }
 .appearance button, .appearance label, .appearance input { cursor: pointer; }
-.palette-toggle, .help-toggle, .theme-toggle { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--edge); border-radius: 0; background: var(--surface); color: var(--green); box-shadow: 0 1px 3px #102e2412; }
+.palette-toggle, .search-toggle, .help-toggle, .theme-toggle { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--edge); border-radius: 0; background: var(--surface); color: var(--green); box-shadow: 0 1px 3px #102e2412; }
 .palette-toggle svg { width: 21px; }
 .help-toggle { font-size: 19px; font-weight: 700; }
-.palette-toggle:hover, .help-toggle:hover, .palette-toggle[aria-expanded="true"] { border-color: var(--green); background: var(--soft); }
+.search-toggle svg { width: 18px; }
+.palette-toggle:hover, .search-toggle:hover, .help-toggle:hover, .palette-toggle[aria-expanded="true"] { border-color: var(--green); background: var(--soft); }
 .theme-toggle { background: #1f2937; border-color: transparent; color: white; }
 .theme-toggle svg { width: 17px; }
 .theme-toggle[aria-pressed="true"] { background: white; color: #1f2937; }
@@ -293,13 +294,17 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 @media (max-width: 700px) {
   .topbar { flex-wrap: wrap; height: auto; padding: 16px 20px; gap: 15px; }
   .appearance { margin-left: auto; }
-  .palette-toggle, .help-toggle, .theme-toggle { width: 40px; height: 40px; }
+  .palette-toggle, .search-toggle, .help-toggle, .theme-toggle { width: 40px; height: 40px; }
   .topbar nav { order: 1; width: 100%; margin: 0; justify-content: space-between; flex-wrap: wrap; gap: 12px 10px; }
 }
-@media (max-width: 380px) {
+@media (max-width: 430px) {
   .topbar { column-gap: 8px; }
   .appearance { gap: 6px; }
-  .palette-toggle, .help-toggle, .theme-toggle { width: 36px; }
+  .palette-toggle, .search-toggle, .help-toggle, .theme-toggle { width: 36px; }
+}
+@media (max-width: 380px) {
+  .appearance { gap: 4px; }
+  .palette-toggle, .search-toggle, .help-toggle, .theme-toggle { width: 33px; }
   .topbar { padding-inline: 14px; }
   .topbar nav { column-gap: 8px; }
   .topbar nav a { font-size: 12px; }
@@ -360,8 +365,7 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .more { border: 1px solid var(--line); background: var(--surface); }
 .more + .more { margin-top: 10px; }
 .more > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 18px 20px; color: var(--green); cursor: pointer; list-style: none; }
-.more > summary::-webkit-details-marker { display: none; }
-.more > summary::after { content: "Mostrar más"; margin-left: auto; font-size: 12.5px; font-weight: 700; text-decoration: underline; }
+.more > summary::after { content: "Mostrar más"; margin-left: auto; padding-right: 21px; font-size: 12.5px; font-weight: 700; text-decoration: underline; }
 .more[open] > summary::after { content: "Mostrar menos"; }
 .more > summary strong { font: 21px/1.3 Georgia, serif; }
 .more > summary span { color: var(--muted); font-size: 13px; }
@@ -482,3 +486,13 @@ dialog:is(.image-viewer, .figure-viewer, .cover-viewer) .with-x.with-x.with-x:ho
 .entry-section .more { margin-top: 14px; }
 .entry-section .more-body > p { max-width: 78ch; }
 .entry-section .more-body a { color: var(--green); }
+
+/* Todo lo que se despliega lleva un más, que pasa a menos al abrirse. El signo se dibuja con dos rayas. */
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::before, .con-signo::after { content: ""; display: inline-block; width: 12px; height: 12px; }
+summary::before { margin-right: 9px; vertical-align: -1px; }
+.con-signo::after { margin-left: 9px; vertical-align: -1px; }
+summary::before, .con-signo::after, .more > summary::after, .frecuencia > summary::after, .document-set > summary::after { background: linear-gradient(currentColor 0 0) right center / 12px 2px no-repeat, linear-gradient(currentColor 0 0) right 5px center / 2px 12px no-repeat; }
+details[open] > summary::before, .con-signo[aria-expanded="true"]::after, .more[open] > summary::after, .frecuencia[open] > summary::after, .document-set[open] > summary::after { background-size: 12px 2px, 0 0; }
+.more > summary::before, .frecuencia > summary::before, .document-set > summary::before { display: none; }

@@ -12248,7 +12248,7 @@ const practicas = [
     ],
     documentos: [
       {
-        nombre: "Texto sobre el mismo asunto; puede no ser el exacto",
+        nombre: "El texto de la copia; puede no ser el exacto",
         tipo: "Texto",
         lectura: [
           "[…] Por el contrario, la América todo lo recibía de España, que realmente la había privado del goce y ejercicio de la tiranía activa, no permitiéndonos sus funciones en nuestros asuntos domésticos y administración interior. Esta abnegación nos había puesto en la imposibilidad de conocer el curso de los negocios públicos; tampoco gozábamos de la consideración personal que inspira el brillo del poder a los ojos de la multitud, y que es de tanta importancia en las grandes revoluciones. Lo diré de una vez: estábamos abstraídos, ausentes del universo en cuanto era relativo a la ciencia del Gobierno.",

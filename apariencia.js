@@ -37,15 +37,18 @@
   // La guía de bienvenida se descarga solo cuando hace falta.
   const rutaTutorial = new URL("tutorial.js", document.currentScript.src).href;
   const claveTutorial = "opogina-geh:tutorial";
-  function abrirTutorial() {
-    if (window.abrirTutorial) return window.abrirTutorial();
-    if (document.querySelector(`script[src="${rutaTutorial}"]`)) return;
+  // El buscador general, también.
+  const rutaBuscador = new URL("buscar.js", document.currentScript.src).href;
+  function alPedir(ruta, funcion) {
+    if (window[funcion]) return window[funcion]();
+    if (document.querySelector(`script[src="${ruta}"]`)) return;
     const guion = document.createElement("script");
-    guion.src = rutaTutorial;
-    guion.onload = () => window.abrirTutorial();
-    guion.onerror = () => { guion.remove(); console.warn("No se ha podido cargar la guía."); };
+    guion.src = ruta;
+    guion.onload = () => window[funcion]();
+    guion.onerror = () => { guion.remove(); console.warn(`No se ha podido cargar ${ruta}.`); };
     document.head.append(guion);
   }
+  const abrirTutorial = () => alPedir(rutaTutorial, "abrirTutorial");
   // Se abre sola en la primera visita, sea cual sea la página de entrada.
   function abrirPrimeraVez() {
     try {
@@ -90,6 +93,9 @@
         </div>
         <label class="gradient-option"><input type="checkbox"> Degradado</label>
       </div>
+      <button type="button" class="search-toggle" title="Buscar en la web" aria-label="Buscar en la web" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      </button>
       <button type="button" class="help-toggle" title="Ver la guía" aria-label="Ver la guía de la web" aria-haspopup="dialog">?</button>
       <button type="button" class="theme-toggle" aria-label="Modo oscuro">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -178,6 +184,7 @@
       }
     });
     controles.querySelector(".help-toggle").addEventListener("click", abrirTutorial);
+    controles.querySelector(".search-toggle").addEventListener("click", () => alPedir(rutaBuscador, "abrirBuscador"));
     document.querySelector("#ver-guia")?.addEventListener("click", abrirTutorial); // En «Empieza aquí».
     sincronizar();
     abrirPrimeraVez();

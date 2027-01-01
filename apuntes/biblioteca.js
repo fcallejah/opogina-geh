@@ -1,7 +1,7 @@
 // Biblioteca: buscador de títulos y de todo el texto, filtros, marcas de estudio y aviso de audiolibro.
 (() => {
   const $ = selector => document.querySelector(selector);
-  const llano = texto => texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const { llano } = busquedaTexto;
   const tarjetas = [...document.querySelectorAll(".library-card")].map(tarjeta => ({
     tarjeta, numero: tarjeta.dataset.tema, texto: llano(tarjeta.textContent)
   }));
@@ -17,38 +17,7 @@
 
   // El texto de los temas (herramientas/buscador.py) se pide al usar el buscador, no antes.
   let indice, pedido;
-  const pedirIndice = () => pedido ??= fetch("indice.json", { cache: "no-cache" }).then(respuesta => respuesta.json()).then(temas => {
-    indice = temas.map(([numero, titulo, partes]) => ({
-      numero, titulo,
-      parrafos: partes.flatMap(([ancla, apartado, textos]) => textos.map(texto => ({ ancla, apartado, texto, plano: plano(texto) })))
-    }));
-    pintar();
-  }).catch(() => { pedido = undefined; });
-  // Igual que llano, pero sin cambiar de longitud: así cada letra está en el mismo sitio que en el original.
-  const plano = texto => [...texto].map(letra => { const base = llano(letra); return base.length === letra.length ? base : letra; }).join("");
-  const escapar = texto => texto.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  // «Alfonso X» no debe dar con «Alfonso XII»: los números romanos y las palabras cortas se buscan enteros; las demás, por el comienzo.
-  const pieza = palabra => `${escapar(palabra)}${palabra.length < 4 || /^[ivxlcdm]+$/.test(palabra) ? "(?![\\p{L}\\p{N}])" : ""}`;
-  const patron = cuerpo => new RegExp(`(?<![\\p{L}\\p{N}])${cuerpo}`, "gu");
-
-  function buscarDentro(consulta) {
-    const palabras = plano(consulta).match(/[\p{L}\p{N}]+/gu) || [];
-    if (!palabras.length || palabras.join("").length < 3) return [];
-    const frase = patron(palabras.map(pieza).join("[^\\p{L}\\p{N}]+"));
-    const sueltas = palabras.filter(palabra => palabra.length > 2 || palabras.length === 1).map(palabra => patron(pieza(palabra)));
-    const casos = (texto, buscado) => [...texto.matchAll(buscado)].map(caso => [caso.index, caso.index + caso[0].length]);
-    // Primero, la expresión completa. Si no está en ningún tema, párrafos con todas las palabras.
-    const mirar = acierto => indice.map(tema => {
-      const aciertos = tema.parrafos.map(parrafo => ({ parrafo, marcas: acierto(parrafo.plano) })).filter(({ marcas }) => marcas.length);
-      return { ...tema, aciertos, veces: aciertos.reduce((suma, { marcas }) => suma + marcas.length, 0) };
-    }).filter(({ aciertos }) => aciertos.length);
-    let temas = mirar(texto => casos(texto, frase));
-    if (!temas.length && sueltas.length > 1) temas = mirar(texto => {
-      const todas = sueltas.map(una => casos(texto, una));
-      return todas.every(lista => lista.length) ? todas.map(lista => lista[0]).sort(([a], [b]) => a - b) : [];
-    });
-    return temas.sort((a, b) => b.veces - a.veces || a.numero - b.numero);
-  }
+  const pedirIndice = () => pedido ??= busquedaTexto.leer("indice.json").then(temas => { indice = busquedaTexto.abrirTemas(temas); pintar(); }).catch(() => { pedido = undefined; });
 
   // Un trozo del párrafo alrededor de lo encontrado, con lo buscado en negrita.
   function crearTrozo({ parrafo: { texto, apartado, ancla }, marcas }, numero) {
@@ -80,7 +49,7 @@
     const caja = $("#dentro");
     const soloNumero = /^\s*\d{1,2}\s*$/.test(consulta);
     if (!consulta.trim() || soloNumero || !indice) { caja.hidden = true; return 0; }
-    const temas = buscarDentro(consulta).filter(({ numero }) => enVista(String(numero)));
+    const temas = busquedaTexto.enTemas(indice, consulta).filter(({ numero }) => enVista(String(numero)));
     caja.hidden = !temas.length;
     $("#dentro-cuantos").textContent = `${temas.length === 1 ? "1 tema" : `${temas.length} temas`}`;
     $("#dentro-lista").replaceChildren(...temas.map(({ numero, titulo, aciertos, veces }) => {

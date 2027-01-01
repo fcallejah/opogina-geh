@@ -18,8 +18,7 @@
 .cifra { margin: 0 !important; font: 44px/1.1 Georgia, serif; color: var(--green); }
 .frecuencia { margin-top: 10px; padding: 0; }
 .frecuencia summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 16px 20px; cursor: pointer; list-style: none; }
-.frecuencia summary::-webkit-details-marker { display: none; }
-.frecuencia summary::after { content: "Ver temas"; margin-left: auto; color: var(--green); font-size: 12.5px; font-weight: 700; text-decoration: underline; }
+.frecuencia summary::after { content: "Ver temas"; margin-left: auto; padding-right: 21px; color: var(--green); font-size: 12.5px; font-weight: 700; text-decoration: underline; }
 .frecuencia[open] summary::after { content: "Cerrar"; }
 .frecuencia summary h2 { margin: 0; }
 .frecuencia summary span { color: var(--muted); font-size: 13px; }

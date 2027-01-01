@@ -136,7 +136,7 @@ function crearLectura(item, entera) {
   bloque.append(crear("p", "practice-text-name", item.nombre.startsWith(item.tipo) ? item.nombre : `${item.nombre} · ${item.tipo}`), cuerpo);
   if (!entera && item.lectura.join("").length > 650) {
     bloque.classList.add("is-cut");
-    const boton = crear("button", "", "Leer más");
+    const boton = crear("button", "con-signo", "Leer más");
     boton.type = "button";
     boton.setAttribute("aria-expanded", "false");
     boton.addEventListener("click", () => {
@@ -313,7 +313,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   if (examen.nota) tarjeta.append(crear("p", "practice-note", examen.nota));
   if (individual) return tarjeta;
 
-  const ver = crear("button", "practice-toggle");
+  const ver = crear("button", "practice-toggle con-signo");
   ver.type = "button";
   const poner = abierta => {
     tarjeta.classList.toggle("is-closed", !abierta);

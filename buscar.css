@@ -1,0 +1,17 @@
+/* Buscador general. Lo carga buscar.js. */
+.buscador { width: min(640px, calc(100vw - 24px)); max-height: min(760px, calc(100dvh - 40px)); margin: 20px auto auto; padding: 0; overflow: auto; border: 1px solid var(--edge); border-radius: 0; background: var(--surface); color: var(--ink); box-shadow: 0 20px 60px #0006; overscroll-behavior: contain; }
+.buscador::backdrop { background: #0b1f1ab8; }
+.buscador-caja { position: sticky; top: 0; z-index: 1; display: flex; gap: 8px; padding: 14px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.buscador input { flex: 1; min-width: 0; min-height: 46px; padding: 0 14px; border: 1px solid var(--edge); background: var(--paper); color: var(--ink); font: inherit; font-size: 17px; }
+.buscador-cerrar { flex: none; width: 46px; border: 1px solid #c0392b; background: #a32a1e; color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+.buscador-cerrar:hover { background: #c0392b; }
+.buscador-estado { margin: 0; padding: 10px 16px 4px; color: var(--muted); font-size: 13px; }
+.buscador-lista { padding: 0 16px 16px; }
+.buscador h2 { margin: 14px 0 4px; color: var(--gold); font: 700 12.5px Inter, sans-serif; }
+.buscador-lista a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1px 14px; padding: 9px 10px; border-left: 2px solid transparent; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.buscador-lista a:hover, .buscador-lista a:focus-visible { border-left-color: var(--green); background: var(--soft); }
+.buscador-lista strong { font-size: 15px; font-weight: 600; }
+.buscador-lista span { color: var(--muted); font-size: 12.5px; }
+.buscador-lista small { flex-basis: 100%; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.buscador-lista mark { padding: 0 2px; background: var(--accent); color: #13201c; }
+.buscador-lista .buscador-todos { display: block; border-bottom: 0; color: var(--green); font-size: 13px; font-weight: 700; text-decoration: underline; }
