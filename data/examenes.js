@@ -299,7 +299,7 @@ const examenes = [
     pdf: "examenes/2018-murcia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2391" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "an-2018",
@@ -309,7 +309,7 @@ const examenes = [
     pdf: "examenes/2018-andalucia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2353" },
-    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cl-2018",
@@ -430,7 +430,7 @@ const examenes = [
     pdf: "examenes/2025-pais-vasco-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=13363" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El texto de Historia puede no ser el exacto."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El texto de Historia puede no ser el exacto."
   },
   {
     id: "ri-2025",
@@ -440,7 +440,7 @@ const examenes = [
     pdf: "examenes/2025-la-rioja-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14013" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ce-2025",
@@ -450,7 +450,7 @@ const examenes = [
     pdf: "examenes/2025-ceuta-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14028" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El mapa del tiempo puede no ser el exacto."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. El mapa del tiempo puede no ser el exacto."
   },
   {
     id: "ml-2025",
@@ -460,7 +460,7 @@ const examenes = [
     pdf: "examenes/2025-melilla-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14014" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Arte es lo que cayó; en Historia y Geografía se conoce el asunto, no el documento exacto."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Arte es lo que cayó; en Historia y Geografía se conoce el asunto, no el documento exacto."
   },
   {
     id: "mc-2025",
@@ -698,7 +698,7 @@ const examenes = [
     pdf: "examenes/2023-la-rioja-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3025" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ib-2022-m-a",
@@ -887,7 +887,7 @@ const examenes = [
     pdf: "examenes/2019-comunitat-valenciana-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2406" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ib-2019-m",
@@ -921,7 +921,7 @@ const examenes = [
     pdf: "examenes/2019-galicia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2977" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-CL", ano: 2018, titulo: "Primera prueba: tema",
@@ -947,7 +947,7 @@ const examenes = [
     pdf: "examenes/2018-asturias-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14018" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Del segundo ejercicio de Geografía solo se conserva la descripción."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Del segundo ejercicio de Geografía solo se conserva la descripción."
   },
   {
     id: "ib-2018",
@@ -957,7 +957,7 @@ const examenes = [
     pdf: "examenes/2018-illes-balears-practico-opciones-a-y-b-de-cada-isla.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=14029" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Faltan Menorca y Formentera. Varios documentos pueden no ser los exactos: cada uno lo avisa."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Faltan Menorca y Formentera. Varios documentos pueden no ser los exactos: cada uno lo avisa."
   },
   {
     id: "pv-2018",
@@ -975,7 +975,7 @@ const examenes = [
     pdf: "examenes/2018-castilla-la-mancha-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2929" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ar-2018",
@@ -985,7 +985,7 @@ const examenes = [
     pdf: "examenes/2018-aragon-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2963" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cn-2018",
@@ -1011,7 +1011,7 @@ const examenes = [
     pdf: "examenes/2018-galicia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2974" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ex-2018",
@@ -1021,7 +1021,7 @@ const examenes = [
     pdf: "examenes/2018-extremadura-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2917" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ce-2018",
@@ -1031,7 +1031,7 @@ const examenes = [
     pdf: "examenes/2018-ceuta-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2897" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ml-2018",
@@ -1041,7 +1041,7 @@ const examenes = [
     pdf: "examenes/2018-melilla-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2907" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ct-2018",
@@ -1051,7 +1051,7 @@ const examenes = [
     pdf: "examenes/2018-cataluna-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2877" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
   },
   {
     id: "cb-2018",
@@ -1061,7 +1061,7 @@ const examenes = [
     pdf: "examenes/2018-cantabria-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2998" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ga-2017",
@@ -1071,7 +1071,7 @@ const examenes = [
     pdf: "examenes/2017-galicia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2973" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "vc-2016",
@@ -1081,7 +1081,7 @@ const examenes = [
     pdf: "examenes/2016-comunitat-valenciana-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2404" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "md-2016",
@@ -1091,7 +1091,7 @@ const examenes = [
     pdf: "examenes/2016-madrid-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2016.pdf" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cb-2016",
@@ -1101,7 +1101,7 @@ const examenes = [
     pdf: "examenes/2016-cantabria-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes, en El Faradio", url: "https://www.elfaradio.com/wp-content/uploads/2017/12/Examen-oposiciones-geograf%C3%ADa-e-historia-Cantabria-2016.pdf" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ga-2016",
@@ -1111,7 +1111,7 @@ const examenes = [
     pdf: "examenes/2016-galicia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2970" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "an-2016",
@@ -1121,7 +1121,7 @@ const examenes = [
     pdf: "examenes/2016-andalucia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2351" },
-    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cn-2016",
@@ -1131,7 +1131,7 @@ const examenes = [
     pdf: "examenes/2016-canarias-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2885" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal."
   },
   {
     id: "ce-2016",
@@ -1141,7 +1141,7 @@ const examenes = [
     pdf: "examenes/2016-ceuta-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2895" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ml-2016",
@@ -1151,7 +1151,7 @@ const examenes = [
     pdf: "examenes/2016-melilla-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2905" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "as-2016",
@@ -1161,7 +1161,7 @@ const examenes = [
     pdf: "examenes/2016-asturias-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2987" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "pv-2016",
@@ -1171,7 +1171,7 @@ const examenes = [
     pdf: "examenes/2016-pais-vasco-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3007" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "vc-2015",
@@ -1181,7 +1181,7 @@ const examenes = [
     pdf: "examenes/2015-comunitat-valenciana-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2402" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "mc-2015",
@@ -1191,7 +1191,7 @@ const examenes = [
     pdf: "examenes/2015-murcia-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2389" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "md-2015",
@@ -1201,7 +1201,7 @@ const examenes = [
     pdf: "examenes/2015-madrid-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2015.pdf" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ex-2015",
@@ -1211,7 +1211,7 @@ const examenes = [
     pdf: "examenes/2015-extremadura-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2915" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cm-2015",
@@ -1221,7 +1221,7 @@ const examenes = [
     pdf: "examenes/2015-castilla-la-mancha-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2927" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "cl-2015",
@@ -1231,7 +1231,7 @@ const examenes = [
     pdf: "examenes/2015-castilla-y-leon-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2951" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ri-2015",
@@ -1241,7 +1241,7 @@ const examenes = [
     pdf: "examenes/2015-la-rioja-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=3023" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "an-2014",
@@ -1251,7 +1251,7 @@ const examenes = [
     pdf: "examenes/2014-andalucia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2361" },
-    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Cada tribunal andaluz sorteó sus propios temas; la parte práctica fue la misma para todos. Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "md-2014",
@@ -1261,7 +1261,7 @@ const examenes = [
     pdf: "examenes/2014-madrid-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Opogeo", url: "https://oposicionesgeografiaehistoria.es/preparador-madrid/wp-content/uploads/2019/06/CONVOCATORIA-2014.pdf" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de una academia: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ga-2014",
@@ -1271,7 +1271,7 @@ const examenes = [
     pdf: "examenes/2014-galicia-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2969" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. No se conocen los temas."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. No se conocen los temas."
   },
   {
     id: "ar-2014",
@@ -1281,7 +1281,7 @@ const examenes = [
     pdf: "examenes/2014-aragon-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2961" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. No se conocen los temas."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. No se conocen los temas."
   },
   {
     id: "vc-2008",
@@ -1291,7 +1291,7 @@ const examenes = [
     pdf: "examenes/2008-comunitat-valenciana-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-3441369.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "md-2006",
@@ -1301,7 +1301,7 @@ const examenes = [
     pdf: "examenes/2006-madrid-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "as-2006",
@@ -1311,7 +1311,7 @@ const examenes = [
     pdf: "examenes/2006-asturias-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "mc-2006",
@@ -1321,7 +1321,7 @@ const examenes = [
     pdf: "examenes/2006-murcia-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "cl-2006",
@@ -1331,7 +1331,7 @@ const examenes = [
     pdf: "examenes/2006-castilla-y-leon-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "cm-2006",
@@ -1341,7 +1341,7 @@ const examenes = [
     pdf: "examenes/2006-castilla-la-mancha-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "ga-2006",
@@ -1351,7 +1351,7 @@ const examenes = [
     pdf: "examenes/2006-galicia-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1818056.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "ex-2006",
@@ -1361,7 +1361,7 @@ const examenes = [
     pdf: "examenes/2006-extremadura-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1801920.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "an-2006",
@@ -1371,7 +1371,7 @@ const examenes = [
     pdf: "examenes/2006-andalucia-tema-y-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-Geografia-e-Historia-fmen-1319105-1803367.htm" },
-    nota: "Incluye una tabla con los temas que recordaron los opositores en cada tribunal; la parte práctica fue común. Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Incluye una tabla con los temas que recordaron los opositores en cada tribunal; la parte práctica fue común. Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     ccaa: "ES-CM", ano: 2004, titulo: "Práctico (testimonio)",
@@ -1380,7 +1380,7 @@ const examenes = [
     pdf: "examenes/2004-castilla-la-mancha-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Es de las menos seguras: se sabe qué ejercicios hubo, pero no los documentos exactos. El texto de Historia es una aproximación para practicar. Naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Es de las menos seguras: se sabe qué ejercicios hubo, pero no los documentos exactos. El texto de Historia es una aproximación para practicar. Naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "an-2004",
@@ -1390,7 +1390,7 @@ const examenes = [
     pdf: "examenes/2004-andalucia-practico-testimonio.pdf",
     reconstruccion: true,
     fuente: { tipo: "Testimonio no oficial · Foro Buscaoposiciones", url: "https://www.buscaoposiciones.com/foro/Oposiciones-Profesores-Educacion-Secundaria-fmen-40-44089.htm" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con recuerdos de opositores en un foro. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. La última página dice qué falta por confirmar."
   },
   {
     id: "ar-2025",
@@ -1400,7 +1400,7 @@ const examenes = [
     pdf: "examenes/2025-aragon-primera-prueba-parte-a-practica.pdf",
     reconstruccion: true,
     fuente: { tipo: "Fotografías del examen · Manuel Vida, preparador", url: "https://oposicionesgeografiahistoria.es/examen-oposiciones-secundaria-geografia-e-historia-aragon-2025/" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha con fotografías del examen y las rúbricas oficiales. La fuente incluye comentarios para la solución."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha con fotografías del examen y las rúbricas oficiales. La fuente incluye comentarios para la solución."
   },
   {
     ccaa: "ES-CB", ano: 2026, titulo: "Documentos del práctico (comentario)",
@@ -1456,7 +1456,7 @@ const examenes = [
     pdf: "examenes/2020-cataluna-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2879" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal. Los seis casos coinciden con el documento oficial que aparece en 2021: sus prácticas están en esa ficha."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado. Los temas fueron distintos en cada tribunal. Los seis casos coinciden con el documento oficial que aparece en 2021: sus prácticas están en esa ficha."
   },
   {
     id: "ce-2021",
@@ -1466,7 +1466,7 @@ const examenes = [
     pdf: "examenes/2021-ceuta-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2899" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     id: "ml-2021",
@@ -1476,7 +1476,7 @@ const examenes = [
     pdf: "examenes/2021-melilla-tema-y-practico.pdf",
     reconstruccion: true,
     fuente: { tipo: "Recopilación no oficial · Rafael Montes", url: "https://rafaelmontes.net/?descargar_pdf=2909" },
-    nota: "Reconstrucción no oficial en PDF, con marca de agua, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
+    nota: "Reconstrucción no oficial en PDF, con el aviso en cada página, hecha a partir de la copia de un preparador: sin sus comentarios ni su publicidad. Los sellos de color indican la seguridad: verde, es lo que cayó; naranja, probable o equivalente; rojo, no encontrado."
   },
   {
     ccaa: "ES-CB", ano: 2021, titulo: "Rúbrica de la unidad didáctica",
