@@ -8959,11 +8959,11 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/an-2014-1a-historia-1.jpg",
-        ancho: 1100,
-        alto: 842,
-        alt: "Mapa de la península ibérica dividida en tres provincias romanas",
+        ancho: 965,
+        alto: 659,
+        alt: "Mapa de la península ibérica dividida en tres provincias romanas: Tarraconensis, Lusitania y Baetica",
         solucion: "División provincial de Hispania con Augusto: Tarraconense, Bética y Lusitania.",
-        credito: "El mismo asunto en otro mapa: Lucash, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -8981,11 +8981,11 @@ const practicas = [
         nombre: "Mapa histórico",
         tipo: "Mapa",
         imagen: "assets/practicas/an-2014-1b-historia-1.jpg",
-        ancho: 1100,
-        alto: 858,
+        ancho: 834,
+        alto: 659,
         alt: "Mapa de la península en 1080 con reinos cristianos al norte y numerosas taifas al sur",
         solucion: "La península ibérica en 1080: reinos cristianos y taifas.",
-        credito: "El mismo asunto en otro mapa: Tyk, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -9002,11 +9002,12 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/an-2014-2a-geografia-1.jpg",
-        ancho: 1100,
-        alto: 825,
-        alt: "Colinas desnudas surcadas por barrancos bajo un cielo claro",
+        ancho: 555,
+        alto: 418,
+        alt: "Lomas desnudas surcadas por cárcavas, con luz baja de sol, y sierras al fondo",
         solucion: "Desierto de Tabernas (Almería).",
-        credito: "El mismo paisaje, en otra fotografía: Pablo, CC BY 2.0, Wikimedia Commons."
+        credito: "La misma fotografía del examen, con más calidad; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
+        enlaces: [["Dónde se publicó", "https://comunidadbiker-mtb.com/cronica-iii-ultra-trail-btt-tabernas-desert-por-anika/"]]
       }
     ]
   },
@@ -9023,11 +9024,11 @@ const practicas = [
       {
         tipo: "Paisaje",
         imagen: "assets/practicas/an-2014-2b-geografia-1.jpg",
-        ancho: 1100,
-        alto: 733,
-        alt: "Lago entre prados verdes y peñas calizas",
+        ancho: 665,
+        alto: 517,
+        alt: "Lago al pie de una peña caliza, con praderas y un camino en primer término",
         solucion: "Lago Enol, Covadonga (Asturias).",
-        credito: "El mismo paisaje, en otra fotografía: Xandra Gixela, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -9044,11 +9045,11 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/an-2014-3a-arte-1.jpg",
-        ancho: 1100,
-        alto: 736,
-        alt: "Fachada barroca de ladrillo y piedra con dos torres y una gran cúpula detrás",
+        ancho: 668,
+        alto: 700,
+        alt: "Fachada barroca vista en escorzo desde abajo, con arcos, ventanas y una cúpula de tejas azules",
         solucion: "Leonardo de Figueroa, iglesia de San Luis de los Franceses, Sevilla, 1699-1731.",
-        credito: "La misma obra, en otra fotografía: Cocolisa, CC BY-SA 3.0, Wikimedia Commons."
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -9065,11 +9066,11 @@ const practicas = [
       {
         tipo: "Arquitectura",
         imagen: "assets/practicas/an-2014-3b-arte-1.jpg",
-        ancho: 1100,
-        alto: 825,
-        alt: "Fachada lateral de una iglesia de piedra con portada gótica de arcos apuntados y mixtilíneos",
+        ancho: 699,
+        alto: 480,
+        alt: "Iglesia de piedra vista desde un ángulo, con gran portada gótica de arquivoltas y escalinata",
         solucion: "Iglesia de San Pablo, Úbeda (Jaén), con portada del gótico final.",
-        credito: "El mismo edificio, en otra fotografía: JnCrlsMG, CC BY-SA 4.0, Wikimedia Commons."
+        credito: "Imagen tomada del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -12228,7 +12229,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Mapa",
-        imagen: "assets/practicas/an-2014-1b-historia-1.jpg",
+        imagen: "assets/practicas/ml-2025-a-historia-1.jpg",
         ancho: 1100,
         alto: 858,
         alt: "Mapa de la península en 1080 con reinos cristianos al norte y numerosas taifas al sur",
