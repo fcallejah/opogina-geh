@@ -13455,11 +13455,12 @@ const practicas = [
       {
         tipo: "Fotografía",
         imagen: "assets/practicas/an-2021-2b-1.jpg",
-        ancho: 600,
-        alto: 455,
+        ancho: 800,
+        alto: 534,
         alt: "Casas de ladrillo apretadas y, detrás, una línea de rascacielos",
         solucion: "Contraste urbano en una ciudad de América Latina, según la fuente. Parece Paraisópolis, São Paulo (Brasil); identificación de OPÓgina.",
-        credito: "Imagen de la copia de un preparador; coincide con la de otra copia."
+        credito: "La misma fotografía del examen, con más calidad; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
+        enlaces: [["Dónde se publicó", "https://desinformemonos.org/escasez-de-agua-y-solidaridad-como-las-favelas-brasilenas-se-enfrentan-a-la-pandemia/"]]
       }
     ]
   },
