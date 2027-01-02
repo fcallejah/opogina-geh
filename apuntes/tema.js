@@ -44,41 +44,31 @@
     mandos.hidden = true;
     lupa.append(mandos);
     let obras = null, lista = [], cual = 0;
-    // Reparte las imágenes en filas, sin recortarlas. Si caben todas con buen tamaño, no hay que desplazarse; si no, van de arriba abajo.
+    // Cuadrícula de casillas iguales, con las imágenes enteras y los pies alineados. Elige las columnas que dan más tamaño a las obras;
+    // si aun así quedan pequeñas, las casillas crecen y se baja por la galería.
     const repartir = () => {
       if (!lupa.open || mosaico.hidden) return;
-      const hueco = 12, rotulo = 42, estilo = getComputedStyle(mosaico);
+      const estilo = getComputedStyle(mosaico), hueco = parseFloat(estilo.columnGap), n = lista.length;
       const ancho = mosaico.clientWidth - parseFloat(estilo.paddingLeft) - parseFloat(estilo.paddingRight);
       const alto = lupa.clientHeight - parseFloat(estilo.paddingTop) - parseFloat(estilo.paddingBottom);
+      const estrecho = ancho < 560, minimo = estrecho ? 150 : 200;
       const formas = lista.map(clave => obras[clave].ancho / obras[clave].alto);
-      const filas = cuantas => {
-        const meta = formas.reduce((a, b) => a + b) / cuantas, salida = [[]];
-        let suma = 0;
-        formas.forEach((forma, i) => {
-          const faltan = cuantas - salida.length;
-          if (salida.at(-1).length && faltan && (suma + forma / 2 > meta * salida.length || formas.length - i <= faltan)) salida.push([]);
-          salida.at(-1).push(i);
-          suma += forma;
-        });
-        return salida.map(fila => ({ fila, alto: (ancho - hueco * (fila.length - 1)) / fila.reduce((a, i) => a + formas[i], 0) }));
-      };
-      const opciones = formas.map((_, i) => {
-        const plan = filas(i + 1), total = plan.reduce((a, f) => a + f.alto, 0);
-        const escala = Math.min(1, (alto - plan.length * (rotulo + hueco)) / total);
-        return { plan, escala, menor: Math.min(...plan.map(f => f.alto)) * escala, superficie: escala > 0 ? escala * escala * total : 0 };
-      });
-      let mejor = opciones.reduce((a, b) => b.superficie > a.superficie ? b : a);
-      const minimo = Math.min(190, innerHeight * .135);
-      if (mejor.menor < minimo) mejor = { ...(opciones.find(o => Math.min(...o.plan.map(f => f.alto)) >= minimo * 1.3) || opciones.at(-1)), escala: 1 };
-      const botones = mosaico.querySelectorAll("button");
-      for (const { fila, alto: h } of mejor.plan) for (const i of fila) {
-        const real = Math.min(h * mejor.escala, alto - rotulo), boton = botones[i];
-        boton.style.width = `${Math.floor(formas[i] * real)}px`;
-        boton.firstChild.style.height = `${Math.floor(real)}px`;
-        boton.classList.toggle("is-last", i === fila.at(-1));
+      let mejor;
+      for (let columnas = 1; columnas <= n && (columnas === 1 || (ancho - hueco * (columnas - 1)) / columnas >= minimo); columnas++) {
+        const filas = Math.ceil(n / columnas), casilla = (ancho - hueco * (columnas - 1)) / columnas;
+        const pie = casilla < 200 ? 104 : casilla < 300 ? 86 : 70;
+        const foto = (alto - hueco * (filas - 1)) / filas - pie;
+        const superficie = foto < 110 ? 0 : formas.reduce((suma, forma) => suma + Math.min(casilla, foto * forma) * Math.min(foto, casilla / forma), 0);
+        if (!mejor || superficie > mejor.superficie) mejor = { columnas, casilla, foto, superficie };
       }
-      mosaico.querySelectorAll("i").forEach(corte => corte.remove());
-      mosaico.querySelectorAll(".is-last").forEach(boton => boton.after(crear("i")));
+      if (!mejor.superficie) { // No caben: dos columnas en el móvil, tres o cuatro en pantallas grandes.
+        const columnas = Math.min(n, estrecho ? 2 : ancho < 1000 ? 3 : 4), casilla = (ancho - hueco * (columnas - 1)) / columnas;
+        mejor = { columnas, casilla, foto: casilla };
+      }
+      // Las casillas no son más anchas que la obra que más lo necesita.
+      const justa = Math.max(minimo, ...formas.map(forma => Math.min(mejor.casilla, mejor.foto * forma)));
+      mosaico.style.gridTemplateColumns = `repeat(${mejor.columnas}, ${Math.floor(Math.min(mejor.casilla, justa))}px)`;
+      mosaico.style.setProperty("--foto", `${Math.floor(mejor.foto)}px`);
     };
     addEventListener("resize", repartir);
     const verTodas = () => {
@@ -89,12 +79,12 @@
         foto.alt = obras[clave].alt;
         nombre.innerHTML = obras[clave].pie;
         boton.append(foto, nombre);
+        if (obras[clave].practica) boton.append(crear("b", "", `Cayó en ${obras[clave].donde.replace(",", "")}`));
         boton.addEventListener("click", () => { cual = i; verObra(); todas.focus(); });
         return boton;
       }));
       lupa.classList.add("is-mosaic");
       mosaico.hidden = false;
-      // Las filas se cuentan sobre los botones, antes de añadir los saltos de línea.
       repartir();
     };
     todas.addEventListener("click", () => { verTodas(); mosaico.querySelectorAll("button")[cual]?.focus(); });

@@ -53,7 +53,7 @@ const iconosMarca = {
   hecho: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.6 4.600L19.5 7"/></svg>'
 };
 
-// Tres botones independientes: «Para repasar», «Estudiado» y «Favorito» (o «Estudiada» y «Favorita»).
+// Tres botones independientes: la estrella de favoritos, «Para repasar» y «Estudiado» (o «Estudiada»).
 function crearMarcas({ id, tema, nombre, alCambiar }) {
   const grupo = document.createElement("div");
   grupo.className = "marks";
@@ -63,17 +63,19 @@ function crearMarcas({ id, tema, nombre, alCambiar }) {
   aviso.className = "marks-status";
   aviso.setAttribute("role", "status");
   const opciones = {
+    favorita: { texto: tema ? "Favorito" : "Favorita", leer: () => marcas.tiene("favoritas", id), poner: si => marcas.poner("favoritas", id, si) },
     repasar: { texto: "Para repasar", leer: () => marcas.tiene("repasar", id), poner: si => marcas.poner("repasar", id, si) },
     hecho: tema
       ? { texto: "Estudiado", leer: () => progreso.leer()[tema] === "hecho", poner: si => progreso.poner(tema, si ? "hecho" : "plan") }
-      : { texto: "Estudiada", leer: () => marcas.tiene("hechas", id), poner: si => marcas.poner("hechas", id, si) },
-    favorita: { texto: tema ? "Favorito" : "Favorita", leer: () => marcas.tiene("favoritas", id), poner: si => marcas.poner("favoritas", id, si) }
+      : { texto: "Estudiada", leer: () => marcas.tiene("hechas", id), poner: si => marcas.poner("hechas", id, si) }
   };
   for (const [tipo, opcion] of Object.entries(opciones)) {
     const boton = document.createElement("button");
     boton.type = "button";
     boton.dataset.marca = tipo;
-    boton.innerHTML = `${iconosMarca[tipo]}<span>${opcion.texto}</span>`;
+    // La estrella se entiende sola: va sin texto, con su nombre para los lectores de pantalla.
+    if (tipo === "favorita") { boton.innerHTML = iconosMarca[tipo]; boton.title = opcion.texto; boton.setAttribute("aria-label", opcion.texto); }
+    else boton.innerHTML = `${iconosMarca[tipo]}<span>${opcion.texto}</span>`;
     boton.setAttribute("aria-pressed", String(opcion.leer()));
     boton.addEventListener("click", () => {
       aviso.textContent = opcion.poner(!opcion.leer()) ? "" : "Tu navegador no permite guardar las marcas.";
