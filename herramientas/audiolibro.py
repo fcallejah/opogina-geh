@@ -31,7 +31,7 @@ def letras(n,f=False):   # 1393 -> mil trescientos noventa y tres
 AMPLIO=True
 LETRA=dict(zip('ABCDEFGHIJKLMNÑOPQRSTUVWXYZ','a be ce de e efe ge hache i jota ka ele eme ene eñe o pe cu erre ese te u uve uve_doble equis i_griega zeta'.replace(' ','|').replace('_',' ').split('|')))
 DELETREA='BBC BCE PCE CNT PNV UGT UCD ADN ARN GPS IPC FMI RDA RFA PP OCDE ODS OMS IDH IPCC VIH CEE UTM NDVI ABC AEG MSI SA INF UCDP CPTPP RCEP PC SS JSU CGT'.split()
-SIGLAS={'EE. UU.':'Estados Unidos','CSIC':'Cesic','PSOE':'Pesoe','URSS':'Urs','TLCAN':'te ele can','GATT':'Gat','CRISPR':'Crisper','I+D':'i más de','COVID-19':'covid 19','covid-19':'covid 19','COP31':'Cop 31','M23':'eme 23','ETRS89':'e te erre ese 89','REGCAN95':'Regcan 95','STC':'sentencia del Tribunal Constitucional','15-M':'quince eme','2007/2/CE':'2007 barra 2','NextGenerationEU':'Next Generation e u','V-Dem':'Uve Dem','UÇK':'u che ka','Grecia, I:':'Grecia, uno:','Roma, I:':'Roma, uno:','Thomas I':'Tomás uno','Homo aff.':'Homo áfinis','Past & Present':'Past and Present'}
+SIGLAS={'EE. UU.':'Estados Unidos','CC. OO.':'Comisiones Obreras','CCOO':'Comisiones Obreras','CC BY 4.0':'licencia Creative Commons','títulos II a X':'títulos dos a diez','CSIC':'Cesic','PSOE':'Pesoe','URSS':'Urs','TLCAN':'te ele can','GATT':'Gat','CRISPR':'Crisper','I+D':'i más de','COVID-19':'covid 19','covid-19':'covid 19','COP31':'Cop 31','M23':'eme 23','ETRS89':'e te erre ese 89','REGCAN95':'Regcan 95','STC':'sentencia del Tribunal Constitucional','15-M':'quince eme','2007/2/CE':'2007 barra 2','NextGenerationEU':'Next Generation e u','V-Dem':'Uve Dem','UÇK':'u che ka','Grecia, I:':'Grecia, uno:','Roma, I:':'Roma, uno:','Thomas I':'Tomás uno','Homo aff.':'Homo áfinis','Past & Present':'Past and Present'}
 MESES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 def antes(t):
     t=t.replace('\u202f','\u00a0').replace('’',"'")
@@ -49,6 +49,7 @@ def antes(t):
     for a,b in {'2/3':'dos tercios','3/5':'tres quintos','1/10':'una décima parte','1/3':'un tercio'}.items(): t=re.sub(rf'(?<![\d/]){a}(?![\d/])',b,t)
     t=re.sub(r'\b([1-4])\.º',lambda m:ORDINAL[int(m[1])-1],t); t=re.sub(r'\b((?:1|20)\d\d?\d?)[a-e]\b',r'\1',t)
     t=re.sub(r'(?<=grados)(?=[a-z])',' ',t).replace('al menos 1;','a menos 1;')
+    t=t.replace('George V. Taylor','George Taylor'); t=re.sub(r'\b(Alejo|Yúsuf) I\b',r'\1 primero',t); t=re.sub(r'\bs\. I\b','siglo primero',t); t=re.sub(r'\bo I(?=\s(?:d\.|después))','o uno',t); t=re.sub(r'\b(Grecia|Roma) \(I\)',r'\1, uno',t)
     t=re.sub(r'\b(Amaru|Berenguer|Bonifacio|Eduardo|Federico|Filipo|George|Hisham|Manuel|Martín|Muhammad|Sixto|Abás|Yusuf|Vaticano|al-Hakam|al-Rahm[aá]n|al-Walid) ([IVX]+)\b',lambda m:rey(re.match(r'(.+) (.+)',m[0])),t)
     t=re.sub(r'\b(la|una) (I{1,3}|IV|V)(?= (?:República|Internacional))',lambda m:m[1]+' '+ORDINAL[int(romano(re.match('(.+)',m[2])))-1][:-1]+'a',t)
     t=re.sub(r'\b(siglo) I\b',r'\1 primero',t); t=re.sub(r'(?<=[Tt]ítulo )([IVX]+)\b',romano,t)
@@ -60,7 +61,10 @@ def antes(t):
     t=re.sub(r'(?<=\b[de]el )([VX])\b|(?<=\bal )([VX])\b|(?<=\bel )([VX])\b',lambda m:romano(re.match('(.+)',m[0])),t)
     # Iniciales: «E. P. Thompson», e pe; una sola, «John H. Elliott», no se lee
     t=re.sub(r'\b(?:[A-ZÁÉ]\.[\s-]?){2,}(?=[A-ZÁÉÍÓÚ][\w])',lambda m:' '.join(LETRA.get(x,x) for x in re.findall(r'[A-Z]',m[0].replace('Á','A').replace('É','E'))).capitalize()+' ',t)
-    t=re.sub(r'\b[A-ZÁÉÍÓÚ]\.\s(?=(?:de |von |van )?[A-ZÁÉÍÓÚ]\w)','',t)
+    def inicial(m):   # no es inicial: «1,5 °C. Gana», «de la A a la E. La H», «Carlos V. En», «título I. La»
+        a=t[:m.start()]; rey_=re.search(rf'({REYES}|{REINAS}) $',a) and m[1] in 'IVX'
+        return m[0] if a.endswith('°') or re.search(r'(?<!\w)[a-záéíóúñ]+ $',a) or rey_ else ''
+    t=re.sub(r'\b([A-ZÁÉÍÓÚ])\.\s(?=(?:de |von |van )?[A-ZÁÉÍÓÚ]\w)',inicial,t)
     t=re.sub(rf"\b({'|'.join(DELETREA)})\b",lambda m:' '.join(LETRA[x] for x in m[1]),t)
     t=re.sub(r'\b(?![IVXLCDM]+\b)[A-ZÑ]{3,}\b',lambda m:m[0].capitalize(),t)
     return re.sub(r'(?<=[a-záéíóú])/(?=[A-ZÁÉÍÓÚ])',' y ',t)
