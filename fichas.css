@@ -58,6 +58,9 @@
 .caido-grupo[data-disciplina="geografia"] img { background: #fff; object-fit: contain; object-position: 50%; }
 .caido-piezas strong { display: block; font-weight: 400; }
 .caido-piezas b { display: flex; width: fit-content; margin-top: 6px; font-size: 12px; line-height: 1.2; }
+.caido-misma small { display: block; margin: 5px 0 7px; color: var(--green); font-size: 12px; font-weight: 700; }
+.caido-misma .exam-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.caido-piezas .exam-chips a { display: inline-flex; font-size: 12px; line-height: 1.2; }
 .caido-piezas a:is(:hover, :focus-visible) b { text-decoration: underline; text-underline-offset: 3px; }
 .caido-banco { margin: 0; padding: 0 16px 14px; font-size: 13px; }
 @media (max-width: 420px) { .caido { grid-template-columns: 92px minmax(0, 1fr); } .caido-piezas { grid-template-columns: 1fr 1fr; } }

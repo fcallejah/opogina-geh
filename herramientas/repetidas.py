@@ -78,9 +78,19 @@ for nombre, clave in D["a"]:
     if len(suyas) > 1: artistas.append((nombre, sorted(suyas, key=ano, reverse=True), clave, "arte"))
 textos = [(n, sorted((codigo(i, H) for i in ids.split()), key=ano, reverse=True), "", "historia") for n, ids in AUTORES]
 autores = sorted(artistas + textos, key=lambda a: (-len(a[1]), a[0]))
+def piezas(ids, clave):   # la misma obra en varios exámenes va en una sola tarjeta, con la mejor imagen y un enlace por examen
+    salida, hechas = [], set()
+    for i in ids:
+        if i in hechas: continue
+        juntas = next(([j for j in ids if j in r[1]] for r in iguales if clave and r[0] == "La misma obra" and i in r[1] and clave in LLANO(doc(i, r[3]).get("solucion", "").replace("_", ""))), [i])
+        if len(juntas) < 2: salida.append(pieza(i, clave)); continue
+        hechas.update(juntas)
+        mejor = max(juntas, key=lambda j: doc(j, clave).get("ancho", 0) * doc(j, clave).get("alto", 0)); x = doc(mejor, clave)
+        salida.append(f'<li class="caido-misma"><a href="compartir/{mejor}.html">{foto(mejor, x)}<strong>{corta(x["solucion"])}</strong></a><small>La misma obra en {len(juntas)} exámenes</small><div class="exam-chips">{"".join(map(ficha, juntas))}</div></li>')
+    return "".join(salida)
 def desplegable(nombre, ids, clave, disc, rotulo=""):
     banco = f'<p class="caido-banco"><a href="banco.html?repetidas={clave.replace(" ", "+")}">Verlas en el banco →</a></p>' if clave else ""
-    return f'<details class="caido-grupo" data-disciplina="{disc}"><summary><strong>{html.escape(nombre)}</strong><small>{rotulo}</small><b>{len(ids)}</b></summary><ul class="caido-piezas">{"".join(pieza(i, clave) for i in ids)}</ul>{banco}</details>'
+    return f'<details class="caido-grupo" data-disciplina="{disc}"><summary><strong>{html.escape(nombre)}</strong><small>{rotulo}</small><b>{len(ids)}</b></summary><ul class="caido-piezas">{piezas(ids, clave)}</ul>{banco}</details>'
 asuntos = []
 for disciplina, lista in ASUNTOS.items():
     fin = {"Historia": H, "Geografía": G, "Historia del Arte": A}[disciplina]

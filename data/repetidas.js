@@ -21,7 +21,7 @@ const repetidas = [
   ["La misma obra", ["cb-2026-a-arte", "cl-2021-t12-arte"], "Clara Peeters, _Bodegón con flores_"],
   ["La misma obra", ["md-2025-arte", "cb-2016-c2-arte"], "Rodin, _Los burgueses de Calais_"],
   ["La misma obra", ["ib-2024-e-b-arte", "md-2006-arte"], "Sullivan y Adler, edificio Wainwright"],
-  ["La misma obra", ["ga-2021-b-arte", "ml-2021-b-arte"], "Le Corbusier, capilla de Ronchamp"],
+  ["La misma obra", ["ga-2021-b-arte", "ml-2021-b-arte"], "Le Corbusier, Ronchamp"],
   ["La misma obra", ["cl-2015-6-arte", "an-2004-1-arte"], "_Los tetrarcas_"]
 ];
 

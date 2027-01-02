@@ -5230,7 +5230,7 @@ const practicas = [
         ancho: 1088,
         alto: 678,
         alt: "Capilla blanca de muros curvos con una gran cubierta oscura de hormigón",
-        solucion: "Le Corbusier, Notre-Dame du Haut, Ronchamp, 1950-1955.",
+        solucion: "Le Corbusier, capilla de Notre-Dame-du-Haut, Ronchamp, 1950-1955.",
         credito: "© Fondation Le Corbusier, VEGAP. Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
