@@ -181,7 +181,7 @@
 .work-link:hover { text-decoration-style: solid; }
 .figure-viewer p small { display: block; margin-top: 4px; font-size: 12px; opacity: .8; }
 .figure-viewer p a { color: #fff; }
-.figure-viewer p .exam-chip { display: flex; flex-wrap: wrap; width: fit-content; margin: 10px 0 4px; color: inherit; font-size: 13px; font-weight: 700; line-height: 1; text-decoration: none; }
+.figure-viewer p .exam-chip { display: inline-flex; flex-wrap: wrap; width: fit-content; margin: 10px 10px 4px 0; color: inherit; font-size: 13px; font-weight: 700; line-height: 1; text-decoration: none; }
 .exam-chip span { padding: 11px 14px; background: #1c6b4f; color: #fff; }
 .exam-chip span + span { background: #c97f93; color: #10201b; }
 .exam-chip span + span::after { content: " →"; }
@@ -196,9 +196,14 @@
 .figure-viewer .work-mosaic { display: grid; place-content: safe center; align-items: start; gap: 16px; padding: 68px 16px 16px; }
 .figure-viewer .work-mosaic[hidden] { display: none; }
 .figure-viewer .work-mosaic button { position: static; display: block; min-height: 0; padding: 0; border: 0; background: none; text-align: left; font-weight: 400; cursor: zoom-in; }
+.work-mosaic .work-cell > button { width: 100%; }
 .work-mosaic button img { display: block; width: 100%; height: var(--foto); max-height: none; object-fit: contain; object-position: 0 100%; cursor: inherit; }
-.work-mosaic button span { display: -webkit-box; margin-top: 7px; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; font-size: 13px; line-height: 17px; }
-.work-mosaic button b { display: table; margin-top: 6px; padding: 5px 8px; background: #1c6b4f; color: #fff; font-size: 12px; line-height: 1.2; }
+.work-mosaic button span { display: -webkit-box; margin-top: 7px; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 13px; line-height: 17px; }
+.figure-viewer .work-mosaic .work-labels { display: flex; flex-wrap: wrap; gap: 0; margin-top: 7px; font-size: 12px; font-weight: 700; line-height: 1.2; }
+.work-labels a { padding: 6px 9px; background: #1c6b4f; color: #fff; text-decoration: none; }
+.figure-viewer .work-mosaic .work-more { width: auto; padding: 6px 9px; background: #c97f93; color: #10201b; font-size: 12px; font-weight: 700; line-height: 1.2; cursor: zoom-in; }
+.work-more::after { content: " +"; }
+.work-labels :is(a, button):is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
 .work-mosaic button:is(:hover, :focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media print { .work-link { text-decoration: none; } .work-link::after { content: none; } }
 @media (max-width: 380px) {

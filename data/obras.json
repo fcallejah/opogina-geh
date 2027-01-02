@@ -4,8 +4,16 @@
   "alt": "Joven de mármol que gira el cuerpo y tensa una honda",
   "pie": "Gian Lorenzo Bernini, <em>David</em>, 1623-1624. Mármol. Galería Borghese, Roma.",
   "credito": "La misma fotografía del examen, con más calidad; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
-  "practica": "ib-2018-m-b-arte",
-  "donde": "Illes Balears, 2018",
+  "caidas": [
+   [
+    "ib-2022-e-b-arte",
+    "Illes Balears, 2022"
+   ],
+   [
+    "ib-2018-m-b-arte",
+    "Illes Balears, 2018"
+   ]
+  ],
   "ancho": 791,
   "alto": 1250
  },
@@ -14,8 +22,12 @@
   "alt": "Hombre que levanta a una mujer que se resiste",
   "pie": "Gian Lorenzo Bernini, <em>El rapto de Proserpina</em>, 1621-1622. Galería Borghese, Roma.",
   "credito": "Imagen tomada del examen.",
-  "practica": "ga-2021-a-arte",
-  "donde": "Galicia, 2021",
+  "caidas": [
+   [
+    "ga-2021-a-arte",
+    "Galicia, 2021"
+   ]
+  ],
   "ancho": 680,
   "alto": 1136
  },
@@ -24,8 +36,12 @@
   "alt": "Figura femenina de mármol blanco tendida sobre un lecho, con la mano en el pecho",
   "pie": "Gian Lorenzo Bernini, <em>La beata Ludovica Albertoni</em>, 1671-1674. San Francesco a Ripa, Roma.",
   "credito": "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
-  "practica": "ce-2018-3d-arte",
-  "donde": "Ceuta, 2018",
+  "caidas": [
+   [
+    "ce-2018-3d-arte",
+    "Ceuta, 2018"
+   ]
+  ],
   "ancho": 1090,
   "alto": 791
  },
@@ -34,8 +50,12 @@
   "alt": "Busto de mármol de un hombre que grita",
   "pie": "Gian Lorenzo Bernini, <em>Alma condenada</em>, hacia 1619. Embajada de España ante la Santa Sede, Roma.",
   "credito": "Foto de Sailko; no es la misma toma del examen.",
-  "practica": "cl-2026-t5-arte",
-  "donde": "Castilla y León, 2026",
+  "caidas": [
+   [
+    "cl-2026-t5-arte",
+    "Castilla y León, 2026"
+   ]
+  ],
   "ancho": 544,
   "alto": 1000
  },
@@ -44,8 +64,12 @@
   "alt": "Busto femenino de cabello suelto y camisa entreabierta",
   "pie": "Gian Lorenzo Bernini, <em>Costanza Bonarelli</em>, hacia 1636-1638. Museo del Bargello, Florencia.",
   "credito": "Imagen tomada del examen.",
-  "practica": "cl-2021-t12-arte",
-  "donde": "Castilla y León, 2021",
+  "caidas": [
+   [
+    "cl-2021-t12-arte",
+    "Castilla y León, 2021"
+   ]
+  ],
   "ancho": 381,
   "alto": 525
  },
@@ -54,6 +78,12 @@
   "alt": "Apolo alcanza a Dafne, cuyos dedos se convierten en hojas",
   "pie": "Bernini, <em>Apolo y Dafne</em>, 1622-1625. Galería Borghese, Roma.",
   "credito": "Dominio público, Wikimedia Commons.",
+  "caidas": [
+   [
+    "mc-2015-3a-arte",
+    "Región de Murcia, 2015"
+   ]
+  ],
   "ancho": 667,
   "alto": 1000
  },
@@ -70,8 +100,12 @@
   "alt": "Planta de una iglesia que combina triángulos y semicírculos",
   "pie": "Francesco Borromini, planta de Sant’Ivo alla Sapienza, Roma, 1642-1660.",
   "credito": "Grabado de Sebastiano Giannini, 1720, Getty Research Institute, dominio público. No se sabe qué dibujo de la planta se usó en el examen.",
-  "practica": "an-2004-2-arte",
-  "donde": "Andalucía, 2004",
+  "caidas": [
+   [
+    "an-2004-2-arte",
+    "Andalucía, 2004"
+   ]
+  ],
   "ancho": 1100,
   "alto": 1168
  },
@@ -80,8 +114,12 @@
   "alt": "Cúpula vista desde abajo, con nervios que se cruzan y forman una estrella",
   "pie": "Guarino Guarini, cúpula de San Lorenzo, Turín, 1668-1687.",
   "credito": "La misma obra que recordaron los opositores: Elisa Marianini, CC BY-SA 4.0, Wikimedia Commons.",
-  "practica": "cl-2006-1-arte",
-  "donde": "Castilla y León, 2006",
+  "caidas": [
+   [
+    "cl-2006-1-arte",
+    "Castilla y León, 2006"
+   ]
+  ],
   "ancho": 1100,
   "alto": 1246
  },
@@ -90,6 +128,12 @@
   "alt": "Cristo señala a Mateo, sentado a una mesa con otros hombres",
   "pie": "Caravaggio, <em>La vocación de san Mateo</em>, 1599-1600. San Luis de los Franceses, Roma.",
   "credito": "Dominio público, Wikimedia Commons.",
+  "caidas": [
+   [
+    "ib-2026-e-a-arte",
+    "Illes Balears, 2026"
+   ]
+  ],
   "ancho": 960,
   "alto": 907
  },
@@ -98,8 +142,12 @@
   "alt": "Un hombre mete el dedo en la herida del costado de otro ante dos testigos",
   "pie": "Caravaggio, <em>La incredulidad de santo Tomás</em>, hacia 1601-1602. Palacio de Sanssouci, Potsdam.",
   "credito": "Imagen tomada del examen.",
-  "practica": "nc-2021-b-arte",
-  "donde": "Comunidad Foral de Navarra, 2021",
+  "caidas": [
+   [
+    "nc-2021-b-arte",
+    "Comunidad Foral de Navarra, 2021"
+   ]
+  ],
   "ancho": 1400,
   "alto": 1028
  },
@@ -108,8 +156,12 @@
   "alt": "Hombre caído en el suelo con los brazos abiertos, bajo un caballo",
   "pie": "Caravaggio, <em>La conversión de san Pablo</em>, 1600-1601. Capilla Cerasi, Santa Maria del Popolo, Roma.",
   "credito": "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público.",
-  "practica": "cm-2006-arte",
-  "donde": "Castilla-La Mancha, 2006",
+  "caidas": [
+   [
+    "cm-2006-arte",
+    "Castilla-La Mancha, 2006"
+   ]
+  ],
   "ancho": 951,
   "alto": 1250
  },
@@ -118,8 +170,12 @@
   "alt": "Una joven con camisa blanca corta el cuello a un hombre en la cama; una anciana espera al lado",
   "pie": "Caravaggio, <em>Judit y Holofernes</em>, hacia 1599. Galería Nacional de Arte Antiguo, Palacio Barberini, Roma.",
   "credito": "Imagen tomada del examen, puesta derecha.",
-  "practica": "ib-2021-n-b-arte",
-  "donde": "Illes Balears, 2021",
+  "caidas": [
+   [
+    "ib-2021-n-b-arte",
+    "Illes Balears, 2021"
+   ]
+  ],
   "ancho": 1100,
   "alto": 779
  },
@@ -128,8 +184,20 @@
   "alt": "Dos mujeres sujetan a un hombre sobre una cama y una de ellas le corta el cuello",
   "pie": "Artemisia Gentileschi, <em>Judit decapitando a Holofernes</em>, hacia 1620. Galería de los Uffizi, Florencia.",
   "credito": "Imagen tomada del examen.",
-  "practica": "ib-2021-m-a-arte",
-  "donde": "Illes Balears, 2021",
+  "caidas": [
+   [
+    "cl-2026-fm-arte",
+    "Castilla y León, 2026"
+   ],
+   [
+    "ib-2021-m-a-arte",
+    "Illes Balears, 2021"
+   ],
+   [
+    "ga-2006-1-arte",
+    "Galicia, 2006"
+   ]
+  ],
   "ancho": 887,
   "alto": 1171
  },
@@ -138,8 +206,12 @@
   "alt": "Mujer con turbante y vestido azul que toca un laúd y mira de frente",
   "pie": "Artemisia Gentileschi, <em>Autorretrato como tañedora de laúd</em>, hacia 1615-1618. Wadsworth Atheneum, Hartford.",
   "credito": "Imagen tomada del examen.",
-  "practica": "ib-2026-m-b-arte",
-  "donde": "Illes Balears, 2026",
+  "caidas": [
+   [
+    "ib-2026-m-b-arte",
+    "Illes Balears, 2026"
+   ]
+  ],
   "ancho": 1100,
   "alto": 1212
  },
@@ -148,8 +220,12 @@
   "alt": "Mujer sentada de noche ante un espejo y una calavera, con una sola vela",
   "pie": "Georges de La Tour, <em>La Magdalena penitente</em>, hacia 1635-1640. National Gallery of Art, Washington.",
   "credito": "Dominio público, Wikimedia Commons.",
-  "practica": "ce-2021-arte",
-  "donde": "Ceuta, 2021",
+  "caidas": [
+   [
+    "ce-2021-arte",
+    "Ceuta, 2021"
+   ]
+  ],
   "ancho": 1057,
   "alto": 1250
  },
@@ -158,8 +234,12 @@
   "alt": "Mujer sentada a la luz de una vela, con la camisa abierta, que aprieta algo entre los dedos",
   "pie": "Georges de La Tour, <em>La mujer de la pulga</em>, hacia 1638. Musée Lorrain, Nancy.",
   "credito": "Dominio público, Wikimedia Commons.",
-  "practica": "cb-2016-c1-arte",
-  "donde": "Cantabria, 2016",
+  "caidas": [
+   [
+    "cb-2016-c1-arte",
+    "Cantabria, 2016"
+   ]
+  ],
   "ancho": 947,
   "alto": 1250
  },
@@ -176,8 +256,12 @@
   "alt": "Cristo solo en la cruz, con la cabeza alzada, sobre un cielo casi negro",
   "pie": "Peter Paul Rubens, <em>Cristo en la cruz</em>, hacia 1610-1611. Museo Real de Bellas Artes de Amberes.",
   "credito": "Dominio público. Imagen tomada del examen.",
-  "practica": "ri-2025-arte",
-  "donde": "La Rioja, 2025",
+  "caidas": [
+   [
+    "ri-2025-arte",
+    "La Rioja, 2025"
+   ]
+  ],
   "ancho": 426,
   "alto": 741
  },
@@ -186,8 +270,12 @@
   "alt": "Escena agitada con reyes, criados musculosos y caballos ante la Virgen y el Niño",
   "pie": "Peter Paul Rubens, <em>La Adoración de los Magos</em>, 1609 y 1628-1629. Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen, girada: allí salía tumbada.",
-  "practica": "ib-2024-e-a-arte",
-  "donde": "Illes Balears, 2024",
+  "caidas": [
+   [
+    "ib-2024-e-a-arte",
+    "Illes Balears, 2024"
+   ]
+  ],
   "ancho": 1100,
   "alto": 779
  },
@@ -204,8 +292,12 @@
   "alt": "Barca con vela que se levanta entre olas, con figuras asustadas y una luz a la izquierda",
   "pie": "Rembrandt, <em>La tormenta en el mar de Galilea</em>, 1633. Óleo sobre lienzo, 160 × 127 cm. Robada en 1990 del museo Isabella Stewart Gardner, de Boston.",
   "credito": "Imagen tomada del examen.",
-  "practica": "ib-2021-e-a-arte",
-  "donde": "Illes Balears, 2021",
+  "caidas": [
+   [
+    "ib-2021-e-a-arte",
+    "Illes Balears, 2021"
+   ]
+  ],
   "ancho": 885,
   "alto": 1142
  },
@@ -214,8 +306,12 @@
   "alt": "Vista de una ciudad con torres y puertas junto al agua, bajo un cielo de nubes",
   "pie": "Johannes Vermeer, <em>Vista de Delft</em>, hacia 1660-1661. Óleo sobre lienzo, 96,5 × 115,7 cm. Mauritshuis, La Haya.",
   "credito": "Imagen tomada del examen.",
-  "practica": "ib-2023-a-arte",
-  "donde": "Illes Balears, 2023",
+  "caidas": [
+   [
+    "ib-2023-a-arte",
+    "Illes Balears, 2023"
+   ]
+  ],
   "ancho": 1100,
   "alto": 912
  },
@@ -224,8 +320,12 @@
   "alt": "Interior visto a través de una puerta: una dama con laúd recibe una carta de su criada",
   "pie": "Johannes Vermeer, <em>La carta de amor</em>, hacia 1669-1670. Rijksmuseum, Ámsterdam.",
   "credito": "Dominio público, Wikimedia Commons.",
-  "practica": "ar-2018-c2-arte",
-  "donde": "Aragón, 2018",
+  "caidas": [
+   [
+    "ar-2018-c2-arte",
+    "Aragón, 2018"
+   ]
+  ],
   "ancho": 1083,
   "alto": 1250
  },
@@ -234,8 +334,16 @@
   "alt": "Mesa con jarrón de flores, copa dorada, frutos secos, rosquillas y jarra de metal",
   "pie": "Clara Peeters, <em>Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre</em>, 1611. Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen.",
-  "practica": "cb-2026-a-arte",
-  "donde": "Cantabria, 2026",
+  "caidas": [
+   [
+    "cb-2026-a-arte",
+    "Cantabria, 2026"
+   ],
+   [
+    "cl-2021-t12-arte",
+    "Castilla y León, 2021"
+   ]
+  ],
   "ancho": 1300,
   "alto": 926
  },
@@ -252,6 +360,12 @@
   "alt": "Magdalena de madera policromada que contempla un crucifijo",
   "pie": "Pedro de Mena, <em>Magdalena penitente</em>, 1664. Museo Nacional de Escultura, Valladolid (depósito del Prado).",
   "credito": "Foto: Nicolás Pérez, Wikimedia Commons, CC BY-SA 4.0.",
+  "caidas": [
+   [
+    "vc-2025-acceso-arte",
+    "Comunitat Valenciana, 2025"
+   ]
+  ],
   "ancho": 750,
   "alto": 1000
  },
@@ -260,8 +374,12 @@
   "alt": "Escultura de un hombre con corona de espinas, manto rojo y una caña en la mano",
   "pie": "Luisa Roldán, la Roldana, <em>Ecce Homo</em>, 1684. Catedral de Cádiz.",
   "credito": "Imagen de la copia de un preparador; coincide con la de otra copia.",
-  "practica": "cm-2021-arte",
-  "donde": "Castilla-La Mancha, 2021",
+  "caidas": [
+   [
+    "cm-2021-arte",
+    "Castilla-La Mancha, 2021"
+   ]
+  ],
   "ancho": 452,
   "alto": 926
  },
@@ -270,8 +388,12 @@
   "alt": "Grupo de barro policromado con la Virgen, el Niño, santas y ángeles",
   "pie": "Luisa Roldán, la Roldana, <em>Los desposorios místicos de santa Catalina</em>, finales del siglo XVII. Hispanic Society, Nueva York.",
   "credito": "Imagen tomada del examen.",
-  "practica": "an-2023-a-arte",
-  "donde": "Andalucía, 2023",
+  "caidas": [
+   [
+    "an-2023-a-arte",
+    "Andalucía, 2023"
+   ]
+  ],
   "ancho": 1300,
   "alto": 785
  },
@@ -280,8 +402,12 @@
   "alt": "Grupo de madera policromada en un retablo dorado: la Virgen, el Niño y san José, con dos santos a los lados",
   "pie": "Francisco Salzillo, <em>Sagrada Familia</em>, hacia 1765. Iglesia de Santiago, Orihuela.",
   "credito": "Fotografía: Vicente Moreno, en Alcantarilla Digital. Se incluye como cita, con fines docentes.",
-  "practica": "vc-2019-arte",
-  "donde": "Comunitat Valenciana, 2019",
+  "caidas": [
+   [
+    "vc-2019-arte",
+    "Comunitat Valenciana, 2019"
+   ]
+  ],
   "ancho": 720,
   "alto": 470
  },
@@ -290,8 +416,12 @@
   "alt": "Cuatro recipientes alineados sobre una repisa y fondo negro",
   "pie": "Francisco de Zurbarán, <em>Bodegón con cacharros</em>, hacia 1650. Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen.",
-  "practica": "cb-2026-a-arte",
-  "donde": "Cantabria, 2026",
+  "caidas": [
+   [
+    "cb-2026-a-arte",
+    "Cantabria, 2026"
+   ]
+  ],
   "ancho": 1300,
   "alto": 714
  },
@@ -300,8 +430,12 @@
   "alt": "Niña vestida de rojo dormida con la cabeza en la mano y un libro en el regazo",
   "pie": "Francisco de Zurbarán, <em>La Virgen niña dormida</em>, hacia 1655. Catedral de Jerez de la Frontera.",
   "credito": "Dominio público; imagen tomada del examen.",
-  "practica": "ex-2021-a-arte",
-  "donde": "Extremadura, 2021",
+  "caidas": [
+   [
+    "ex-2021-a-arte",
+    "Extremadura, 2021"
+   ]
+  ],
   "ancho": 501,
   "alto": 417
  },
@@ -326,8 +460,12 @@
   "alt": "Hombre maduro sentado en un sillón, con manto rojo y mirada desconfiada",
   "pie": "Diego Velázquez, <em>Retrato de Inocencio X</em>, 1650. Galería Doria Pamphilj, Roma.",
   "credito": "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público.",
-  "practica": "an-2006-1-arte",
-  "donde": "Andalucía, 2006",
+  "caidas": [
+   [
+    "an-2006-1-arte",
+    "Andalucía, 2006"
+   ]
+  ],
   "ancho": 980,
   "alto": 1250
  },
@@ -336,8 +474,12 @@
   "alt": "Fachada de un jardín con arco tapiado por tablones, balaustrada y cipreses",
   "pie": "Diego Velázquez, <em>Vista del jardín de la Villa Medici en Roma</em> (<em>La tarde</em>). Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen.",
-  "practica": "as-2025-arte",
-  "donde": "Principado de Asturias, 2025",
+  "caidas": [
+   [
+    "as-2025-arte",
+    "Principado de Asturias, 2025"
+   ]
+  ],
   "ancho": 874,
   "alto": 1005
  },
@@ -346,8 +488,12 @@
   "alt": "Niño sentado con un cayado que apoya la mano en una oveja",
   "pie": "Bartolomé Esteban Murillo, <em>El buen pastor</em>, hacia 1660. Museo del Prado, Madrid.",
   "credito": "Dominio público. Imagen tomada del examen.",
-  "practica": "ml-2025-a-arte",
-  "donde": "Melilla, 2025",
+  "caidas": [
+   [
+    "ml-2025-a-arte",
+    "Melilla, 2025"
+   ]
+  ],
   "ancho": 330,
   "alto": 411
  },
@@ -356,8 +502,12 @@
   "alt": "Esqueleto que apaga una vela sobre un montón de libros, ropajes y objetos de poder",
   "pie": "Juan de Valdés Leal, <em>In ictu oculi</em>, 1670-1672. Hospital de la Caridad, Sevilla.",
   "credito": "Dominio público.",
-  "practica": "cl-2026-t12-arte",
-  "donde": "Castilla y León, 2026",
+  "caidas": [
+   [
+    "cl-2026-t12-arte",
+    "Castilla y León, 2026"
+   ]
+  ],
   "ancho": 988,
   "alto": 1000
  },
@@ -366,8 +516,12 @@
   "alt": "Mujer desnuda recostada con un ramillete y un perro a los pies",
   "pie": "Tiziano, <em>Venus de Urbino</em>, 1538. Galería Uffizi, Florencia.",
   "credito": "Dominio público; imagen tomada del examen.",
-  "practica": "cl-2024-t12-arte",
-  "donde": "Castilla y León, 2024",
+  "caidas": [
+   [
+    "cl-2024-t12-arte",
+    "Castilla y León, 2024"
+   ]
+  ],
   "ancho": 1191,
   "alto": 844
  },
@@ -376,8 +530,12 @@
   "alt": "Una mujer vestida de blanco y otra casi desnuda, sentadas en un sarcófago que sirve de fuente; un niño mete la mano en el agua",
   "pie": "Tiziano, <em>Amor sagrado y amor profano</em>, hacia 1514. Galería Borghese, Roma.",
   "credito": "Dominio público. Imagen tomada del examen.",
-  "practica": "ce-2025-arte-1",
-  "donde": "Ceuta, 2025",
+  "caidas": [
+   [
+    "ce-2025-arte-1",
+    "Ceuta, 2025"
+   ]
+  ],
   "ancho": 800,
   "alto": 318
  },

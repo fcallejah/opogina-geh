@@ -56,9 +56,9 @@
       let mejor;
       for (let columnas = 1; columnas <= n && (columnas === 1 || (ancho - hueco * (columnas - 1)) / columnas >= minimo); columnas++) {
         const filas = Math.ceil(n / columnas), casilla = (ancho - hueco * (columnas - 1)) / columnas;
-        const pie = casilla < 200 ? 104 : casilla < 300 ? 86 : 70;
+        const pie = casilla < 200 ? 118 : casilla < 340 ? 104 : 76;
         const foto = (alto - hueco * (filas - 1)) / filas - pie;
-        const superficie = foto < 110 ? 0 : formas.reduce((suma, forma) => suma + Math.min(casilla, foto * forma) * Math.min(foto, casilla / forma), 0);
+        const superficie = foto < 100 ? 0 : formas.reduce((suma, forma) => suma + Math.min(casilla, foto * forma) * Math.min(foto, casilla / forma), 0);
         if (!mejor || superficie > mejor.superficie) mejor = { columnas, casilla, foto, superficie };
       }
       if (!mejor.superficie) { // No caben: dos columnas en el móvil, tres o cuatro en pantallas grandes.
@@ -73,29 +73,39 @@
     addEventListener("resize", repartir);
     const verTodas = () => {
       mosaico.replaceChildren(...lista.map((clave, i) => {
-        const boton = crear("button"), foto = crear("img"), nombre = crear("span");
-        boton.type = "button";
+        const casilla = crear("div", "work-cell"), boton = crear("button"), foto = crear("img"), nombre = crear("span");
+        const { caidas = [] } = obras[clave], rotulos = crear("div", "work-labels"), mas = crear("button", "work-more", "Ver más");
+        boton.type = mas.type = "button";
         foto.src = `../${obras[clave].imagen}`;
         foto.alt = obras[clave].alt;
         nombre.innerHTML = obras[clave].pie;
         boton.append(foto, nombre);
-        if (obras[clave].practica) boton.append(crear("b", "", `Cayó en ${obras[clave].donde.replace(",", "")}`));
-        boton.addEventListener("click", () => { cual = i; verObra(); todas.focus(); });
-        return boton;
+        // «Cayó en…» lleva a la práctica; «Ver más», como la propia imagen, abre la obra en grande con su ficha.
+        if (caidas.length) {
+          const [[practica, donde]] = caidas;
+          const enlace = crear("a", "", `Cayó en ${donde.replace("Comunidad Foral de ", "").replace(",", "")}${caidas.length > 1 ? ` y ${caidas.length - 1} más` : ""}`);
+          enlace.href = `../compartir/${practica}.html`;
+          rotulos.append(enlace);
+        }
+        mas.setAttribute("aria-label", `Ver más: ${nombre.textContent}`);
+        rotulos.append(mas);
+        casilla.append(boton, rotulos);
+        for (const cada of [boton, mas]) cada.addEventListener("click", () => { cual = i; verObra(); todas.focus(); });
+        return casilla;
       }));
       lupa.classList.add("is-mosaic");
       mosaico.hidden = false;
       repartir();
     };
-    todas.addEventListener("click", () => { verTodas(); mosaico.querySelectorAll("button")[cual]?.focus(); });
+    todas.addEventListener("click", () => { verTodas(); mosaico.querySelectorAll(".work-cell > button")[cual]?.focus(); });
     const verObra = () => {
       lupa.classList.remove("is-mosaic");
       mosaico.hidden = true;
-      const { imagen, alt, pie: titulo, credito, practica, donde } = obras[lista[cual]];
+      const { imagen, alt, pie: titulo, credito, caidas = [] } = obras[lista[cual]];
       ampliada.src = `../${imagen}`;
       ampliada.alt = alt;
       pie.innerHTML = `<strong>${titulo}</strong>`;
-      if (practica) {
+      for (const [practica, donde] of caidas) {
         // Los mismos dos rótulos de la tarjeta que se comparte por WhatsApp.
         const enlace = crear("a", "exam-chip");
         enlace.append(crear("span", "", `Cayó en ${donde.replace(",", "")}`), crear("span", "", "Ver la práctica"));

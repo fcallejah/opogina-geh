@@ -137,7 +137,7 @@ pagina = f'''{cabecera}  <main>
         <p class="nota"><strong>Cómo se ha contado.</strong> Solo entran los sorteos que conocemos enteros, por documentos oficiales o por lo que han publicado preparadores y academias. La Rioja y Navarra compartieron temas en 2024 y cuentan una vez. Faltan muchos sorteos: en varias comunidades cada tribunal saca sus bolas.</p>
       </section>
     </div>
-{pie}'''
+{pie.replace("PRÁCTICAS POR COMUNIDAD", "TEMAS DEL SORTEO")}'''
 (RAIZ / "frecuencias.html").write_text(pagina, encoding="utf-8")
 
 # Cifras de la portada: <b data-cuenta="…">

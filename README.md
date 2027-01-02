@@ -7,7 +7,7 @@ Web estática y adaptable con materiales de las oposiciones de Geografía e Hist
 - **Simulacro** (`simulacro.html`): un sorteo de temas, prácticas o las dos cosas, con bombo, dado o saquito.
 - **Banco de prácticas** (`banco.html`): el listado con las prácticas de esos exámenes, clasificadas en Geografía, Historia e Historia del Arte.
 
-No hay frecuencias históricas calculadas.
+`que-ha-caido.html` reúne los documentos, autores y asuntos repetidos (la escribe `herramientas/repetidas.py`, que también pone las pestañas en `frecuencias.html` y `practicas-por-comunidad.html`; ejecútalo después de `frecuencias.py`).
 
 El botón «?» de la cabecera y «Ver la guía animada», en «Empieza aquí», abren la bienvenida (`tutorial.js` y `tutorial.css`): una pregunta inicial y ventanas cortas. Quien dice que es su primera vez ve también cómo son las oposiciones. Se abre sola una única vez, en la portada o en «Empieza aquí» (`localStorage`, clave `opogina-geh:tutorial`); no aparece al llegar por un enlace directo a un tema o a una práctica.
 

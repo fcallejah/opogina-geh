@@ -47,6 +47,7 @@ PAGINAS = {
     "almacen.html": ("Almacén de exámenes", "exámenes por comunidad y año mapa descargar PDF enunciados"),
     "banco.html": ("Banco de prácticas", "supuestos prácticos comentarios"),
     "simulacro.html": ("Simulacro de examen", "sorteo azar dado bombo bolas"),
+    "que-ha-caido.html": ("Qué ha caído", "prácticas repetidas estadísticas frecuencias autores artistas mismo documento"),
     "frecuencias.html": ("Qué temas han salido", "frecuencias históricas sorteos temas que más salen estadística probabilidad"),
     "practicas-por-comunidad.html": ("Prácticas por comunidad", "cómo pregunta cada comunidad qué cae estadística frecuencias"),
     "programacion.html": ("Programación y unidad didáctica", "situación de aprendizaje normativa requisitos páginas criterios saberes competencias currículo LOMLOE"),
