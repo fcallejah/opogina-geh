@@ -181,9 +181,25 @@
 .work-link:hover { text-decoration-style: solid; }
 .figure-viewer p small { display: block; margin-top: 4px; font-size: 12px; opacity: .8; }
 .figure-viewer p a { color: #fff; }
+.figure-viewer p .exam-chip { display: flex; flex-wrap: wrap; width: fit-content; margin: 10px 0 4px; color: inherit; font-size: 13px; font-weight: 700; line-height: 1; text-decoration: none; }
+.exam-chip span { padding: 11px 14px; background: #1c6b4f; color: #fff; }
+.exam-chip span + span { background: #c97f93; color: #10201b; }
+.exam-chip span + span::after { content: " →"; }
+.exam-chip:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: 3px; }
 .figure-viewer .work-nav { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 0 16px max(14px, env(safe-area-inset-bottom)); overflow: visible; }
 .figure-viewer .work-nav[hidden] { display: none; }
-.figure-viewer .work-nav button { position: static; }
+.figure-viewer .work-nav button { position: static; white-space: nowrap; }
+.work-nav span { white-space: nowrap; }
+@media (max-width: 480px) { .figure-viewer .work-nav { gap: 8px; padding-inline: 10px; } .figure-viewer .work-nav button { padding: 0 10px; } }
+.figure-viewer.is-mosaic { grid-template-rows: minmax(0, 1fr); }
+.figure-viewer.is-mosaic > :not(.work-mosaic, .with-x) { display: none; }
+.figure-viewer .work-mosaic { display: flex; flex-wrap: wrap; place-content: safe center; align-items: flex-start; gap: 12px; padding: 68px 16px 16px; }
+.figure-viewer .work-mosaic[hidden] { display: none; }
+.work-mosaic i { flex-basis: 100%; height: 0; margin-top: -12px; }
+.figure-viewer .work-mosaic button { position: static; display: block; min-height: 0; padding: 0; border: 0; background: none; text-align: left; font-weight: 400; cursor: zoom-in; }
+.work-mosaic button img { display: block; width: 100%; max-height: none; object-fit: cover; cursor: inherit; }
+.work-mosaic button span { display: -webkit-box; height: 36px; margin-top: 6px; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 13px; line-height: 18px; }
+.work-mosaic button:is(:hover, :focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media print { .work-link { text-decoration: none; } .work-link::after { content: none; } }
 @media (max-width: 380px) {
   .audio-row { gap: 5px; }

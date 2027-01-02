@@ -25,6 +25,7 @@ SORTEOS = """
 2024 Castilla y León, fuerza mayor|21 22 45 62
 2024 Extremadura, estabilización|6 23 53 62 72
 2024 La Rioja y Navarra, estabilización|19 25 41 65 71
+2023 Andalucía, tribunal 35 (Málaga)|30 39 49 53
 2023 Aragón, estabilización|3 33 39 45 57
 2023 Asturias, estabilización|39 53 58 65 70
 2023 Cantabria, estabilización|1 14 28 38 49

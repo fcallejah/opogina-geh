@@ -385,7 +385,7 @@ function mostrar() {
   if (lista.hidden) return; // En el simulacro no se pinta el listado.
   const palabras = normalizar(busqueda.value).split(/\s+/).filter(Boolean);
   const guardadas = marcas.leer();
-  const conMarca = { "": () => true, repasar: id => guardadas.repasar.includes(id), hechas: id => guardadas.hechas.includes(id), nuevas: id => !guardadas.hechas.includes(id) }[selectorMarca.value];
+  const conMarca = { "": () => true, repasar: id => guardadas.repasar.includes(id), hechas: id => guardadas.hechas.includes(id), nuevas: id => !guardadas.hechas.includes(id), favoritas: id => guardadas.favoritas.includes(id) }[selectorMarca.value];
   const candidatas = fichas.filter(ficha =>
     (!selectorTipo.value || ficha.documentos.some(item => item.tipo === selectorTipo.value)) &&
     zonas.incluye(ficha.examen) &&

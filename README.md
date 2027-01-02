@@ -90,6 +90,8 @@ Las voces son sintéticas, creadas con Qwen3-TTS (licencia Apache 2.0); no imita
 
 `programacion.html` lee `data/programacion.js`, con una ficha por comunidad de su convocatoria de Secundaria más reciente. Un dato que no se ha podido confirmar se dice en la propia ficha. Al publicarse una convocatoria nueva hay que revisar la ficha entera, sus `fuentes` y la fecha `programacionRevisada`. `data/curriculo-estatal.js` reproduce los anexos II de los Reales Decretos 217/2022 y 243/2022.
 
+Si un audiolibro está sonando y se pasa a otra página, `audio-sigue.js` lo continúa en una barra pequeña (`sessionStorage`, clave `opogina-geh:sonando`). Las marcas son tres: «Para repasar» (cinta), «Estudiado» (sello) y «Favorito» (estrella); los parches de las portadas se dibujan con `herramientas/marcas.py`, y sus animaciones van a 18 fotogramas por segundo, como el dado y las bolas del simulacro.
+
 ## Derechos
 
 © 2026-2027 Francisco Calleja Hidalgo. Derechos reservados. El contenido propio se puede consultar, descargar e imprimir para uso personal y gratuito, y enlazar o citar indicando la fuente. Para republicarlo, adaptarlo o venderlo hace falta permiso. Las obras, mapas, textos y enunciados ajenos pertenecen a sus autores y conservan su licencia. Más detalles en el [aviso legal](https://fcallejah.github.io/opogina-geh/aviso-legal.html). El pie de las páginas se pone con `herramientas/pie.py`.

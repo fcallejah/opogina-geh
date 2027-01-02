@@ -178,6 +178,23 @@
     });
   }
 
+  // Lo que suena se apunta al salir, para que continúe en la página siguiente (audio-sigue.js) o al volver a esta.
+  const claveSonando = "opogina-geh:sonando";
+  const olvidar = () => { try { sessionStorage.removeItem(claveSonando); } catch (error) { /* Nada que borrar. */ } };
+  function dejarDicho() {
+    if (!datos || barra.hidden || callado()) return;
+    try { sessionStorage.setItem(claveSonando, JSON.stringify({ numero, url: `${archivo(voz)}.mp3`, segundo: audio.currentTime, duracion: datos.duracion, velocidad: audio.playbackRate, sonaba: true, hora: Date.now() })); } catch (error) { /* Sin almacenamiento, el audio acaba aquí. */ }
+  }
+  function retomar() {
+    let venia;
+    try { venia = JSON.parse(sessionStorage.getItem(claveSonando)); } catch (error) { return; }
+    if (venia?.numero !== numero) return;
+    olvidar();
+    guardar({ segundo: venia.segundo });
+    if (datos) audio.currentTime = venia.segundo;
+    if (venia.sonaba && Date.now() - venia.hora < 60000) abrir();
+  }
+
   async function abrir() {
     barra.hidden = false;
     document.body.classList.add("has-audio");
@@ -258,6 +275,9 @@
   let guardado = 0;
   audio.addEventListener("timeupdate", () => { pintar(); if (Math.abs(audio.currentTime - guardado) > 5) { guardado = audio.currentTime; guardar({ segundo: guardado }); } });
   for (const tipo of ["play", "pause"]) audio.addEventListener(tipo, () => { estado(); pintar(); });
+  audio.addEventListener("play", () => { dispatchEvent(new Event("opogina:audio")); olvidar(); });
   audio.addEventListener("ended", () => { audio.currentTime = 0; guardar({ segundo: 0 }); estado(); });
-  addEventListener("pagehide", () => datos && audio.currentTime && guardar({ segundo: audio.currentTime }));
+  addEventListener("pagehide", () => { if (datos && audio.currentTime) guardar({ segundo: audio.currentTime }); dejarDicho(); if (!audio.paused) audio.pause(); });
+  addEventListener("pageshow", evento => { if (evento.persisted) retomar(); });
+  retomar();
 })();

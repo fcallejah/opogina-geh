@@ -52,6 +52,9 @@ for clave, de in OBRAS.items():
         salida[clave] = figuras[de]; continue
     p = practica[de[0]]; x = p["documentos"][de[1] - 1]; e = examen[p["examen"]]
     salida[clave] = {"imagen": x["imagen"], "alt": x["alt"], "pie": cursiva(x["solucion"]), "credito": x.get("credito", "").replace("_", ""), "practica": p["id"], "donde": f'{lugar[e["ccaa"]]}, {e["ano"]}'}
+from PIL import Image  # las medidas permiten repartir el mosaico antes de que carguen las imágenes
+for x in salida.values():
+    x["ancho"], x["alto"] = Image.open(RAIZ / x["imagen"]).size
 (RAIZ / "data/obras.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 for n, frases in TEMAS.items():

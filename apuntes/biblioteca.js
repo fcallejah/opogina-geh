@@ -79,9 +79,9 @@
     const consulta = $("#buscar").value;
     const palabras = llano(consulta).split(/\s+/).filter(Boolean);
     const avance = progreso.leer();
-    const repasar = marcas.leer().repasar;
+    const { repasar, favoritas } = marcas.leer();
     let vistos = 0;
-    const enVista = numero => ({ todos: true, audio: !voces || Boolean(voces[numero]), pendientes: avance[numero] !== "hecho", repasar: repasar.includes(`tema-${numero}`) })[vista];
+    const enVista = numero => ({ todos: true, audio: !voces || Boolean(voces[numero]), pendientes: avance[numero] !== "hecho", repasar: repasar.includes(`tema-${numero}`), favoritas: favoritas.includes(`tema-${numero}`) })[vista];
     const dentro = pintarDentro(consulta, enVista);
     for (const { tarjeta, numero, texto } of tarjetas) {
       const coincide = palabras.every(palabra => /^\d+$/.test(palabra) && palabra <= 72 ? numero === String(Number(palabra)) : texto.includes(palabra));

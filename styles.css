@@ -128,14 +128,17 @@ h1 em, .insight-intro h2 em { color: var(--gold); font-weight: 400; }
 .marks svg, .topic-actions svg { display: block; width: 20px; height: 20px; }
 [data-marca="repasar"] svg { color: #c91f2c; }
 [data-marca="hecho"] svg { color: #2e7d4f; }
+[data-marca="favorita"] svg { color: #b07a00; }
 .marks button:hover { border-color: currentColor; }
 .marks button[data-marca="repasar"][aria-pressed="true"], .topic-actions button[data-marca="repasar"][aria-pressed="true"] { border-color: #97101b; background: #c0202d; color: #fff; }
 .marks button[data-marca="hecho"][aria-pressed="true"] { border-color: #23663f; background: #2e7d4f; color: #fff; }
-[data-marca][aria-pressed="true"] svg { color: inherit; animation: mark-pop .3s ease-out; }
+.marks button[data-marca="favorita"][aria-pressed="true"] { border-color: #b07a00; background: #f2b92f; color: #2d1d00; }
+[data-marca][aria-pressed="true"] svg { color: inherit; animation: mark-pop .333s step-end; }
 [data-theme="dark"] [data-marca="repasar"]:not([aria-pressed="true"]) svg { color: #ff7a84; }
+[data-theme="dark"] [data-marca="favorita"]:not([aria-pressed="true"]) svg { color: #ffcf5c; }
 [data-theme="dark"] [data-marca="hecho"]:not([aria-pressed="true"]) svg { color: #7fd6a0; }
 .marks-status { color: var(--muted); font-size: 12px; }
-@keyframes mark-pop { from { scale: .4; } 60% { scale: 1.25; } }
+@keyframes mark-pop { 0% { scale: 0.4; } 16.67% { scale: 0.753; } 33.33% { scale: 1.031; } 50% { scale: 1.212; } 66.67% { scale: 1.185; } 83.33% { scale: 1.058; } 100% { scale: 1; } }
 @media (prefers-reduced-motion: reduce) { [data-marca] svg { animation: none !important; } }
 @media print { .marks { display: none; } }
 
@@ -345,21 +348,26 @@ footer > span:last-child { text-align: right; text-wrap: balance; }
 .book-band { fill: var(--canto); }
 .book-band-light { fill: #f0c65f; }
 .book-gloss { inset: 0 7.53cqw 7.53cqw 0; border-radius: .8cqw 4.2cqw 4.2cqw .8cqw; box-shadow: inset 1px -1px 1px #0003; background: linear-gradient(90deg, #0003 0, #0000 1.2%, #fff3 2.5%, #fff0 4.5%, #0002 5.8%, #0005 6.8%, #0002 7.6%, #fff6 8.3%, #fff0 9.8%, #0000 72%, #0000001c); }
+/* Las animaciones de las marcas van a 18 fotogramas por segundo, como el dado y las bolas del simulacro: un fotograma clave por cuadro y paso seco entre ellos. */
 /* Cinta del marcapáginas: sale de entre las hojas y acaba en dos puntas. */
 .book-ribbon { position: absolute; left: 16.13cqw; top: calc(100% - 3.87cqw); width: 27.96cqw; height: 34.41cqw; overflow: hidden; pointer-events: none; }
 .book-ribbon span { position: absolute; left: 7.53cqw; top: -5.38cqw; width: 12.9cqw; height: 30.11cqw; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 6.45cqw), 0 100%); background: linear-gradient(#0006 5.38cqw, #0000 9.68cqw), linear-gradient(90deg, #a5121f, #dc2f3b 30%, #c91f2c 65%, #97101b); transform: translateY(-105%); transform-origin: 50% 0; }
 .con-cinta .book-ribbon span { transform: none; }
-.mueve-cinta .book-ribbon span { transition: transform .3s ease-in; }
-.mueve-cinta.con-cinta .book-ribbon span { transition: none; animation: ribbon-drop .85s cubic-bezier(.3, .7, .3, 1); }
-@keyframes ribbon-drop { from { transform: translateY(-105%); } 45% { transform: translateY(6%) rotate(9deg); } 65% { transform: translateY(-3%) rotate(-6deg); } 83% { transform: rotate(2.5deg); } to { transform: none; } }
-/* Sello de «Estudiado». */
-.book-seal { position: absolute; right: 13.98cqw; bottom: 30.11cqw; display: grid; place-items: center; width: 40.86cqw; height: 40.86cqw; border: max(3px, 2.58cqw) double #fff; border-radius: 50%; background: #23803f; color: #fff; box-shadow: 0 0 0 2.58cqw #23803f, 0 3px 8px 2px #0006; transform: rotate(-14deg); visibility: hidden; pointer-events: none; }
-.book-seal svg { width: 62%; height: 62%; stroke-width: 3.4; }
+.mueve-cinta .book-ribbon span { transition: transform .278s steps(5); }
+.mueve-cinta.con-cinta .book-ribbon span { transition: none; animation: ribbon-drop .889s step-end; }
+@keyframes ribbon-drop { 0% { transform: translateY(-105%) rotate(0deg); } 6.25% { transform: translateY(-67.233%) rotate(3.062deg); } 12.50% { transform: translateY(-32.808%) rotate(5.853deg); } 18.75% { transform: translateY(-12.206%) rotate(7.524deg); } 25.00% { transform: translateY(-2.032%) rotate(8.349deg); } 31.25% { transform: translateY(2.954%) rotate(8.753deg); } 37.50% { transform: translateY(5.245%) rotate(8.939deg); } 43.75% { transform: translateY(5.982%) rotate(8.999deg); } 50% { transform: translateY(0.626%) rotate(0.044deg); } 56.25% { transform: translateY(-2.377%) rotate(-4.961deg); } 62.50% { transform: translateY(-2.967%) rotate(-5.945deg); } 68.75% { transform: translateY(-1.478%) rotate(-1.687deg); } 75.00% { transform: translateY(-0.217%) rotate(1.885deg); } 81.25% { transform: translateY(-0.006%) rotate(2.482deg); } 87.50% { transform: translateY(0%) rotate(0.935deg); } 93.75% { transform: translateY(0%) rotate(0.109deg); } 100% { transform: translateY(0%) rotate(0deg); } }
+/* Estrella de «Favorito»: un parche bordado en la esquina, a juego con el sello. */
+.book-star { position: absolute; z-index: 1; right: -1cqw; top: -8cqw; width: 29cqw; height: 29cqw; background: url("assets/marcas/estrella.webp") center / contain no-repeat; transform: rotate(12deg); filter: drop-shadow(0 2px 2px #0008); visibility: hidden; pointer-events: none; }
+.con-estrella .book-star { visibility: visible; }
+.mueve-estrella.con-estrella .book-star { animation: star-pop .667s step-end; }
+@keyframes star-pop { 0% { transform: rotate(-130deg) scale(0); } 8.33% { transform: rotate(-96.443deg) scale(0.276); } 16.67% { transform: rotate(-54.963deg) scale(0.617); } 25.00% { transform: rotate(-17.482deg) scale(0.926); } 33.33% { transform: rotate(8.976deg) scale(1.143); } 41.67% { transform: rotate(23.581deg) scale(1.264); } 50% { transform: rotate(28deg) scale(1.3); } 58.33% { transform: rotate(15.652deg) scale(1.11); } 66.67% { transform: rotate(5.131deg) scale(0.948); } 75.00% { transform: rotate(2deg) scale(0.9); } 83.33% { transform: rotate(6.749deg) scale(0.947); } 91.67% { transform: rotate(10.796deg) scale(0.988); } 100% { transform: rotate(12deg) scale(1); } }
+/* Sello de «Estudiado»: otro parche bordado. Se dibujan con herramientas/marcas.py. */
+.book-seal { position: absolute; right: 8.500cqw; bottom: 25.500cqw; width: 52cqw; height: 52cqw; background: url("assets/marcas/sello.webp") center / contain no-repeat; transform: rotate(-14deg); filter: drop-shadow(0 3px 3px #0008); visibility: hidden; pointer-events: none; }
 .con-sello .book-seal { visibility: visible; }
-.mueve-sello.con-sello { animation: book-press .3s .27s ease-out; }
-.mueve-sello.con-sello .book-seal { animation: seal-stamp .45s cubic-bezier(.5, 0, .9, .5); }
-@keyframes seal-stamp { from { opacity: 0; transform: rotate(16deg) scale(3); } 60% { opacity: 1; transform: rotate(-14deg) scale(.86); } 78% { transform: rotate(-14deg) scale(1.08); } to { transform: rotate(-14deg); } }
-@keyframes book-press { 35% { scale: .965; } }
+.mueve-sello.con-sello { animation: book-press .333s .278s step-end; }
+.mueve-sello.con-sello .book-seal { animation: seal-stamp .444s step-end; }
+@keyframes seal-stamp { 0% { opacity: 0; transform: rotate(16deg) scale(3); } 12.50% { opacity: 0.029; transform: rotate(15.119deg) scale(2.937); } 25.00% { opacity: 0.121; transform: rotate(12.372deg) scale(2.741); } 37.50% { opacity: 0.286; transform: rotate(7.405deg) scale(2.387); } 50% { opacity: 0.562; transform: rotate(-0.85deg) scale(1.798); } 62.50% { opacity: 1; transform: rotate(-14deg) scale(0.863); } 75.00% { opacity: 1; transform: rotate(-14deg) scale(0.984); } 87.50% { opacity: 1; transform: rotate(-14deg) scale(1.07); } 100% { opacity: 1; transform: rotate(-14deg) scale(1); } }
+@keyframes book-press { 0% { scale: 1; } 16.67% { scale: 0.977; } 33.33% { scale: 0.965; } 50% { scale: 0.977; } 66.67% { scale: 0.988; } 83.33% { scale: 0.997; } 100% { scale: 1; } }
 @media (prefers-reduced-motion: reduce) { .book, .book span { transition: none !important; animation: none !important; } }
 @media print { .book { display: contents; } .book > :is(span, svg), .book::before { display: none; } }
 /* Portada: desplegables del final */
@@ -499,3 +507,15 @@ summary::before { margin-right: 9px; vertical-align: -1px; }
 summary::before, .con-signo::after, .more > summary::after, .frecuencia > summary::after, .document-set > summary::after { background: linear-gradient(currentColor 0 0) right center / 12px 2px no-repeat, linear-gradient(currentColor 0 0) right 5px center / 2px 12px no-repeat; }
 details[open] > summary::before, .con-signo[aria-expanded="true"]::after, .more[open] > summary::after, .frecuencia[open] > summary::after, .document-set[open] > summary::after { background-size: 12px 2px, 0 0; }
 .more > summary::before, .frecuencia > summary::before, .document-set > summary::before { display: none; }
+
+/* Audiolibro que continúa al cambiar de página (audio-sigue.js) */
+.audio-sigue { position: fixed; z-index: 6; right: max(12px, env(safe-area-inset-right)); bottom: calc(12px + env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 10px; max-width: calc(100vw - 24px); padding: 8px; background: var(--base); color: #fff; box-shadow: 0 6px 24px #0006; }
+.audio-sigue button { display: grid; flex: none; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; cursor: pointer; }
+.audio-sigue .sigue-play { background: var(--accent); color: #18211d; }
+.audio-sigue svg { width: 24px; height: 24px; }
+.audio-sigue p { min-width: 92px; margin: 0; font-size: 13px; line-height: 1.35; }
+.audio-sigue p span { display: block; font-size: 12px; font-variant-numeric: tabular-nums; opacity: .85; }
+.audio-sigue a { padding: 12px 8px; color: #fff; font-size: 13px; font-weight: 700; text-underline-offset: 3px; }
+.audio-sigue .sigue-cerrar { border: 1px solid #c0392b; background: #a32a1e; color: #fff; font-size: 24px; line-height: 1; }
+.con-sigue { padding-bottom: 76px; }
+@media print { .audio-sigue { display: none; } }

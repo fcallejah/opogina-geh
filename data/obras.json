@@ -5,7 +5,9 @@
   "pie": "Gian Lorenzo Bernini, <em>David</em>, 1623-1624. Mármol. Galería Borghese, Roma.",
   "credito": "La misma fotografía del examen, con más calidad; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
   "practica": "ib-2018-m-b-arte",
-  "donde": "Illes Balears, 2018"
+  "donde": "Illes Balears, 2018",
+  "ancho": 791,
+  "alto": 1250
  },
  "bernini-proserpina": {
   "imagen": "assets/practicas/ga-2021-a-arte-3.jpg",
@@ -13,7 +15,9 @@
   "pie": "Gian Lorenzo Bernini, <em>El rapto de Proserpina</em>, 1621-1622. Galería Borghese, Roma.",
   "credito": "Imagen tomada del examen.",
   "practica": "ga-2021-a-arte",
-  "donde": "Galicia, 2021"
+  "donde": "Galicia, 2021",
+  "ancho": 680,
+  "alto": 1136
  },
  "bernini-ludovica": {
   "imagen": "assets/practicas/ce-2018-3d-arte-1.jpg",
@@ -21,7 +25,9 @@
   "pie": "Gian Lorenzo Bernini, <em>La beata Ludovica Albertoni</em>, 1671-1674. San Francesco a Ripa, Roma.",
   "credito": "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes.",
   "practica": "ce-2018-3d-arte",
-  "donde": "Ceuta, 2018"
+  "donde": "Ceuta, 2018",
+  "ancho": 1090,
+  "alto": 791
  },
  "bernini-alma": {
   "imagen": "assets/practicas/cl-2026-t5-arte-1.jpg",
@@ -29,7 +35,9 @@
   "pie": "Gian Lorenzo Bernini, <em>Alma condenada</em>, hacia 1619. Embajada de España ante la Santa Sede, Roma.",
   "credito": "Foto de Sailko; no es la misma toma del examen.",
   "practica": "cl-2026-t5-arte",
-  "donde": "Castilla y León, 2026"
+  "donde": "Castilla y León, 2026",
+  "ancho": 544,
+  "alto": 1000
  },
  "bernini-costanza": {
   "imagen": "assets/practicas/cl-2021-t12-arte-3.jpg",
@@ -37,19 +45,25 @@
   "pie": "Gian Lorenzo Bernini, <em>Costanza Bonarelli</em>, hacia 1636-1638. Museo del Bargello, Florencia.",
   "credito": "Imagen tomada del examen.",
   "practica": "cl-2021-t12-arte",
-  "donde": "Castilla y León, 2021"
+  "donde": "Castilla y León, 2021",
+  "ancho": 381,
+  "alto": 525
  },
  "bernini-apolo": {
   "imagen": "assets/figuras/61-apol.jpg",
   "alt": "Apolo alcanza a Dafne, cuyos dedos se convierten en hojas",
   "pie": "Bernini, <em>Apolo y Dafne</em>, 1622-1625. Galería Borghese, Roma.",
-  "credito": "Dominio público, Wikimedia Commons."
+  "credito": "Dominio público, Wikimedia Commons.",
+  "ancho": 667,
+  "alto": 1000
  },
  "bernini-plaza": {
   "imagen": "assets/figuras/61-plaza.jpg",
   "alt": "La plaza de San Pedro vista desde lo alto, con la columnata y el obelisco",
   "pie": "Gian Lorenzo Bernini, plaza de San Pedro, Vaticano, 1656-1667.",
-  "credito": "Foto: Diliff, Wikimedia Commons, CC BY-SA 3.0."
+  "credito": "Foto: Diliff, Wikimedia Commons, CC BY-SA 3.0.",
+  "ancho": 960,
+  "alto": 539
  },
  "sant-ivo": {
   "imagen": "assets/practicas/an-2004-2-arte-1.jpg",
@@ -57,7 +71,9 @@
   "pie": "Francesco Borromini, planta de Sant’Ivo alla Sapienza, Roma, 1642-1660.",
   "credito": "Grabado de Sebastiano Giannini, 1720, Getty Research Institute, dominio público. No se sabe qué dibujo de la planta se usó en el examen.",
   "practica": "an-2004-2-arte",
-  "donde": "Andalucía, 2004"
+  "donde": "Andalucía, 2004",
+  "ancho": 1100,
+  "alto": 1168
  },
  "guarini": {
   "imagen": "assets/practicas/cl-2006-1-arte-1.jpg",
@@ -65,13 +81,17 @@
   "pie": "Guarino Guarini, cúpula de San Lorenzo, Turín, 1668-1687.",
   "credito": "La misma obra que recordaron los opositores: Elisa Marianini, CC BY-SA 4.0, Wikimedia Commons.",
   "practica": "cl-2006-1-arte",
-  "donde": "Castilla y León, 2006"
+  "donde": "Castilla y León, 2006",
+  "ancho": 1100,
+  "alto": 1246
  },
  "caravaggio-mateo": {
   "imagen": "assets/figuras/61-voca.jpg",
   "alt": "Cristo señala a Mateo, sentado a una mesa con otros hombres",
   "pie": "Caravaggio, <em>La vocación de san Mateo</em>, 1599-1600. San Luis de los Franceses, Roma.",
-  "credito": "Dominio público, Wikimedia Commons."
+  "credito": "Dominio público, Wikimedia Commons.",
+  "ancho": 960,
+  "alto": 907
  },
  "caravaggio-tomas": {
   "imagen": "assets/practicas/nc-2021-b-arte-1.jpg",
@@ -79,7 +99,9 @@
   "pie": "Caravaggio, <em>La incredulidad de santo Tomás</em>, hacia 1601-1602. Palacio de Sanssouci, Potsdam.",
   "credito": "Imagen tomada del examen.",
   "practica": "nc-2021-b-arte",
-  "donde": "Comunidad Foral de Navarra, 2021"
+  "donde": "Comunidad Foral de Navarra, 2021",
+  "ancho": 1400,
+  "alto": 1028
  },
  "caravaggio-pablo": {
   "imagen": "assets/practicas/cm-2006-arte-1.jpg",
@@ -87,7 +109,9 @@
   "pie": "Caravaggio, <em>La conversión de san Pablo</em>, 1600-1601. Capilla Cerasi, Santa Maria del Popolo, Roma.",
   "credito": "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público.",
   "practica": "cm-2006-arte",
-  "donde": "Castilla-La Mancha, 2006"
+  "donde": "Castilla-La Mancha, 2006",
+  "ancho": 951,
+  "alto": 1250
  },
  "caravaggio-judit": {
   "imagen": "assets/practicas/ib-2021-n-b-arte-1.jpg",
@@ -95,7 +119,9 @@
   "pie": "Caravaggio, <em>Judit y Holofernes</em>, hacia 1599. Galería Nacional de Arte Antiguo, Palacio Barberini, Roma.",
   "credito": "Imagen tomada del examen, puesta derecha.",
   "practica": "ib-2021-n-b-arte",
-  "donde": "Illes Balears, 2021"
+  "donde": "Illes Balears, 2021",
+  "ancho": 1100,
+  "alto": 779
  },
  "artemisia-judit": {
   "imagen": "assets/practicas/ib-2021-m-a-arte-1.jpg",
@@ -103,7 +129,9 @@
   "pie": "Artemisia Gentileschi, <em>Judit decapitando a Holofernes</em>, hacia 1620. Galería de los Uffizi, Florencia.",
   "credito": "Imagen tomada del examen.",
   "practica": "ib-2021-m-a-arte",
-  "donde": "Illes Balears, 2021"
+  "donde": "Illes Balears, 2021",
+  "ancho": 887,
+  "alto": 1171
  },
  "artemisia-laud": {
   "imagen": "assets/practicas/ib-2026-m-b-arte-1.jpg",
@@ -111,7 +139,9 @@
   "pie": "Artemisia Gentileschi, <em>Autorretrato como tañedora de laúd</em>, hacia 1615-1618. Wadsworth Atheneum, Hartford.",
   "credito": "Imagen tomada del examen.",
   "practica": "ib-2026-m-b-arte",
-  "donde": "Illes Balears, 2026"
+  "donde": "Illes Balears, 2026",
+  "ancho": 1100,
+  "alto": 1212
  },
  "latour-magdalena": {
   "imagen": "assets/practicas/ce-2021-arte-6.jpg",
@@ -119,7 +149,9 @@
   "pie": "Georges de La Tour, <em>La Magdalena penitente</em>, hacia 1635-1640. National Gallery of Art, Washington.",
   "credito": "Dominio público, Wikimedia Commons.",
   "practica": "ce-2021-arte",
-  "donde": "Ceuta, 2021"
+  "donde": "Ceuta, 2021",
+  "ancho": 1057,
+  "alto": 1250
  },
  "latour-pulga": {
   "imagen": "assets/practicas/cb-2016-c1-arte-1.jpg",
@@ -127,13 +159,17 @@
   "pie": "Georges de La Tour, <em>La mujer de la pulga</em>, hacia 1638. Musée Lorrain, Nancy.",
   "credito": "Dominio público, Wikimedia Commons.",
   "practica": "cb-2016-c1-arte",
-  "donde": "Cantabria, 2016"
+  "donde": "Cantabria, 2016",
+  "ancho": 947,
+  "alto": 1250
  },
  "versalles": {
   "imagen": "assets/figuras/61-vers.jpg",
   "alt": "La Galería de los Espejos de Versalles",
   "pie": "Jules Hardouin-Mansart y Charles Le Brun, Galería de los Espejos, Versalles, 1678-1684.",
-  "credito": "Foto: Myrabella, Wikimedia Commons, CC BY-SA 3.0."
+  "credito": "Foto: Myrabella, Wikimedia Commons, CC BY-SA 3.0.",
+  "ancho": 960,
+  "alto": 637
  },
  "rubens-cristo": {
   "imagen": "assets/practicas/ri-2025-arte-1.jpg",
@@ -141,7 +177,9 @@
   "pie": "Peter Paul Rubens, <em>Cristo en la cruz</em>, hacia 1610-1611. Museo Real de Bellas Artes de Amberes.",
   "credito": "Dominio público. Imagen tomada del examen.",
   "practica": "ri-2025-arte",
-  "donde": "La Rioja, 2025"
+  "donde": "La Rioja, 2025",
+  "ancho": 426,
+  "alto": 741
  },
  "rubens-magos": {
   "imagen": "assets/practicas/ib-2024-e-a-arte-2.jpg",
@@ -149,13 +187,17 @@
   "pie": "Peter Paul Rubens, <em>La Adoración de los Magos</em>, 1609 y 1628-1629. Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen, girada: allí salía tumbada.",
   "practica": "ib-2024-e-a-arte",
-  "donde": "Illes Balears, 2024"
+  "donde": "Illes Balears, 2024",
+  "ancho": 1100,
+  "alto": 779
  },
  "rembrandt-ronda": {
   "imagen": "assets/figuras/61-rond.jpg",
   "alt": "Compañía de milicianos que se pone en marcha, con dos oficiales iluminados al frente",
   "pie": "Rembrandt, <em>La ronda de noche</em>, 1642. Rijksmuseum, Ámsterdam.",
-  "credito": "Dominio público, Wikimedia Commons."
+  "credito": "Dominio público, Wikimedia Commons.",
+  "ancho": 960,
+  "alto": 781
  },
  "rembrandt-tormenta": {
   "imagen": "assets/practicas/ib-2021-e-a-arte-1.jpg",
@@ -163,7 +205,9 @@
   "pie": "Rembrandt, <em>La tormenta en el mar de Galilea</em>, 1633. Óleo sobre lienzo, 160 × 127 cm. Robada en 1990 del museo Isabella Stewart Gardner, de Boston.",
   "credito": "Imagen tomada del examen.",
   "practica": "ib-2021-e-a-arte",
-  "donde": "Illes Balears, 2021"
+  "donde": "Illes Balears, 2021",
+  "ancho": 885,
+  "alto": 1142
  },
  "vermeer-delft": {
   "imagen": "assets/practicas/ib-2023-a-arte-1.jpg",
@@ -171,7 +215,9 @@
   "pie": "Johannes Vermeer, <em>Vista de Delft</em>, hacia 1660-1661. Óleo sobre lienzo, 96,5 × 115,7 cm. Mauritshuis, La Haya.",
   "credito": "Imagen tomada del examen.",
   "practica": "ib-2023-a-arte",
-  "donde": "Illes Balears, 2023"
+  "donde": "Illes Balears, 2023",
+  "ancho": 1100,
+  "alto": 912
  },
  "vermeer-carta": {
   "imagen": "assets/practicas/ar-2018-c2-arte-1.jpg",
@@ -179,7 +225,9 @@
   "pie": "Johannes Vermeer, <em>La carta de amor</em>, hacia 1669-1670. Rijksmuseum, Ámsterdam.",
   "credito": "Dominio público, Wikimedia Commons.",
   "practica": "ar-2018-c2-arte",
-  "donde": "Aragón, 2018"
+  "donde": "Aragón, 2018",
+  "ancho": 1083,
+  "alto": 1250
  },
  "peeters": {
   "imagen": "assets/practicas/cb-2026-a-arte-2.jpg",
@@ -187,19 +235,25 @@
   "pie": "Clara Peeters, <em>Bodegón con flores, copa de plata dorada, almendras, frutos secos, dulces, panecillos, vino y jarra de peltre</em>, 1611. Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen.",
   "practica": "cb-2026-a-arte",
-  "donde": "Cantabria, 2026"
+  "donde": "Cantabria, 2026",
+  "ancho": 1300,
+  "alto": 926
  },
  "obradoiro": {
   "imagen": "assets/figuras/61-obra.jpg",
   "alt": "Fachada del Obradoiro de la catedral de Santiago",
   "pie": "Fernando de Casas Novoa, fachada del Obradoiro, Santiago de Compostela, 1738-1750.",
-  "credito": "Foto: Joseolgon, Wikimedia Commons, CC BY 4.0."
+  "credito": "Foto: Joseolgon, Wikimedia Commons, CC BY 4.0.",
+  "ancho": 667,
+  "alto": 1000
  },
  "mena": {
   "imagen": "assets/figuras/61-mena.jpg",
   "alt": "Magdalena de madera policromada que contempla un crucifijo",
   "pie": "Pedro de Mena, <em>Magdalena penitente</em>, 1664. Museo Nacional de Escultura, Valladolid (depósito del Prado).",
-  "credito": "Foto: Nicolás Pérez, Wikimedia Commons, CC BY-SA 4.0."
+  "credito": "Foto: Nicolás Pérez, Wikimedia Commons, CC BY-SA 4.0.",
+  "ancho": 750,
+  "alto": 1000
  },
  "roldana-ecce": {
   "imagen": "assets/practicas/cm-2021-arte-1.jpg",
@@ -207,7 +261,9 @@
   "pie": "Luisa Roldán, la Roldana, <em>Ecce Homo</em>, 1684. Catedral de Cádiz.",
   "credito": "Imagen de la copia de un preparador; coincide con la de otra copia.",
   "practica": "cm-2021-arte",
-  "donde": "Castilla-La Mancha, 2021"
+  "donde": "Castilla-La Mancha, 2021",
+  "ancho": 452,
+  "alto": 926
  },
  "roldana-desposorios": {
   "imagen": "assets/practicas/an-2023-a-arte-1.jpg",
@@ -215,7 +271,9 @@
   "pie": "Luisa Roldán, la Roldana, <em>Los desposorios místicos de santa Catalina</em>, finales del siglo XVII. Hispanic Society, Nueva York.",
   "credito": "Imagen tomada del examen.",
   "practica": "an-2023-a-arte",
-  "donde": "Andalucía, 2023"
+  "donde": "Andalucía, 2023",
+  "ancho": 1300,
+  "alto": 785
  },
  "salzillo": {
   "imagen": "assets/practicas/vc-2019-arte-2.jpg",
@@ -223,7 +281,9 @@
   "pie": "Francisco Salzillo, <em>Sagrada Familia</em>, hacia 1765. Iglesia de Santiago, Orihuela.",
   "credito": "Fotografía: Vicente Moreno, en Alcantarilla Digital. Se incluye como cita, con fines docentes.",
   "practica": "vc-2019-arte",
-  "donde": "Comunitat Valenciana, 2019"
+  "donde": "Comunitat Valenciana, 2019",
+  "ancho": 720,
+  "alto": 470
  },
  "zurbaran-cacharros": {
   "imagen": "assets/practicas/cb-2026-a-arte-1.jpg",
@@ -231,7 +291,9 @@
   "pie": "Francisco de Zurbarán, <em>Bodegón con cacharros</em>, hacia 1650. Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen.",
   "practica": "cb-2026-a-arte",
-  "donde": "Cantabria, 2026"
+  "donde": "Cantabria, 2026",
+  "ancho": 1300,
+  "alto": 714
  },
  "zurbaran-virgen": {
   "imagen": "assets/practicas/ex-2021-a-arte-1.jpg",
@@ -239,19 +301,25 @@
   "pie": "Francisco de Zurbarán, <em>La Virgen niña dormida</em>, hacia 1655. Catedral de Jerez de la Frontera.",
   "credito": "Dominio público; imagen tomada del examen.",
   "practica": "ex-2021-a-arte",
-  "donde": "Extremadura, 2021"
+  "donde": "Extremadura, 2021",
+  "ancho": 501,
+  "alto": 417
  },
  "velazquez-meninas": {
   "imagen": "assets/figuras/55-meninas.jpg",
   "alt": "La infanta Margarita rodeada de sus damas; a la izquierda, el pintor ante un gran lienzo",
   "pie": "Diego Velázquez, <em>Las meninas</em>, 1656. Museo del Prado, Madrid.",
-  "credito": "Dominio público, Wikimedia Commons."
+  "credito": "Dominio público, Wikimedia Commons.",
+  "ancho": 869,
+  "alto": 1000
  },
  "velazquez-breda": {
   "imagen": "assets/figuras/62-bred.jpg",
   "alt": "Spínola recibe las llaves de Breda; detrás, un bosque de lanzas",
   "pie": "Velázquez, <em>La rendición de Breda</em>, h. 1635. Museo del Prado, Madrid.",
-  "credito": "Dominio público, Wikimedia Commons."
+  "credito": "Dominio público, Wikimedia Commons.",
+  "ancho": 960,
+  "alto": 790
  },
  "velazquez-inocencio": {
   "imagen": "assets/practicas/an-2006-1-arte-1.jpg",
@@ -259,7 +327,9 @@
   "pie": "Diego Velázquez, <em>Retrato de Inocencio X</em>, 1650. Galería Doria Pamphilj, Roma.",
   "credito": "La misma obra que recordaron los opositores: Wikimedia Commons, dominio público.",
   "practica": "an-2006-1-arte",
-  "donde": "Andalucía, 2006"
+  "donde": "Andalucía, 2006",
+  "ancho": 980,
+  "alto": 1250
  },
  "velazquez-medici": {
   "imagen": "assets/practicas/as-2025-arte-1.jpg",
@@ -267,7 +337,9 @@
   "pie": "Diego Velázquez, <em>Vista del jardín de la Villa Medici en Roma</em> (<em>La tarde</em>). Museo del Prado, Madrid.",
   "credito": "Imagen tomada del examen.",
   "practica": "as-2025-arte",
-  "donde": "Principado de Asturias, 2025"
+  "donde": "Principado de Asturias, 2025",
+  "ancho": 874,
+  "alto": 1005
  },
  "murillo": {
   "imagen": "assets/practicas/ml-2025-a-arte-3.jpg",
@@ -275,7 +347,9 @@
   "pie": "Bartolomé Esteban Murillo, <em>El buen pastor</em>, hacia 1660. Museo del Prado, Madrid.",
   "credito": "Dominio público. Imagen tomada del examen.",
   "practica": "ml-2025-a-arte",
-  "donde": "Melilla, 2025"
+  "donde": "Melilla, 2025",
+  "ancho": 330,
+  "alto": 411
  },
  "valdes-leal": {
   "imagen": "assets/practicas/cl-2026-t12-arte-3.jpg",
@@ -283,7 +357,9 @@
   "pie": "Juan de Valdés Leal, <em>In ictu oculi</em>, 1670-1672. Hospital de la Caridad, Sevilla.",
   "credito": "Dominio público.",
   "practica": "cl-2026-t12-arte",
-  "donde": "Castilla y León, 2026"
+  "donde": "Castilla y León, 2026",
+  "ancho": 988,
+  "alto": 1000
  },
  "tiziano-urbino": {
   "imagen": "assets/practicas/cl-2024-t12-arte-3.jpg",
@@ -291,7 +367,9 @@
   "pie": "Tiziano, <em>Venus de Urbino</em>, 1538. Galería Uffizi, Florencia.",
   "credito": "Dominio público; imagen tomada del examen.",
   "practica": "cl-2024-t12-arte",
-  "donde": "Castilla y León, 2024"
+  "donde": "Castilla y León, 2024",
+  "ancho": 1191,
+  "alto": 844
  },
  "tiziano-amor": {
   "imagen": "assets/practicas/ce-2025-arte-1-1.jpg",
@@ -299,12 +377,16 @@
   "pie": "Tiziano, <em>Amor sagrado y amor profano</em>, hacia 1514. Galería Borghese, Roma.",
   "credito": "Dominio público. Imagen tomada del examen.",
   "practica": "ce-2025-arte-1",
-  "donde": "Ceuta, 2025"
+  "donde": "Ceuta, 2025",
+  "ancho": 800,
+  "alto": 318
  },
  "tiziano-muhlberg": {
   "imagen": "assets/figuras/60-muhl.jpg",
   "alt": "Carlos V a caballo, con armadura y lanza, ante un paisaje al atardecer",
   "pie": "Tiziano, <em>Carlos V en la batalla de Mühlberg</em>, 1548. Museo del Prado, Madrid.",
-  "credito": "Dominio público, Wikimedia Commons."
+  "credito": "Dominio público, Wikimedia Commons.",
+  "ancho": 843,
+  "alto": 1000
  }
 }

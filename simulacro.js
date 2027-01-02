@@ -60,8 +60,8 @@
   function bomboTemas() {
     const todos = temas.map((_, i) => i + 1);
     const estados = progreso.leer();
-    const { repasar } = marcas.leer();
-    return { todos, elegidos: todos.filter(n => estados[n]), repasar: todos.filter(n => repasar.includes(`tema-${n}`)) }[$("#bombo").value];
+    const { repasar, favoritas } = marcas.leer();
+    return { todos, elegidos: todos.filter(n => estados[n]), repasar: todos.filter(n => repasar.includes(`tema-${n}`)), favoritas: todos.filter(n => favoritas.includes(`tema-${n}`)) }[$("#bombo").value];
   }
 
   const laminaBola = numero => `assets/sorteo/bola-${numero < 20 ? "geografia" : numero < 55 ? "historia" : numero < 66 ? "arte" : "actual"}.webp`;
@@ -77,7 +77,7 @@
     const texto = crear("span", "draw-name");
     texto.append(crear("small", "", nombre), crear("strong", "", temas[numero - 1][0]));
     const estado = progreso.leer()[numero];
-    const notas = [estado === "hecho" ? ["hecho", "Estudiado"] : estado ? ["", "Elegido"] : null, marcas.tiene("repasar", `tema-${numero}`) ? ["repasar", "Para repasar"] : null].filter(Boolean);
+    const notas = [estado === "hecho" ? ["hecho", "Estudiado"] : estado ? ["", "Elegido"] : null, marcas.tiene("repasar", `tema-${numero}`) ? ["repasar", "Para repasar"] : null, marcas.tiene("favoritas", `tema-${numero}`) ? ["favorita", "Favorito"] : null].filter(Boolean);
     for (const [tipo, palabra] of notas) {
       const nota = crear("span", "draw-mark");
       if (tipo) { nota.dataset.marca = tipo; nota.innerHTML = iconosMarca[tipo]; }
@@ -90,11 +90,11 @@
   }
 
   function bomboPracticas() {
-    const { repasar, hechas } = marcas.leer();
+    const { repasar, hechas, favoritas } = marcas.leer();
     const opcion = $("#bombo-practicas").value;
     if (opcion === "todas") return fichas;
     if (opcion === "nuevas") return fichas.filter(ficha => !hechas.includes(ficha.id));
-    return fichas.filter(ficha => repasar.includes(ficha.id));
+    return fichas.filter(ficha => (opcion === "favoritas" ? favoritas : repasar).includes(ficha.id));
   }
 
   // Una práctica de cada disciplina, o dos para elegir. Evita repetir las últimas mientras queden otras.
@@ -141,6 +141,8 @@
   const vacios = {
     "tema:elegidos": "Todavía no has elegido temas. Puedes hacerlo en «Empieza aquí».",
     "tema:repasar": "Todavía no has marcado temas para repasar.",
+    "tema:favoritas": "Todavía no tienes temas favoritos: márcalos con la estrella.",
+    "practica:favoritas": "Todavía no tienes prácticas favoritas: márcalas con la estrella.",
     "practica:repasar": "Todavía no has marcado prácticas para repasar.",
     "practica:nuevas": "Ya has estudiado todas las prácticas. Elige otro grupo."
   };

@@ -17,23 +17,23 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=9efc5519">
+  <link rel="stylesheet" href="styles.css?v=19fa0025">
   <link rel="stylesheet" href="almacen.css?v=cdc3fc8b">
   <link rel="stylesheet" href="banco.css?v=009e00d3">
-  <link rel="stylesheet" href="simulacro.css?v=36938348">
-  <script src="apariencia.js?v=364e098f"></script>
+  <link rel="stylesheet" href="simulacro.css?v=8ec06456">
+  <script src="apariencia.js?v=db521210"></script>
   <script src="data/territorios.js?v=25238b51" defer></script>
   <script src="data/examenes.js?v=a3e760fa" defer></script>
   <script src="data/practicas.js?v=68ac89bc" defer></script>
   <script src="data/pautas.js?v=bdf8f22e" defer></script>
   <script src="data/repetidas.js?v=58c2cc7d" defer></script>
-  <script src="progreso.js?v=0e0e7090" defer></script>
+  <script src="progreso.js?v=f1807169" defer></script>
   <script src="examen-enlaces.js?v=5dac8981" defer></script>
   <script src="zonas.js?v=7ee9cd00" defer></script>
-  <script src="banco.js?v=cbd59768" defer></script>
+  <script src="banco.js?v=09fb0427" defer></script>
   <script src="animaciones.js?v=f9d3febe" defer></script>
   <script src="data/temas.js?v=9bb9cbdd" defer></script>
-  <script src="simulacro.js?v=a58c648f" defer></script>
+  <script src="simulacro.js?v=33a3bad3" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -65,13 +65,13 @@
               <div class="draw-balls"><button type="button" data-bolas="1">1</button><button type="button" data-bolas="2">2</button><button type="button" data-bolas="3">3</button><button type="button" data-bolas="4">4</button><button type="button" data-bolas="5">5</button></div>
             </div>
             <label data-para="tema">Temas que entran
-              <select id="bombo"><option value="todos">Los 72 temas</option><option value="elegidos">Solo los que he elegido</option><option value="repasar">Solo los de repasar</option></select>
+              <select id="bombo"><option value="todos">Los 72 temas</option><option value="elegidos">Solo los que he elegido</option><option value="repasar">Solo los de repasar</option><option value="favoritas">Solo mis favoritos</option></select>
             </label>
             <div role="group" aria-label="Opciones en cada disciplina" data-para="practica"><span aria-hidden="true">Opciones por disciplina</span>
               <div class="draw-choices"><button type="button" data-opciones="1">Una</button><button type="button" data-opciones="2">A y B</button></div>
             </div>
             <label data-para="practica">Prácticas que entran
-              <select id="bombo-practicas"><option value="todas">Todas</option><option value="nuevas">Solo las no estudiadas</option><option value="repasar">Solo las de repasar</option></select>
+              <select id="bombo-practicas"><option value="todas">Todas</option><option value="nuevas">Solo las no estudiadas</option><option value="repasar">Solo las de repasar</option><option value="favoritas">Solo mis favoritas</option></select>
             </label>
             <label>Animación
               <select id="animacion"><option value="bombo">Bombo</option><option value="dado">Dado</option><option value="saco">Saquito</option></select>
@@ -111,7 +111,7 @@
             <select id="repeated"><option value="">Todas</option><option value="varias">Repetidas</option></select>
           </label>
           <label>Mis marcas
-            <select id="mark"><option value="">Todas</option><option value="repasar">Para repasar</option><option value="hechas">Estudiadas</option><option value="nuevas">Sin estudiar</option></select>
+            <select id="mark"><option value="">Todas</option><option value="repasar">Para repasar</option><option value="hechas">Estudiadas</option><option value="nuevas">Sin estudiar</option><option value="favoritas">Favoritas</option></select>
           </label>
         </form>
         <div class="results-heading"><span id="results-count" role="status" aria-live="polite"></span></div>

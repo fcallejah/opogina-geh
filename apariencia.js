@@ -48,6 +48,17 @@
     guion.onerror = () => { guion.remove(); console.warn(`No se ha podido cargar ${ruta}.`); };
     document.head.append(guion);
   }
+  // Si venía sonando un audiolibro, continúa en una barra pequeña. En la página de ese tema lo retoma su propio reproductor, y en «Escuchar» hay otro.
+  const rutaSigue = new URL("audio-sigue.js", document.currentScript.src).href;
+  addEventListener("DOMContentLoaded", () => {
+    try {
+      const numero = JSON.parse(sessionStorage.getItem("opogina-geh:sonando"))?.numero;
+      if (!numero || location.pathname.endsWith(`/tema-${numero}.html`) || location.pathname.endsWith("/escuchar.html")) return;
+    } catch (error) { return; }
+    const guion = document.createElement("script");
+    guion.src = rutaSigue;
+    document.head.append(guion);
+  });
   const abrirTutorial = () => alPedir(rutaTutorial, "abrirTutorial");
   // Se abre sola en la primera visita, sea cual sea la página de entrada.
   function abrirPrimeraVez() {

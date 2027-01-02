@@ -35,22 +35,82 @@
       lupa.classList.toggle("is-zoomed", si);
       if (si) lienzo.scrollTo(ampliada.offsetWidth * x - lienzo.clientWidth / 2, ampliada.offsetHeight * y - lienzo.clientHeight / 2);
     };
-    // Las obras nombradas en el texto abren su imagen aquí mismo; si son varias, se pasa de una a otra.
-    const mandos = crear("div", "work-nav"), anterior = crear("button", "", "Anterior"), cuenta = crear("span"), siguiente = crear("button", "", "Siguiente");
-    anterior.type = siguiente.type = "button";
-    mandos.append(anterior, cuenta, siguiente);
+    // Las obras nombradas en el texto abren su imagen aquí mismo; si son varias, se ven antes todas juntas, en mosaico.
+    const mandos = crear("div", "work-nav"), todas = crear("button", "work-all", "Ver todas"), mosaico = crear("div", "work-mosaic"), anterior = crear("button", "", "Anterior"), cuenta = crear("span"), siguiente = crear("button", "", "Siguiente");
+    todas.type = anterior.type = siguiente.type = "button";
+    mandos.append(todas, anterior, cuenta, siguiente);
+    mosaico.hidden = true;
+    lupa.prepend(mosaico);
     mandos.hidden = true;
     lupa.append(mandos);
     let obras = null, lista = [], cual = 0;
+    // Reparte las imágenes en filas, sin recortarlas. Si caben todas con buen tamaño, no hay que desplazarse; si no, van de arriba abajo.
+    const repartir = () => {
+      if (!lupa.open || mosaico.hidden) return;
+      const hueco = 12, rotulo = 42, estilo = getComputedStyle(mosaico);
+      const ancho = mosaico.clientWidth - parseFloat(estilo.paddingLeft) - parseFloat(estilo.paddingRight);
+      const alto = lupa.clientHeight - parseFloat(estilo.paddingTop) - parseFloat(estilo.paddingBottom);
+      const formas = lista.map(clave => obras[clave].ancho / obras[clave].alto);
+      const filas = cuantas => {
+        const meta = formas.reduce((a, b) => a + b) / cuantas, salida = [[]];
+        let suma = 0;
+        formas.forEach((forma, i) => {
+          const faltan = cuantas - salida.length;
+          if (salida.at(-1).length && faltan && (suma + forma / 2 > meta * salida.length || formas.length - i <= faltan)) salida.push([]);
+          salida.at(-1).push(i);
+          suma += forma;
+        });
+        return salida.map(fila => ({ fila, alto: (ancho - hueco * (fila.length - 1)) / fila.reduce((a, i) => a + formas[i], 0) }));
+      };
+      const opciones = formas.map((_, i) => {
+        const plan = filas(i + 1), total = plan.reduce((a, f) => a + f.alto, 0);
+        const escala = Math.min(1, (alto - plan.length * (rotulo + hueco)) / total);
+        return { plan, escala, menor: Math.min(...plan.map(f => f.alto)) * escala, superficie: escala > 0 ? escala * escala * total : 0 };
+      });
+      let mejor = opciones.reduce((a, b) => b.superficie > a.superficie ? b : a);
+      const minimo = Math.min(190, innerHeight * .135);
+      if (mejor.menor < minimo) mejor = { ...(opciones.find(o => Math.min(...o.plan.map(f => f.alto)) >= minimo * 1.3) || opciones.at(-1)), escala: 1 };
+      const botones = mosaico.querySelectorAll("button");
+      for (const { fila, alto: h } of mejor.plan) for (const i of fila) {
+        const real = Math.min(h * mejor.escala, alto - rotulo), boton = botones[i];
+        boton.style.width = `${Math.floor(formas[i] * real)}px`;
+        boton.firstChild.style.height = `${Math.floor(real)}px`;
+        boton.classList.toggle("is-last", i === fila.at(-1));
+      }
+      mosaico.querySelectorAll("i").forEach(corte => corte.remove());
+      mosaico.querySelectorAll(".is-last").forEach(boton => boton.after(crear("i")));
+    };
+    addEventListener("resize", repartir);
+    const verTodas = () => {
+      mosaico.replaceChildren(...lista.map((clave, i) => {
+        const boton = crear("button"), foto = crear("img"), nombre = crear("span");
+        boton.type = "button";
+        foto.src = `../${obras[clave].imagen}`;
+        foto.alt = obras[clave].alt;
+        nombre.innerHTML = obras[clave].pie;
+        boton.append(foto, nombre);
+        boton.addEventListener("click", () => { cual = i; verObra(); todas.focus(); });
+        return boton;
+      }));
+      lupa.classList.add("is-mosaic");
+      mosaico.hidden = false;
+      // Las filas se cuentan sobre los botones, antes de añadir los saltos de línea.
+      repartir();
+    };
+    todas.addEventListener("click", () => { verTodas(); mosaico.querySelectorAll("button")[cual]?.focus(); });
     const verObra = () => {
+      lupa.classList.remove("is-mosaic");
+      mosaico.hidden = true;
       const { imagen, alt, pie: titulo, credito, practica, donde } = obras[lista[cual]];
       ampliada.src = `../${imagen}`;
       ampliada.alt = alt;
       pie.innerHTML = `<strong>${titulo}</strong>`;
       if (practica) {
-        const enlace = crear("a", "", donde);
+        // Los mismos dos rótulos de la tarjeta que se comparte por WhatsApp.
+        const enlace = crear("a", "exam-chip");
+        enlace.append(crear("span", "", `Cayó en ${donde.replace(",", "")}`), crear("span", "", "Ver la práctica"));
         enlace.href = `../compartir/${practica}.html`;
-        pie.append(" Cayó en ", enlace, ".");
+        pie.append(enlace);
       }
       if (credito) pie.append(crear("small", "", credito));
       mandos.hidden = lista.length < 2;
@@ -61,7 +121,7 @@
     anterior.addEventListener("click", () => pasar(-1));
     siguiente.addEventListener("click", () => pasar(1));
     lupa.addEventListener("keydown", evento => {
-      if (mandos.hidden) return;
+      if (mandos.hidden || !mosaico.hidden) return;
       if (evento.key === "ArrowLeft") pasar(-1);
       if (evento.key === "ArrowRight") pasar(1);
     });
@@ -72,13 +132,15 @@
         obras ||= await (await fetch("../data/obras.json", { cache: "no-cache" })).json();
         lista = enlace.dataset.obras.split(" ").filter(clave => obras[clave]);
         cual = 0;
-        verObra();
+        if (lista.length < 2) verObra();
         lupa.showModal();
+        if (lista.length > 1) { verTodas(); lupa.focus(); }
       } catch (error) { location.href = enlace.href; } // Sin los datos, se abre la imagen sola.
     });
     for (const imagen of figuras) {
       const ver = () => {
-        mandos.hidden = true;
+        mandos.hidden = mosaico.hidden = true;
+        lupa.classList.remove("is-mosaic");
         ampliada.src = imagen.src;
         ampliada.alt = imagen.alt;
         pie.textContent = imagen.parentElement.querySelector("strong").textContent;
@@ -98,7 +160,7 @@
       else lupa.close();
     });
     salir.addEventListener("click", () => lupa.close());
-    lupa.addEventListener("click", evento => { if (evento.target === lupa || evento.target === lienzo) lupa.close(); });
+    lupa.addEventListener("click", evento => { if ([lupa, lienzo, mosaico].includes(evento.target)) lupa.close(); });
   }
 
   if (!portada) return;
