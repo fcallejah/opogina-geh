@@ -146,6 +146,7 @@
     activo = nuevo;
     const elemento = bloques[activo];
     elemento?.classList.add("is-reading");
+    dispatchEvent(new Event("opogina:parrafo"));
     if (seguir && !audio.paused) mostrar();
     lejos();
   }
@@ -203,6 +204,8 @@
 
   function estado() {
     const suena = !callado();
+    document.body.classList.toggle("audio-plays", suena); // El índice del tema sigue lo que suena (tema.js).
+    dispatchEvent(new Event("opogina:parrafo"));
     $(".audio-play").innerHTML = suena ? pausa : play;
     $(".audio-play").setAttribute("aria-label", suena ? "Pausar" : "Reproducir");
     inicio.querySelector("button").innerHTML = suena ? `${pausa}<span>Pausar</span>` : `${play}<span>${audio.currentTime > 5 || leer().segundo > 5 ? "Seguir escuchando" : "Escuchar el tema"}</span>`;

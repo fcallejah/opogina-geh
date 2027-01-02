@@ -226,6 +226,40 @@
     }, enlace);
   }
 
+  // El índice destaca el apartado que se está leyendo: el del párrafo que suena o, sin audio, el que se ve en la pantalla.
+  const indice = document.querySelector(".topic-index");
+  const lugares = [...indice?.querySelectorAll('a[href^="#"]') || []].map(enlace => ({ enlace, titulo: document.getElementById(enlace.hash.slice(1)) })).filter(({ titulo }) => titulo);
+  let actual, espera;
+  function situar() {
+    espera = undefined;
+    const suena = document.body.classList.contains("audio-plays") && document.querySelector(".is-reading");
+    const abajo = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    const ya = ({ titulo }) => suena
+      ? titulo === suena || titulo.contains(suena) || titulo.compareDocumentPosition(suena) & Node.DOCUMENT_POSITION_FOLLOWING
+      : titulo.getBoundingClientRect().top <= (abajo ? innerHeight : Math.min(innerHeight * .35, 300));
+    const nuevo = lugares.filter(ya).at(-1)?.enlace;
+    if (nuevo === actual) return;
+    for (const { enlace } of lugares) { enlace.removeAttribute("aria-current"); enlace.classList.remove("is-parent"); }
+    actual = nuevo;
+    if (!actual) return;
+    actual.setAttribute("aria-current", "location");
+    if (actual.classList.contains("index-sub")) {
+      let padre = actual;
+      while (padre?.classList.contains("index-sub")) padre = padre.previousElementSibling;
+      padre?.classList.add("is-parent");
+    }
+    // Si el índice no cabe entero, se desplaza él solo, sin mover la página.
+    if (indice.scrollHeight > indice.clientHeight) {
+      const alto = actual.getBoundingClientRect(), marco = indice.getBoundingClientRect();
+      if (alto.top < marco.top + 40 || alto.bottom > marco.bottom - 40) indice.scrollTop += alto.top - marco.top - marco.height / 2;
+    }
+  }
+  const mirar = () => { espera ??= requestAnimationFrame(situar); };
+  addEventListener("scroll", mirar, { passive: true });
+  addEventListener("resize", mirar);
+  addEventListener("opogina:parrafo", mirar);
+  mirar();
+
   // El PDF usa la portada en alta: se carga antes de abrir la ventana de impresión.
   const pdf = descarga?.querySelector("button[onclick]");
   if (pdf) {
