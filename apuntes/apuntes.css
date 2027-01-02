@@ -71,7 +71,7 @@
   .topic-index { margin-left: -7px; padding: 6px 20px 6px 7px; }
   .topic-index .index-sub { margin-left: 14px; padding-left: 0; }
   .topic-index .is-parent { color: var(--green); }
-  .topic-index a[aria-current] { background: color-mix(in srgb, var(--accent) 38%, var(--paper)); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 38%, var(--paper)), 0 0 0 6px var(--green); color: var(--green); font-weight: 700; text-decoration: none; }
+  .topic-index a[aria-current], .topic-index a[aria-current]:hover { background: var(--green); box-shadow: 0 0 0 5px var(--green); color: var(--paper); font-weight: 700; text-decoration: none; }
 }
 .topic-content { min-width: 0; max-width: 790px; color: var(--prose); font-size: 16px; line-height: 1.85; }
 .topic-content section { scroll-margin-top: 20px; margin-top: 45px; }
