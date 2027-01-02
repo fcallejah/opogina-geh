@@ -59,8 +59,8 @@ def antes(t):
     t=re.sub(r'\b([IVX]+)(?: y (el )?([IVX]+))? (?=milenio)',lambda m:' y '.join(ORDINAL[int(romano(re.match('(.+)',x)))-1] for x in (m[1],m[3]) if x)+' ',t)
     t=re.sub(r'(?<=milenios )([IVX]+) y ([IVX]+)\b',lambda m:' y '.join(romano(re.match('(.+)',x)) for x in m.groups()),t)
     t=re.sub(r'(?<=\b[de]el )([VX])\b|(?<=\bal )([VX])\b|(?<=\bel )([VX])\b',lambda m:romano(re.match('(.+)',m[0])),t)
-    # Iniciales: «E. P. Thompson», e pe; una sola, «John H. Elliott», no se lee
-    t=re.sub(r'\b(?:[A-ZÁÉ]\.[\s-]?){2,}(?=[A-ZÁÉÍÓÚ][\w])',lambda m:' '.join(LETRA.get(x,x) for x in re.findall(r'[A-Z]',m[0].replace('Á','A').replace('É','E'))).capitalize()+' ',t)
+    # Iniciales: no se leen (lo pidió Fran). En el texto de los temas va el nombre completo o sin ellas
+    t=re.sub(r'(?<![\w.])(?:[A-ZÁÉ]\.[\s-]?){2,}(?=(?:de |von |van |Du |Mc)?[A-ZÁÉÍÓÚ][\w])','',t)   # «E. P. Thompson»: las iniciales no se leen; en los temas se escribe el nombre
     def inicial(m):   # no es inicial: «1,5 °C. Gana», «de la A a la E. La H», «Carlos V. En», «título I. La»
         a=t[:m.start()]; rey_=re.search(rf'({REYES}|{REINAS}) $',a) and m[1] in 'IVX'
         return m[0] if a.endswith('°') or re.search(r'(?<!\w)[a-záéíóúñ]+ $',a) or rey_ else ''

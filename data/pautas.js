@@ -3009,7 +3009,7 @@ const pautas = {
       "Clasifica: artículo de divulgación en la prensa, publicado días después de la huelga feminista del 8 de marzo de 2018.",
       "Resume la tesis: existe una tradición de utopías escritas por mujeres, olvidada por el canon.",
       "Ordena los hitos: _querelle des femmes_ y Christine de Pizan; Olympe de Gouges y Mary Wollstonecraft; Seneca Falls (1848) y sufragismo; Beauvoir (1949), segunda ola y feminismos actuales.",
-      "Explica la historiografía: de la historia social a la historia de las mujeres y al género como categoría de análisis, según Joan W. Scott (1986).",
+      "Explica la historiografía: de la historia social a la historia de las mujeres y al género como categoría de análisis, según Joan Wallach Scott (1986).",
       "Valora la influencia real: una utopía no cambia la ley, pero permite pensar lo que parecía natural como algo que puede cambiar."
     ],
     terminos: [["Ginotopía", "utopía de una sociedad de mujeres."], ["Distopía", "sociedad imaginada peor que la real."], ["Género", "significado social que se da a la diferencia entre los sexos."]],
