@@ -100,9 +100,11 @@ def dice(t):
     return t if t[-1] in '.?!:;' else t+'.'
 FILTRO='asetrate=19381,aresample=48000:resampler=soxr,atempo=1.2383,highpass=f=50,equalizer=f=115:t=q:w=0.9:g=4,equalizer=f=430:t=q:w=1.1:g=-3,equalizer=f=980:t=q:w=1.3:g=-3.5,equalizer=f=2900:t=q:w=0.9:g=4,equalizer=f=6200:t=q:w=0.9:g=4,treble=f=9000:g=2,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160,loudnorm=I=-16.5:TP=-1.5'
 class Lee(HTMLParser):
-    def __init__(s): super().__init__(); s.b=[]; s.p=None; s.fin=False; s.art=False; s.cap=None; s.sec=None; s.caps=[]
+    def __init__(s): super().__init__(); s.b=[]; s.p=None; s.fin=False; s.art=False; s.cap=None; s.sec=None; s.caps=[]; s.ampliar=False
     def handle_starttag(s,t,a):
         a=dict(a)
+        if t=='details' and 'topic-extra' in (a.get('class') or ''): s.ampliar=True
+        if s.ampliar: return   # «Para ampliar» no se lee
         if t=='article': s.art=True
         if t=='section':
             s.sec=a.get('id'); s.fin=s.fin or s.sec=='fuentes'
@@ -111,6 +113,7 @@ class Lee(HTMLParser):
         if t=='table': s.p=('table',[]); s.celda=None
         if s.p and s.p[0]=='table' and t in('caption','th','td','tr'): s.p[1].append([t,''])
     def handle_endtag(s,t):
+        if t=='details': s.ampliar=False
         if s.p and t==s.p[0]: s.b.append((t,s.p[1] if t=='table' else ''.join(s.p[1]),s.sec)); s.p=None
     def handle_data(s,d):
         if not s.p: return

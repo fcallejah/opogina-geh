@@ -260,6 +260,12 @@
   addEventListener("opogina:parrafo", mirar);
   mirar();
 
+  // «Para ampliar» sale desplegado en el PDF.
+  const ampliaciones = [...document.querySelectorAll(".topic-extra")];
+  let cerrados = [];
+  addEventListener("beforeprint", () => { cerrados = ampliaciones.filter(caja => !caja.open); for (const caja of cerrados) caja.open = true; });
+  addEventListener("afterprint", () => { for (const caja of cerrados) caja.open = false; });
+
   // El PDF usa la portada en alta: se carga antes de abrir la ventana de impresión.
   const pdf = descarga?.querySelector("button[onclick]");
   if (pdf) {

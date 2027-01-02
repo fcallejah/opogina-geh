@@ -221,3 +221,10 @@
   .audio-row .audio-play { width: 46px; }
   .audio-time { font-size: 12px; }
 }
+
+/* Lo que amplía el tema y no hace falta para el examen, plegado. El audiolibro no lo lee. */
+.topic-extra { margin: 26px 0; border: 1px solid var(--line); border-left: 4px solid var(--green); background: var(--surface); }
+.topic-extra summary { padding: 13px 16px; color: var(--green); font-size: 14.5px; font-weight: 700; line-height: 1.4; cursor: pointer; }
+.topic-extra .topic-table { width: calc(100% - 36px); margin: 4px 18px 20px; }
+.topic-extra p { margin: 0; padding: 0 18px 14px; font-size: 15px; line-height: 1.75; }
+@media print { .topic-extra { border: 1px solid #999; background: none; } .topic-extra summary { color: black; } .topic-extra summary::before { display: none; } }

@@ -58,7 +58,7 @@
   function buscarBloques() {
     const fuentes = document.getElementById("fuentes");
     return [...document.querySelectorAll(".topic-content :is(h2, h3, p, li, table)")].filter(elemento =>
-      !elemento.closest(".law-box, .law-inline, .topic-notice, #datos")
+      !elemento.closest(".law-box, .law-inline, .topic-notice, .topic-extra, #datos")
       && !elemento.parentElement.closest(".topic-content :is(p, li, table)")
       && !(fuentes && (fuentes.contains(elemento) || fuentes.compareDocumentPosition(elemento) & Node.DOCUMENT_POSITION_FOLLOWING)));
   }
