@@ -14,7 +14,7 @@ const practicas = [
     documentos: [
       {
         tipo: "Texto",
-        texto: "Fragmento sobre los 6 000 «españoles rojos» de Mauthausen.",
+        texto: "Fragmento sobre los 6000 «españoles rojos» de Mauthausen.",
         lectura: [
           "Preguntad en Mauthausen, junto al Danubio: allí hay un gran campo de concentración. Hay 6.000 españoles rojos, esos revolucionarios españoles que se levantaron contra el fascista, Franco, y lucharon contra España por una España soviética. Ese era su eslogan. Eran dirigidos por generales de la Rusia soviética, oficiales de la Rusia soviética y lucharon con armas de la Rusia soviética. Y cuando España quedó derrotada y Franco venció, se exiliaron a Francia, y cuando ocupamos Francia el año pasado, el señor Pétain nos dio a esos 6.000 españoles rojos y declaró: “No los necesito, no los quiero”. Ofrecimos estos 6.000 españoles al jefe del estado Franco, el caudillo español. Rehusó y declaró que nunca admitiría a esos españoles rojos que lucharon por una España soviética. Entonces ofrecimos los 6.000 españoles rojos a Stalin y a la Rusia soviética, porque son luchadores por una revolución mundial, y el señor Stalin con su Komintern no los aceptó. Ahora están establecidos en Mauthausen estos 6.000 combatientes rojos, trabajadores –trabajadores de fábrica–; allí están para siempre. Al final no podemos iniciar una colonia española. No podemos asentarlos en ninguna parte. ¿Qué se supone que debemos hacer?"
         ],
@@ -998,7 +998,7 @@ const practicas = [
         ancho: 1100,
         alto: 1160,
         alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78 000 000",
-        solucion: "8 cm × 78 000 000 = 624 000 000 cm, es decir, 6 240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        solucion: "8 cm × 78 000 000 = 624 000 000 cm, es decir, 6240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Mapa de los apartados c y d"
       },
@@ -1308,7 +1308,7 @@ const practicas = [
         ancho: 1100,
         alto: 1160,
         alt: "Mapa mudo de África con dos chinchetas, una distancia de 8 cm y la escala 1:78 000 000",
-        solucion: "8 cm × 78 000 000 = 6 240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
+        solucion: "8 cm × 78 000 000 = 6240 km. Son Senegal (Dakar) y Kenia (Nairobi).",
         credito: "Dibujo vectorial propio a partir del examen.",
         nombre: "Mapa de los apartados c y d"
       },
@@ -5001,7 +5001,7 @@ const practicas = [
         ancho: 1100,
         alto: 819,
         alt: "Pirámide de población con entrantes entre los 15 y los 34 años y ensanches en niños y en adultos",
-        solucion: "Pirámide de población de Ceuta: 84 202 habitantes, 42 542 hombres y 41 660 mujeres.",
+        solucion: "Pirámide de población de Ceuta: 84 202 habitantes, 42 542 hombres y 41 660 mujeres.",
         credito: "Gráfico rehecho por OPÓgina con los valores leídos en la copia de un preparador, redondeados. Fuente original: INE."
       }
     ]
@@ -5762,7 +5762,7 @@ const practicas = [
       {
         nombre: "Tabla",
         tipo: "Datos",
-        texto: "Temperatura en °C y precipitación en mm, de enero a diciembre: 2,7/225,5; 4/217,3; 6,3/164,4; 8,5/157,3; 11,8/131,4; 17,1/62,4; 20,8/16,1; 20,4/7; 16,7/74,8; 11,1/182,2; 6,1/233,5; 3,3/217,9. Temperatura media anual: 10,7 °C. Precipitaciones anuales: 1 689 mm. Precipitaciones entre octubre y marzo: 1 241 mm, el 73,4 %."
+        texto: "Temperatura en °C y precipitación en mm, de enero a diciembre: 2,7/225,5; 4/217,3; 6,3/164,4; 8,5/157,3; 11,8/131,4; 17,1/62,4; 20,8/16,1; 20,4/7; 16,7/74,8; 11,1/182,2; 6,1/233,5; 3,3/217,9. Temperatura media anual: 10,7 °C. Precipitaciones anuales: 1689 mm. Precipitaciones entre octubre y marzo: 1241 mm, el 73,4 %."
       }
     ]
   },
@@ -11492,7 +11492,7 @@ const practicas = [
         ancho: 1100,
         alto: 640,
         alt: "Bisontes rojos y negros pintados en el techo amarillento de una cueva",
-        solucion: "Bisontes del techo de los polícromos, cueva de Altamira (Santillana del Mar, Cantabria), Magdaleniense, hacia 14 000 a. C.",
+        solucion: "Bisontes del techo de los polícromos, cueva de Altamira (Santillana del Mar, Cantabria), Magdaleniense, hacia 14 000 a. C.",
         credito: "La misma foto que cayó, en color y con el mismo encuadre. Difundida por familiayturismo.com, que no indica el autor."
       }
     ]
@@ -12252,7 +12252,7 @@ const practicas = [
         ancho: 387,
         alto: 533,
         alt: "Relieve en piedra de una mujer de caderas anchas que sostiene un cuerno",
-        solucion: "_Venus de Laussel_, Gravetiense, hace unos 25 000 años. Relieve en caliza. Musée d’Aquitaine, Burdeos.",
+        solucion: "_Venus de Laussel_, Gravetiense, hace unos 25 000 años. Relieve en caliza. Musée d’Aquitaine, Burdeos.",
         credito: "Imagen tomada del examen, según la copia del preparador. Obra en dominio público; fotografía de autoría sin indicar."
       },
       {
@@ -13080,7 +13080,7 @@ const practicas = [
         ancho: 903,
         alto: 1250,
         alt: "Dos mapas del tiempo de Europa occidental: arriba, altura de una superficie de presión en metros; abajo, isobaras en superficie con un anticiclón sobre las islas Británicas",
-        solucion: "Mapas de altura (500 hPa, por sus cotas de 5 280 a 5 700 m) y de superficie de una misma situación: DANA o gota fría sobre la península ibérica, con anticiclón en las islas Británicas. Fuente citada en la imagen: Martín Vide, _Interpretación de los mapas del tiempo_, 1984.",
+        solucion: "Mapas de altura (500 hPa, por sus cotas de 5280 a 5700 m) y de superficie de una misma situación: DANA o gota fría sobre la península ibérica, con anticiclón en las islas Británicas. Fuente citada en la imagen: Martín Vide, _Interpretación de los mapas del tiempo_, 1984.",
         credito: "Imagen tomada del examen."
       }
     ]

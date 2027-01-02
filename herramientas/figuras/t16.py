@@ -4,7 +4,7 @@ IB='MEX GTM HND SLV NIC CRI PAN CUB DOM COL VEN ECU PER BOL PRY URY ARG CHL BRA'
 def relieve():
     s=KL(); b=s.relieve(4,18)+s.paises(lambda p:'none','#4a3a2a',.8)+s.rio(['Amazonas','Amazon','Orinoco','Paraná','Paraguay','São Francisco','Magdalena','Madeira','Negro','Solimões','Uruguay'])
     for a in((-62,-4.6,'Amazonia',25,0),(-73.5,-12.6,'Cordillera de los Andes',22,52),(-47,-14.5,'Macizo|Brasileño',20,0),(-62,4.2,'Macizo de|las Guayanas',16,0),(-69,-47,'Patagonia',18,-70),(-62.5,-34.8,'Pampa',19,0),(-60.5,-23,'Chaco',17,0),(-69.5,-24.2,'Atacama',14,-78),(-102.5,22.6,'Altiplano|mexicano',16,0),(-69.5,8.0,'Llanos',15,0),(-75,14.8,'Mar Caribe',17,0)): b+=s.rot(*a[:4],a=a[4],c='#1c4f86' if 'Mar' in a[2] else '#2b1a10')
-    x,y=s.f(-70.01,-32.65); b+=f'<path d="M{x-8:.0f} {y+6:.0f}h16l-8 -14z" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+tx(x-14,y+6,'Aconcagua 6 961 m',16,'#7c1414','end',700,halo); guarda('16-relieve',1000,s.h+58,b+escala(s.h+18),'Relieve de Iberoamérica')
+    x,y=s.f(-70.01,-32.65); b+=f'<path d="M{x-8:.0f} {y+6:.0f}h16l-8 -14z" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+tx(x-14,y+6,'Aconcagua 6961 m',16,'#7c1414','end',700,halo); guarda('16-relieve',1000,s.h+58,b+escala(s.h+18),'Relieve de Iberoamérica')
 def tema(n,v,cor,col,etq,t,ley):
     s=KL(); q={k:v[k] for k in IB if k in v}; print(n,sorted((round(b,1),a) for a,b in q.items())); b=rect(0,0,1000,s.h,'#e6eff4')+s.paises(lambda p:'#e4e2da' if iso(p) not in IB else col[sum(q[iso(p)]>=c for c in cor)] if iso(p) in q else '#bdbdb8'); y=s.h+16
     guarda(n,1000,y+80,b+tx(16,y+18,ley,21,V,w=700)+leyenda(y+34,list(zip(col,etq))+[('#bdbdb8','Sin datos')],6,18),t)

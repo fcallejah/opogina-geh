@@ -35,6 +35,7 @@ SIGLAS={'EE. UU.':'Estados Unidos','CSIC':'Cesic','PSOE':'Pesoe','URSS':'Urs','T
 MESES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 def antes(t):
     t=t.replace('\u202f','\u00a0').replace('’',"'")
+    t=re.sub(r'(?<![\d.,\u00a0])(?<!\d )\d{1,3}(?: \d{3})+(?!\d)',lambda m:m[0].replace(' ','\u00a0'),t)   # un espacio corriente partía la cifra en dos: «2200» se leía «dos doscientos»
     t=t.translate(str.maketrans('ōūșğø','ousgo')); t=re.sub(r'\barts\.','artículos',t); t=re.sub(r'\bart\.','artículo',t)
     for a,b in SIGLAS.items(): t=re.sub(rf'(?<!\w){re.escape(a)}(?!\w)'.replace(' ',r'\s').replace('\\\\s',r'\s'),b,t)
     t=re.sub(r'\b(a|d)\.\s?C\.(?=\s+[A-ZÁÉÍÓÚ¿¡«]|\s*$)',lambda m:('antes' if m[1]=='a' else 'después')+' de Cristo.',t)

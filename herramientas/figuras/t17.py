@@ -10,11 +10,11 @@ def relieve():
     b=img(pinta(M,RA,k=9,cell=900),1000,h); r=lambda lo,la,*a,**q:rot(*f(lo,la),*a,**q)
     for t in((-5.35,42.87,'Cordillera Cantábrica',21),(-7.75,42.75,'Macizo|Galaico',19),(-5.0,41.75,'Submeseta norte',22),(-4.55,40.62,'Sistema Central',21),(-3.05,39.15,'Submeseta sur',22),(-4.75,39.42,'Montes de Toledo',17),(-2.2,41.45,'Sistema Ibérico',21),(-6.2,38.02,'Sierra Morena',19),(-.35,41.42,'Depresión|del Ebro',19),(-.1,42.33,'Pirineos',22),(2.25,41.93,'Cordillera|Costero-Catalana',16),(-2.3,37.95,'Cordilleras Béticas',21),(-5.65,37.32,'Depresión del|Guadalquivir',18),(-1.95,42.97,'Montes|Vascos',16),(3.0,39.95,'Baleares',19)):
         lo,la,n,s=t; b+=r(lo,la,n,s,a={'Sistema Central':-22,'Sistema Ibérico':38,'Pirineos':0,'Cordilleras Béticas':-24,'Sierra Morena':-10}.get(n,0))
-    pi=((-3.31,37.05,'Mulhacén 3 479 m',12,30),(.66,42.63,'Aneto 3 404 m',0,-16),(-4.85,43.2,'Torre Cerredo 2 648 m',0,-15))
+    pi=((-3.31,37.05,'Mulhacén 3479 m',12,30),(.66,42.63,'Aneto 3404 m',0,-16),(-4.85,43.2,'Torre Cerredo 2648 m',0,-15))
     for lo,la,n,dx,dy in pi: x,y=f(lo,la); b+=f'<path d="M{x-8:.1f} {y+6:.1f}h16l-8 -14z" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+rot(x+dx,y+dy,n,16,'#7c1414')
     # Canarias
     Mc,cx,cy=mosaico(-18.3,27.5,-13.3,29.45,8); wc=330; hc=wc*Mc.shape[0]/Mc.shape[1]; X,Y=658,h-hc-12; b+=img(pinta(Mc,RA,k=7,cell=450),wc,hc,X,Y)+rect(X,Y,wc,hc,'none',' stroke="#445" stroke-width="2"')+rot(X+96,Y+30,'Canarias',19)
-    q=lambda lo,la:(X+(merc(lo,la,8)[0]-cx)*wc/Mc.shape[1],Y+(merc(lo,la,8)[1]-cy)*wc/Mc.shape[1]); x,y=q(-16.64,28.27); b+=f'<path d="M{x-7:.1f} {y+5:.1f}h14l-7 -12z" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+rot(x+6,y+44,'Teide 3 715 m',16,'#7c1414')
+    q=lambda lo,la:(X+(merc(lo,la,8)[0]-cx)*wc/Mc.shape[1],Y+(merc(lo,la,8)[1]-cy)*wc/Mc.shape[1]); x,y=q(-16.64,28.27); b+=f'<path d="M{x-7:.1f} {y+5:.1f}h14l-7 -12z" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+rot(x+6,y+44,'Teide 3715 m',16,'#7c1414')
     y=h+18; b+=tx(16,y+22,'Altitud (m)',20,V,w=700)
     for i,(a,c) in enumerate(((0,RA[0][1]),(200,RA[1][1]),(500,RA[2][1]),(900,RA[3][1]),(1400,RA[4][1]),(2000,RA[5][1]),(3000,RA[6][1]))): b+=rect(160+i*112,y+4,34,22,c,' stroke="#999"')+tx(200+i*112,y+22,(f'{a}' if a<1000 else f'{a//1000} {a%1000:03d}')+('+' if a==3000 else ''),19)
     guarda('17-relieve',1000,round(h+58),b,'Relieve de España')

@@ -235,7 +235,7 @@ const pautas = {
   "cl-2024-t5-geografia": {
     pista: "En cada pareja, empieza por el mapa de altura. Busca una B rodeada de líneas cerradas y mira dónde está.",
     pasos: [
-      "Explica qué compara el ejercicio: presión en superficie y topografía de 500 mb, a unos 5 500 metros.",
+      "Explica qué compara el ejercicio: presión en superficie y topografía de 500 mb, a unos 5500 metros.",
       "Mapa 1, 20 de marzo de 1982: anticiclón en las islas Británicas y bolsa fría aislada en el sureste. Riesgo de lluvia fuerte en el Mediterráneo.",
       "Mapa 2, verano: poca diferencia de presión en superficie y aire cálido en altura. Calor y tiempo seco, con tormentas locales posibles.",
       "Compara: la primera situación bloquea el paso normal del oeste; la segunda es el verano típico de la península."
@@ -281,7 +281,7 @@ const pautas = {
     pasos: [
       "Relieves: estratos inclinados en una cordillera joven, y volcán con lago interior. Da un ejemplo real de cada uno.",
       "Asia central: Uzbekistán, Kazajistán, Kirguistán, Tayikistán y Turkmenistán, con sus capitales. Menciona Afganistán, que limita y no lleva número.",
-      "Escala: 8 cm por 78 millones son 6 240 km entre Dakar y Nairobi. Escribe la operación entera.",
+      "Escala: 8 cm por 78 millones son 6240 km entre Dakar y Nairobi. Escribe la operación entera.",
       "Mapa demográfico: coropletas de variación entre 2015 y 2020. Ganan Madrid, Girona y las islas; pierden más León y Zamora."
     ],
     terminos: [["Escala numérica", "1:78 000 000 significa que 1 cm son 780 km."], ["Coropletas", "mapa que colorea unidades según un valor."], ["Astaná", "capital de Kazajistán; se llamó Nursultán entre 2019 y 2022."]],
@@ -346,7 +346,7 @@ const pautas = {
     pista: "La pirámide es lo único que pide un comentario largo. Localiza primero su parte más ancha y calcula en qué años nació esa gente.",
     pasos: [
       "Relieves: lengua de un glaciar, y ladera de bloques partidos por el hielo. Da un ejemplo de cada uno.",
-      "Mapa: Líbano, Jordania, Irak, Siria y Catar, con sus capitales. Escala: 8 cm por 78 millones, 6 240 km entre Dakar y Nairobi.",
+      "Mapa: Líbano, Jordania, Irak, Siria y Catar, con sus capitales. Escala: 8 cm por 78 millones, 6240 km entre Dakar y Nairobi.",
       "Pirámide: base estrecha, máximo entre 40 y 49 años y cúspide ancha con más mujeres. Es regresiva.",
       "Explica: _baby boom_, caída de la natalidad desde finales de los setenta, inmigración y esperanza de vida. Cierra con pensiones y cuidados."
     ],
@@ -802,7 +802,7 @@ const pautas = {
       "Explica: trazado del XIX centrado en Madrid, relieve que encarece las obras y ancho ibérico distinto del europeo.",
       "Interpreta: acerca grandes ciudades y deja huecos en el oeste, como Extremadura. Cierra con el corredor Mediterráneo y las mercancías."
     ],
-    terminos: [["Ancho ibérico", "1 668 mm entre raíles; el internacional mide 1 435."], ["Red radial", "líneas que salen de un centro."], ["Efecto túnel", "la vía rápida cruza un territorio sin darle servicio."]],
+    terminos: [["Ancho ibérico", "1668 mm entre raíles; el internacional mide 1435."], ["Red radial", "líneas que salen de un centro."], ["Efecto túnel", "la vía rápida cruza un territorio sin darle servicio."]],
     error: "Valorar la red solo por los kilómetros de alta velocidad. Las cercanías mueven a muchos más viajeros."
   },
   "ex-2023-a-arte": {
@@ -874,7 +874,7 @@ const pautas = {
   "ex-2021-a-geografia": {
     pista: "Antes de mirar la lluvia, busca el mes más frío. Te dice en qué mitad del mundo estás.",
     pasos: [
-      "Calcula y da los datos: media de 18,2 °C, amplitud de 14 °C y 1 224 mm al año.",
+      "Calcula y da los datos: media de 18,2 °C, amplitud de 14 °C y 1224 mm al año.",
       "Interpreta: mínimo en julio, hemisferio sur. Ningún mes seco; llueve más de octubre a abril.",
       "Clasifica: subtropical húmedo, Cfa. Fachada oriental de un continente, abierta a aire cálido y húmedo del océano.",
       "Localiza con prudencia: compatible con Buenos Aires y la región del Plata. Une con la pradera pampeana, la soja y el ganado."
@@ -985,7 +985,7 @@ const pautas = {
     pista: "El gráfico no muestra cuánta población extranjera hay, sino cuánto cambia cada año. Relee el título.",
     pasos: [
       "Clasifica: gráfico de líneas con marcadores y etiquetas de valor, en cifras absolutas, 1998-2021. Dato de crecimiento interanual.",
-      "Divide en etapas: subida hasta 2008 (20 288), caída, saldos negativos en 2013 y 2014, recuperación y desplome en 2021 (4 777).",
+      "Divide en etapas: subida hasta 2008 (20 288), caída, saldos negativos en 2013 y 2014, recuperación y desplome en 2021 (4777).",
       "Explica: empleo en la construcción y los servicios, crisis de 2008, recuperación y cierre de fronteras por la pandemia.",
       "Interpreta: la inmigración compensa el saldo natural negativo de Euskadi. Cierra con convivencia, vivienda y empleo."
     ],
@@ -1107,7 +1107,7 @@ const pautas = {
     pista: "Fíjate en el círculo más grande y en el destino. ¿Qué tienen los países del golfo Pérsico que no tiene la India, y al revés?",
     pasos: [
       "Clasifica: mapa de flujos con círculos proporcionales, en miles de personas. Banco Mundial, 2011.",
-      "Describe: India, 4 505; Pakistán, 1 702; Bangladés, 936; Filipinas, 906. También Egipto, Sri Lanka y Yemen.",
+      "Describe: India, 4505; Pakistán, 1702; Bangladés, 936; Filipinas, 906. También Egipto, Sri Lanka y Yemen.",
       "Explica: petróleo, poca población nacional y obras enormes, frente a paro y salarios bajos en origen.",
       "Interpreta: remesas, mayoría de hombres jóvenes y derechos muy limitados. Cierra con el Mundial de Catar y las protestas por las condiciones."
     ],
@@ -1219,7 +1219,7 @@ const pautas = {
     pista: "A un lado, un solo color hasta arriba; al otro, dos bosques distintos. Mira las letras S y N.",
     pasos: [
       "Clasifica: cliserie, perfil de vegetación de una montaña con dos vertientes.",
-      "Describe: encinar en toda la ladera sur; al norte, encinar con quejigo abajo y pinsapar arriba, que pasa de los 1 500 m.",
+      "Describe: encinar en toda la ladera sur; al norte, encinar con quejigo abajo y pinsapar arriba, que pasa de los 1500 m.",
       "Explica: más sol y sequedad al sur; sombra, humedad del Atlántico y nieblas al norte.",
       "Localiza: sierras de Cádiz y Málaga, como Grazalema. El pinsapo es una reliquia de climas más fríos y está amenazado."
     ],
@@ -1705,7 +1705,7 @@ const pautas = {
   "cb-2026-a-geografia": {
     pista: "Hay una N y una S sobre el dibujo. ¿Los árboles cambian a la misma altura en los dos lados?",
     pasos: [
-      "Clasifica: cliserie o diagrama de vegetación, con altitud hasta 3 000 m y dos vertientes. Parece la cordillera Cantábrica.",
+      "Clasifica: cliserie o diagrama de vegetación, con altitud hasta 3000 m y dos vertientes. Parece la cordillera Cantábrica.",
       "Describe los pisos: basal con roble al norte y encina al sur, montano con haya, rebollo y robledales, subalpino de landa y alpino de prados.",
       "Explica: la temperatura baja con la altura, el norte recibe humedad y sombra, y el sur es más seco y soleado.",
       "Compara: Pirineos, con pino negro en el piso subalpino; Sistema Central, con piorno; y Canarias, por el mar de nubes. Añade la acción humana."
@@ -2370,7 +2370,7 @@ const pautas = {
     pista: "Llueve el triple que en Madrid, pero dos meses son secos. ¿Dónde se juntan las dos cosas?",
     pasos: [
       "Clasifica: gráfico combinado de doble eje, línea con marcadores para la temperatura y barras para la precipitación, con su tabla.",
-      "Calcula: amplitud de 18,1 °C, 1 689 mm y dos meses secos, julio y agosto, según Gaussen.",
+      "Calcula: amplitud de 18,1 °C, 1689 mm y dos meses secos, julio y agosto, según Gaussen.",
       "Clasifica el clima: montaña con ritmo mediterráneo. La lluvia de invierno llega del Atlántico y el relieve la multiplica.",
       "Localiza con prudencia: sierras del Sistema Central occidental, como Gredos o Béjar.",
       "Consecuencias: robledal y pastos, gargantas con mucha agua, castaño, cerezo en bancales y ganadería.",
@@ -5396,7 +5396,7 @@ const pautas = {
     pasos: [
       "Clasifica: cliserie, perfil con los pisos de vegetación de dos vertientes.",
       "Describe: en la solana, encinar hasta la cumbre; en la umbría, encinar con quejigo abajo y pinsapar arriba.",
-      "Explica: la orientación cambia la luz y la humedad. Las nubes del Atlántico chocan con la primera gran sierra y dejan más de 2 000 mm al año, lo que sorprende en el sur.",
+      "Explica: la orientación cambia la luz y la humedad. Las nubes del Atlántico chocan con la primera gran sierra y dejan más de 2000 mm al año, lo que sorprende en el sur.",
       "Añade el suelo: caliza, con karst; el agua se filtra, y en la solana la sequía se nota más.",
       "Cierra: el pinsapo es un abeto relicto de épocas frías. Lo protegen el parque natural de Grazalema y, en Málaga, el parque nacional de la Sierra de las Nieves. Amenazas: fuego, calentamiento y hongos."
     ],
@@ -5865,7 +5865,7 @@ const pautas = {
     pasos: [
       "Identifica: A es un mapa de altura, con isohipsas en metros e isotermas; por las cotas, la topografía de 500 hPa. B es un mapa de superficie, con isobaras y frentes. No llevan fecha.",
       "Analiza A: vaguada en el Atlántico, dorsal con alta sobre las islas británicas y, al sur, una baja cerrada con aire a -28 °C sobre la península ibérica. Está aislada de la corriente del oeste.",
-      "Analiza B: anticiclón de más de 1 028 hPa en las islas británicas, borrasca y frentes lejos, en el Atlántico, y presión más baja en el norte de África. Entre ambos llega viento del este al Mediterráneo.",
+      "Analiza B: anticiclón de más de 1028 hPa en las islas británicas, borrasca y frentes lejos, en el Atlántico, y presión más baja en el norte de África. Entre ambos llega viento del este al Mediterráneo.",
       "Explica: el chorro se ondula, una vaguada se estrangula y queda una bolsa de aire frío. Si debajo hay aire cálido y húmedo del mar, el aire sube con fuerza.",
       "Efectos: lluvias muy intensas en Levante, sureste y Baleares, más por el relieve costero. El riesgo es mayor en otoño, con el mar aún caliente; en invierno puede dar nieve. En el Cantábrico el tiempo suele ser más tranquilo.",
       "Clima, impacto y medidas: un mar más cálido aporta más vapor y favorece lluvias más fuertes. Cita octubre de 2024 en Valencia. Medidas: avisos, no construir en zonas inundables y recuperar cauces."
@@ -5967,7 +5967,7 @@ const pautas = {
     pista: "Suma la columna de población antes de comentar. ¿Te sale la población de España?",
     pasos: [
       "Clasifica: tabla estadística con ocho tramos por tamaño. La fuente la relaciona con un informe de la FEMP, de 2017.",
-      "Calcula: 4 955 de los 8 125 municipios no pasan de 1 000 habitantes. Son el 61 % y reúnen a menos de 1,5 millones de personas.",
+      "Calcula: 4955 de los 8125 municipios no pasan de 1000 habitantes. Son el 61 % y reúnen a menos de 1,5 millones de personas.",
       "Explica: herencia medieval del norte, éxodo rural, industria, turismo y áreas metropolitanas. El sur tiene menos municipios y más grandes.",
       "Debate: servicios en pueblos pequeños, mancomunidades, diputaciones, despoblación y fusión de municipios."
     ],

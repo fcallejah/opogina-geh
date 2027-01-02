@@ -27,7 +27,7 @@ def africa():
         b+=''.join(tx(x,y+31+(len(fil)-1)*w+i*17,l,17,'#222','middle',700,halo) for i,l in enumerate(n.split('|'))) if n else ''
     b+=tx(*s.f(12.2,37.9),'Túnez',16,'#222','middle',700,halo)+s.rot(46.5,5.6,'Somalia',17,'#222')+s.rot(17.3,-22.6,'Namibia',17,'#222')+s.rot(24,-22,'Botsuana',17,'#222')+s.rot(20.8,6.6,'R. Centroafricana',16,'#222')+s.rot(-13,25,'Sáhara Occ.',15,'#222')+s.rot(-12,-10,'Océano|Atlántico',24,'#2b6cb0')+s.rot(47.5,-7,'Océano|Índico',20,'#2b6cb0')
     y=h+34; b+=tx(20,y,'Población china en cada país',22,V,w=700)
-    for i,(c,t) in enumerate(zip(co,['Más de 50 000','De 10 001 a 50 000','De 3 000 a 10 000','De 2 000 a 3 000','Menos de 2 000'])): b+=rect(20,y+16+i*34,40,25,c,' stroke="#777"')+tx(72,y+36+i*34,t,20)
+    for i,(c,t) in enumerate(zip(co,['Más de 50 000','De 10 001 a 50 000','De 3000 a 10 000','De 2000 a 3000','Menos de 2000'])): b+=rect(20,y+16+i*34,40,25,c,' stroke="#777"')+tx(72,y+36+i*34,t,20)
     b+=tx(400,y,'Principales actividades',22,V,w=700)
     for i,(k,(t,_)) in enumerate(IC.items()): b+=ic(418+(i//5)*300,y+30+(i%5)*34,k)+tx(444+(i//5)*300,y+37+(i%5)*34,t,20)
     guarda('ga-2019-a-geografia-1',1000,h+228,b,'')
