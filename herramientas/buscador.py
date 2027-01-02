@@ -92,7 +92,7 @@ for ruta, (titulo, claves) in PAGINAS.items():
 
 guion = "const fs=require('fs'),vm=require('vm'),c={};vm.createContext(c);for(const f of['territorios','practicas','examenes'])vm.runInContext(fs.readFileSync(`data/${f}.js`,'utf8').replace(/^const (\\w+)/mg,'globalThis.$1'),c);console.log(JSON.stringify({t:c.territorios,p:c.practicas,e:c.examenes}))"
 datos = json.loads(subprocess.run(["node", "-e", guion], cwd=RAIZ, capture_output=True, text=True, check=True).stdout)
-lugar = dict(datos["t"])
+lugar = {t[0]: t[1] for t in datos["t"]}
 por_id = {e["id"]: e for e in datos["e"] if e.get("id")}
 grupos = {}
 for e in datos["e"]:

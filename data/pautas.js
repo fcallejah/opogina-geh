@@ -2309,14 +2309,14 @@ const pautas = {
   "ex-2018-1b-geografia": {
     pista: "Cuenta cuántas líneas salen de una sola ciudad.",
     pasos: [
-      "Clasifica: mapa de redes, con líneas por tipo de servicio y nodos.",
-      "Describe: red radial con centro en Madrid, buen servicio al este, noreste y sur, y vacíos en el oeste.",
+      "Clasifica: mapa temático de redes. En rojo, servicios de alta velocidad; en gris, el resto de la larga distancia. Fecha: hacia 2016-2017, por los tramos que aparecen.",
+      "Describe: red radial con centro en Madrid, buen servicio al este, noreste y sur. Extremadura aparece rotulada y sin ninguna línea: es lo que el mapa quiere denunciar.",
       "Explica: herencia del trazado del siglo XIX, decisión política desde la línea de Sevilla de 1992 y demanda entre grandes ciudades.",
       "Valora lo bueno: tiempo, menos emisiones que el avión y ciudades más conectadas. Y lo malo: coste alto, efecto túnel y abandono del tren convencional.",
       "Cierra con medidas: corredor mediterráneo y atlántico, mercancías y cercanías. Extremadura es buen ejemplo de déficit."
     ],
     terminos: [["Efecto túnel", "la línea atraviesa un territorio sin darle servicio."], ["Red radial", "la que converge en un centro."], ["Ancho ibérico", "distancia entre carriles mayor que la europea."]],
-    error: "Dar por actual un mapa antiguo. Di la fecha o que no la sabes."
+    error: "Dar el mapa por actual. Después se abrieron, entre otros, Castellón (2018), Granada (2019), Ourense (2021), Burgos, Murcia y Plasencia-Badajoz (2022) y Asturias (2023)."
   },
   "ex-2018-1c-arte": {
     pista: "Las figuras lo llenan casi todo y el paisaje queda atrás. ¿Qué consigue el pintor?",

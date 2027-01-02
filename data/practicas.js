@@ -5638,11 +5638,12 @@ const practicas = [
       {
         tipo: "Mapa",
         imagen: "assets/practicas/ex-2018-1b-geografia-1.jpg",
-        ancho: 1600,
-        alto: 1410,
+        ancho: 2046,
+        alto: 1520,
+        pie: "Situación hacia 2016-2017, no la actual",
         alt: "Mapa de España con líneas ferroviarias que salen sobre todo de Madrid",
-        solucion: "La red ferroviaria de alta velocidad en España.",
-        credito: "Esquema de OPÓgina a partir del mapa del examen: líneas en servicio hacia 2018, con trazado simplificado."
+        solucion: "Servicios ferroviarios de alta velocidad y larga distancia en España, hacia 2016-2017. Ya está abierto el tramo de Zamora (diciembre de 2015) y aún no llega el AVE a Castellón (enero de 2018).",
+        credito: "Gráfico de Marcos Ripalda; fuente: Junta de Extremadura. Imagen del examen, según la copia del preparador. Se incluye como cita, para su análisis y comentario con fines docentes."
       }
     ]
   },
@@ -9295,12 +9296,12 @@ const practicas = [
       {
         nombre: "Mapa histórico",
         tipo: "Mapa",
-        imagen: "assets/practicas/ga-2014-a2-historia-1.jpg",
-        ancho: 1081,
-        alto: 465,
+        imagen: "assets/practicas/ga-2014-a2-historia-1.svg",
+        ancho: 1100,
+        alto: 526,
         alt: "Dos mapas de Europa con la red de ferrocarril en 1840 y en 1880",
         solucion: "La red ferroviaria europea en 1840 y en 1880.",
-        credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Redibujado en vector por OPÓgina a partir de la imagen del examen, según la copia del preparador; autoría del original sin indicar. Costas y ríos: Natural Earth, dominio público. Las vías están calcadas de la copia; donde la red es más densa, son aproximadas."
       }
     ]
   },
@@ -9317,12 +9318,12 @@ const practicas = [
       {
         nombre: "Gráfico de líneas",
         tipo: "Gráfico",
-        imagen: "assets/practicas/ga-2014-b1-geografia-1.jpg",
+        imagen: "assets/practicas/ga-2014-b1-geografia-1.svg",
         ancho: 1100,
-        alto: 802,
+        alto: 760,
         alt: "Dos curvas, de natalidad y mortalidad en España, que descienden desde el siglo XIX",
         solucion: "Transición demográfica en España, 1858-2007.",
-        credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Redibujado en vector por OPÓgina a partir de la imagen del examen, según la copia del preparador; autoría del original sin indicar. Los valores se han leído sobre la gráfica y son aproximados. Datos: Instituto Nacional de Estadística."
       }
     ]
   },
@@ -9339,12 +9340,12 @@ const practicas = [
       {
         nombre: "Bloque diagrama",
         tipo: "Gráfico",
-        imagen: "assets/practicas/ga-2014-b2-geografia-1.jpg",
+        imagen: "assets/practicas/ga-2014-b2-geografia-1.svg",
         ancho: 1100,
-        alto: 454,
+        alto: 440,
         alt: "Bloque diagrama de un relieve plegado de calizas y margas, con cinco sectores de la A a la E y números",
         solucion: "Relieve jurásico. A, pliegues enteros; B, pliegues que la erosión empieza a abrir; C, relieve invertido, con sinclinales colgados; D, pliegues fallados y volcados, con crestas; E, capas inclinadas hacia un solo lado. Es la lectura de OPÓgina: la copia no da la lista de los números.",
-        credito: "Imagen del examen, según la copia del preparador; autoría sin indicar. Se incluye como cita, para su análisis y comentario con fines docentes."
+        credito: "Calcado en vector por OPÓgina a partir de la imagen del examen, según la copia del preparador; autoría del original sin indicar."
       }
     ]
   },
