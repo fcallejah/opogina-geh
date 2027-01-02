@@ -3381,7 +3381,7 @@ const pautas = {
       "Resume los objetivos: cooperación económica, fin del colonialismo, desarme nuclear y coexistencia pacífica.",
       "Nombra a los líderes: Sukarno, Nehru, Nasser y Zhou Enlai.",
       "Distingue posiciones: prooccidentales, comunistas y neutrales. La continuidad está en Belgrado (1961) y el Movimiento de Países No Alineados.",
-      "Explica «Tercer Mundo»: lo acuña Alfred Sauvy en 1952 por analogía con el tercer estado. Rasgos: pasado colonial, dependencia, pobreza y crecimiento demográfico.",
+      "Explica «tercer mundo»: lo acuña Alfred Sauvy en 1952 por analogía con el tercer estado. Rasgos: pasado colonial, dependencia, pobreza y crecimiento demográfico.",
       "Explica su final: desaparece el bloque soviético en 1991 y el grupo es ya muy desigual. Hoy se habla de Sur global, término también discutido."
     ],
     terminos: [["No alineamiento", "rechazo a integrarse en los bloques de la Guerra Fría."], ["Neocolonialismo", "dominio económico tras la independencia."], ["Sur global", "conjunto de países de menor renta o peso en el orden mundial."]],
