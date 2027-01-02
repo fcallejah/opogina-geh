@@ -6,6 +6,19 @@ function islasDe(examen) {
 }
 const zonasDe = examen => examen.ccaa === "ES-IB" ? islasDe(examen) : [examen.ccaa];
 
+// Las dos etiquetas de un examen: la comunidad (o la isla, si es de una sola), con su color, y el año.
+function rotuloDe(codigo, ano, antes = "") {
+  const [, nombre, corto] = [...territorios, ...islas].find(([id]) => id === codigo);
+  const sitio = document.createElement("span");
+  sitio.dataset.sitio = codigo.slice(3);
+  sitio.textContent = `${antes}${typeof corto === "string" ? corto : nombre}`;
+  const fecha = document.createElement("span");
+  fecha.className = "ano";
+  fecha.textContent = ano;
+  return [sitio, " ", fecha];
+}
+const sitioDe = examen => { const zonas = zonasDe(examen); return zonas.length === 1 ? zonas[0] : examen.ccaa; };
+
 function crearZonas({ selector, contar, alCambiar, unica = false }) {
   const elegidas = new Set();
   const nombreDe = codigo => [...territorios, ...islas].find(([id]) => id === codigo)[1];

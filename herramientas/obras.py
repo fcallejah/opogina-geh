@@ -1,13 +1,14 @@
 """Obras que se abren al tocarlas en los temas de arte. Escribe data/obras.json y pone los enlaces en apuntes/tema-N.html.
 Uso, desde la raíz: python3 herramientas/obras.py   (se puede repetir: primero quita los enlaces que hubiera)"""
 import html, json, pathlib, re, subprocess
+from colores import COLORES, sigla
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 LEER = """const fs=require("fs"),v=require("vm");const c=v.createContext({});
 for(const f of ["territorios","examenes","practicas"])v.runInContext(fs.readFileSync("data/"+f+".js","utf8").replace(/^const /gm,"var "),c);
 console.log(JSON.stringify({t:c.territorios,e:c.examenes,p:c.practicas}))"""
 datos = json.loads(subprocess.check_output(["node", "-e", LEER], cwd=RAIZ))
-lugar = {t[0]: t[1] for t in datos["t"]}; examen = {e["id"]: e for e in datos["e"] if "id" in e}; practica = {p["id"]: p for p in datos["p"]}
+donde = lambda e: [sigla(e), COLORES[sigla(e)][0], e["ano"]]; examen = {e["id"]: e for e in datos["e"] if "id" in e}; practica = {p["id"]: p for p in datos["p"]}
 
 # clave: (práctica, número de documento) o la figura de un tema
 OBRAS = {
@@ -51,7 +52,7 @@ for clave, de in OBRAS.items():
     if isinstance(de, str):
         salida[clave] = figuras[de]; continue
     p = practica[de[0]]; x = p["documentos"][de[1] - 1]; e = examen[p["examen"]]
-    salida[clave] = {"imagen": x["imagen"], "alt": x["alt"], "pie": cursiva(x["solucion"]), "credito": x.get("credito", "").replace("_", ""), "practica": p["id"], "donde": f'{lugar[e["ccaa"]]}, {e["ano"]}'}
+    salida[clave] = {"imagen": x["imagen"], "alt": x["alt"], "pie": cursiva(x["solucion"]), "credito": x.get("credito", "").replace("_", ""), "practica": p["id"], "donde": donde(e)}
 # Todos los exámenes en que ha caído cada obra: se compara el apellido del autor y el título.
 import unicodedata
 llano = lambda s: re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFD", re.sub(r"</?strong>", "", s)).encode("ascii", "ignore").decode().lower()).split()
@@ -62,12 +63,12 @@ caidas = {}
 for p in practica.values():
     for x in p["documentos"]:
         if p["disciplina"] == "Historia del Arte" and x.get("solucion") and (f := firma(x["solucion"])):
-            caidas.setdefault(tuple(f), {})[p["id"]] = f'{lugar[examen[p["examen"]]["ccaa"]]}, {examen[p["examen"]]["ano"]}'
+            caidas.setdefault(tuple(f), {})[p["id"]] = donde(examen[p["examen"]])
 for x in salida.values():
     otras = dict(caidas.get(tuple(firma(x["pie"]) or ()), {}))
     if x.get("practica"): otras[x["practica"]] = x["donde"]
     x.pop("practica", 0); x.pop("donde", 0)
-    if otras: x["caidas"] = sorted(([i, d] for i, d in otras.items()), key=lambda c: -int(c[1][-4:]))
+    if otras: x["caidas"] = sorted(([i, *d] for i, d in otras.items()), key=lambda c: -int(c[3]))
 from PIL import Image  # las medidas permiten repartir el mosaico antes de que carguen las imágenes
 for x in salida.values():
     x["ancho"], x["alto"] = Image.open(RAIZ / x["imagen"]).size

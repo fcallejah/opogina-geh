@@ -106,13 +106,14 @@ function crearFicha(item, nivel) {
 }
 
 // Una tarjeta por comunidad o por año: la cabecera se pliega y todo lo suyo queda dentro.
-function crearGrupo(texto, propios) {
+function crearGrupo(codigo, ano, propios) {
   const tarjeta = document.createElement("details");
   tarjeta.className = "document-set";
   tarjeta.open = true;
   const cabecera = document.createElement("summary");
   const rotulo = document.createElement("h3");
-  rotulo.textContent = texto;
+  rotulo.className = "rotulo";
+  rotulo.append(...rotuloDe(codigo, ano));
   const cuantos = document.createElement("span");
   cuantos.textContent = contar(propios.length);
   cabecera.append(rotulo, cuantos);
@@ -174,28 +175,28 @@ function actualizar() {
   if (territorio) {
     // Con varias comunidades, cada una va seguida y con sus años en orden. Lo común a varias islas sale una sola vez.
     const vistos = new Set();
-    const pintar = (nombre, suyos) => {
+    const pintar = (codigo, suyos) => {
       for (const ano of [...new Set(suyos.map(item => item.ano))].sort((a, b) => b - a)) {
         const propios = suyos.filter(item => item.ano === ano);
         propios.forEach(item => vistos.add(item));
-        documentos.append(crearGrupo(`${nombre} ${ano}`, propios));
+        documentos.append(crearGrupo(codigo, ano, propios));
       }
     };
     const variasIslas = unidades.filter(({ codigo }) => codigo.startsWith("ES-IB-")).length > 1;
-    for (const { codigo, nombre } of unidades) {
+    for (const { codigo } of unidades) {
       const suyos = buscar(codigo, anoSeleccionado);
       const dejar = variasIslas && codigo.startsWith("ES-IB-") ? suyos.filter(item => zonasDe(item).length === 1) : suyos;
-      pintar(nombre, dejar);
+      pintar(codigo, dejar);
     }
-    if (variasIslas) pintar("Illes Balears", encontrados.filter(item => item.ccaa === "ES-IB" && !vistos.has(item)));
+    if (variasIslas) pintar("ES-IB", encontrados.filter(item => item.ccaa === "ES-IB" && !vistos.has(item)));
     const vacias = unidades.filter(({ codigo }) => !buscar(codigo, anoSeleccionado).length).map(({ nombre }) => nombre);
     if (vacias.length) descripcion.textContent += `. Sin documentos${anoSeleccionado ? ` en ${anoSeleccionado}` : ""}: ${vacias.join(", ")}.`;
     return;
   }
-  for (const [id, comunidad] of territorios) {
+  for (const [id] of territorios) {
     const propios = encontrados.filter(item => item.ccaa === id);
     if (!propios.length) continue;
-    documentos.append(crearGrupo(`${comunidad} ${anoSeleccionado}`, propios));
+    documentos.append(crearGrupo(id, anoSeleccionado, propios));
   }
 }
 
@@ -221,6 +222,7 @@ async function cargarMapa() {
       const region = [...territorios, ...islas].find(item => item[0] === path.id);
       if (!region) return;
       path.dataset.community = region[0];
+      path.dataset.sitio = region[0].slice(3);
       path.setAttribute("role", "button");
       path.setAttribute("tabindex", "0");
       path.prepend(document.createElementNS("http://www.w3.org/2000/svg", "title"));

@@ -82,8 +82,9 @@
         boton.append(foto, nombre);
         // «Cayó en…» lleva a la práctica; «Ver más», como la propia imagen, abre la obra en grande con su ficha.
         if (caidas.length) {
-          const [[practica, donde]] = caidas;
-          const enlace = crear("a", "", `Cayó en ${donde.replace("Comunidad Foral de ", "").replace(",", "")}${caidas.length > 1 ? ` y ${caidas.length - 1} más` : ""}`);
+          const [[practica, ...donde]] = caidas;
+          const enlace = crear("a", "rotulo");
+          enlace.append(...rotulo(donde, caidas.length > 1 ? ` y ${caidas.length - 1} más` : ""));
           enlace.href = `../compartir/${practica}.html`;
           rotulos.append(enlace);
         }
@@ -98,6 +99,13 @@
       repartir();
     };
     todas.addEventListener("click", () => { verTodas(); mosaico.querySelectorAll(".work-cell > button")[cual]?.focus(); });
+    // La comunidad (o la isla) va con su color, y el año, aparte.
+    const rotulo = ([sitio, nombre, ano], detras = "") => {
+      const lugar = crear("span");
+      lugar.append(crear("i", "", "Cayó en "), nombre);
+      lugar.dataset.sitio = sitio;
+      return [lugar, " ", crear("span", "ano", `${ano}${detras}`)];
+    };
     const verObra = () => {
       lupa.classList.remove("is-mosaic");
       mosaico.hidden = true;
@@ -105,10 +113,10 @@
       ampliada.src = `../${imagen}`;
       ampliada.alt = alt;
       pie.innerHTML = `<strong>${titulo}</strong>`;
-      for (const [practica, donde] of caidas) {
+      for (const [practica, ...donde] of caidas) {
         // Los mismos dos rótulos de la tarjeta que se comparte por WhatsApp.
-        const enlace = crear("a", "exam-chip");
-        enlace.append(crear("span", "", `Cayó en ${donde.replace(",", "")}`), crear("span", "", "Ver la práctica"));
+        const enlace = crear("a", "exam-chip rotulo");
+        enlace.append(...rotulo(donde), crear("span", "ir", "Ver la práctica"));
         enlace.href = `../compartir/${practica}.html`;
         pie.append(enlace);
       }

@@ -182,9 +182,9 @@
 .figure-viewer p small { display: block; margin-top: 4px; font-size: 12px; opacity: .8; }
 .figure-viewer p a { color: #fff; }
 .figure-viewer p .exam-chip { display: inline-flex; flex-wrap: wrap; width: fit-content; margin: 10px 10px 4px 0; color: inherit; font-size: 13px; font-weight: 700; line-height: 1; text-decoration: none; }
-.exam-chip span { padding: 11px 14px; background: #1c6b4f; color: #fff; }
-.exam-chip span + span { background: #c97f93; color: #10201b; }
-.exam-chip span + span::after { content: " →"; }
+.exam-chip span { padding: 11px 14px; }
+.exam-chip .ir { background: #c97f93; color: #10201b; }
+.exam-chip .ir::after { content: " →"; }
 .exam-chip:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: 3px; }
 .figure-viewer .work-nav { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 0 16px max(14px, env(safe-area-inset-bottom)); overflow: visible; }
 .figure-viewer .work-nav[hidden] { display: none; }
@@ -200,7 +200,10 @@
 .work-mosaic button img { display: block; width: 100%; height: var(--foto); max-height: none; object-fit: contain; object-position: 0 100%; cursor: inherit; }
 .work-mosaic button span { display: -webkit-box; margin-top: 7px; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 13px; line-height: 17px; }
 .figure-viewer .work-mosaic .work-labels { display: flex; flex-wrap: wrap; gap: 0; margin-top: 7px; font-size: 12px; font-weight: 700; line-height: 1.2; }
-.work-labels a { padding: 6px 9px; background: #1c6b4f; color: #fff; text-decoration: none; }
+.work-labels a { text-decoration: none; }
+.figure-viewer .rotulo i { font-style: normal; white-space: pre; }
+.figure-viewer [data-sitio="CE"] { box-shadow: inset 0 0 0 1px #ffffff70; }
+@media (max-width: 560px) { .work-labels .rotulo i { display: none; } }
 .figure-viewer .work-mosaic .work-more { width: auto; padding: 6px 9px; background: #c97f93; color: #10201b; font-size: 12px; font-weight: 700; line-height: 1.2; cursor: zoom-in; }
 .work-more::after { content: " +"; }
 .work-labels :is(a, button):is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }

@@ -47,7 +47,6 @@
 .caido-veces { margin: 0 0 8px; color: var(--green); font-size: 13px; font-weight: 700; }
 .caido-donde { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; }
 .exam-chip { color: inherit; font-size: 12px; font-weight: 700; line-height: 1.2; text-decoration: none; }
-.caido-donde .exam-chip span { display: block; padding: 6px 9px; background: #1c6b4f; color: #fff; }
 .exam-chip:is(:hover, :focus-visible) span { text-decoration: underline; text-underline-offset: 3px; }
 .caido-grupo { margin-top: 8px; border: 1px solid var(--line); background: var(--surface); }
 .caido-grupo summary { display: flex; align-items: center; gap: 12px; padding: 13px 16px; color: var(--ink); cursor: pointer; }
@@ -58,7 +57,7 @@
 .caido-piezas :is(img, .caido-cita) { height: 130px; margin-bottom: 7px; }
 .caido-grupo[data-disciplina="geografia"] img { background: #fff; object-fit: contain; object-position: 50%; }
 .caido-piezas strong { display: block; font-weight: 400; }
-.caido-piezas b { display: table; margin-top: 6px; padding: 6px 9px; background: #1c6b4f; color: #fff; font-size: 12px; line-height: 1.2; }
+.caido-piezas b { display: flex; width: fit-content; margin-top: 6px; font-size: 12px; line-height: 1.2; }
 .caido-piezas a:is(:hover, :focus-visible) b { text-decoration: underline; text-underline-offset: 3px; }
 .caido-banco { margin: 0; padding: 0 16px 14px; font-size: 13px; }
 @media (max-width: 420px) { .caido { grid-template-columns: 92px minmax(0, 1fr); } .caido-piezas { grid-template-columns: 1fr 1fr; } }

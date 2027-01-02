@@ -263,6 +263,17 @@
     botonPdf.hidden = false;
   }
 
+  const conRotulo = ({ examen, parte }) => {
+    const linea = crear("p", "exam-where"), etiqueta = crear("span", "rotulo");
+    etiqueta.append(...rotuloDe(sitioDe(examen), examen.ano, "Cayó en "));
+    linea.append(etiqueta, ` ${parte}.`);
+    return linea;
+  };
+  const repetidaImpresa = ficha => {
+    const linea = crearRepetida(ficha);
+    linea.querySelectorAll("a").forEach(enlace => { const etiqueta = crear("span", "rotulo"); etiqueta.append(...enlace.childNodes); enlace.replaceWith(etiqueta); });
+    return linea;
+  };
   // Hoja de examen para imprimir o guardar en PDF: sin pistas; las soluciones y los créditos, en la última página.
   const impreso = crear("section", "exam-sheet");
   impreso.setAttribute("aria-hidden", "true");
@@ -314,8 +325,8 @@
         if (ficha.esOpcion) practica.append(crear("p", "exam-caption", avisoOpcion(ficha)));
         practica.append(...ficha.documentos.map(item => documentoImpreso(item, ficha.examen)));
         partes.push(practica);
-        soluciones.append(crear("h3", "", `${i + 1}. ${disciplina}${opcion && `. ${opcion}`}`), crear("p", "", `Cayó en ${ficha.sitio}, ${ficha.examen.ano}. ${ficha.parte}.`));
-        if (seRepite(ficha.id)) soluciones.append(crear("p", "", crearRepetida(ficha).textContent));
+        soluciones.append(crear("h3", "", `${i + 1}. ${disciplina}${opcion && `. ${opcion}`}`), conRotulo(ficha));
+        if (seRepite(ficha.id)) soluciones.append(repetidaImpresa(ficha));
         for (const item of ficha.documentos) if (item.solucion || item.credito) {
           const linea = crear("p");
           if (item.nombre) linea.append(crear("strong", "", `${item.nombre}. `));

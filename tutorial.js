@@ -38,6 +38,7 @@ window.abrirTutorial = (() => {
   const mapa = () => uno([climograma, climograma, piramide, ...["cl-2024-t12-geografia-1", "cl-2026-t5-geografia-1", "an-2025-geografia-1", "cl-2026-fm-geografia-1", "cb-2026-b-geografia-1", "an-2023-a-geografia-1"].map(documento)]);
   const obra = () => `<img src="${ruta(`assets/practicas/${uno(["cl-2026-t12-arte-1", "cl-2026-t5-arte-3", "as-2025-arte-1", "cb-2021-a-arte-1", "cl-2021-covid-arte-5", "cb-2026-a-arte-2", "nc-2021-b-arte-1"])}.jpg`)}" alt="">`;
   const examenes = { Galicia: [2014, 2018, 2022, 2025, 2026], Madrid: [2006, 2014, 2018, 2023, 2025], Navarra: [2018, 2021, 2025], Andalucía: [2004, 2006, 2014, 2018, 2023], Murcia: [2006, 2015, 2018, 2025], Canarias: [2016, 2018, 2021, 2025], Aragón: [2014, 2018, 2025], Extremadura: [2006, 2015, 2021, 2023], Valencia: [2008, 2015, 2019, 2025] };
+  const siglas = { Galicia: "GA", Madrid: "MD", Navarra: "NC", Andalucía: "AN", Murcia: "MC", Canarias: "CN", Aragón: "AR", Extremadura: "EX", Valencia: "VC" };
   const puntos = [[24, 24], [14, 34, 34, 14], [14, 34, 24, 24, 34, 14], [14, 14, 34, 14, 14, 34, 34, 34], [14, 14, 34, 14, 24, 24, 14, 34, 34, 34], [14, 13, 34, 13, 14, 24, 34, 24, 14, 35, 34, 35]];
   const dado = () => {
     const cara = uno(puntos);
@@ -128,7 +129,7 @@ window.abrirTutorial = (() => {
       }],
     ["Consulta exámenes", "Búscalos por comunidad y por año.",
       () => { const lugar = uno(Object.keys(examenes)); return `<div class="tuto-exams">
-        <div class="tuto-chips"><span>${lugar}</span><span>${uno(examenes[lugar])}</span></div>
+        <div class="tuto-chips"><span data-sitio="${siglas[lugar]}">${lugar}</span><span>${uno(examenes[lugar])}</span></div>
         <div class="tuto-sheets">${"<div><u></u><i></i><i></i><i></i><i></i></div>".repeat(3)}</div>
       </div>${mano}`; },
       escena => {
@@ -136,6 +137,7 @@ window.abrirTutorial = (() => {
         return pulsar(escena, [
           [".tuto-chips span:first-child", () => {
             lugar.textContent = otro(Object.keys(examenes), lugar.textContent);
+            lugar.dataset.sitio = siglas[lugar.textContent];
             const anos = examenes[lugar.textContent];
             if (!anos.includes(Number(ano.textContent))) ano.textContent = uno(anos);
             repartir(escena);

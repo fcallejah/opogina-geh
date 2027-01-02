@@ -27,10 +27,10 @@
 .map path[data-community].has-others { fill: var(--map-others); }
 .map path[data-community].has-records { fill: var(--map-recorded); }
 .map path[data-community]:focus { outline: none; }
-.map path[data-community][aria-pressed="true"] { fill: var(--map-selected); }
+.map path[data-community][aria-pressed="true"] { fill: var(--sitio); }
 .map path[data-community]:focus-visible { stroke: var(--gold); stroke-width: 3; }
 /* En pantallas táctiles el último toque se queda como «encima» y tapaba las fronteras. */
-@media (hover: hover) { .map path[data-community]:not([aria-pressed="true"]):hover { fill: #9db8a2; } .map path[data-community][aria-pressed="true"]:hover { fill: color-mix(in srgb, var(--map-selected) 82%, white); } }
+@media (hover: hover) { .map path[data-community]:not([aria-pressed="true"]):hover { fill: #9db8a2; } .map path[data-community][aria-pressed="true"]:hover { fill: color-mix(in srgb, var(--sitio) 82%, white); } }
 .map-legend { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 .map-legend b { font-weight: inherit; }
 .map-legend em { font-style: normal; }

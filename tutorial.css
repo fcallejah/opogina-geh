@@ -95,6 +95,7 @@
 .tuto-chips { display: flex; justify-content: center; gap: 8px; margin-bottom: 18px; }
 .tuto-chips span { padding: 7px 13px; background: #ffffff2e; color: white; font-size: 14px; font-weight: 700; }
 .tuto-chips span { min-width: 104px; background: var(--accent); color: #17302a; text-align: center; }
+.tuto-chips [data-sitio] { background: var(--sitio); color: var(--sitio-letra); }
 .tuto-chips span:last-child { min-width: 72px; }
 .tuto-sheets { display: flex; gap: 14px; }
 .tuto-sheets div { width: 80px; height: 108px; padding: 11px; background: white; box-shadow: 0 8px 20px #0006; animation: tuto-up .4s both ease-out; }

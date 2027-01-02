@@ -527,3 +527,35 @@ details[open] > summary::before, .con-signo[aria-expanded="true"]::after, .more[
 .audio-sigue .sigue-cerrar { border: 1px solid #c0392b; background: #a32a1e; color: #fff; font-size: 24px; line-height: 1; }
 .con-sigue { padding-bottom: 76px; }
 @media print { .audio-sigue { display: none; } }
+
+/* Etiqueta de un examen: la comunidad o la isla, con su color, y el año. */
+.rotulo { display: inline-flex; width: fit-content; font-weight: 700; line-height: 1.2; text-decoration: none; vertical-align: middle; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.rotulo > span { padding: 6px 9px; }
+.rotulo > [data-sitio] { background: var(--sitio); color: var(--sitio-letra); }
+.rotulo > .ano { background: #ece7db; color: #10201b; }
+a.rotulo:is(:hover, :focus-visible) > span { text-decoration: underline; text-underline-offset: 3px; }
+
+/* colores: los escribe herramientas/colores.py */
+[data-sitio="AN"] { --sitio: #00713d; --sitio-letra: #fff; }
+[data-sitio="AR"] { --sitio: #f5a800; --sitio-letra: #10201b; }
+[data-sitio="AS"] { --sitio: #0071c5; --sitio-letra: #fff; }
+[data-sitio="IB"] { --sitio: #b39ae6; --sitio-letra: #10201b; }
+[data-sitio="IB-MA"] { --sitio: #b5309b; --sitio-letra: #fff; }
+[data-sitio="IB-ME"] { --sitio: #f6a3c8; --sitio-letra: #10201b; }
+[data-sitio="IB-EF"] { --sitio: #e2c9a0; --sitio-letra: #10201b; }
+[data-sitio="CN"] { --sitio: #1c2f8c; --sitio-letra: #fff; }
+[data-sitio="CB"] { --sitio: #00788a; --sitio-letra: #fff; }
+[data-sitio="CL"] { --sitio: #6a329f; --sitio-letra: #fff; }
+[data-sitio="CM"] { --sitio: #9c5221; --sitio-letra: #fff; }
+[data-sitio="CT"] { --sitio: #ffe14a; --sitio-letra: #10201b; }
+[data-sitio="VC"] { --sitio: #ff7a1a; --sitio-letra: #10201b; }
+[data-sitio="EX"] { --sitio: #6b7075; --sitio-letra: #fff; }
+[data-sitio="GA"] { --sitio: #76c3f2; --sitio-letra: #10201b; }
+[data-sitio="MD"] { --sitio: #d3132b; --sitio-letra: #fff; }
+[data-sitio="MC"] { --sitio: #ff8f80; --sitio-letra: #10201b; }
+[data-sitio="NC"] { --sitio: #6e0f1f; --sitio-letra: #fff; }
+[data-sitio="PV"] { --sitio: #7fd089; --sitio-letra: #10201b; }
+[data-sitio="RI"] { --sitio: #68701a; --sitio-letra: #fff; }
+[data-sitio="CE"] { --sitio: #1b1b1b; --sitio-letra: #fff; }
+[data-sitio="ML"] { --sitio: #3fd0c4; --sitio-letra: #10201b; }
+/* fin de colores */

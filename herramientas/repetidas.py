@@ -3,6 +3,7 @@
 # Los repetidos y los artistas salen de data/repetidas.js; los autores de textos y los asuntos se anotan aquí.
 import html, json, re, subprocess, unicodedata
 from pathlib import Path
+from colores import rotulo
 
 RAIZ = Path(__file__).resolve().parent.parent
 GUION = "const fs=require('fs'),vm=require('vm'),c={};vm.createContext(c);for(const f of['territorios','practicas','examenes','repetidas'])vm.runInContext(fs.readFileSync(`data/${f}.js`,'utf8').replace(/^const (\\w+)/mg,'globalThis.$1'),c);console.log(JSON.stringify({p:c.practicas,e:c.examenes,r:c.repetidas,a:c.artistas}))"
@@ -57,11 +58,11 @@ def foto(i, x):
     if x.get("imagen"): return f'<img src="{x["imagen"]}" alt="{html.escape(x.get("alt", ""))}" loading="lazy">'
     t = x.get("lectura") or x.get("texto") or ""; t = " ".join(t) if isinstance(t, list) else t; t = re.sub(r"<[^>]+>|[_*]", "", t)
     t = re.sub(r"\s+", " ", t).strip(); return f'<span class="caido-cita">{html.escape(t[:150].rsplit(" ", 1)[0])}…</span>' if t else f'<span class="caido-cita">{html.escape(P[i]["titulo"])}</span>'
-ficha = lambda i: f'<a class="exam-chip" href="compartir/{i}.html"><span>{donde(i)}</span></a>'
+ficha = lambda i: f'<a class="exam-chip rotulo" href="compartir/{i}.html">{rotulo(E[P[i]["examen"]])}</a>'
 def corta(s): return esc(re.split(r"(?<=[^ .][^ .])\. ", s)[0].rstrip("."))
 def pieza(i, clave="", titulo=True):
     x = doc(i, clave); s = x.get("solucion", "")
-    return f'<li><a href="compartir/{i}.html">{foto(i, x)}<strong>{corta(s) if s and len(s) < 190 and clave else html.escape(P[i]["titulo"])}</strong><b>{donde(i)}</b></a></li>'
+    return f'<li><a href="compartir/{i}.html">{foto(i, x)}<strong>{corta(s) if s and len(s) < 190 and clave else html.escape(P[i]["titulo"])}</strong><b class="rotulo">{rotulo(E[P[i]["examen"]])}</b></a></li>'
 
 iguales = []
 for que, ids, nombre in [*D["r"], *EXTRA]:

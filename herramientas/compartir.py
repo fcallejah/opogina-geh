@@ -3,6 +3,7 @@ Uso, desde la raíz del repositorio y tras cambiar data/practicas.js: python3 he
 Necesita Node.js y Playwright para Python con Chromium."""
 import html, json, pathlib, subprocess
 from playwright.sync_api import sync_playwright
+from colores import COLORES, rotulo, sigla
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 WEB = "https://fcallejah.github.io/opogina-geh/"
@@ -31,16 +32,16 @@ def comienzo(p, tope=150):
     if len(t) > tope: t = t[:tope].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
     return t + ("»" if t.startswith("«") and "»" not in t else "")
 
-def miniatura(p, lugar):
+def miniatura(p, examen):
     return f"""<!doctype html><meta charset="utf-8"><style>
 *{{box-sizing:border-box}}body{{margin:0;width:1200px;height:630px;padding:30px 44px 26px;display:flex;flex-direction:column;background:#fcfbf7;color:#162c26;font-family:Inter,Arial,sans-serif;border-top:12px solid {TONOS[p["disciplina"]]}}}
-nav{{display:flex;gap:12px;align-items:center;margin-bottom:18px;font-size:30px;font-weight:700;line-height:1}}nav span{{padding:12px 18px;background:#123d34;color:#fff}}nav span+span{{background:{TONOS[p["disciplina"]]};color:#10201b}}nav b{{margin-left:auto;font-size:26px;color:#123d34}}
+nav{{display:flex;gap:12px;align-items:center;margin-bottom:18px;font-size:30px;font-weight:700;line-height:1}}nav div{{display:flex}}nav span{{padding:12px 18px;background:{COLORES[sigla(examen)][1]};color:{COLORES[sigla(examen)][2]}}}nav .ano{{background:#ece7db;color:#10201b}}nav .di{{background:{TONOS[p["disciplina"]]};color:#10201b}}nav b{{margin-left:auto;font-size:26px;color:#123d34}}
 h1{{margin:0 0 18px;font:400 50px/1.1 Georgia,"Liberation Serif",serif;letter-spacing:-.02em}}.c{{flex:1;min-height:0;position:relative}}
 .i{{height:100%;display:flex;gap:22px;justify-content:center}}.i img{{min-width:0;height:100%;max-width:100%;object-fit:contain;flex:0 1 auto}}
 .l{{height:100%;overflow:hidden;padding:0 26px;border-left:5px solid {TONOS[p["disciplina"]]};font:32px/1.42 Georgia,"Liberation Serif",serif;mask-image:linear-gradient(#000 65%,transparent)}}.l p{{margin:0 0 14px}}
 .d{{margin:0;padding-left:28px;font-size:30px;line-height:1.35}}.d li{{margin-bottom:14px}}
 </style>
-<nav><span>{e(lugar)}</span><span>{e(p["disciplina"])}</span><b>OPÓgina GEH</b></nav><h1>{e(p["titulo"])}</h1><div class="c">{cuerpo(p)}</div>"""
+<nav><div>{rotulo(examen)}</div><span class="di">{e(p["disciplina"])}</span><b>OPÓgina GEH</b></nav><h1>{e(p["titulo"])}</h1><div class="c">{cuerpo(p)}</div>"""
 
 # El banco se dibuja dentro de esta misma página: así la dirección es siempre la que lleva la miniatura, también en los navegadores que comparten la primera que se abrió.
 CARGA = """<script>
@@ -98,7 +99,7 @@ with sync_playwright() as pw:
     for p in datos["p"]:
         examen = examenes[p["examen"]]
         lugar = f'{lugares[examen["ccaa"]]} {examen["ano"]}'
-        temporal.write_text(miniatura(p, lugar), encoding="utf-8")
+        temporal.write_text(miniatura(p, examen), encoding="utf-8")
         hoja.goto(temporal.as_uri(), wait_until="load")
         hoja.screenshot(path=fotos / f'{p["id"]}.jpg', type="jpeg", quality=82)
         (paginas / f'{p["id"]}.html').write_text(pagina(p, lugar), encoding="utf-8")

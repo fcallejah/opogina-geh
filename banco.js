@@ -264,11 +264,11 @@ function crearRepetida(ficha) {
   for (const [que, otras] of otrasVeces(ficha.id)) {
     linea.append(linea.childNodes.length ? " " : "", `${ficha.documentos.length > 1 ? "Parte de este ejercicio" : que} ha caído en más exámenes: `);
     otras.forEach((otra, i) => {
-      const enlace = crear("a", "", `${otra.sitio}, ${otra.examen.ano}`);
+      const enlace = crear("a", "rotulo");
+      enlace.append(...rotuloDe(sitioDe(otra.examen), otra.examen.ano));
       enlace.href = `compartir/${otra.id}.html`;
-      linea.append(i ? "; " : "", enlace);
+      linea.append(i ? " " : "", enlace);
     });
-    linea.append(".");
   }
   return linea;
 }
@@ -279,11 +279,11 @@ function crearArtistas(ficha) {
   return obrasDe.filter(([, , suyas]) => suyas.includes(ficha)).map(([nombre, , suyas]) => {
     const linea = crear("p", "", `${nombre} ha caído en más exámenes: `);
     suyas.filter(otra => otra !== ficha).forEach((otra, i) => {
-      const enlace = crear("a", "", `${otra.sitio}, ${otra.examen.ano}`);
+      const enlace = crear("a", "rotulo");
+      enlace.append(...rotuloDe(sitioDe(otra.examen), otra.examen.ano));
       enlace.href = `compartir/${otra.id}.html`;
-      linea.append(i ? "; " : "", enlace);
+      linea.append(i ? " " : "", enlace);
     });
-    linea.append(".");
     return linea;
   });
 }
@@ -301,9 +301,26 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
   tarjeta.dataset.tono = ficha.disciplina;
 
   const etiquetas = crear("ul", "practice-tags");
-  etiquetas.append(...[ficha.disciplina, `${ficha.sitio} · ${examen.ano}`, ficha.parte, examen.convocatoria].map(texto => crear("li", "", texto)));
+  // Cada etiqueta lleva al banco ya filtrado por ella. En el simulacro no enlazan, para no perder el sorteo.
+  const etiqueta = (contenido, filtros, titulo, clase = "") => {
+    const casilla = crear("li", clase), dentro = enSorteo ? crear("span") : crear("a");
+    if (!enSorteo) {
+      dentro.href = `banco.html?${new URLSearchParams(filtros)}#resultados`;
+      dentro.title = titulo;
+    }
+    dentro.append(...[contenido].flat());
+    casilla.append(dentro);
+    return casilla;
+  };
+  const esteExamen = { comunidad: sitioDe(examen), ano: examen.ano };
+  const rotulo = etiqueta(rotuloDe(esteExamen.comunidad, examen.ano), esteExamen, "Ver todo lo de esta comunidad y este año");
+  rotulo.firstChild.className = "rotulo";
+  etiquetas.append(
+    etiqueta(ficha.disciplina, { disciplina: ficha.disciplina }, `Ver solo ${ficha.disciplina}`), rotulo,
+    ...[...new Set(documentos.map(({ tipo }) => tipo))].map(tipo => etiqueta(tipo, { disciplina: ficha.disciplina, tipo }, `Ver más prácticas de ${ficha.disciplina} de este tipo`)),
+    ...[ficha.parte, examen.convocatoria].filter(Boolean).map(texto => etiqueta(texto, { ...esteExamen, buscar: `"${texto.replaceAll('"', "")}"` }, "Ver las de este examen con esta misma etiqueta", "is-detail")));
   if (examen.reconstruccion) etiquetas.append(crear("li", "is-rebuilt", "Reconstrucción")); // Se ve también con la ficha cerrada.
-  if (seRepite(ficha.id)) etiquetas.append(crear("li", "is-repeated", "Repetida"));
+  if (seRepite(ficha.id)) etiquetas.append(etiqueta("Repetida", { repetidas: "varias" }, "Ver todas las repetidas", "is-repeated"));
   tarjeta.append(etiquetas);
   if (!individual) {
     const enlace = crear("a", "", ficha.titulo);
@@ -383,7 +400,7 @@ function crearFicha(ficha, individual = false, enSorteo = false) {
 let visiblesAhora = [];
 function mostrar() {
   if (lista.hidden) return; // En el simulacro no se pinta el listado.
-  const palabras = normalizar(busqueda.value).split(/\s+/).filter(Boolean);
+  const palabras = (normalizar(busqueda.value).match(/"[^"]+"|[^\s"]+/g) || []).map(trozo => trozo.replaceAll('"', "")); // Entre comillas, la frase entera.
   const guardadas = marcas.leer();
   const conMarca = { "": () => true, repasar: id => guardadas.repasar.includes(id), hechas: id => guardadas.hechas.includes(id), nuevas: id => !guardadas.hechas.includes(id), favoritas: id => guardadas.favoritas.includes(id) }[selectorMarca.value];
   const candidatas = fichas.filter(ficha =>
